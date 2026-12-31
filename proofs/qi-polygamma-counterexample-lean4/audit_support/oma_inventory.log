@@ -1,0 +1,5 @@
+2026-12-30T05:48:07+00:00 lefttosolve2/open-math-agents dc2849aa761f2bffbf8cc36b9c208840955dc8d5
+proofs cd87e9f1685048009eb7a61e15b1e4987726ecc3 127105 5953c80ae7bb3dcc3ac573b510870db7317919459de3210344d6fb5cdec9182a ABC.abc.R1.H1.lean ziliotto-irreversible-component-mertens-conjectures.lean ['arxiv-2411.17670.lean', 'arxiv-2610.33699.R1.H1.lean', 'arxiv-2610.33699.R1.H2.lean', 'arxiv-2610.33699.lean']
+statements 16d1d9069c24c3ba69bf1bc55b4caa4fb5f84a1d 60199 06a0e7d6f883bd6f143ae78ddba9fb48219a73102c38fd2e7181e4222db0b4a3 README.md ziliotto-irreversible-component-mertens-conjectures.lean ['arxiv-2411.17670.lean', 'arxiv-2610.33699.lean']
+reductions 0fe6cd9b716789eefd40469e928a2baeadb85b36 77219 f6739314fe2e0f7a7c3e4df4665a56bb82ee0740dd83cd8fe123f0f1d191a46f ABC.abc.R1.H2.R1.H2.R1.H2.R1.H2.R1.lean zariski-cancellation-affine-three-space.R2.lean ['arxiv-2610.33699.R1.lean']
+2026-12-30T05:48:12+00:00 complete

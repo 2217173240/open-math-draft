@@ -1,0 +1,9 @@
+PASS  120 exact comparisons
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'Li.factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Li.coefficient_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Li.tangent_wronskian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Li.order_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Li.order_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Li.order_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS  Lean checked all 6 public theorem reports without diagnostics

@@ -1,0 +1,31 @@
+{
+  "whenUTC": "2026-12-30 05:44:02 UTC",
+  "request": {
+    "search_query": [
+      {
+        "q": "\"finite Rome\" infinite digraph spectral radius rate principal submatrices transient approximations Vere-Jones entropy \"Rome\""
+      },
+      {
+        "q": "\"finite Rome\" \"transient\" pressure approximation \"finite subgraphs\" Markov shifts entropy convergence rate Savchenko"
+      },
+      {
+        "q": "\"transient\" \"Rome\" rate entropy approximation Gurevich entropy finite subsystems O(1/n) countable shift Markov pressure"
+      },
+      {
+        "q": "\"spectral radius\" \"cycle transversal\" infinite non-negative matrix 2026 \"Savchenko\" solved github solutions eigenvalue gap"
+      }
+    ]
+  },
+  "results": [
+    "Contribution to the Ergodic Theory of Piecewise (https://infoscience.epfl.ch/record/128120/files/EPFL_TH4232.pdf?version=1#page=40)",
+    "24 O. SARIG (https://www.weizmann.ac.il/math/sarigo/sites/math.sarigo/files/uploads/tdf-survey.pdf#page=24)",
+    "The Pennsylvania State University (https://etda.libraries.psu.edu/files/final_submissions/6427#page=27)",
+    "Constant slope models for finitely generated maps (https://www.researchgate.net/publication/318460946_Constant_slope_models_for_finitely_generated_maps)",
+    "Pressure at infinity on countable Markov shifts (https://www.cambridge.org/core/journals/ergodic-theory-and-dynamical-systems/article/pressure-at-infinity-on-countable-markov-shifts/A430E984BC7C678A70FA395B9740C1BC)",
+    "Invariant Graphs and Dynamics of a Family of Continuous Piecewise Linear Planar Maps (https://upcommons.upc.edu/server/api/core/bitstreams/edda53fb-5271-4478-88a9-d634bd397a0c/content#page=9)",
+    "Pressure at infinity on countable Markov shifts (https://www.researchgate.net/publication/385139985_Pressure_at_infinity_on_countable_Markov_shifts)",
+    "COUNTABLE MARKOV SHIFTS WITH TRANSIENT (https://citeseerx.ist.psu.edu/document?doi=f9a652dcdad87d19648924be5878d73adc6700a1&repid=rep1&type=pdf#page=1)",
+    "EQUILIBRIUM STATES FOR INTERVAL MAPS (https://paperzz.com/doc/7001103/equilibrium-states-for-interval-maps)",
+    "Conjugacy to a map of constant slope II (https://www.academia.edu/112549556/Conjugacy_to_a_map_of_constant_slope_II)"
+  ]
+}

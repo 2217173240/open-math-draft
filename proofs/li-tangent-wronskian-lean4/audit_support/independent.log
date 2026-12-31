@@ -1,0 +1,50 @@
+Q(z) (1,) {0: 1}
+Q(z) (1, 2) {3: 36}
+Q(z) (1, 2, 3) {10: -12441600}
+Q(z) (1, 2, 3, 4, 5, 6) {55: 212928199114726437255595306954235037285900877824000000000000000}
+Q(z) (1, 2, 3, 4, 5, 6, 7) {78: -3758696031937697187333549725140138769400941778587879363114568605499811430400000000000000000000000}
+Q(z) (0,) {}
+Q(z) (Fraction(1, 5), Fraction(1, 4)) {3: Fraction(81, 40000000)}
+Q(z) (Fraction(1, 2), Fraction(17, 16), Fraction(37, 21)) {10: Fraction(-89531450810835252885986328125, 4466355964680325668349673472)}
+Q(z) (1, 1) {}
+Q(z) (0, 2, 3) {}
+Q(z) (1, 2, 0) {}
+Q(z) (-1, 1, 2) {}
+Q(z) (-2, 4, 5) {10: 7584877117440}
+Q(z) (1, 2, 4, 8, 16, 32) {55: 4684436567938780504094445270907822655225322685122163594255993722175867930127827447645313433600000000000000000000}
+PASS complete coefficient lists 44
+unit argument 1 digits 1 sign 1
+unit argument 2 digits 2 sign 1
+unit argument 3 digits 8 sign -1
+unit argument 4 digits 19 sign -1
+unit argument 5 digits 37 sign 1
+unit argument 6 digits 63 sign 1
+unit argument 7 digits 97 sign -1
+unit argument 8 digits 140 sign -1
+unit argument 9 digits 193 sign 1
+unit argument 10 digits 256 sign 1
+unit argument 11 digits 328 sign -1
+unit argument 12 digits 412 sign -1
+unit argument 13 digits 506 sign 1
+unit argument 16 digits 858 sign -1
+unit argument 20 digits 1495 sign -1
+PASS integer points 75
+controls {'source': {3: 36}, 'interleaved': {3: -36}, 'drop first tangent': {3: -144}, 'orders 2..4': {6: -144}, 'undifferentiated tangent multiplier': {0: 6, 2: -30, 4: -24}}
+K 1 z -0.75 W=0.3011374322 expected=0.3011374322 max err=7.29e-58
+K 1 z 0 W=0.3989422804 expected=0.3989422804 max err=1.67e-57
+K 1 z 0.4 W=0.3682701403 expected=0.3682701403 max err=1.4e-57
+K 1 z 1 W=0.2419707245 expected=0.2419707245 max err=1.67e-114
+K 2 z -0.75 W=-0.178379339 expected=-0.178379339 max err=9.2e-56
+K 2 z 0 W=0 expected=0 max err=0
+K 2 z 0.4 W=0.09052141225 expected=0.09052141225 max err=1.12e-55
+K=2 z=1 controls, normalize first 10250.4561 start order zero 16.2922882
+K 2 z 1 W=0.1138018318 expected=0.1138018318 max err=5e-56
+K 3 z -0.75 W=-0.02968844092 expected=-0.02968844092 max err=4.18e-55
+K 3 z 0 W=0 expected=-0 max err=0
+K 3 z 0.4 W=-0.0003015584798 expected=-0.0003015584798 max err=2.01e-55
+K 3 z 1 W=-0.08338896614 expected=-0.08338896614 max err=3.49e-55
+K 4 z -0.75 W=7.450242054e-12 expected=7.450242054e-12 max err=8.96e-56
+K 4 z 0 W=0 expected=-0 max err=0
+K 4 z 0.4 W=-3.2469469e-17 expected=-3.2469469e-17 max err=1.54e-54
+K 4 z 1 W=-1.233603751e-09 expected=-1.233603751e-09 max err=3.3e-55
+PASS actual W, deleted minor before normalization, and Q 16

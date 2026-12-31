@@ -1,0 +1,35 @@
+arbitrary 0..6 trials 299593 grades by surplus (None rejects) {None: 299340, 0: 109, 1: 86, 2: 45, 3: 12, 4: 1} colored {0: 2953, 1: 1698, 2: 531, 3: 78, 4: 3}
+two periods trials 1048576 grades by surplus (None rejects) {None: 1048495, 3: 9, 2: 19, 1: 25, 0: 28} colored {3: 181, 2: 873, 1: 1707, 0: 1712}
+32768 fully colored words {(2, 0, 1, 0, 1): 27, (3, 0, 0, 0, 1): 3, (3, 0, 0, 1, 0): 3} classification changes on reversed grade order 66
+phase 0 ENENN 33
+phase 1 NENNE 0
+phase 2 ENNEN 3
+phase 3 NNENE 0
+phase 4 NENEN 0
+mutant earliest ENENN colored zero count 48 changed labels 69 example (v,correct,mutant) ((2, 0, 1, 0, 1), True, False)
+mutant strict ENENN colored zero count 72 changed labels 105 example (v,correct,mutant) ((2, 0, 1, 0, 1), True, False)
+mutant partial ENENN colored zero count 42 changed labels 9 example (v,correct,mutant) ((3, 0, 1, 0, 1), False, True)
+mutant no-span ENENN colored zero count 141 changed labels 108 example (v,correct,mutant) ((1, 0, 3, 0, 1), False, True)
+mutant pre-E ENENN colored zero count 90 changed labels 57 example (v,correct,mutant) ((2, 0, 1, 1, 0), False, True)
+mutant pre-N ENENN colored zero count 90 changed labels 57 example (v,correct,mutant) ((2, 0, 1, 1, 0), False, True)
+mutant end-only ENENN colored zero count 63 changed labels 30 example (v,correct,mutant) ((2, 1, 1, 0, 0), False, True)
+mutant ignore-surplus ENENN colored zero count 43 changed labels 10 example (v,correct,mutant) ((2, 0, 1, 0, 0), False, True)
+mutant saturate ENENN colored zero count 4536 changed labels 4503 example (v,correct,mutant) ((2, 0, 1, 0, 2), False, True)
+mutant omit-east ENENN colored zero count 15 changed labels 36 example (v,correct,mutant) ((2, 0, 1, 0, 0), False, True)
+mutant drop-child EEENN colored zero count 180 changed labels 54 example (v,correct,mutant) ((1, 1, 0, 0, 1), False, True)
+valid nested example n 1 max depth 1 grades 30010
+valid nested example n 2 max depth 2 grades 3030001020
+valid nested example n 3 max depth 3 grades 303003001002020
+valid nested example n 17 max depth 17 grades 3030030300303003030030300303003030030300300100202002020020200202002020020200202002020
+valid nested example n 34 max depth 34 grades 30300303003030030300303003030030300303003030030300303003030030300303003030030300303000102002020020200202002020020200202002020020200202002020020200202002020020200202002020
+all 34 period lengths, changed each coordinate to all 3 different grades 8925
+n=34 preserved both grade totals, overspent at N1, both reject
+interval sieve n 1 east rows 16 north columns 3 spanning shapes 2 accepted uncolored 3 colored 33
+interval sieve n 2 east rows 256 north columns 56 spanning shapes 9 accepted uncolored 28 colored 1712
+interval sieve n 3 east rows 4096 north columns 1206 spanning shapes 76 accepted uncolored 424 colored 141630
+interval sieve n 4 east rows 65536 north columns 27456 spanning shapes 779 accepted uncolored 8654 colored 14591502
+Gram pivots shift 0 +++++++++++++++++
+Gram pivots shift 1 ++++++++++++++++-
+Signed determinant -4347738397044260638085285380732510013194019294765006968716293460916243380533241094730064907732997551070236012491589696800715366438980931979955082934989298774002833257498628930852960750623869596230548522998616793428476525521986329571247979033555352961196969607073498697710116180174762168123331652729701767359889957481823802759219560834844149519139554892887025627215084581241553931326860452581934622029694710753543590926935167726541038883980304128714234632413230675400165114231329980679120579995607726519245552
+Digits 508 SHA256 signed ASCII 553544a865e70aefb820188a149b7c531ba51ce877feb4aaa133d77a0a93ac12
+All 34 counts, both pivot families, triangular witness, negative vector, paper code and digits agree

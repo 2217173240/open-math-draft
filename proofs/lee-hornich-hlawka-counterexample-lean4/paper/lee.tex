@@ -1,0 +1,502 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,left=25mm,right=25mm,top=24mm,bottom=24mm,headheight=14pt,headsep=8mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{lmodern,xcolor,fancyhdr}
+\usepackage[colorlinks=true,linkcolor=ink,urlcolor=ink,citecolor=ink]{hyperref}
+\definecolor{ink}{HTML}{134A54}
+\definecolor{soft}{HTML}{47656C}
+\definecolor{panel}{HTML}{EDF5F4}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{soft}Real Luxemburg spaces}
+\fancyhead[R]{\small\color{soft}Lee's Conjecture 6.6}
+\fancyfoot[L]{\small\color{soft}Proof and formalization \enspace / \enspace 30 December 2026}
+\fancyfoot[R]{\small\color{soft}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\renewcommand{\footrulewidth}{0.3pt}
+\linespread{1.09}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\setlength{\abovedisplayskip}{6pt plus 2pt minus 1pt}
+\setlength{\belowdisplayskip}{6pt plus 2pt minus 1pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\setlength{\emergencystretch}{1.5em}
+\raggedbottom
+\newcommand{\parthead}[2]{\par\noindent{\color{ink}\large\bfseries #1\quad #2}\par\smallskip}
+\newcommand{\lead}[1]{\textbf{\color{ink}#1.}\enspace}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\ee}{\mathrm e}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\newcommand{\Rpart}{\operatorname{Re}}
+\newcommand{\Ipart}{\operatorname{Im}}
+\newcommand{\argm}{\operatorname{arg}}
+\newcommand{\hhd}{\mathcal D}
+\newcommand{\nb}{\mathcal N}
+\newcommand{\pa}{p_0}
+\newcommand{\pb}{p_1}
+\newcommand{\smallhead}[1]{\par\medskip{\color{ink}\bfseries #1}\par}
+\hypersetup{pdftitle={The Hornich--Hlawka inequality for a band of variable exponents},
+pdfauthor={},pdfsubject={Counterexample to Lee's Conjecture 6.6}}
+\begin{document}
+
+{\color{ink}\LARGE\bfseries The Hornich--Hlawka inequality for a band\\[3pt]
+of variable exponents\par}
+\vspace{4pt}
+{\large A counterexample to Lee's Conjecture 6.6\par}
+\vspace{7pt}
+
+Let $I=(0,1)$ with Lebesgue measure and let $p:I\to[1,2]$ be measurable.
+The real Nakano space $L^{p(\cdot)}(I)$ consists of measurable real functions
+$f$ with $\rho_p(f/\lambda)<\infty$ for some $\lambda>0$, identified up to
+almost-everywhere equality. Its modular and Luxemburg norm are
+\[
+ \rho_p(f)=\int_I |f(t)|^{p(t)}\dd t,\qquad
+ N(f)=\inf\{\lambda>0:\rho_p(f/\lambda)\le1\}.
+\]
+The Hornich--Hlawka property means that for all $x,y,z$ in the space,
+\[
+ N(x)+N(y)+N(z)+N(x+y+z)\ \ge\ N(x+y)+N(y+z)+N(z+x).                 \tag{HH}
+\]
+Lee asks whether this property forces $p$ to be essentially constant
+\cite[Conjecture 6.6]{Lee}.
+
+\medskip
+\begingroup\setlength{\fboxsep}{10pt}
+\colorbox{panel}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}
+\lead{Theorem} Put $\pa=1+10^{-8}$ and $\pb=\pa+10^{-18}$.
+Every measurable $p:I\to[\pa,\pb]$ satisfies \textup{(HH)} for all real
+member triples. In particular the exponent
+\[
+ p_*(t)=\begin{cases}
+ \pa,&0<t<1/2,\\
+ \pb,&1/2\le t<1
+ \end{cases}
+\]
+disproves the implication. Its distinct values each occur on a set of measure $1/2$.
+\end{minipage}}
+\endgroup
+
+\smallhead{Why seven coordinates suffice}
+Each triple determines seven norms. We match them exactly on at most seven
+coordinates, using the same three vectors in all seven evaluations.
+We then express the finite gauge as an integral of absolute values of
+real linear functionals. A logarithmic contour recovers the gauge.
+A frequency-dependent change of scale keeps the arguments of the Fourier
+densities small enough that the resulting weight is positive. The finite
+model can depend on the triple.
+
+\smallhead{Calibration at positive scales}
+If $\rho_p(f/a)<\infty$ for $a>0$, then at every $b>0$ the integrand is
+bounded by $\max(1,a/b)^2 |f/a|^{p(t)}$. This gives continuity in $b$ by
+local domination. Sums are members because
+$|u+v|^r\le 4(|u|^r+|v|^r)$ for $1\le r\le2$.
+If $f$ is nonzero on a set of positive measure, its modular at scale $b$
+decreases strictly from infinity to zero. Indeed, for $0<b\le c$,
+$c\rho_p(f/c)\le b\rho_p(f/b)$, and $\rho_p(f)>0$.
+Thus $N(f)>0$ is the unique scale giving modular one. For the zero
+class all positive scales are admissible and $N(f)=0$.
+These facts also apply to a finite sum.
+
+\newpage
+\parthead{1}{Matching all seven norms at once}
+Let $X(t)=(x(t),y(t),z(t))$ and define $L:\RR^3\to\RR^7$ by
+\[
+ L(a,b,c)=(a,b,c,a+b+c,a+b,b+c,c+a).
+\]
+Write $b_i=N(L_i X)$, $J=\{i:b_i>0\}$ and $k=|J|$. The case $k=0$
+is immediate. Otherwise $L_iX=0$ almost everywhere for $i\notin J$.
+We may set $X=0$ on the union of the exceptional null sets.
+Let $K$ be any compact subset of $[1,2]$ containing the values of $p$
+almost everywhere. Define
+\[
+ g_i(t)=
+ \begin{cases}|L_i X(t)/b_i|^{p(t)},&i\in J,\\0,& i\notin J,\end{cases}
+ \qquad M(t)=\sum_i g_i(t).
+\]
+Then $\int_I g_i=\mathbf1_J(i)$, so $\dd\nu=M(t)\dd t/k$ is a probability.
+The bounded measurable column $g/M$, defined to be zero where $M=0$, satisfies
+\[
+ \int_I \frac{g(t)}{M(t)}\dd\nu(t)=\frac{\mathbf1_J}{k}.
+\]
+The zero set of $M$ is $\nu$-null, and all seven $g_i$ vanish there.
+
+\lead{Compact set of columns}
+For $r\in K$ and $w\in L(\RR^3)$ with $|w_i|\le b_i$, put
+$h_i(r,w)=|w_i/b_i|^r$ on $J$ and zero on its complement.
+Take $S$ to consist of those $h(r,w)$ with $\sum_i h_i(r,w)=1$.
+The range of $L$ is a closed subspace. The box for $w$ is compact, and
+the powers are jointly continuous, including at zero because $r\ge1$.
+Thus $S$ is compact. For $M(t)>0$ take
+\[
+ r=p(t),\qquad w=L\big(M(t)^{-1/r}X(t)\big).
+\]
+Each active ratio raised to $r$ equals $g_i(t)/M(t)\le1$, and all other
+coordinates of $w$ vanish. Hence $g/M$ lies in $S$ almost surely for $\nu$.
+
+\lead{Finite convex combination}
+Any combination of more than seven points of $S$ with positive weights
+admits a linear dependence $\sum c_j s_j=0$. Summing the entries gives
+$\sum c_j=0$. Subtract $\min_{c_j>0}w_j/c_j$ times this nonzero dependence
+from the weights $w_j$. All new weights are nonnegative, their sum is
+unchanged and at least one vanishes. Iteration reduces the combination to
+at most seven points. The convex hull is therefore compact, being the image
+of $S^7$ times the weight simplex. Finite nets in $S$ give measurable simple
+approximations to $g/M$ on its full-measure set by assigning each point to
+the first covering ball. Their means converge in the closed hull. Write
+$\mathbf1_J/k=\sum_{j=1}^m w_j h(r_j,L u_j)$ with $m\le7$ and $w_j>0$.
+
+\lead{Reconstruction}
+Use $(kw_j)^{1/r_j}u_j$ as the $j$th triple of coordinates and put
+\[
+ G(a)=\inf\left\{s>0:\sum_{j=1}^m |a_j/s|^{r_j}\le1\right\}.             \tag{1}
+\]
+For each $i\in J$, the modular at $b_i$ of the corresponding form is
+$\sum_j kw_j h_i(r_j,L u_j)=1$. Off $J$ the box forces every signed form
+to be zero. By calibration the seven gauges are precisely the $b_i$.
+
+\newpage
+\parthead{2}{The jump of a logarithm recovers the gauge}
+Now take $r_j\in[\pa,\pb]$ in (1). For a fixed finite vector $x$ put
+$c_j=|x_j|^{r_j}$, $C=\sum_j c_j$, and
+\[
+ m(t)=\sum_j c_j\ee^{-r_jt},\qquad
+ W(z)=1-\sum_j c_j\ee^{-r_j z},\qquad F(z)=\ee^z\operatorname{Log} W(z).
+\]
+Use the principal logarithm. For $z=t+\ii y$ in the strip $0<y<\pi$,
+\[
+ \Ipart\big(\ee^{\ii y}W(z)\big)
+ =\sin y+\sum_j c_j\ee^{-r_jt}\sin((r_j-1)y)\ge\sin y>0
+\]
+because $1<r_j\le2$. Thus $W$ avoids the nonpositive real axis,
+$|W|\ge\sin y$ and $F$ is holomorphic throughout the strip.
+
+\lead{Uniform control}
+Both $|\Ipart F|$ and $\sin y\,|F|$ are at most
+$\ee^t\big(\sin y\,|\log|W||+|\argm W|\big)$. An integrable majorant is
+\[
+ D(t)=\begin{cases}
+ (\pi+5+\log(1+C))\ee^{t/2}, & t\le0,\\
+ (3+2\pi)C\ee^{(1-\pa)t},&t>0.
+ \end{cases}
+\]
+Indeed $|1-W|\le m(t)$. If $|W|<1$, the negative logarithm costs at most
+one since $-s\log s\le1$ for $0<s\le1$ and $\sin y\le|W|$.
+The expression in parentheses is therefore at most
+$\pi+1+\log(1+m(t))$. For $t\le0$ use $1+m(t)\le(1+C)\ee^{-2t}$
+and $-2t\le4\ee^{-t/2}$. For $t>0$ one has $m(t)\le C\ee^{-\pa t}$.
+When $m(t)\ge1/2$, use $\log(1+m)\le m$ and $1\le2m$.
+When $m(t)\le1/2$, the series for $\operatorname{Log}(1-w)$ gives the
+bound $3|w|/2$ for $|w|\le1/2$ by using $1/n\le1/2$ for $n\ge2$.
+Each of the two logarithmic components is then at most $3m(t)/2$.
+
+\lead{Horizontal lines}
+On a closed angle interval $[a,b]\subset(0,\pi)$ let
+$d=\min_{[a,b]}\sin y>0$. The horizontal integrals converge absolutely
+by $D/d$. The vertical edges of the rectangle with real parts $\pm T$
+cost at most $(b-a)D(\pm T)/d$ each. These bounds tend to zero.
+Cauchy's theorem gives the same horizontal integral at all heights in the strip.
+
+\lead{The boundary value}
+Suppose $x\ne0$. The strictly decreasing function $m$ has a unique unit
+level $c$ with $G(x)=\ee^c$. For $0<y<\pi/2$, each $\sin(r_jy)\ge0$.
+Thus $W(t+\ii y)$ approaches $1-m(t)$ from the upper half-plane.
+Its argument tends to $\pi$ for $t<c$ and to zero for $t>c$.
+Off the singleton $c$, the term $\sin y\log|W|$ tends to zero.
+Apply dominated convergence to the imaginary part with bound $D$.
+For every $0<\beta<\pi$,
+\[
+ \Ipart\int_{\RR}F(t+\ii\beta)\dd t
+ =\pi\int_{-\infty}^c\ee^t\dd t=\pi G(x).                              \tag{2}
+\]
+For $x=0$, including the empty index set, $W=1$, $F=0$ and $G(x)=0$.
+
+\newpage
+\parthead{3}{The exact radial formula and its sign}
+Set
+\[
+ \alpha=1/\pa,\quad\beta=\pi\alpha,\quad\gamma=\pi(1-\alpha),\quad
+ \delta_j=1-\alpha r_j,\quad A_j=\ee^{\ii\pi\delta_j}=-\ee^{-\ii\beta r_j}.
+\]
+Then $\pi|\delta_j|\le\pi(\pb-\pa)/\pa<4\cdot10^{-18}$, so $\Rpart A_j>0$.
+With $Z(s)=\sum_j A_j |x_j/s|^{r_j}$ the change $s=\ee^t$ gives
+\[
+ \int_{\RR}F(t+\ii\beta)\dd t
+   =\ee^{\ii\beta}\int_0^\infty\operatorname{Log}(1+Z(s))\dd s .
+\]
+For $\Rpart Z\ge0$ integrate the logarithmic derivative from $1$ to $1+Z$.
+Using $1/(1+tZ)=\int_0^\infty\ee^{-(1+tZ)v}\dd v$ yields
+\[
+ \operatorname{Log}(1+Z)
+ =Z\int_0^1\int_0^\infty\ee^{-(1+tZ)v}\dd v\dd t
+ =\int_0^\infty\frac{\ee^{-v}}v(1-\ee^{-vZ})\dd v .                   \tag{3}
+\]
+The first double integral including $Z$ is dominated by $|Z|\ee^{-v}$.
+Integration in $t$ gives the last equality, also valid at $Z=0$.
+
+\lead{Absolute convergence}
+For $\Rpart a_j\ge0$ define
+\[
+ K_x(a,s)=1-\exp\left(-\sum_j a_j |x_j/s|^{r_j}\right).
+\]
+On the right half-plane $|1-\ee^{-w}|\le\min(2,|w|)$ by integrating
+along the segment from zero to $w$ and by the triangle inequality.
+It follows that
+\[
+ |K_x(a,s)|\le\sum_j\min(2,|a_j|\,|x_j/s|^{r_j}),\qquad
+ B_q:=\int_0^\infty\min(2,t^{-q})\dd t\le2+\frac1{q-1}\quad(q>1).
+\]
+For each nonzero term substitute $s=|x_j|\,|a_j|^{1/r_j}t$.
+With $a_j=v A_j$ this bounds the integral in $s$ of the absolute
+integrand on the right of (3) by
+$\ee^{-v}\sum_j B_{r_j}|x_j|v^{1/r_j-1}$. The bound is integrable
+at zero and infinity. All integrands are continuous at positive scales,
+so Fubini applies.
+
+\lead{Change of scale}
+At fixed $v>0$, put $s=v^\alpha u$, so $vZ(s)=\sum_j a_j(v)|x_j/u|^{r_j}$
+with $a_j(v)=v^{\delta_j}A_j$. The differential is
+$\dd s/v=v^{\alpha-1}\dd u$. Since $\ee^{\ii\beta}=-\ee^{-\ii\gamma}$,
+taking the imaginary part in (2) now gives
+\[
+ \boxed{\begin{aligned}
+ G(x)&=\int_0^\infty\ee^{-v}H_v(x)\dd v,\\
+ H_v(x)&=-\frac{v^{\alpha-1}}{\pi}\,
+     \Ipart\left(\ee^{-\ii\gamma}\int_0^\infty K_x(a(v),u)\dd u\right).
+ \end{aligned}}                                                        \tag{4}
+\]
+The same majorant applies after rescaling because
+$\alpha-1+\delta_j/r_j=1/r_j-1$. All zero coordinates contribute zero.
+
+\newpage
+\parthead{4}{Uniform Fourier estimates by tilting the rays}
+For $\pa\le r\le\pb$, $b>0$, $A=\ee^{\ii\theta}$ and
+$|\theta|\le4\cdot10^{-18}$, define
+\[
+ f_{r,bA}(u)=\frac1{2\pi}\int_{\RR}\ee^{-bA|t|^r}\ee^{-\ii tu}\dd t
+ =\frac1\pi\int_0^\infty\ee^{-bAt^r}\cos(tu)\dd t .
+\]
+Absolute convergence follows from $\Rpart A>0$. Reflection gives the second
+formula, also for complex $A$. Our aim is a narrow sector about the positive
+real axis, uniformly in both $b$ and $u$.
+
+\lead{The scale of comparison}
+Write $L=b^{1/r}$ and choose
+\[
+ h=\frac1{\max(L,|u|)},\qquad x=bh^r,\qquad w=h|u|,\qquad S=hx/\pi .
+\]
+Here $x$ is a scalar, $0<x\le1$, $0\le w\le1$ and either $x=1$ or $w=1$.
+At these fixed values of $x,w$ let
+\[
+ J_s(D)=\int_0^\infty\ee^{-xDt^s+\ii wt}\dd t,\qquad
+ C_s(D)=\tfrac12\big(J_s(D)+\overline{J_s(\overline D)}\big).
+\]
+Substitution gives $f_{r,bA}(u)=(h/\pi)C_r(A)$. We will compare $C_r(1)$
+to $C_1(1)=\Rpart J_1(1)=x/(x^2+w^2)\in[x/2,x]$,
+where the explicit integral uses $x>0$.
+The reference retains $x=bh^r$ even when the integration power becomes one.
+In particular $S=b/(\pi |u|^{1+r})$ for $|u|\ge L$.
+
+\lead{A common tilted ray}
+Take $1\le s\le1.01$, $|D-1|\le1/10$, $0\le q\le\eta=\pi/6$ and set
+\[
+ Z_s(D,q,t)=-xD\ee^{\ii sq}t^s+\ii w\ee^{\ii q}t,\qquad
+ U(q,t)=\ee^{\ii q}\exp Z_s(D,q,t).
+\]
+Since $sq<3/4$, we have
+$\Rpart(D\ee^{\ii sq})\ge1-(3/4)^2/2-1/10>1/2$. Thus
+\[
+ \Rpart Z_s(D,q,t)\le-\tfrac12xt^s-wt\sin q,\qquad
+ \partial_q U=\ii\,\partial_t(tU)\quad(t>0).
+\]
+The angular derivative extends continuously to $t=0$, since it is
+$\ii(1-sxD\ee^{\ii sq}t^s+\ii w\ee^{\ii q}t)U$.
+Integrate on $[0,\eta]\times[0,T]$. The lower boundary term $tU$ vanishes,
+and the difference of the truncated integrals at $q=\eta$ and $q=0$
+is bounded by $\eta T\exp(-xT^s/2)$. This tends to zero. Hence
+\[
+ J_s(D)=\int_0^\infty U(\eta,t)\dd t .
+\]
+For the conjugated term use the same identity at $\overline D$ and then
+conjugate. Both rays are oriented outward, with opposite angles.
+At $\eta$ the real part of $Z_s$ is at most $(1-t)/2$.
+Indeed $w=1$ supplies decay $\ee^{-t/2}$, while $x=1$ supplies the same
+decay for $t\ge1$ and a bound of one for $t\le1$.
+
+\newpage
+\parthead{5}{Two perturbations and inversion of the density}
+Put $Q(t)=1+23t^2/80$. If two pairs $(r,A),(s,D)$ as in Section 4 satisfy
+\[
+ |A\ee^{\ii r\eta}t^r-D\ee^{\ii s\eta}t^s|\le dQ(t),
+\]
+then the segment formula for the difference of two exponentials gives
+\[
+ |J_r(A)-J_s(D)|\le xd\,\frac53\int_0^\infty Q(t)\ee^{-t/2}\dd t=11xd .
+\]
+Indeed, both exponents have real part at most $(1-t)/2$, and the
+oscillatory terms cancel in their difference. Here $\ee^{1/2}<5/3$
+by the exponential series, and the zeroth and second moments of
+$\ee^{-t/2}$ are $2$ and $16$.
+
+\lead{Changing the coefficient and the power}
+For $\epsilon=r-1$ and $t>0$, convexity and concavity give
+\[
+ 1+r(t-1)\le t^r\le t(1+\epsilon(t-1)).
+\]
+Consequently $|t^r-t|\le\epsilon(1+t^2)$ and
+$t^r\le t+t^2/100\le Q(t)$ by $t\le1+t^2/4$. The coefficient change costs
+$d=|A-1|\le|\theta|$. For the power change at $A=D=1$, use
+$|\ee^{\ii r\eta}-\ee^{\ii\eta}|\le\epsilon\eta\le\epsilon$
+and $1+t^2+t\le5Q(t)$. The same estimates hold for the conjugate.
+Thus $|C_r(A)-C_r(1)|\le11x|\theta|$ and
+$|C_r(1)-C_1(1)|\le55\epsilon x$. As $55\epsilon<1/2000$, we obtain
+\[
+ R=f_{r,b}(u)\in[0.49S,1.01S],\qquad |f_{r,bA}(u)-R|\le11|\theta| S.      \tag{5}
+\]
+The relative error is at most $d_0=7\cdot10^{-12}$. A disk about $R>0$
+of radius $d_0 R$ lies in the right half-plane and its arguments have
+magnitude at most $d_0/(1-d_0)<2\cdot10^{-11}$.
+
+\lead{Absolute moments}
+Equation (5) gives $|f_{r,bA}|\le2S$.
+At $b=1$ the function $(1+|u|)|f_{r,A}(u)|$ is bounded by $2$ on $[-1,1]$
+and by $2|u|^{-\pa}$ outside. This majorant has integral
+$4+4/(\pa-1)=400000004$. The dilation
+$f_{r,bA}(u)=L^{-1}f_{r,A}(u/L)$ preserves the absolute mass and multiplies
+the absolute first moment by $L$.
+
+\lead{Fourier inversion}
+Write $g(t)=\ee^{-bA|t|^r}$ and $f=f_{r,bA}$. For $\lambda>0$,
+Fubini applies since $|g(t)|\ee^{-\lambda|u|}$ is integrable.
+The integral of $\ee^{\ii(s-t)u-\lambda |u|}$ in $u$ is
+$2\lambda/(\lambda^2+(s-t)^2)$. Substitution gives
+\[
+ \int_{\RR}\ee^{\ii su-\lambda|u|}f(u)\dd u
+   =\frac1\pi\int_{\RR}\frac{g(s+\lambda w)}{1+w^2}\dd w .
+\]
+Dominated convergence using $|f|$ and $(1+w^2)^{-1}$ proves
+$\int_{\RR}\ee^{\ii su}f(u)\dd u=g(s)$ at every $s$, including zero.
+
+\newpage
+\parthead{6}{One positive weight for all seven evaluations}
+Fix $v>0$ and the powers $r_1,\ldots,r_m$ in (1), with $m\le7$.
+Use $a_j(v)$ and $\gamma$ from Section 3, and let
+\[
+ P_v(y)=\prod_{j=1}^m f_{r_j,a_j(v)}(y_j),\qquad
+ W_v(y)=-\Ipart\big(\ee^{-\ii\gamma}P_v(y)\big).
+\]
+Since $|\pi\delta_j|<4\cdot10^{-18}$, (5) applies at every scale
+$v^{\delta_j}>0$. The sum $\phi$ of the arguments of the factors has
+$|\phi|\le14\cdot10^{-11}$. As $\gamma=\pi/100000001$, we have
+$2\cdot10^{-8}\le\gamma-\phi\le\pi/2$. The chord bound for sine gives
+\[
+ W_v(y)=|P_v(y)|\sin(\gamma-\phi)\ge 10^{-8}|P_v(y)|\ge0.                \tag{6}
+\]
+This weight depends on the exponents and $v$ alone as parameters.
+It is integrable by the one-dimensional mass bounds and finite products.
+
+\lead{Cosine transform}
+For $u>0$, apply the transform in Section 5 in each coordinate at
+frequencies $x_j/u$, and again at $-x_j/u$. The two answers agree.
+Averaging them and using $\int P_v=1$ gives
+\[
+ K_x(a(v),u)=\int_{\RR^m}(1-\cos(x\cdot y/u))P_v(y)\dd y.
+\]
+In particular the negative imaginary part after multiplication by
+$\ee^{-\ii\gamma}$ is the integral of $(1-\cos(x\cdot y/u))W_v(y)$.
+This last integrand is nonnegative and measurable in $(u,y)$.
+Its iterated integral in $y$ then $u$ is finite by the cap estimate of
+Section 3. Tonelli therefore gives absolute integrability in both variables,
+also for the complex product by (6).
+
+\lead{Radial integration}
+Let $c_0=\int_0^\infty(1-\cos t)t^{-2}\dd t$.
+It is positive and finite by $0\le1-\cos t\le\min(t^2/2,2)$ and strict
+positivity on $(0,\pi)$. Substitution of $t=|w|/u$ gives
+$\int_0^\infty(1-\cos(w/u))\dd u=c_0|w|$ for $w\ne0$, also true at zero.
+Reversing the order of integration proves that $|x\cdot y|W_v(y)$ is
+integrable for every $x$ and that
+\[
+ H_v(x)=\frac{c_0}{\pi}v^{\alpha-1}
+               \int_{\RR^m}|x\cdot y|W_v(y)\dd y .                     \tag{7}
+\]
+
+\lead{Conclusion}
+For real $a,b,c$ put $d=a+b+c$. The eight signed sums of
+$a+b,b+c,c+a$ are $\pm2a,\pm2b,\pm2c,\pm2d$. Hence the sum of the three
+absolute values is twice the largest of $|a|,|b|,|c|,|d|$.
+Since $a+b+c-d=0$, this is at most their sum by the triangle inequality.
+Apply this scalar inequality to the projections of three vectors onto $y$.
+Integrating against the common weight in (7) proves (HH) for $H_v$.
+Now integrate in $v$ using (4), whose seven integrals converge absolutely.
+This proves (HH) for $G$. Section 1 with $K=[\pa,\pb]$ transfers it to
+every member triple and completes the proof.\hfill$\square$
+
+\newpage
+\parthead{7}{Checks on the range and the normalizations}
+
+\lead{A failure for different powers}
+In Lee's example \cite[Section 6.1]{Lee} the three disjoint normalized
+supports have powers $(1,1,2)$. The gauge of $(a,b,c)$ is
+$(A+\sqrt{A^2+4c^2})/2$ with $A=|a|+|b|$, by solving the unit-level
+equation. For
+\[
+ x=(-2,0,-1),\qquad y=(0,-2,0),\qquad z=(0,2,1)
+\]
+the four terms on the left of (HH) sum to $6+2\sqrt2<9$, whereas the
+three on the right sum to $7+\sqrt5>9$. This answers the earlier question
+whether every exponent works. At $r=1$ the tail majorant of Section 5
+is no longer integrable. Our band lies strictly above that endpoint.
+
+\lead{Analytic obstructions close to one}
+The exponents in \cite[Theorem 2.1]{TT} range from
+$R=1+\min(\delta/2,c/24)$ to $Q=1+\delta$, where $0<\delta<1$ and
+$c=4^{-1/\delta}$. In the model with powers $(R,R,Q)$ the triple
+\[
+ (0,1,c),\qquad (0,-1,c),\qquad(-1,0,-c)
+\]
+has four single or total gauges equal to the root $B$ of
+$B^{-R}+c^Q B^{-Q}=1$. The pair gauges sum to $2c+2\cdot2^{1/R}$.
+Since $c^Q=c/4$ and $R,Q\ge1$, we get $B\le1+c/4$.
+Also $2^{1/R}\ge2-2(R-1)$ from $\ee^{-t}\ge1-t$ and $\log2<1$.
+The right side of (HH) thus exceeds the left by at least
+$c-4(R-1)\ge5c/6$. The cited work realizes a failure with an analytic
+exponent. The ratio $(R-1)/(Q-1)$ is at most $1/2$.
+
+In our band the endpoint ratio is $10^{10}/(10^{10}+1)$.
+Keep $\delta=\pb-1$ and replace $R$ by $\pa$ in that model.
+Then $B\ge1$, $c<4^{-16}<10^{-9}$, and $t=(1-1/\pa)\log2$ lies between
+$4\cdot10^{-9}$ and one. Using $\ee^{-t}\le(1+t)^{-1}\le1-t/2$,
+the left side now exceeds the right by at least $2t-2c>6\cdot10^{-9}$.
+
+\lead{Two sign checks}
+If $r_j=\pa$ for all $j$, every Fourier density is positive real.
+Reversing the phase in (6) would give a strictly negative weight.
+Also, applying (HH) before radial integration to the function
+$w\mapsto1-\cos w$ fails. At $a=b=c=\pi/3$ the left side minus the
+right side is exactly $-1$. The absolute value produced by that integration
+is essential.
+
+\smallhead{Formal statement}
+In the accompanying Lean file, \texttt{LeeSolution.band\_hlawka} gives the
+band theorem and \texttt{LeeSolution.disproof} negates \texttt{LeeTransfer.lee}.
+Membership uses the nonnegative extended integral. Equality almost everywhere
+preserves both membership and the infimum.
+
+\begingroup\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{2pt}
+\bibitem{Lee} S. Lee,
+\emph{Constructions and reductions on the Hornich-Hlawka inequality and its
+generalizations}, \href{https://arxiv.org/abs/2610.23785v2}{arXiv:2610.23785v2},
+22 November 2026, pp. 1, 3, 25--26.
+\bibitem{TT} \emph{Analytic variable exponents obstructing the Sobolev
+Hornich--Hlawka inequality},
+\href{https://github.com/the-omega-institute/trureturing/pull/24381}{TrureTuring PR 24381},
+30 October 2026, Sections 2--3, commit \texttt{edf9becf}.
+\end{thebibliography}
+\endgroup
+\end{document}

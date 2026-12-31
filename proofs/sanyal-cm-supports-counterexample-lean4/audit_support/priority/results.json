@@ -1,0 +1,985 @@
+{
+  "description": "Public identifiers and derived counts only. Observation times, requests, statuses and response hashes are in requests.jsonl. A hit on a surname or a decimal fragment is not a priority claim.",
+  "remote_refs": {
+    "anaxia-final.remote": [
+      "4489536cfd2b861c784489a49f5b81e938f0051b\tHEAD",
+      "25e47a9c882e18a40601f1412a55f3b8bd5a8a1d\trefs/heads/claude/project-thread-k078s5",
+      "035c0c31db8fa32090d58bd621c48d5a9385ce66\trefs/heads/fifty-conjectures-closure-map",
+      "4489536cfd2b861c784489a49f5b81e938f0051b\trefs/heads/main",
+      "0ee13056299d293b367f3b17265116606f972e66\trefs/pull/1/head",
+      "25e47a9c882e18a40601f1412a55f3b8bd5a8a1d\trefs/pull/2/head",
+      "ebc5d0c667df063cff8aa76ddeaf54e9ddf9696f\trefs/pull/3/head",
+      "a3d9bac3af2534f67de19792c213267d749f8d3b\trefs/pull/4/head"
+    ],
+    "anaxia-refresh.remote": [
+      "4489536cfd2b861c784489a49f5b81e938f0051b\tHEAD",
+      "25e47a9c882e18a40601f1412a55f3b8bd5a8a1d\trefs/heads/claude/project-thread-k078s5",
+      "035c0c31db8fa32090d58bd621c48d5a9385ce66\trefs/heads/fifty-conjectures-closure-map",
+      "4489536cfd2b861c784489a49f5b81e938f0051b\trefs/heads/main",
+      "0ee13056299d293b367f3b17265116606f972e66\trefs/pull/1/head",
+      "25e47a9c882e18a40601f1412a55f3b8bd5a8a1d\trefs/pull/2/head",
+      "ebc5d0c667df063cff8aa76ddeaf54e9ddf9696f\trefs/pull/3/head",
+      "a3d9bac3af2534f67de19792c213267d749f8d3b\trefs/pull/4/head"
+    ],
+    "anaxia.remote": [
+      "4489536cfd2b861c784489a49f5b81e938f0051b\tHEAD",
+      "25e47a9c882e18a40601f1412a55f3b8bd5a8a1d\trefs/heads/claude/project-thread-k078s5",
+      "46165cf3fe615707a8eafba66b97fafb7b8f9c55\trefs/heads/fifty-conjectures-closure-map",
+      "4489536cfd2b861c784489a49f5b81e938f0051b\trefs/heads/main",
+      "0ee13056299d293b367f3b17265116606f972e66\trefs/pull/1/head",
+      "25e47a9c882e18a40601f1412a55f3b8bd5a8a1d\trefs/pull/2/head",
+      "ebc5d0c667df063cff8aa76ddeaf54e9ddf9696f\trefs/pull/3/head",
+      "a3d9bac3af2534f67de19792c213267d749f8d3b\trefs/pull/4/head"
+    ],
+    "journal-final.remote": [
+      "344ffb66e19a27eca5ea1bb35bc1cc1ab9ee75b1\tHEAD"
+    ],
+    "journal-refresh.remote": [
+      "344ffb66e19a27eca5ea1bb35bc1cc1ab9ee75b1\tHEAD"
+    ],
+    "journal.remote": [
+      "344ffb66e19a27eca5ea1bb35bc1cc1ab9ee75b1\tHEAD"
+    ],
+    "lean-receipts-final.remote": [
+      "6923c6a007ced06c223a46aab54a821712c59ce8\tHEAD"
+    ],
+    "lean-receipts-refresh.remote": [
+      "6923c6a007ced06c223a46aab54a821712c59ce8\tHEAD"
+    ],
+    "lean-receipts.remote": [
+      "6923c6a007ced06c223a46aab54a821712c59ce8\tHEAD"
+    ],
+    "math-final.remote": [
+      "40e3a3d5fe04f45ffd2eb7ca33e4cef96bc1a9d9\tHEAD"
+    ],
+    "math-refresh.remote": [
+      "43170874f659a04eb4737797a2e46438f89f09b5\tHEAD"
+    ],
+    "math.remote": [
+      "68945372e025a38ef787333720e162264d52fe2a\tHEAD"
+    ],
+    "solved-conjectures-final.remote": [
+      "939828692d35d0538dc78bd6064c1963b8cb08ac\tHEAD"
+    ],
+    "solved-conjectures-refresh.remote": [
+      "939828692d35d0538dc78bd6064c1963b8cb08ac\tHEAD"
+    ],
+    "solved-conjectures.remote": [
+      "939828692d35d0538dc78bd6064c1963b8cb08ac\tHEAD"
+    ]
+  },
+  "arxiv_queries": {
+    "arxiv-author-retry.xml": [
+      "2612.45590v1",
+      "2605.22594v2",
+      "2405.08506v1",
+      "2308.02909v3",
+      "2207.12221v3",
+      "2203.11062v1",
+      "2201.05134v1",
+      "2112.13321v1",
+      "2106.06407v1"
+    ],
+    "arxiv-final.xml": [
+      "2612.45590v1"
+    ],
+    "arxiv-mention-retry.xml": [
+      "2612.45590v1"
+    ],
+    "arxiv-related.xml": [],
+    "arxiv-title.xml": [
+      "2612.45590v1",
+      "2605.19586v1",
+      "1906.01469v3"
+    ],
+    "arxiv.xml": [
+      "2612.45590v1"
+    ]
+  },
+  "github_search_urls": {
+    "repos-id.json": [],
+    "repos-title.json": [],
+    "repos-author.json": [],
+    "repos-support.json": [],
+    "code-id.json": [
+      "https://github.com/choupara/qdconj/blob/45a1fb0d608795d19c0fd24e1ec44b3b202bee0a/data/cl0_402895266psv_f0050104ccam02060p3.tab",
+      "https://github.com/yizhuan/research-radar/blob/c8db0e1e806fb756035ebe63fb0127ceab6d7561/math/daily/arxiv-trending-math-daily-2026-12-30.signals.json",
+      "https://github.com/realpython/web-dev-for-data-scientists/blob/3504dfe2b844f18eabec15ba758d8869e1b4b853/data/DataTemp12.dat",
+      "https://github.com/federerjiang/Plato/blob/d8bf3e8fd231f022973059a5fa43799ce0f58a70/datasets/syn_videos/0/video_size_0_28",
+      "https://github.com/javiervela/deep-reinforcement-learning-gymnasium/blob/81cef8049dd139242ad5e56e096b0ad69fbd2f5b/data/ex3_A2C_eval_mean_ep_len.csv"
+    ],
+    "code-title.json": [
+      "https://github.com/yizhuan/research-radar/blob/c8db0e1e806fb756035ebe63fb0127ceab6d7561/math/daily/arxiv-trending-math-daily-2026-12-30.signals.json"
+    ],
+    "code-label.json": [],
+    "code-statement.json": [],
+    "open-math-agents-issue-id.json": [],
+    "open-math-agents-issue-terms.json": [
+      "https://github.com/lefttosolve2/open-math-agents/issues/348989"
+    ],
+    "open-math-agents-pr-id.json": [],
+    "open-math-agents-pr-terms.json": [
+      "https://github.com/lefttosolve2/open-math-agents/pull/224248"
+    ],
+    "trureturing-issue-id.json": [],
+    "trureturing-issue-terms.json": [
+      "https://github.com/the-omega-institute/trureturing/issues/10396",
+      "https://github.com/the-omega-institute/trureturing/issues/8654",
+      "https://github.com/the-omega-institute/trureturing/issues/25423",
+      "https://github.com/the-omega-institute/trureturing/issues/14604"
+    ],
+    "trureturing-pr-id.json": [],
+    "trureturing-pr-terms.json": [
+      "https://github.com/the-omega-institute/trureturing/pull/29570"
+    ],
+    "scoped-id.json": [],
+    "scoped-terms.json": [],
+    "scoped-label.json": [],
+    "scoped-sanyal.json": [
+      "https://github.com/1337isnot1337/solved-conjectures/blob/939828692d35d0538dc78bd6064c1963b8cb08ac/results/fourier-sparsity-dimension/REVIEW.md",
+      "https://github.com/1337isnot1337/solved-conjectures/blob/939828692d35d0538dc78bd6064c1963b8cb08ac/results/fourier-sparsity-dimension/README.md",
+      "https://github.com/1337isnot1337/solved-conjectures/blob/939828692d35d0538dc78bd6064c1963b8cb08ac/docs/CONTRIBUTORS.md",
+      "https://github.com/1337isnot1337/solved-conjectures/blob/939828692d35d0538dc78bd6064c1963b8cb08ac/results/fourier-sparsity-dimension/PROOF.md"
+    ],
+    "github-author.json": [
+      "https://github.com/mathdiscoveries/finite-dim-spaces-with-index-zero-and-second-index-one",
+      "https://github.com/hliuliu/arxiv-mailing"
+    ],
+    "github-readme-id.json": [
+      "https://github.com/getquoteonline/PartsQuote.org-Find-Aircraft-Parts-by-NSN-OEM-Data",
+      "https://github.com/dapulmh/Tugas-Eksperimen-1-Daffa-MH",
+      "https://github.com/mamta691/CREDIT-CARD-FAULT-DETECTION",
+      "https://github.com/shigurenimo/million",
+      "https://github.com/AlokYaduvanshi14/DASHBOARD",
+      "https://github.com/vamshikrishna144/todoWithNode"
+    ],
+    "github-readme-title.json": [
+      "https://github.com/lluiseriksson/euclidean-transfer-spectral-synthesis-v2",
+      "https://github.com/rpinho/tao-c102d-icosahedron-cert",
+      "https://github.com/FujoJTOP/yang-mills-mass-gap",
+      "https://github.com/xaviercallens/SocrateAI-Scientific-QuantumFluids",
+      "https://github.com/kpcpark/permutahedra-132213-real-rooted",
+      "https://github.com/david-bieri/fed-funds",
+      "https://github.com/DrEli7/yang-mills-lattice-notes"
+    ],
+    "github-code-statement-retry.json": [],
+    "github-1337-id-retry.json": [],
+    "author-emailsite.json": [],
+    "open-math-agents-issue-exact.json": [],
+    "open-math-agents-pr-exact.json": [],
+    "trureturing-issue-exact.json": [],
+    "trureturing-pr-exact.json": []
+  },
+  "issue_search": {
+    "global-issues-id.json": {
+      "total": 0,
+      "complete": true,
+      "urls": []
+    },
+    "global-issues-title.json": {
+      "total": 51,
+      "complete": true,
+      "urls": [
+        "https://github.com/jvoight/k3s-lmfdb/issues/80",
+        "https://github.com/dzackgarza/sage-extensions/issues/174",
+        "https://github.com/dzackgarza/sage-extensions/issues/437",
+        "https://github.com/jiajunma/unipotentrepn/issues/32",
+        "https://github.com/grandchallenge/MATHSOLVE/issues/722",
+        "https://github.com/We-Solve/research/issues/1392",
+        "https://github.com/lefttosolve2/open-math-agents/issues/196099",
+        "https://github.com/CathedralOS/Omega/pull/9472",
+        "https://github.com/tomato414941/truth-mines/pull/62",
+        "https://github.com/tradingartofwar/the-lonely-runner-conjecture/pull/88",
+        "https://github.com/TauCetiProject/TauCeti/pull/66709",
+        "https://github.com/Layr-Labs/curvesma.sh/pull/5098",
+        "https://github.com/Layr-Labs/curvesma.sh/pull/5097",
+        "https://github.com/cslib-community/cslib-frontier/pull/343",
+        "https://github.com/Layr-Labs/curvesma.sh/pull/5101",
+        "https://github.com/Layr-Labs/curvesma.sh/pull/5102",
+        "https://github.com/MachinaIO/SigabaNeo/pull/66",
+        "https://github.com/Layr-Labs/curvesma.sh/pull/5483",
+        "https://github.com/dzackgarza/research/issues/805",
+        "https://github.com/lukstafi/invargent/issues/541",
+        "https://github.com/eulogica/modernmath/pull/598",
+        "https://github.com/EvangAI-777/Blended/pull/245",
+        "https://github.com/dzackgarza/research/issues/779",
+        "https://github.com/tomato414941/truth-mines/pull/455",
+        "https://github.com/cslib-community/cslib-frontier/pull/16812",
+        "https://github.com/EvangAI-777/Blended/pull/194",
+        "https://github.com/dzackgarza/lattice-database/issues/7",
+        "https://github.com/cluesurf/vibe/pull/158",
+        "https://github.com/tharunekam/math-work/issues/59",
+        "https://github.com/rjwalters/lean-genius/pull/24368",
+        "https://github.com/TauCetiProject/TauCeti/pull/72607",
+        "https://github.com/TauCetiProject/TauCeti/pull/32005",
+        "https://github.com/Layr-Labs/curvesma.sh/pull/5111",
+        "https://github.com/dzackgarza/research/issues/788",
+        "https://github.com/abdoupk/groundscan-analyzer-v2/issues/36",
+        "https://github.com/leanprover-community/riemann-hypothesis/issues/5",
+        "https://github.com/TauCetiProject/TauCeti/pull/42972",
+        "https://github.com/dzackgarza/lean-cas-dsl/issues/20",
+        "https://github.com/hydro-project/hydro/pull/2883",
+        "https://github.com/dzackgarza/research/issues/789",
+        "https://github.com/TauCetiProject/TauCeti/pull/40271",
+        "https://github.com/dzackgarza/research/issues/806",
+        "https://github.com/TauCetiProject/TauCetiRoadmap/pull/256",
+        "https://github.com/Chalolennox/pythagorean-k3-specializations/pull/93",
+        "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1239",
+        "https://github.com/TauCetiProject/TauCetiRoadmapJobs/pull/13471",
+        "https://github.com/michael-haufschild-gib/mquantum/pull/36",
+        "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1002",
+        "https://github.com/Verified-zkEVM/ArkLib/pull/528",
+        "https://github.com/TauCetiProject/TauCetiRoadmap/pull/1222",
+        "https://github.com/michael-haufschild-gib/mquantum/pull/50"
+      ]
+    },
+    "global-issues-label.json": {
+      "total": 0,
+      "complete": true,
+      "urls": []
+    },
+    "global-text.json": {
+      "total": 1,
+      "complete": true,
+      "urls": [
+        "https://github.com/dzackgarza/research/issues/666"
+      ]
+    },
+    "1337-target.json": {
+      "total": 3,
+      "complete": true,
+      "urls": [
+        "https://github.com/1337isnot1337/solved-conjectures/issues/384",
+        "https://github.com/1337isnot1337/solved-conjectures/issues/1635",
+        "https://github.com/1337isnot1337/solved-conjectures/pull/1645"
+      ]
+    }
+  },
+  "global_issue_bodies": {
+    "count": 51,
+    "mentioning_target_or_surname_or_CM": []
+  },
+  "trees": {
+    "anax-tree.json": {
+      "sha": "46165cf3fe615707a8eafba66b97fafb7b8f9c55",
+      "entries": 213,
+      "truncated": false,
+      "target_or_surname_paths": []
+    },
+    "bmath-Combinatorial-Topology.json": {
+      "sha": "60bd8bebe1575584b41087d1a3a2921e62a2e2a4",
+      "entries": 7,
+      "truncated": false,
+      "target_or_surname_paths": []
+    },
+    "bmath-Combinatorics.json": {
+      "sha": "fbcadcc878e189806a9840c7651cfb8fb5fdee03",
+      "entries": 1778,
+      "truncated": false,
+      "target_or_surname_paths": []
+    },
+    "bmath-Convex-Geometry.json": {
+      "sha": "b70852736a1cd086482b19d33b140fb7f4b333af",
+      "entries": 118,
+      "truncated": false,
+      "target_or_surname_paths": []
+    },
+    "bmath-Discrete-Geometry.json": {
+      "sha": "255646b39c489a6f663117992f04f5e4e8daa621",
+      "entries": 232,
+      "truncated": false,
+      "target_or_surname_paths": []
+    },
+    "bmath-Geometry.json": {
+      "sha": "566f4bec14692defb80b39e452b0e09f908b2868",
+      "entries": 3908,
+      "truncated": false,
+      "target_or_surname_paths": []
+    },
+    "bmath-Topology.json": {
+      "sha": "569b22bc8e90372ce8472c14afadc8464c127d75",
+      "entries": 209,
+      "truncated": false,
+      "target_or_surname_paths": []
+    },
+    "closure-tree-update.json": {
+      "sha": "035c0c31db8fa32090d58bd621c48d5a9385ce66",
+      "entries": 213,
+      "truncated": false,
+      "target_or_surname_paths": []
+    },
+    "journal-tree.json": {
+      "sha": "344ffb66e19a27eca5ea1bb35bc1cc1ab9ee75b1",
+      "entries": 12784,
+      "truncated": false,
+      "target_or_surname_paths": []
+    },
+    "lean-receipts-tree.json": {
+      "sha": "6923c6a007ced06c223a46aab54a821712c59ce8",
+      "entries": 26979,
+      "truncated": false,
+      "target_or_surname_paths": []
+    },
+    "solved-conjectures-tree.json": {
+      "sha": "939828692d35d0538dc78bd6064c1963b8cb08ac",
+      "entries": 26044,
+      "truncated": false,
+      "target_or_surname_paths": []
+    }
+  },
+  "anaxia_pull_requests": [
+    {
+      "number": 4,
+      "sha": "a3d9bac3af2534f67de19792c213267d749f8d3b",
+      "created": "2026-12-30T01:24:46Z",
+      "merged": "2026-12-30T01:48:02Z",
+      "changed_files": 2,
+      "comments": 0,
+      "review_comments": 0
+    },
+    {
+      "number": 3,
+      "sha": "ebc5d0c667df063cff8aa76ddeaf54e9ddf9696f",
+      "created": "2026-12-29T21:38:46Z",
+      "merged": "2026-12-29T21:42:20Z",
+      "changed_files": 2,
+      "comments": 0,
+      "review_comments": 0
+    },
+    {
+      "number": 2,
+      "sha": "25e47a9c882e18a40601f1412a55f3b8bd5a8a1d",
+      "created": "2026-12-26T18:25:18Z",
+      "merged": "2026-12-26T18:27:16Z",
+      "changed_files": 1,
+      "comments": 0,
+      "review_comments": 0
+    },
+    {
+      "number": 1,
+      "sha": "0ee13056299d293b367f3b17265116606f972e66",
+      "created": "2026-12-26T17:17:58Z",
+      "merged": "2026-12-26T17:22:01Z",
+      "changed_files": 186,
+      "comments": 0,
+      "review_comments": 0
+    }
+  ],
+  "anaxia_closure_maps": {
+    "anax-155e0104.md": {
+      "count": 35,
+      "ids_in_row_order": [
+        "2612.37901",
+        "2612.24104",
+        "2612.32121",
+        "2612.10138",
+        "2612.35794",
+        "2612.38449",
+        "2612.35244",
+        "2610.16724",
+        "2612.23569",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2611.39941",
+        "2612.21035",
+        "2609.25128",
+        "2612.12044",
+        "2609.03566",
+        "2612.42464",
+        "2612.38449",
+        "2611.11191",
+        "2606.28198",
+        "2605.26916",
+        "2610.17988",
+        "2606.26776",
+        "2606.26776",
+        "2606.26776",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464"
+      ],
+      "target_matches": 0
+    },
+    "anax-c3575db7.md": {
+      "count": 37,
+      "ids_in_row_order": [
+        "2612.37901",
+        "2612.24104",
+        "2612.32121",
+        "2612.10138",
+        "2612.35794",
+        "2612.38449",
+        "2612.35244",
+        "2610.16724",
+        "2612.23569",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2611.39941",
+        "2612.21035",
+        "2609.25128",
+        "2612.12044",
+        "2609.03566",
+        "2612.42464",
+        "2612.38449",
+        "2611.11191",
+        "2606.28198",
+        "2605.26916",
+        "2610.17988",
+        "2606.26776",
+        "2606.26776",
+        "2606.26776",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2611.35876",
+        "2610.15762"
+      ],
+      "target_matches": 0
+    },
+    "anax-cf5e1df9.md": {
+      "count": 28,
+      "ids_in_row_order": [
+        "2612.37901",
+        "2612.24104",
+        "2612.32121",
+        "2612.10138",
+        "2612.35794",
+        "2612.38449",
+        "2612.35244",
+        "2610.16724",
+        "2612.23569",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2611.39941",
+        "2612.21035",
+        "2609.25128",
+        "2612.12044",
+        "2609.03566",
+        "2612.42464",
+        "2612.38449",
+        "2611.11191",
+        "2606.28198",
+        "2605.26916",
+        "2610.17988",
+        "2606.26776",
+        "2606.26776",
+        "2606.26776"
+      ],
+      "target_matches": 0
+    },
+    "anax-closure.md": {
+      "count": 38,
+      "ids_in_row_order": [
+        "2612.37901",
+        "2612.24104",
+        "2612.32121",
+        "2612.10138",
+        "2612.35794",
+        "2612.38449",
+        "2612.35244",
+        "2610.16724",
+        "2612.23569",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2611.39941",
+        "2612.21035",
+        "2609.25128",
+        "2612.12044",
+        "2609.03566",
+        "2612.42464",
+        "2612.38449",
+        "2611.11191",
+        "2606.28198",
+        "2605.26916",
+        "2610.17988",
+        "2606.26776",
+        "2606.26776",
+        "2606.26776",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2611.35876",
+        "2610.15762",
+        "2608.18015"
+      ],
+      "target_matches": 0
+    },
+    "anax-dd937b22.md": {
+      "count": 34,
+      "ids_in_row_order": [
+        "2612.37901",
+        "2612.24104",
+        "2612.32121",
+        "2612.10138",
+        "2612.35794",
+        "2612.38449",
+        "2612.35244",
+        "2610.16724",
+        "2612.23569",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2611.39941",
+        "2612.21035",
+        "2609.25128",
+        "2612.12044",
+        "2609.03566",
+        "2612.42464",
+        "2612.38449",
+        "2611.11191",
+        "2606.28198",
+        "2605.26916",
+        "2610.17988",
+        "2606.26776",
+        "2606.26776",
+        "2606.26776",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464"
+      ],
+      "target_matches": 0
+    },
+    "anax-main.md": {
+      "count": 32,
+      "ids_in_row_order": [
+        "2612.37901",
+        "2612.24104",
+        "2612.32121",
+        "2612.10138",
+        "2612.35794",
+        "2612.38449",
+        "2612.35244",
+        "2610.16724",
+        "2612.23569",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2611.39941",
+        "2612.21035",
+        "2609.25128",
+        "2612.12044",
+        "2609.03566",
+        "2612.42464",
+        "2612.38449",
+        "2611.11191",
+        "2606.28198",
+        "2605.26916",
+        "2610.17988",
+        "2606.26776",
+        "2606.26776",
+        "2606.26776",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464"
+      ],
+      "target_matches": 0
+    },
+    "anax-pr3.md": {
+      "count": 27,
+      "ids_in_row_order": [
+        "2612.37901",
+        "2612.24104",
+        "2612.32121",
+        "2612.10138",
+        "2612.35794",
+        "2612.38449",
+        "2612.35244",
+        "2610.16724",
+        "2612.23569",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2611.39941",
+        "2612.21035",
+        "2609.25128",
+        "2612.12044",
+        "2609.03566",
+        "2612.42464",
+        "2612.38449",
+        "2611.11191",
+        "2606.28198",
+        "2605.26916",
+        "2610.17988",
+        "2606.26776",
+        "2606.26776"
+      ],
+      "target_matches": 0
+    },
+    "anax-pr4.md": {
+      "count": 32,
+      "ids_in_row_order": [
+        "2612.37901",
+        "2612.24104",
+        "2612.32121",
+        "2612.10138",
+        "2612.35794",
+        "2612.38449",
+        "2612.35244",
+        "2610.16724",
+        "2612.23569",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2611.39941",
+        "2612.21035",
+        "2609.25128",
+        "2612.12044",
+        "2609.03566",
+        "2612.42464",
+        "2612.38449",
+        "2611.11191",
+        "2606.28198",
+        "2605.26916",
+        "2610.17988",
+        "2606.26776",
+        "2606.26776",
+        "2606.26776",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464"
+      ],
+      "target_matches": 0
+    },
+    "anaxia-latest-Forty_Conjectures-README.md": {
+      "count": 39,
+      "ids_in_row_order": [
+        "2612.37901",
+        "2612.24104",
+        "2612.32121",
+        "2612.10138",
+        "2612.35794",
+        "2612.38449",
+        "2612.35244",
+        "2610.16724",
+        "2612.23569",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2611.39941",
+        "2612.21035",
+        "2609.25128",
+        "2612.12044",
+        "2609.03566",
+        "2612.42464",
+        "2612.38449",
+        "2611.11191",
+        "2606.28198",
+        "2605.26916",
+        "2610.17988",
+        "2606.26776",
+        "2606.26776",
+        "2606.26776",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2612.42464",
+        "2611.35876",
+        "2610.15762",
+        "2608.18015",
+        "2610.19193"
+      ],
+      "target_matches": 0
+    }
+  },
+  "anaxia_changes": {
+    "anax-history.json": [
+      [
+        "46165cf3fe615707a8eafba66b97fafb7b8f9c55",
+        "2026-12-30T04:41:00Z"
+      ],
+      [
+        "c3575db7f5e2d7bb2fdb190eab8aee929c2b1a50",
+        "2026-12-30T04:35:58Z"
+      ],
+      [
+        "155e01048a1d777b02847e12afe605bd978525db",
+        "2026-12-30T03:36:24Z"
+      ],
+      [
+        "dd937b2283fb33ef4ac6739c1c44a63911795653",
+        "2026-12-30T02:46:26Z"
+      ],
+      [
+        "a3d9bac3af2534f67de19792c213267d749f8d3b",
+        "2026-12-30T01:24:23Z"
+      ],
+      [
+        "cf5e1df9533188ac1e62e2b1b1467d9d7dbb6f3d",
+        "2026-12-29T21:58:03Z"
+      ],
+      [
+        "ebc5d0c667df063cff8aa76ddeaf54e9ddf9696f",
+        "2026-12-29T21:38:36Z"
+      ],
+      [
+        "ea1c4f430c89a22171067e0bcad2b70973c7425d",
+        "2026-12-26T18:27:15Z"
+      ],
+      [
+        "25e47a9c882e18a40601f1412a55f3b8bd5a8a1d",
+        "2026-12-26T18:25:09Z"
+      ],
+      [
+        "7878539266d80b5ab085f0902fbff4103e0ccef8",
+        "2026-12-26T17:22:00Z"
+      ],
+      [
+        "0ee13056299d293b367f3b17265116606f972e66",
+        "2026-12-26T17:16:42Z"
+      ],
+      [
+        "2f452ac335845ce199ee4ad883f452d345d7c0d4",
+        "2026-12-26T17:16:39Z"
+      ]
+    ],
+    "anax-root-refs.json": [
+      [
+        "4489536cfd2b861c784489a49f5b81e938f0051b",
+        "2026-12-30T01:48:01Z"
+      ],
+      [
+        "a3d9bac3af2534f67de19792c213267d749f8d3b",
+        "2026-12-30T01:24:23Z"
+      ],
+      [
+        "cf5e1df9533188ac1e62e2b1b1467d9d7dbb6f3d",
+        "2026-12-29T21:58:03Z"
+      ],
+      [
+        "d6dde9645c31ee9db443cdd872e331d7ad55c32c",
+        "2026-12-29T21:42:19Z"
+      ],
+      [
+        "ebc5d0c667df063cff8aa76ddeaf54e9ddf9696f",
+        "2026-12-29T21:38:36Z"
+      ],
+      [
+        "ea1c4f430c89a22171067e0bcad2b70973c7425d",
+        "2026-12-26T18:27:15Z"
+      ],
+      [
+        "25e47a9c882e18a40601f1412a55f3b8bd5a8a1d",
+        "2026-12-26T18:25:09Z"
+      ],
+      [
+        "7878539266d80b5ab085f0902fbff4103e0ccef8",
+        "2026-12-26T17:22:00Z"
+      ],
+      [
+        "0ee13056299d293b367f3b17265116606f972e66",
+        "2026-12-26T17:16:42Z"
+      ],
+      [
+        "2f452ac335845ce199ee4ad883f452d345d7c0d4",
+        "2026-12-26T17:16:39Z"
+      ]
+    ]
+  },
+  "comparisons": {
+    "diff-anaxia.json": {
+      "commits": [
+        [
+          "035c0c31db8fa32090d58bd621c48d5a9385ce66",
+          "2026-12-30T04:47:34Z"
+        ]
+      ],
+      "number_files": 1,
+      "changed_folders": [
+        "Forty_Conjectures/README.md"
+      ],
+      "target_paths": []
+    },
+    "diff-math-final.json": {
+      "commits": [
+        [
+          "5c2bba53ae84663dcd8a701296932112fd9582a4",
+          "2026-12-30T04:53:01Z"
+        ],
+        [
+          "40e3a3d5fe04f45ffd2eb7ca33e4cef96bc1a9d9",
+          "2026-12-30T04:54:31Z"
+        ]
+      ],
+      "number_files": 13,
+      "changed_folders": [
+        "Analysis/LetrouitMerigot-NonintegerCriticalSlicedWasserstein-ImprovedAngularWeightedExponent-20261230",
+        "Mathematical-Physics/Polzer-NonregularPolarons-CMINT-FiniteIntensityFullEvenLDP-InfiniteIntensityEscape-20261230",
+        "Mathematical-Physics/Polzer-RegularPolarons-AllOrderReducedDensityTraceNorm-MasslessOneBodyLLN-20261230",
+        "REVIEW-FIRST-20261229.md"
+      ],
+      "target_paths": []
+    },
+    "diff-math.json": {
+      "commits": [
+        [
+          "a7c185eacb9210e39a9246e9a70735dfa07b0161",
+          "2026-12-30T04:44:18Z"
+        ],
+        [
+          "43170874f659a04eb4737797a2e46438f89f09b5",
+          "2026-12-30T04:47:20Z"
+        ]
+      ],
+      "number_files": 21,
+      "changed_folders": [
+        "Combinatorics/ThomasAkhtar-UniformQualitativeIndependence-SteinerCriterion-AllStrengthRetractions-20261230",
+        "Mathematical-Physics/Polzer-RegularPolarons-StrongCouplingBosonNumber-EvenMomentumMeasureLDP-20261230",
+        "Number-Theory/NajnudelPylaievCaolin-RandomMultiplicativeFunctions-UniformPolynomialCosetLaws-20261230",
+        "REVIEW-FIRST-20261229.md",
+        "Theoretical-Computer-Science/KlockerFink-Hexasort-FixedColors-EmptyStrongHardness-FittingPseudoPolynomial-20261230"
+      ],
+      "target_paths": []
+    }
+  },
+  "lefttosolve": {
+    "lts-2612.45590.json": {
+      "total_unique": 151,
+      "target_matches": [],
+      "related_ids_or_small_result_sets": []
+    },
+    "lts-Sanyal.json": {
+      "total_unique": 3,
+      "target_matches": [],
+      "related_ids_or_small_result_sets": [
+        "decision-tree-vs-block-sensitivity",
+        "decision-tree-vs-degree",
+        "wpc-kalai-3d-conjecture"
+      ]
+    },
+    "lts-unconditional-lattices.json": {
+      "total_unique": 2,
+      "target_matches": [],
+      "related_ids_or_small_result_sets": [
+        "mo-293713",
+        "mo-513419"
+      ]
+    },
+    "lts-Cohen-Macaulay-lattice.json": {
+      "total_unique": 6,
+      "target_matches": [],
+      "related_ids_or_small_result_sets": [
+        "arxiv-2608.17438",
+        "mo-247486",
+        "mo-130926",
+        "mo-247916",
+        "mo-239974",
+        "mo-379524"
+      ]
+    },
+    "lts-q-cm-supports.json": {
+      "total_unique": 2088,
+      "target_matches": [],
+      "related_ids_or_small_result_sets": [
+        "SmallCohenMacaulayModules.exists_isBalancedBigCohenMacaulay",
+        "SmallCohenMacaulayModules.exists_isSmallCohenMacaulay",
+        "mo-160992",
+        "mo-250872",
+        "mo-247370",
+        "mo-393697",
+        "mo-172613"
+      ]
+    }
+  },
+  "sitemaps": {
+    "hex-2609-0.xml": {
+      "entries": 38,
+      "last": "https://hexagonmath.org/2609.00152v1",
+      "target_urls": []
+    },
+    "hex-2610-0.xml": {
+      "entries": 569,
+      "last": "https://hexagonmath.org/2610.00735v1",
+      "target_urls": []
+    },
+    "hex-2611-0.xml": {
+      "entries": 1432,
+      "last": "https://hexagonmath.org/2611.01518v1",
+      "target_urls": []
+    },
+    "hex-2612-0.xml": {
+      "entries": 4926,
+      "last": "https://hexagonmath.org/2612.04999v2",
+      "target_urls": []
+    },
+    "hex-2612-1.xml": {
+      "entries": 4887,
+      "last": "https://hexagonmath.org/2612.09999v2",
+      "target_urls": []
+    },
+    "hex-2612-2.xml": {
+      "entries": 1902,
+      "last": "https://hexagonmath.org/2612.11980v1",
+      "target_urls": []
+    },
+    "hex-pages.xml": {
+      "entries": 4,
+      "last": "https://hexagonmath.org/list",
+      "target_urls": []
+    },
+    "luminary.xml": {
+      "entries": 1732,
+      "last": "https://research.luminaryoddities.org/LO-2026-0855/v/1/read",
+      "target_urls": []
+    }
+  },
+  "luminary": {
+    "index_distinct_ids": 855,
+    "sitemap_distinct_ids": 854,
+    "index_only": [
+      "LO-2026-0495"
+    ],
+    "sitemap_only": []
+  },
+  "target_or_surname_in_indexes": {
+    "luminary.html": 0,
+    "davis.html": 0,
+    "aimath.html": 0,
+    "ai-wake-final.html": 0,
+    "bmath.md": 0,
+    "journal.md": 0,
+    "lean-receipts.md": 0,
+    "solved-conjectures.md": 0
+  }
+}

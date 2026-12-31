@@ -1,0 +1,35 @@
+SymPy 1.14.0
+spherical side comparison: m, squared offset sign 599999/1000000 -1
+spherical side comparison: m, squared offset sign 3/5 0
+spherical side comparison: m, squared offset sign 600001/1000000 1
+Rejected collinear and impossible data, antipodes, alternative chord and centre interpretations.
+sphere-scalene 1/2 (-23/50, -17/50, -7/50) positive [(1, 'principal', '47/50'), (-1, 'none', 'unequal')] all equality patterns ['+++']
+sphere-inward-scalene 1/5 (-947/4925, -727/985, -503/985) reflected [(1, 'none', 'unequal'), (-1, 'principal', '185/197')] all equality patterns ['---']
+sphere-pair-only inward repeated pair (1, -1/2 - sqrt(6)/6, -1/2 - sqrt(6)/6)
+sphere-pair-only 1/2 (1/2, 1/2, -1/3) positive [(1, 'none', 'unequal'), (-1, 'none', 'unequal')] all equality patterns []
+Tran-4.8-2 1/2 (-1/5, -1/5, 7/10) positive [(1, 'extra', '-1/5'), (-1, 'none', 'unequal')] all equality patterns ['+++']
+extra-mixed 1/5 (-3/5, -3/5, 9/25) positive [(1, 'extra', '0'), (-1, 'none', 'unequal')] all equality patterns ['+++', '+-+', '-++', '--+']
+sharp-0 2/3 (1/45, 113/135, 1/45) positive [(1, 'none', 'unequal'), (-1, 'extra', '-7/15')] all equality patterns ['---']
+sharp-1 2/3 (-1/54, 1/45, 1/45) reflected [(1, 'none', 'unequal'), (-1, 'extra', '-7/15')] all equality patterns ['---']
+double-root 2/3 (0, 0, 1/3) positive [(1, 'none', 'unequal'), (-1, 'extra', '-1/2')] all equality patterns ['+-+', '-++', '---']
+diag-equator 1/2 (1/3, 1/3, 1/3) positive [(1, 'diag', '-1/2'), (-1, 'diag', '1/3')] all equality patterns ['+++', '+--', '-+-', '--+', '---']
+spherical-collapse 1/2 (-1/3, -1/3, -1/3) positive [(1, 'diag', '1'), (-1, 'diag', '-1/3')] all equality patterns ['+++', '+--', '-+-', '--+', '---']
+spherical-collapse 1/5 (-37/75, -37/75, -37/75) positive [(1, 'diag', '971/1083'), (-1, 'diag', '1')] all equality patterns ['+++', '---']
+spherical-collapse 249/1000 (-187499/375000, -187499/375000, -187499/375000) positive [(1, 'diag', '105465375011/105469875003'), (-1, 'diag', '1')] all equality patterns ['+++', '---']
+spherical-collapse 251/1000 (-187499/375000, -187499/375000, -187499/375000) positive [(1, 'diag', '1'), (-1, 'diag', '105465375011/105469875003')] all equality patterns ['+++', '---']
+sphere-generic 1/3 (1/7, -1/8, 1/5) positive [(1, 'none', 'unequal'), (-1, 'none', 'unequal')] all equality patterns []
+hyp-out 2/3 (14/9, 14/9, 77/27) positive [(1, 'hyper', '2'), (-1, 'none', 'unequal')] all equality patterns ['+++']
+hyp-in 2/3 (8/3, 8/3, 11) positive [(1, 'none', 'unequal'), (-1, 'hyper', '2')] all equality patterns ['---']
+hyp-pair-only inward repeated pair (1, -128/2009 + 135*sqrt(337)/2009, -128/2009 + 135*sqrt(337)/2009)
+hyp-pair-only 2/3 (241/81, 241/81, 3289/729) positive [(1, 'none', 'unequal'), (-1, 'none', 'unequal')] all equality patterns []
+hyp-scalene 2/3 (202/57, 206/171, 127/57) reflected [(1, 'hyper', '2'), (-1, 'none', 'unequal')] all equality patterns ['+++']
+hyp-scalene 2/3 (124/9, 19/9, 44/9) positive [(1, 'none', 'unequal'), (-1, 'hyper', '2')] all equality patterns ['---']
+hyp-diag 499/1000 (2, 2, 2) positive [(1, 'diag', '998*sqrt(6254995)/6758991 + 9254995/6758991'), (-1, 'diag', '9254995/6758991 - 998*sqrt(6254995)/6758991')] all equality patterns ['+++', '---']
+hyp-threshold 499/1000 (14/9, 14/9, 77/27) positive [(1, 'none', 'unequal'), (-1, 'none', 'unequal')] all equality patterns []
+hyp-diag 1/2 (2, 2, 2) positive [(1, 'diag', '47/27'), (-1, 'diag', '1')] all equality patterns ['+++', '---']
+hyp-threshold 1/2 (14/9, 14/9, 77/27) positive [(1, 'none', 'unequal'), (-1, 'none', 'unequal')] all equality patterns []
+hyp-diag 501/1000 (2, 2, 2) positive [(1, 'diag', '334*sqrt(6244995)/2246997 + 3081665/2246997'), (-1, 'diag', '3081665/2246997 - 334*sqrt(6244995)/2246997')] all equality patterns ['+++', '---']
+hyp-threshold 501/1000 (14/9, 14/9, 77/27) positive [(1, 'none', 'unequal'), (-1, 'none', 'unequal')] all equality patterns []
+hyp-near-cutoff 501/1000 (501501/500000, 501501/500000, 252253001/250000000) positive [(1, 'hyper', '501/499'), (-1, 'none', 'unequal')] all equality patterns ['+++']
+hyp-long 1/2 (100000, 100000, 100000) positive [(1, 'diag', '36666733333/10000200001'), (-1, 'diag', '1')] all equality patterns ['+++', '---']
+PASS. Inputs: 27 uniform tests: 54 total patterns: 216

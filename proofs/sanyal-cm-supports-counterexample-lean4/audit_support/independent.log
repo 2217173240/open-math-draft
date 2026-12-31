@@ -1,0 +1,61 @@
+Raw candidate subsets 17676661
+Faces by size [(0, 1), (1, 80), (2, 2568), (3, 41504), (4, 342048)]
+Including the separate top 386202
+Product checks including endpoints 6179232
+Supports in mask order [2, 2, 2, 8, 2, 8, 8, 0, 2, 8, 8, 0, 8, 8, 24, 386112]
+D in source labels, fixed sizes including endpoints, rank profile, flags
+1 56 [1, 6, 24, 24, 1] 48
+2 40 [1, 10, 12, 16, 1] 32
+12 14 [1, 4, 8, 1] 8
+3 32 [1, 12, 6, 12, 1] 24
+  reduced Betti numbers of this section (0, 5, 0, 0)
+13 14 [1, 4, 8, 1] 8
+23 14 [1, 6, 6, 1] 8
+123 4 [1, 2, 1] 2
+4 32 [1, 12, 6, 12, 1] 24
+  reduced Betti numbers of this section (0, 5, 0, 0)
+14 14 [1, 4, 8, 1] 8
+24 14 [1, 6, 6, 1] 8
+124 4 [1, 2, 1] 2
+34 14 [1, 8, 4, 1] 8
+134 4 [1, 2, 1] 2
+234 4 [1, 2, 1] 2
+1234 2 [1, 1] 1
+Distinct local lower ideals 8
+Intervals below top (gap, top Betti) => multiplicity [((1, 1), 1493696), ((2, 0), 4160), ((2, 1), 2168872), ((3, 0), 6240), ((3, 1), 1401344), ((4, 0), 2080), ((4, 1), 339968)]
+Number of strict pairs below top 5416360
+All chains with interval endpoints, indexed by number of internal vertices [5802561, 22965240, 38243344, 28870208, 8175744]
+Direct Mobius value at (bottom,top) -300985
+Intervals to top: slots, occupied free colors (0 for covers), sizes, ranks, Betti, multiplicity
+0 0 (1,) (0,) (1,) 342048
+1 0 (1, 66) (0, 1) (0, 65) 32
+1 1 (1, 52) (0, 1) (0, 51) 512
+1 2 (1, 33) (0, 1) (0, 32) 24576
+1 3 (1, 32) (0, 1) (0, 31) 16384
+2 0 (1, 68, 1796) (0, 1, 67) (0, 0, 1729) 8
+2 1 (1, 49, 816) (0, 1, 48) (0, 0, 768) 1024
+2 2 (1, 48, 776) (0, 1, 47) (0, 0, 729) 1536
+3 0 (1, 65, 1600, 17920) (0, 1, 64, 1536) (0, 0, 0, 16384) 16
+3 1 (1, 64, 1544, 16768) (0, 1, 63, 1481) (0, 0, 0, 15287) 64
+4 0 (1, 80, 2568, 41472, 339968) (0, 1, 79, 2489, 38983) (0, 0, 0, 0, 300985) 1
+All open intervals certified 5802561
+Different question: change the action on the same unlabelled poset
+Product checks including endpoints 6179232
+Supports in mask order [2, 2, 2, 8, 2, 8, 8, 8, 2, 8, 8, 8, 8, 8, 8, 386112]
+D in source labels, fixed sizes including endpoints, rank profile, flags
+1 40 [1, 10, 12, 16, 1] 32
+2 40 [1, 10, 12, 16, 1] 32
+12 14 [1, 8, 4, 1] 8
+3 40 [1, 10, 12, 16, 1] 32
+13 14 [1, 4, 8, 1] 8
+23 14 [1, 4, 8, 1] 8
+123 4 [1, 2, 1] 2
+4 40 [1, 10, 12, 16, 1] 32
+14 14 [1, 4, 8, 1] 8
+24 14 [1, 4, 8, 1] 8
+124 4 [1, 2, 1] 2
+34 14 [1, 8, 4, 1] 8
+134 4 [1, 2, 1] 2
+234 4 [1, 2, 1] 2
+1234 2 [1, 1] 1
+PASS

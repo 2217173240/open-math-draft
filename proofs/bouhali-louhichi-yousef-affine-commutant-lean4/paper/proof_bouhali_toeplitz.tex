@@ -1,0 +1,461 @@
+\documentclass[11pt]{amsart}
+\usepackage[letterpaper,margin=1in,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={The right-terminating commutant of a biharmonic Bergman symbol}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\C}{\mathbb C}
+\newcommand{\D}{\mathbb D}
+\newcommand{\rt}{\mathcal C_{\mathrm{rt}}}
+\newcommand{\del}{\mathcal D}
+\newcommand{\R}{\mathcal R}
+\newcommand{\M}{\mathcal M}
+\newcommand{\dd}{\,dt}
+\newcommand{\half}{\tfrac12}
+\DeclareMathOperator{\Rea}{Re}
+\allowdisplaybreaks
+\raggedbottom
+\title[The right-terminating commutant]{The right-terminating commutant of a\\ biharmonic Bergman symbol}
+\date{December 30, 2026}
+\begin{document}
+\begin{abstract}
+We prove the affine commutant conjecture of Bouhali, Louhichi and Yousef
+for every exponent $m\ge3$ and every bounded analytic $g$ with $g(0)\ne0$.
+For a highest shift below $m$, the missing matrix entries at the lower
+boundary give a finite averaging principle. For a highest shift above
+$m$, comparison with the continued Mellin equation forces $g$ to be
+linear or constant. Moment sign changes then exclude the extra shifts,
+apart from one configuration decided by two rational interval determinants.
+\end{abstract}
+\maketitle
+\section{Statement and matrix equations}
+
+On the Bergman space of the disk with area measure $r\,dr\,d\theta/\pi$,
+write $T_fh=P(fh)$, where $P$ is the Bergman projection. A bounded symbol
+is right-terminating if its angular Fourier coefficients $f_n(r)$ vanish
+almost everywhere for all sufficiently large $n$. Write $\rt(\phi)$
+for the space of these symbols for which $T_f$ commutes with $T_\phi$.
+Equality of symbols is understood almost everywhere.
+
+\begin{theorem}\label{main}
+If $m\ge3$ is an integer, $g\in H^\infty(\D)$ and $g(0)\ne0$, then
+\[
+ \phi=z^m+|z|^2\overline{g(z)}
+ \qquad\Longrightarrow\qquad
+ \rt(\phi)=\operatorname{span}_{\C}\{1,\phi\}.
+\]
+\end{theorem}
+
+This is the conjecture in \cite{BLY}. We give the matrix reduction as
+well as the exclusions, to specify precisely where truncation matters.
+Write $b_j=\overline{[z^j]g}$ and use input index $x=k+1$ for $z^k$.
+Set $e_x=z^{x-1}$ for $x\ge1$. For $f\in\rt(\phi)$ of highest shift $N$,
+orthogonal projection gives
+\[
+ T_\phi e_x=e_{x+m}+\sum_{0\le j<x} b_j\frac{x-j}{x+1}e_{x-j},
+ \qquad T_fe_x=\sum_{1-x\le n\le N} A_n(x)e_{x+n},
+\]
+where the uncut coefficient is
+\begin{equation}\label{Mellin}
+ A_n(z)=2(z+n)\int_0^1 f_n(r)r^{2z+n-1}\,dr,\qquad
+ 2\Rea z+n>0 .
+\end{equation}
+At integer arguments in matrix identities set $A_n(x)=0$ if $x+n\le0$.
+At $x+n=0$, $x>0$, both conventions agree. A coefficient identically
+zero for all sufficiently large integers has $f_n=0$ by density of
+polynomials in $r^2$ against the finite measure obtained by fixing
+one sufficiently large initial exponent in \eqref{Mellin}.
+
+For $x\ge1$ and $x+q\ge1$, comparison of the coefficients of $e_{x+q}$
+in the two products gives
+\begin{align}
+ A_{q-m}(x)-A_{q-m}(x+m)
+  =\sum_{j=0}^{N-q}b_j\bigg[
+   {\bf1}_{j<x}\frac{x-j}{x+1} A_{q+j}(x-j)
+        -\frac{x+q}{x+q+j+1} A_{q+j}(x)\bigg].\label{matrix}
+\end{align}
+A term suppressed by the indicator is omitted before evaluation.
+All comparisons are finite, including for infinite Taylor series.
+Put
+\[
+ D_n(x)=\frac1{x+n+1}-\frac1{x+1},\qquad
+ L_qF(x)=\frac{x-1}{x+1}\big(F(x-1)-F(x)\big)+2D_{q+1}(x)F(x).
+\]
+The $j=0,1$ terms are $b_0D_q A_q$ and $b_1 L_q A_{q+1}$.
+For $A_{q+j}=C$ constant, dropping the indicator gives
+$(j+1)b_j C D_{q+j}(x)$.
+
+We record three elementary facts used below.
+First, \eqref{Mellin} is holomorphic with at most linear growth on any
+strictly smaller right half-plane. An identity between finite rational
+combinations of these functions, involving only rational prefactors,
+which holds at all sufficiently large integers, holds on a far right
+half-plane and hence wherever it continues. Indeed, clear denominators
+and divide by a high power of a linear factor to get a bounded holomorphic
+function there. Under a disk map the integer zeros violate the Blaschke
+condition, since their distances to the circle are comparable to $1/k$.
+For completeness, if a bounded disk function is nonzero at zero,
+division by any finite product of Blaschke factors for its zeros and
+the maximum principle give $|F(0)|\le\|F\|_\infty\prod |a_j|$.
+This rules out such a sequence, after removing any zero at the origin.
+
+Second, for each fixed $n$,
+\begin{equation}\label{smooth}
+ A_n(x+1)-A_n(x)=O(1/x)\quad(x\to\infty).
+\end{equation}
+In \eqref{Mellin} differentiate the prefactor by a unit difference
+and bound the remaining integral difference using
+$\int_0^1 r^{a-1}(1-r^2)\,dr=2/(a(a+2))$.
+Consequently, if $A(x)-A(x+m)=B(x)$ on consecutive positive
+integers from some point on, with $B(x)=O(x^{-2})$, then
+\begin{equation}\label{tails}
+ A(x)=C+\R B(x),\qquad
+ \R B(x)=\sum_{k\ge0}B(x+mk).
+\end{equation}
+Indeed, $A-\R B$ is periodic with adjacent differences tending to
+zero, so the constant is common to all residue classes. We also write
+$\del_x B=\R B(x)-\R B(x+1)$. In particular $\del_x B=0$ wherever
+two successive initial values of $A$ are zero. This last assertion
+also follows by summing the two recurrences and using \eqref{smooth}.
+
+Third, for $n\ge0$ put $S_n(t)=\sum_{i=0}^{n-1}t^i$, $R_n=S_n/S_m$,
+and $\M w(x)=\int_0^1t^x w(t)\dd$. Then
+\begin{equation}\label{H}
+ H_n(x)=\R D_n(x)=-\M R_n(x),\qquad
+ \del_x(\M w)=\M(w/S_m)(x).
+\end{equation}
+These follow by geometric summation when the integrals are absolutely
+convergent, as they are in every use below. We will use the elementary
+moment test: a nonzero continuous real density on $(0,1)$ with at most
+$r$ zeros cannot annihilate $1,t,\ldots,t^r$ against a strictly positive
+weight if the integrals converge. A polynomial with simple roots at
+its sign changes makes the integrand of one sign.
+
+For $n>N-m$, the right side of \eqref{matrix} with $q=n+m$ is empty.
+Thus $A_n$ is constant for large integers by \eqref{smooth}, hence
+constant throughout its uncut domain by uniqueness. If $n<0$ its
+value at $-n$ is zero. This excludes $N<0$ for nonzero $f$, and
+$N=0$ gives a constant symbol by subtracting the constant and repeating.
+For $N>0$ we have $A_N=C_N\ne0$ and $f_N=C_N r^N$ by moment uniqueness.
+If $N=m+s$ with $s\ge3$, the identity
+\[
+ A_s(z)-A_s(z+m)=b_0 C_N D_N(z)
+\]
+from $q=N$ is impossible at $z=-1$, where the left side is holomorphic
+and the right side has a pole. It remains to exclude $0<N<m$ and
+$N=m+1,m+2$.
+
+\section{Highest shift below the analytic degree}
+
+Suppose $0<N<m$. All $A_n$ for $n\ge0$ are constants $C_n$, with
+$C_n=0$ above $N$. For $0\le q\le m-2$ put $l=m-q$ and
+\[
+ w_j=(j+1)b_j C_{q+j}\quad(0\le j\le l-1),\qquad
+ W_i=\sum_{0\le j\le i}w_j,\qquad W_i=0\quad(i<0).
+\]
+In \eqref{matrix} the forcing on $A_{-l}$ equals
+\[
+ B(x)=\sum_{j=0}^{l-1}w_j
+ \left(D_{q+j}(x)+\frac{(j-x)_+}{(j+1)(x+1)}\right).
+\]
+Here the positive part restores the term lost at the lower boundary.
+For $1\le x<l$, $A_{-l}(x)=A_{-l}(x+1)=0$.
+In $\del_x B=0$ the corrections occur only at $k=0$. Their difference
+is $1/((x+1)(x+2))$ inside the parentheses for $j>x$ and zero otherwise.
+Using \eqref{H} gives
+\[
+ \sum_{j>x} w_j=\sum_j w_j
+  \int_0^1 (x+1)(x+2)t^x(1-t)R_{q+j}(t)\dd .
+\]
+Taking complements and expanding $1-R_{q+j}$ yields
+\begin{equation}\label{avg}
+ W_x=\sum_{r=0}^{m-1}p_{xr}W_{r-q},\qquad
+ p_{xr}=\int_0^1 (x+1)(x+2)t^x(1-t)
+            \frac{t^r}{S_m(t)}\dd .
+\end{equation}
+Every weight is positive and each row sums to one.
+
+For $q=0$, subtract $W_0$ throughout. The maximum modulus of the
+differences must be zero, since every row includes the zero difference
+at index zero with positive weight. Hence $b_jC_j=0$ for $1\le j<m$.
+Now induct on $q=1,\ldots,m-2$. The preceding step gives $b_1 C_q=0$.
+If $C_q=0$, then $W_0=0$. If $b_1=0$, then $W_0=W_1$. In either
+case a positive maximum modulus among $W_0,\ldots,W_{l-1}$ would be
+attained at some $x\ge1$. This contradicts \eqref{avg}, which includes
+$W_{-q}=0$. Thus all $w_j$ vanish at this step. In particular
+$C_q=0$ for $1\le q\le m-2$ since $b_0\ne0$. We must have $N=m-1$,
+and the terms containing $C_{m-1}$ in all these steps give
+$b_1=\cdots=b_{m-1}=0$.
+
+Write $H=H_{m-1}$. At $q=m-1$, \eqref{tails} and $A_{-1}(1)=0$ give
+$A_{-1}(x)=b_0 C_{m-1}(H(x)-H(1))$. At $q=-1$ the two remaining
+terms in \eqref{matrix} give, for $x\ge2$,
+\[
+ \frac{A_{-m-1}(x)-A_{-m-1}(x+m)}{C_{m-1}}
+ = b_0^2\,G(x)+b_m\left((m+1)D_{m-1}(x)+\frac{(m-x)_+}{x+1}\right),
+ \]
+where $G(x)=(H(x)-H(1))/(x(x+1))$.
+The initial values at $x=2,\ldots,m+1$ all vanish. For $2\le x\le m$
+we therefore have
+\[
+ 0=b_0^2\del_xG+(m+1)b_m
+ \left(H(x)-H(x+1)+\frac{{\bf1}_{x<m}}{(x+1)(x+2)}\right).
+\]
+The function $H$ is strictly increasing and strictly concave by
+\eqref{H}. Thus $(H(x)-H(1))/(x-1)$ strictly decreases, and
+$(x-1)/(x(x+1))$ is nonincreasing on integers $x\ge2$.
+It follows that $\del_xG>0$. Since $0<R_{m-1}<1$, the parentheses
+are positive at $x=m-1$ and negative at $x=m$. These two equations
+are incompatible, even for complex $b_m/b_0^2$.
+
+\section{Highest shift above the analytic degree}
+
+Let $N=m+s$ with $s=1$ or $2$. We first show
+\begin{equation}\label{linear}
+ b_j=0\quad(j\ge2).
+\end{equation}
+Assume successively that $b_2,\ldots,b_{j-1}$ vanish. Take $q=N-j$
+and $x_0=\max(1,m-q)$. Then $x_0<j$ and $x_0+q\ge m$.
+The uncut identity for large integers continues to $x_0$ and reads
+\[
+ A_{q-m}(x_0)-A_{q-m}(x_0+m)
+ =b_0D_q(x_0)A_q(x_0)+b_1 L_q A_{q+1}(x_0)
+       +(j+1)b_j C_N D_N(x_0).
+\]
+Indeed $2x_0+q-m>0$, $2x_0+q-1>0$, and the top coefficient in
+the last term has already been replaced by its constant value.
+At $x_0+q=m$ the uncut left coefficient is zero, as required.
+In the actual equation only the summand
+$b_j(x_0-j)C_N/(x_0+1)$ is lost. At $x_0=1$ the first part of the
+$j=1$ term has a zero factor. The comparison proves \eqref{linear}.
+
+\subsection{The constant case}
+Suppose $b_1=0$. Put $d=m-s>0$. From $q=N$ and then $q=s$,
+\eqref{tails} gives for all integers $x\ge1$
+\begin{equation}\label{V}
+ \frac{A_s(x)}{b_0 C_N}=a+H_N(x),\qquad
+ V(x)=\frac{A_{-d}(x)}{b_0^2 C_N}
+      =\beta+\R\big(D_s(a+H_N)\big)(x).
+\end{equation}
+In this case take real parts of both normalized equations and of the
+next one, so $a,\beta$ may be treated as real. Multiplication of
+Mellin integrals uses the density
+$(u*v)(t)=\int_t^1 u(t/y)v(y)\,dy/y$. Hence
+\[
+ V=\beta+\M v,\qquad
+ v(t)=R_s(t)(U(t)-a),\qquad
+ U(t)=\int_t^1
+ \frac{1-(t/y)^s}{1-t^s}\,R_N(y)\frac{dy}{y}.
+\]
+For each fixed $y<1$ the fraction strictly decreases with $t<y$.
+Thus $U$ strictly decreases and $v$ has at most one zero.
+Here $U(t)=O(1+|\log t|)$ and $v$ has the same bound.
+
+At $q=-d$ the equation for $A_{-d-m}/(b_0^3 C_N)$ has forcing
+$D_{-d}V$ for $x\ge d+1$. It also holds at $x=d$ since both initial
+coefficients and $V(d)$ are zero. All $m+1$ initial values from $d$
+through $d+m$ vanish. Consequently
+\[
+ 0=\del_x(D_{-d}V)=
+ \int_0^1 t^{x-d}\frac{Z(t)}{S_m(t)}\dd
+ \qquad(d\le x< d+m),
+\]
+where, by the same convolution formula,
+\[
+ Z(t)=\beta(1-t^d)+\int_t^1(y^d-t^d)v(y)\frac{dy}{y}.
+\]
+These integrals converge absolutely even at $x=d$, by the logarithmic
+bound above. Now $Z(1)=0$ and
+\[
+ \frac{Z'(t)}{-d t^{d-1}}=\beta+\int_t^1 v(y)\frac{dy}{y}.
+\]
+The right side has derivative $-v(t)/t$, with at most one zero.
+Rolle's theorem twice, including the endpoint $1$ in the second
+application, gives at most two interior zeros of $Z$. The $m\ge3$
+moments violate the moment test.
+
+\subsection{The nonconstant linear case}
+Suppose $b_1\ne0$, and put $C_{m+2}=0$ if $s=1$.
+At $q=m+1$, \eqref{tails} gives
+\[
+ A_1=a_1+\alpha H_{m+1}+\gamma H_{m+2},\qquad
+ \alpha=b_0 C_{m+1},\quad \gamma=2 b_1 C_{m+2}.
+\]
+At $q=0$ only $b_1 L_0 A_1$ remains. Write $h(x)=x A_1(x)/(x+2)$
+for $x\ge1$, $h(0)=0$. Then $L_0 A_1(x)=h(x-1)-h(x)$.
+The zeros of $A_{-m}$ imply
+\begin{equation}\label{trace}
+ \del_x(L_0 A_1)=0\qquad (1\le x\le m-1).
+\end{equation}
+Divide by $\alpha$ when $s=1$, or $\gamma$ when $s=2$, and take
+real parts, retaining the notation for the normalized quantities.
+For $R=\alpha R_{m+1}+\gamma R_{m+2}$ direct multiplication gives
+\[
+ h(x)=a_1+\M K(x),\qquad K(t)=-2a_1 t-R(t)+2t\int_t^1R(y)\frac{dy}{y^2}.
+\]
+This is valid also at $x=0$, and $K$ is bounded. Thus \eqref{trace}
+says that $K$ annihilates $1,\ldots,t^{m-2}$ against the positive
+weight $(1-t)/S_m(t)$. We have
+\[
+ (K(t)/t)'=-\frac{(tR(t))'}{t^2}.
+\]
+Write $p=t^{m+1}/S_m$, so $tR_{m+1}=t+p$ and
+$tR_{m+2}=t+p+tp$. Both $p'$ and $p''$ are positive. Indeed, with
+probabilities $t^i/S_m(t)$ on $0\le i<m$, let $\mu$ and $\sigma^2$
+be the mean and variance. Then
+\[
+ \frac{tp'}p=m+1-\mu,\qquad
+ \frac{t^2p''}p=(m+1-\mu)(m-\mu)-\sigma^2>0
+\]
+because $\mu\le(m-1)/2$ by pairing and
+$\sigma^2\le(m-1)^2/4$ by comparison with the midpoint.
+The ratio $(tp)'/(1+p')$ has strictly positive derivative, whose
+numerator is $2p'(1+p')+(t-p)p''$. It follows that $(tR)'$ has
+no zeros for $s=1$ and at most one for $s=2$. Rolle's theorem gives
+at most one or two zeros of $K$, respectively. The moment test
+excludes $s=1$ for all $m\ge3$ and $s=2$ for $m\ge4$.
+
+\section{The last configuration}\label{last}
+Here $m=3$, $N=5$, $b_1\ne0$. We give the equations and exact
+bounds for a small rational certificate. Subtract $C_3\phi$ from
+$f$ so that $C_3=0$. With the original complex coefficients put
+\[
+ u=\frac{a_1}{b_1 C_5},\qquad v=\frac{b_0 C_4}{b_1 C_5},\qquad
+ \frac{A_2}{b_0 C_5}=c+H_5 .
+\]
+The last formula follows from $q=5$. Define the two-row matrix
+\[
+ T_{x,F}=\del_x(L_0F),\qquad x=1,2,\quad F=1,H_4,H_5 .
+\]
+Equation \eqref{trace} is $T(u,v,2)^{\mathsf T}=0$. The first two
+columns have nonzero determinant by the bounds below, so $u,v$ are real.
+The two initial zeros of $A_{-2}$ at $q=1$ give
+\begin{equation}\label{ceq}
+ 0=\del_1\!\left(D_1(u+vH_4+2H_5)+L_1 H_5\right)
+       +2c\big(H_2(1)-H_2(2)\big).
+\end{equation}
+Thus $c$ too is real. At $q=3$ and $q=2$, respectively, we get
+\begin{align*}
+ A_0 &=a_0+2b_1 C_4 H_4,\\
+ A_{-1}(x)&=b_0^2 C_5\big(V_c(x)-V_c(1)\big),\\
+ V_c&=cH_2+J,\qquad J=\R(D_2 H_5).
+\end{align*}
+Use $q=-1$ and the three initial zeros of $A_{-4}$ at $x=2,3,4$.
+For
+\[
+ X(x)=D_{-1}(x)\big(V_c(x)-V_c(1)\big),\qquad Y=L_{-1} H_4,
+ \qquad E=\begin{pmatrix}\del_2 X&\del_2 Y\\ \del_3 X&\del_3 Y\end{pmatrix},
+\]
+we get $E(b_0^3 C_5,2b_1^2 C_4)^{\mathsf T}=0$.
+The following open rational intervals enclose the indicated quantities.
+\begin{center}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Quantity & Lower endpoint & Upper endpoint\\
+\midrule
+Determinant of the first two columns of $T$ & $0.0127$ & $0.0128$\\
+$u$ & $0.084$ & $0.085$\\
+$v$ & $-2.087$ & $-2.085$\\
+$c$ & $0.934$ & $0.936$\\
+$\det E$ & $0.000020$ & $0.000024$\\
+\bottomrule
+\end{tabular}
+\end{center}
+In particular $b_0^3 C_5=0$, a contradiction. The certificate is
+detailed below. This exhausts the possible highest shifts except $m$.
+If $N=m$, subtracting $C_m\phi$ leaves a commuting symbol of smaller
+highest shift or zero, hence a constant. Conversely both $1$ and $\phi$
+belong to the commutant. This proves Theorem~\ref{main}.
+
+\section{Reproducing the rational bounds}\label{bounds}
+
+Here are finite instructions for the table, implemented in
+\texttt{certificate.py}. Use $K_0=2048$, $M=3K_0+6$. All numerical
+interval operations can be done by rounding the lower endpoint down
+and the upper endpoint up to multiples of $10^{-24}$ after every
+operation. Multiplication and division use the extrema at the four
+corners, with divisors checked to avoid zero.
+
+For $n=2,4,5$ and $x=M,M+1,M+2$ initialize $-H_n(x)$ with
+\[
+ P_n(x)+[0,2B(x,4)],\qquad B(i,k)=\frac1{(i+1)\binom{i+k+1}{k}},
+\]
+\[
+ P_n(x)=\sum_{i=0}^{n-1}\sum_{a=0}^3\sum_{b=0}^a
+       \frac{(-1)^b\binom ab}{3^{b+1}} B(x+i,a+b).
+\]
+Indeed $B(i,k)=\int_0^1 t^i(1-t)^k\dd$. For $w=1-t$ write
+$S_3=3(1-h)$ with $h=w-w^2/3$. Truncating the geometric expansion
+at $h^3$ leaves $R_n h^4\le 2w^4$ in $R_n$. Fill the arrays down
+to index zero by $H_n(x)=D_n(x)+H_n(x+3)$. Likewise start $J(x)$ in
+$[0,4/(x+1)^2]$ at the same three indices and use
+$J(x)=D_2(x)H_5(x)+J(x+3)$. The bound follows from
+$0\le J(x)\le |H_2(x)H_5(x)|$.
+
+Replace each $\del_x F$ used in the table by
+\[
+ \sum_{k=0}^{K_0-1}\big(F(x+3k)-F(x+3k+1)\big)
+ +[-\epsilon,\epsilon],\qquad
+ \epsilon=\frac{100}{54(K_0-1)^2}.
+\]
+Compute $T$, use Cramer's rule on its first two columns with right
+side $-2$ times the third, then solve \eqref{ceq}, applying $\del_1$
+separately to $D_1,D_1H_4,D_1H_5,L_1H_5$. Finally evaluate $E$
+and its determinant.
+
+For clarity we verify the common error bound. Write
+$\nabla F(y)=F(y+1)-F(y)$. For $y\ge1$, $F=1,H_4,H_5$ satisfy
+\[
+ |F(y)|\le1,\qquad
+ |\nabla F(y-1)|\le 2/y^2,\qquad
+ |\nabla^2F(y-1)|\le4/y^3
+\]
+by \eqref{H} and $0\le R_n\le2$. For $-1\le n\le2$,
+$|D_n(y)|\le2/y^2$ and $|\nabla D_n(y)|\le4/y^3$ by the rational
+formula. The product difference rule and
+$|\nabla((y-1)/(y+1))|\le2/y^2$ therefore give
+$|\nabla(D_1F)|\le8/y^3$ and $|\nabla(L_qF)|\le24/y^3$
+for $q=-1,0,1$. Once $|c|<1$ has been verified, $|V_c(y)|\le2$,
+$|\nabla V_c(y)|\le6/y^2$ by the bound for $J$ and its monotonicity
+(each summand is positive decreasing). Thus $|\nabla X(y)|\le28/y^3$.
+All bounds are below $100/y^3$, and integrating $100/(3t)^3$ from
+$K_0-1$ to infinity proves the claimed enclosure. Only rational
+operations and comparisons enter the certificate.
+
+\section{Formal verification}
+The single file \texttt{Solution\_Full.lean} proves the set equality as
+\texttt{Bouhali.Disk.affine\_equality}. Its symbols are complex functions.
+It defines normalized area using squared radius $t$ and probability
+Haar measure on $\mathbb R/\mathbb Z$. The entry at input $x$ and
+output $y$ is
+\[
+ y\int_{\D} f(z)z^{x-1}\overline{z^{y-1}}\,dA(z).
+\]
+The formal proof identifies these entries with the angular moments,
+recovers the symbol by Fourier and moment uniqueness, and computes
+the Taylor modes of the target. Commutation is equality of the
+products of these matrices. Each right-terminating operator sends
+polynomials to polynomials, so these products are finite on each
+input. Boundedness and density give equivalence with commutation on
+the whole Bergman space.
+
+The formal proof uses two alternative checks. First, integer
+continuation follows by dominated convergence for scaled finite
+differences, using the bound
+$k(k-1)\cdots(k-d+1)t^d(1-t)^{k-d}\le d!$.
+Second, the kernel verifies a separate enclosure for Section~\ref{last}.
+It decomposes the residuals into differences of nonnegative decreasing
+sequences. The sum of every third unit difference of such a sequence
+is bounded above by its first value. Eighty terms suffice with this
+tail bound and rational comparison functions for $-H_n$.
+All numerical witnesses are checked inside Lean. The computation
+in Section~\ref{bounds} is independently reproducible with Python.
+
+\begin{thebibliography}{1}
+\bibitem{BLY} A. Bouhali, I. Louhichi and A. Yousef,
+\emph{On the commutant of a class of Toeplitz operators with biharmonic
+symbols}, \href{https://arxiv.org/abs/2612.43333v1}{arXiv:2612.43333v1}
+(2026).
+\end{thebibliography}
+\end{document}

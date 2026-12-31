@@ -1,0 +1,33 @@
+13bd05de76e1cbcf7094d25de99ae1e62b0fcb55703cab8cac65e7177d608325 Solution_Full.lean OK
+fbe5ee1fe0f2ee38a6c17ed6cfbfa73807781856737dca530193b9f7a1add602 verify.sh OK
+2c56377033882485262f386684b34fa187c0c390176fe4bdc8a5e678f4113547 lean.log OK
+0db81521064b719e29537e7d5c113a3591a1041f8a42d4601b5f89d2a621837c paper/main.tex OK
+28185900c16962156ffcfc7179f58c81f61d1b2481b1c142eefa390e4350c7bd paper/main.pdf OK
+e524dd17b58136f48bab3b06548a7faedfe3c19466ccf6e45af5bcdccca8edd9 paper/main.log OK
+69727f7604d006fee31808c51592ab70f6cd33437e78f784c9dcc5a1d7cefb85 paper/tectonic.log OK
+44938946953e8866bb047c3464939132accc4cb3efbc0a924792f7b521fc3567 audit/check_geometry.py OK
+58c56260bfc7a4e15d3dd6f376fe5a3b2b64783b49df1c73ecb2a91aa95ed347 audit/examples.log OK
+2cc2fcdef4fc9369d2de86b2e7e93a5d493981d9240a73d22140cdaa0ca507c9 audit/root_scan.py OK
+7d75677901c748e981dd8e3f3c3d8e0e46e826674a3a2fe4209af2c79625af36 audit/root_scan.log OK
+7e8ba24c66acfaff61c35a43ddccb0cda587996c38d2846d1322e2c00310edbf WORKLOG.md OK
+ecd976819347fcd7a6c3a49228f691cb9be949a7766174e3b8df7208f22afc02 ENDSTATE_DELIVERY.md OK
+tran.pdf af275efb4110b6c27eb9c393a0a60e250c3f9c1c09268c8c224d61793cc8d4a4
+tran.tgz e924e7a9f9dc7f62194454154cc9ee7bd0fb02d9a83ab8dc58df4e294ee19e26
+Original TeX 5b4510de80c78c716f23615ad03db22cbf0d3114007253e17009543c83b03a70
+Imports ['Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse', 'Mathlib.Tactic.FieldSimp', 'Mathlib.Tactic.LinearCombination', 'Mathlib.Tactic.Linarith', 'Mathlib.Tactic.Positivity', 'Mathlib.Tactic.Ring']
+Options ['autoImplicit false', 'maxHeartbeats 1200000 in', 'maxHeartbeats 950000 in']
+Definitions 49 structures 8
+../lean.log Start 2026-12-30T08:50:01+00:00 Finish 2026-12-30T08:50:31+00:00 111 exact standard axiom sets
+replay/lean.log Start 2026-12-30T09:05:48+00:00 Finish 2026-12-30T09:06:12+00:00 111 exact standard axiom sets
+../paper/main.log 0 warnings/errors/box or missing character diagnostics
+../paper/tectonic.log 0 warnings/errors/box or missing character diagnostics
+replay/paper/main.log 0 warnings/errors/box or missing character diagnostics
+replay/paper/tectonic.log 0 warnings/errors/box or missing character diagnostics
+render 1 186cf366813ec31d5e91ffea5f6762e2e61d0a99eec529f940e413b091471ac4 identical
+render 2 2d97009e73a13b05d4c1b258a4179bdfd5388e81a742d8d2820ed345e5c7980c identical
+render 3 a3704a273540e20030d306d9d1ee5462c406082ec33922583473da8b5cee1135 identical
+render 4 d3696e2eb115126e4c70271168df74cc13d6b7e5de99b2b0f56fa030342f412e identical
+render 5 f4667d1b53752debbbde648c8f9e45631cff9d3ee5313515d2c21eb6e564da47 identical
+render 6 05ff01027c7bb1f1500f5320c98cb39f7b3873dbadbc0fab35df11f64e089930 identical
+render 7 b13e9e3b6a483ee28ff00ee79155a804791ab6eb9cdae9cc30b5818474a2db18 identical
+PASS

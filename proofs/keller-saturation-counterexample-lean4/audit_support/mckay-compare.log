@@ -1,0 +1,19 @@
+2026-12-30T06:33:14+00:00 House of Graphs 11 1 all checked for size, triangles, degree
+2026-12-30T06:33:14+00:00 House of Graphs 12 2 all checked for size, triangles, degree
+2026-12-30T06:33:14+00:00 House of Graphs 13 13 all checked for size, triangles, degree
+2026-12-30T06:33:14+00:00 House of Graphs 14 208 all checked for size, triangles, degree
+2026-12-30T06:33:14+00:00 House of Graphs 15 5039 all checked for size, triangles, degree
+2026-12-30T06:33:14+00:00 cross edge 0 8 support multiplicities by (order,1-based HOG row) {(13, 12): 4, (12, 2): 3, (14, 190): 4, (11, 1): 1, (14, 193): 4}
+2026-12-30T06:33:14+00:00 cross edge 0 9 support multiplicities by (order,1-based HOG row) {(13, 12): 4, (12, 2): 3, (14, 190): 4, (11, 1): 1, (14, 193): 4}
+2026-12-30T06:33:15+00:00 cross edge 0 10 support multiplicities by (order,1-based HOG row) {(12, 2): 3, (14, 190): 4, (11, 1): 1, (13, 12): 4, (14, 193): 4}
+2026-12-30T06:33:15+00:00 cross edge 1 8 support multiplicities by (order,1-based HOG row) {(13, 12): 4, (12, 2): 3, (14, 190): 4, (11, 1): 1, (14, 193): 4}
+2026-12-30T06:33:15+00:00 cross edge 1 9 support multiplicities by (order,1-based HOG row) {(13, 12): 4, (12, 2): 3, (14, 190): 4, (11, 1): 1, (14, 193): 4}
+2026-12-30T06:33:15+00:00 cross edge 1 10 support multiplicities by (order,1-based HOG row) {(12, 2): 3, (14, 190): 4, (11, 1): 1, (13, 12): 4, (14, 193): 4}
+2026-12-30T06:33:15+00:00 cross edge 2 8 support multiplicities by (order,1-based HOG row) {(13, 12): 4, (12, 2): 3, (14, 190): 4, (11, 1): 1, (14, 193): 4}
+2026-12-30T06:33:15+00:00 cross edge 2 9 support multiplicities by (order,1-based HOG row) {(13, 12): 4, (12, 2): 3, (14, 190): 4, (11, 1): 1, (14, 193): 4}
+2026-12-30T06:33:16+00:00 cross edge 2 10 support multiplicities by (order,1-based HOG row) {(12, 2): 3, (14, 190): 4, (11, 1): 1, (13, 12): 4, (14, 193): 4}
+2026-12-30T06:33:17+00:00 McKay/Lalonde 13 207969 triangle-free 13
+2026-12-30T06:33:17+00:00 McKay triangle-free subset agrees bijectively with House of Graphs at 13
+2026-12-30T06:33:21+00:00 rc 0 curl -q -fsSL --max-time 85 --max-filesize 46000000 https://users.cecs.anu.edu.au/~bdm/data/crit/crit_14_4.g6.gz bytes 30514864 sha256 80833259a6c2ef2ec4078e794b36f8e0b716a45192d08df98288bcad91634eac
+2026-12-30T06:33:42+00:00 McKay/Lalonde 14 3567180 triangle-free 208
+2026-12-30T06:33:43+00:00 McKay triangle-free subset agrees bijectively with House of Graphs at 14

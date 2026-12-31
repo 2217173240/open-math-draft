@@ -1,0 +1,150 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=.98in,headheight=16pt,headsep=16pt,footskip=28pt]{geometry}
+\usepackage{amsmath,amssymb,booktabs,xcolor,fancyhdr}
+\definecolor{ink}{RGB}{25,51,78}
+\definecolor{accent}{RGB}{0,101,94}
+\usepackage[colorlinks=true,linkcolor=accent,urlcolor=accent]{hyperref}
+\hypersetup{pdftitle={The fixed charge and the least residue in Chen's Conjecture 4.3}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Generalized Frobenius partitions}
+\fancyhead[R]{\small\color{ink}Source supplement}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{2pt}
+\setlength{\abovedisplayskip}{6pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{6pt plus 2pt minus 2pt}
+\setlength{\emergencystretch}{1em}
+\raggedbottom
+\newcommand{\subh}[1]{\par\medskip\noindent{\bfseries\color{accent}#1}\enspace}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\cp}{c\psi}
+\newcommand{\B}{\mathcal B}
+\begin{document}
+\thispagestyle{plain}
+\noindent{\small\bfseries\color{accent} CHEN'S CONJECTURE 4.3 \hfill 30 DECEMBER 2026}
+\par\vspace{11pt}
+\noindent{\LARGE\bfseries\color{ink}The fixed charge and the least residue\par}
+\vspace{5pt}\noindent\rule{\linewidth}{.5pt}
+
+\noindent
+This supplement identifies the statement proved in \texttt{Transport.chen\_43}
+with the original formulation in
+\href{https://arxiv.org/abs/2612.44033v1}{Rong Chen, arXiv:2612.44033v1},
+Theorem 1.1 and Conjecture 4.3. The supporting modular argument is in
+\emph{Transport of mixed weights at tame level for Chen's Conjecture 4.3}.
+
+\subh{Exact scope.}
+Let \(p,k\) be positive integers in the following classes.
+\[
+\begin{array}{c|ccc}
+p&5&7&11\\ \hline
+k\bmod p&1,2&1,4,5&1,5,7
+\end{array}
+\]
+For every \(\beta\in\B_k=(k/2+\Z)\cap[0,k/2]\) and every integer
+\(0\le\delta<p\), the assertion is
+\[
+ \bigl(\forall n\in\Z_{\ge0},\ p\mid\cp_{k,\beta}(pn+\delta)\bigr)
+ \quad\Longleftrightarrow\quad
+ \delta=\delta_{p,k,\beta}.
+\]
+The charge is fixed before the assertion about the entire progression.
+The case \(n=0\) is included. The table permits composite \(k\).
+
+\subh{Charge and coefficient.}
+If \(\beta=k/2+z\) with \(z\in\Z\), then \(j=-z=k/2-\beta\)
+is a nonnegative integer and \(2j\le k\). Conversely every such \(j\)
+gives exactly one admissible \(\beta\), including \(\beta=0\) for even
+\(k\) and the half-integer endpoint for odd \(k\). This is a bijection.
+Chen's product has prefactor \(\zeta^{k/2}\). Removing it and taking
+\(x=\zeta^{-1}\) gives
+\[
+ \cp_{k,\beta}(n)=[x^j q^n]\,(1+x)^k
+       \prod_{h=1}^{n}(1+xq^h)^k(1+x^{-1}q^h)^k .
+\]
+Every omitted factor has constant term one and no other term through
+degree \(n\). At layer zero, the degree-zero coefficient of charge \(z\)
+is \(\binom{k}{z}\), interpreted as zero outside \(0\le z\le k\).
+At layer \(h>0\), choosing \(a,b\) factors of the two signs with
+\(h(a+b)\le n\) multiplies the previous coefficient at
+\((n-h(a+b),z-a+b)\) by \(\binom{k}{a}\binom{k}{b}\).
+This is precisely \texttt{layer}, with signed intermediate charges.
+The final value \texttt{cp k j n} uses layer \(n\).
+
+\subh{Residue.}
+Since \(12\beta^2=3(k-2j)^2\) is an integer and \(p\nmid24k\),
+the inverse in the following expression exists. Brackets denote
+the representative in \([0,p)\).
+\[
+ \delta_{p,k,\beta}=
+ \left[(12\beta^2-2k^2)(24k)^{-1}\right]_p .
+\]
+Multiplying by \(24k\) proves the defining congruence. Every other
+natural solution has this remainder on division by \(p\), so the
+displayed value is least. On the prescribed interval equality to it
+is equivalent to the right side of \texttt{Transport.chen\_43}.
+
+\newpage
+\noindent{\Large\bfseries\color{ink}From the checked theorem to the source statement\par}
+\medskip
+\noindent
+The companion Lean extension retains the definitions of \texttt{layer},
+\texttt{cp}, \texttt{Eligible}, \texttt{Canonical} and \texttt{Congruence}
+from the submitted file. Its parameter conversions are proved in both
+directions. In particular, extracting a rational numerator or converting
+an integer to a natural number loses no information on the stated domain.
+
+\begin{center}
+\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+Result in \texttt{Chen43}&Consequence\\
+\midrule
+\texttt{charge\_spec}, \texttt{charge\_parametrization}&The two inverse charge maps\\
+\texttt{beta\_term}&The exact natural value of \(12\beta^2\)\\
+\texttt{sourceDelta\_eq}, \texttt{sourceDelta\_spec}&The inverse formula and least solution\\
+\texttt{chen\_conjecture\_4\_3}&All eight classes and the original quantifiers\\
+\texttt{product\_progression}&The same equivalence for the Laurent product\\
+\texttt{unique\_progression}&Exactly one residue per charge\\
+\texttt{noncanonical\_witness}&Some \(n\ge0\) witnesses each other residue\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subh{Matching the index at the two cusps.}
+Put \(N=24k\) and \(Q=q^{1/N}\). The index of degree \(n\) in the
+normalized row is
+\[
+ R_j(n)=-k^2+12j(k-j)+Nn=Nn+2k^2-12\beta^2.
+\]
+It is constant modulo \(p\) on a progression and distinguishes different
+residues because \(N\) is invertible. In the submitted proof take
+\(m=pb\) with \(24k^2\mid m+1\), \(d=(m+1)k^2\),
+\(L=d+(m+1)/24\), and \(e=NpL-d\). Then
+\[
+ e+k^2=p(NL-bk^2).
+\]
+Thus after clearing poles, the same residue is tested on the shifted
+row. At both cusps the extra factors are \(p\)th powers, and at the
+second cusp their leading coefficient is nonzero. The inverse weight
+argument \(u^{-1}\) in the comparison selects the class \(au^2\) for
+a missing class \(a\ne0\). This uses the original level \(N\).
+
+\subh{Exact controls.}
+For \(p=5,k=2\) the two charges \(j=0,1\) have respective residues
+\(3,4\). Exchanging them gives coefficients \(4,2\bmod5\) at
+\(n=0\) in the two wrong progressions. For \(p=5,k=6,\beta=0\),
+the canonical residue is \(2\). In residue zero the first two coefficients
+are \(20\) and \(61\,344\), so the first vanishes modulo five while the
+second survives. These examples check the fixed-charge quantifier and the
+need for the whole progression.
+
+At \(p=5,k=1\), translation by two acts on the normalized zero row by
+\(\exp(-2\pi\mathrm i/12)\). The product with just five auxiliary copies
+therefore has multiplier \(-1\). Taking \(b=19\) makes \(pb+1=96\) and
+the multiplier one. At \(p=7,a=1,u=2\) direct weight evaluation chooses
+\(a/u^2=2\), whereas inverse evaluation gives \(au^2=4\).
+These controls distinguish two normalization errors without any search
+bound in the proof.
+\end{document}

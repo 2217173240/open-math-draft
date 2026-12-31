@@ -1,0 +1,1083 @@
+import Mathlib.Algebra.Module.Submodule.Union
+import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+import Mathlib.LinearAlgebra.Dimension.OrzechProperty
+import Mathlib.LinearAlgebra.Matrix.Rank
+import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
+import Mathlib.LinearAlgebra.JordanChevalley
+import Mathlib.RingTheory.Artinian.Ring
+import Mathlib.FieldTheory.IsAlgClosed.Basic
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.Module
+import Mathlib.Tactic.FinCases
+
+/-!
+# Saini, Sum of Powers with Matrix Coefficients, Question 6.1
+
+The public theorem at the end concerns exactly the original matrix map. Internally
+we transpose and work with endomorphisms of an arbitrary finite-dimensional space.
+The parameter d satisfies d + k = dim V. All auxiliary declarations are private.
+-/
+noncomputable section
+open Function Module Submodule LinearMap
+namespace Saini
+
+variable {F V : Type*} [Field F] [AddCommGroup V] [Module F V] [FiniteDimensional F V]
+
+local notation "Sp" => Submodule F V
+local notation "EndV" => Module.End F V
+local notation "δ" => finrank F
+
+private theorem rn {V' : Type*} [AddCommGroup V'] [Module F V'] (P : Sp)
+    (f : V →ₗ[F] V') : δ ↥(P.map f) + δ ↥(P ⊓ ker f) = δ P := by
+  have h := (f.domRestrict P).finrank_range_add_finrank_ker
+  rw [range_domRestrict, ker_domRestrict, ← P.finrank_map_subtype_eq,
+    map_comap_eq, range_subtype] at h
+  exact h
+
+private theorem disjDim {U W : Sp} (h : Disjoint U W) :
+    δ ↥(U ⊔ W) = δ U + δ W := by
+  rw [← U.finrank_sup_add_finrank_inf_eq W, h.eq_bot, finrank_bot, add_zero]
+
+private theorem disj_of_cover {U W H : Sp} (h : H ≤ U ⊔ W)
+    (d : δ U + δ W ≤ δ H) : Disjoint U W := by
+  have := finrank_mono h
+  have := U.finrank_sup_add_finrank_inf_eq W
+  rw [disjoint_iff, Submodule.finrank_eq_zero.symm]
+  omega
+
+-- Add one vector at a time. For each P i, either the sum already covers H
+-- or we can keep the intersection unchanged. A finite union suffices at each step.
+private theorem subspace_choice [Infinite F] {ι : Type} [Finite ι] [Nonempty ι]
+    (L H : Sp) (P : ι → Sp) {m : ℕ} (lh : L ≤ H) (lm : δ L ≤ m) (mh : m ≤ δ H) :
+    ∃ U : Sp, L ≤ U ∧ U ≤ H ∧ δ U = m ∧ ∀ i, H ≤ U ⊔ P i ∨ U ⊓ P i ≤ L := by
+  classical
+  induction m, lm using Nat.le_induction with
+  | base => exact ⟨L, le_rfl, lh, rfl, fun _ => Or.inr inf_le_left⟩
+  | succ m _ ih =>
+    obtain ⟨U, lu, uh, du, gp⟩ := ih (by omega)
+    let Q (i : ι) := if H ≤ U ⊔ P i then U else U ⊔ P i
+    have qh (i : ι) : ¬ H ≤ Q i := by
+      unfold Q
+      split
+      · intro h
+        have := finrank_mono h
+        omega
+      · assumption
+    obtain ⟨x, hx⟩ := Submodule.exists_forall_notMem_of_forall_ne_top
+      (fun i => (Q i).comap H.subtype) (by
+        intro i he
+        exact qh i (fun v hv => show (⟨v, hv⟩ : H) ∈ (Q i).comap H.subtype from
+          he.symm ▸ mem_top))
+    have nx (i : ι) : (x : V) ∉ Q i := hx i
+    have xu : (x : V) ∉ U := by
+      let i := Classical.arbitrary ι
+      exact fun h => nx i (by unfold Q; split; exact h; exact mem_sup_left h)
+    refine ⟨U ⊔ F ∙ (x : V), lu.trans le_sup_left,
+      sup_le uh ((span_singleton_le_iff_mem ..).mpr x.property),
+      (finrank_sup_span_singleton xu).trans (congrArg Nat.succ du), ?_⟩
+    intro i
+    by_cases hp : H ≤ U ⊔ P i
+    · exact Or.inl (hp.trans (sup_le_sup_right le_sup_left _))
+    right
+    have xp : (x : V) ∉ U ⊔ P i := by simpa only [Q, if_neg hp] using nx i
+    have h1 := (U ⊔ F ∙ (x : V)).finrank_sup_add_finrank_inf_eq (P i)
+    rw [sup_right_comm, finrank_sup_span_singleton xp, finrank_sup_span_singleton xu] at h1
+    have h2 := U.finrank_sup_add_finrank_inf_eq (P i)
+    have h3 : U ⊓ P i = (U ⊔ F ∙ (x : V)) ⊓ P i :=
+      eq_of_le_of_finrank_le (inf_le_inf_right _ le_sup_left) (by omega)
+    rw [← h3]
+    exact (gp i).resolve_left hp
+
+private theorem general3 [Infinite F] {L H : Sp} (A B C : Sp) {m : ℕ}
+    (lh : L ≤ H) (lm : δ L ≤ m) (mh : m ≤ δ H) :
+    ∃ U : Sp, L ≤ U ∧ U ≤ H ∧ δ U = m ∧
+      (H ≤ U ⊔ A ∨ U ⊓ A ≤ L) ∧ (H ≤ U ⊔ B ∨ U ⊓ B ≤ L) ∧
+      (H ≤ U ⊔ C ∨ U ⊓ C ≤ L) := by
+  obtain ⟨U, h, g, d, q⟩ := subspace_choice L H ![A,B,C] lh lm mh
+  exact ⟨U, h, g, d, q 0, q 1, q 2⟩
+
+private theorem avoid3 [Infinite F] (H A B C : Sp) {m : ℕ}
+    (a : m + δ A ≤ δ H) (b : m + δ B ≤ δ H) (c : m + δ C ≤ δ H) :
+    ∃ U : Sp, U ≤ H ∧ δ U = m ∧ Disjoint U A ∧ Disjoint U B ∧ Disjoint U C := by
+  obtain ⟨U, -, le, d, ha, hb, hc⟩ :=
+    general3 A B C (L := ⊥) (H := H) (m := m) bot_le (by simp) (by omega)
+  exact ⟨U, le, d, ha.elim (fun h => disj_of_cover h (by omega)) disjoint_iff_inf_le.mpr,
+    hb.elim (fun h => disj_of_cover h (by omega)) disjoint_iff_inf_le.mpr,
+    hc.elim (fun h => disj_of_cover h (by omega)) disjoint_iff_inf_le.mpr⟩
+
+private theorem between [Infinite F] {L H : Sp} {m : ℕ} (lh : L ≤ H)
+    (lm : δ L ≤ m) (mh : m ≤ δ H) : ∃ U : Sp, L ≤ U ∧ U ≤ H ∧ δ U = m := by
+  obtain ⟨U, h, g, d, -⟩ := general3 L L L lh lm mh
+  exact ⟨U, h, g, d⟩
+
+-- In the commutative algebra generated by an invertible operator, solve first
+-- modulo the nilradical, then use polynomial Newton lifting at a simple root.
+section Invertible
+open Polynomial Algebra
+variable [CharZero F] [IsAlgClosed F]
+
+private theorem artinianRoot (F : Type*) [Field F] [CharZero F] [IsAlgClosed F]
+    {R : Type*} [CommRing R] [Algebra F R] [FiniteDimensional F R]
+    (a : R) (ha : IsUnit a) {k : ℕ} (hk : 0 < k) : ∃ x : R, x ^ k = a := by
+  classical
+  let : IsArtinianRing R := IsArtinianRing.of_finite F R
+  let e := IsArtinianRing.quotNilradicalEquivPi R
+  let π := Ideal.Quotient.mk (nilradical R)
+  have ex (I : MaximalSpectrum R) : ∃ x : R ⧸ I.asIdeal, x ^ k = e (π a) I := by
+    obtain ⟨z, hz⟩ := (IsAlgClosed.algebraMap_bijective_of_isIntegral
+      (k := F) (K := R ⧸ I.asIdeal)).2 (e (π a) I)
+    obtain ⟨y, hy⟩ := IsAlgClosed.exists_pow_nat_eq z hk
+    exact ⟨algebraMap F _ y, by rw [← map_pow, hy, hz]⟩
+  choose y hy using ex
+  obtain ⟨b, hb⟩ := Ideal.Quotient.mk_surjective (e.symm y)
+  have hn : IsNilpotent (b ^ k - a) := by
+    rw [← mem_nilradical, ← Ideal.Quotient.eq]
+    apply e.injective
+    rw [map_pow, hb, map_pow, e.apply_symm_apply]
+    exact funext hy
+  have ub : IsUnit b := by
+    apply (isUnit_pow_iff hk.ne').mp
+    simpa only [sub_add_cancel] using hn.isUnit_add_right_of_commute ha (Commute.all _ _)
+  have uk : IsUnit (k : R) := by
+    simpa using (isUnit_iff_ne_zero.mpr (Nat.cast_ne_zero.mpr hk.ne' : (k : F) ≠ 0)).map
+      (algebraMap F R)
+  let p : R[X] := X ^ k - C a
+  have hn' : IsNilpotent (aeval b p) := by simpa [p] using hn
+  have hu' : IsUnit (aeval b (derivative p)) := by
+    simpa [p, derivative_X_pow] using uk.mul (ub.pow (k - 1))
+  obtain ⟨x, ⟨-, hx⟩, -⟩ := existsUnique_nilpotent_sub_and_aeval_eq_zero hn' hu'
+  exact ⟨x, by simpa [p, sub_eq_zero] using hx⟩
+
+private theorem invertibleRoot (A : EndV) (ha : Injective A) {k : ℕ} (hk : 0 < k) :
+    ∃ X : EndV, X ^ k = A := by
+  let R := adjoin F ({A} : Set EndV)
+  let a : R := ⟨A, self_mem_adjoin_singleton F A⟩
+  have hi : Injective (LinearMap.mulLeft F a) := by
+    intro x y h
+    apply Subtype.ext
+    apply LinearMap.ext
+    intro v
+    apply ha
+    exact LinearMap.congr_fun (congrArg (fun z : R => (z : EndV)) h) v
+  obtain ⟨x, hx⟩ := LinearMap.surjective_of_injective hi 1
+  have ua : IsUnit a := .of_mul_eq_one_right x (by rw [mul_comm]; exact hx)
+  obtain ⟨z, hz⟩ := artinianRoot F a ua hk
+  exact ⟨z.val, congrArg (fun t : R => (t : EndV)) hz⟩
+
+end Invertible
+
+-- For a square-zero map of rank s, reserve slots k-s through k-1 in a basis
+-- of its kernel for its image. Prepending s lifts gives a chain of length k+s.
+private theorem shifted_basis {W : Type*} [AddCommGroup W] [Module F W]
+    [FiniteDimensional F W] (R : Submodule F W) {s m k : ℕ}
+    (ds : δ R = s) (dm : δ W = m) (sk : s ≤ k) (km : k ≤ m) :
+    ∃ b : Basis (Fin m) F W,
+      span F (Set.range (fun i : Fin s => b ⟨k + i.val - s, by omega⟩)) = R := by
+  classical
+  let b := Module.finBasisOfFinrankEq F W dm
+  let j : Fin s → Fin m := fun i => ⟨k + i.val - s, by omega⟩
+  have ij : Injective j := by
+    intro i i' eq
+    have h := congrArg Fin.val eq
+    dsimp [j] at h
+    exact Fin.ext (by omega)
+  let S := span F (Set.range (b ∘ j))
+  have dS : δ S = δ R := by
+    unfold S
+    rw [ds, finrank_span_eq_card (b.linearIndependent.comp j ij),
+      Fintype.card_fin]
+  obtain ⟨g, hg⟩ := Submodule.exists_linearEquiv_restrict_eq
+    (LinearEquiv.ofFinrankEq S R dS)
+  refine ⟨b.map g, ?_⟩
+  have e : S.map g.toLinearMap = R := by
+    refine eq_of_le_of_finrank_le ?_ (by rw [g.finrank_map_eq, dS])
+    rintro x ⟨v, hv, rfl⟩
+    change g v ∈ R
+    rw [← show _ = g v from hg ⟨v,hv⟩]
+    exact Subtype.property _
+  unfold S at e
+  rw [Submodule.map_span, ← Set.range_comp] at e
+  exact e
+
+omit [FiniteDimensional F V] in
+private theorem shift_root {s m k : ℕ} (_sk : s ≤ k) (km : k ≤ m) (hk : 0 < k)
+    (A : EndV) (b : Basis (Fin (s + m)) F V)
+    (hb : ∀ i : Fin (s + m), A (b i) =
+      if h : i.val < s then b ⟨i.val + k, by omega⟩ else 0) :
+    ∃ X : EndV, X ^ k = A := by
+  let z (i : ℕ) := if h : i < s + k then b ⟨i, by omega⟩ else 0
+  let X := b.constr F (fun i => z (i.val + 1))
+  have step (i : ℕ) : X (z i) = z (i+1) := by
+    by_cases h : i < s + k
+    · rw [show z i = b ⟨i, by omega⟩ from dif_pos h]
+      exact b.constr_basis F _ _
+    · simp only [z, dif_neg h, dif_neg (show ¬ i + 1 < s + k by omega), map_zero]
+  have run (l : ℕ) (i : Fin (s+m)) : (X ^ (l+1)) (b i) =
+      z (i.val + (l+1)) := by
+    induction l with
+    | zero => rw [pow_one]; exact b.constr_basis F _ _
+    | succ l ih =>
+      rw [pow_succ', Module.End.mul_apply, ih, step, Nat.add_assoc]
+  refine ⟨X, b.ext (fun i => ?_)⟩
+  have e := run (k-1) i
+  rw [Nat.sub_add_cancel hk] at e
+  rw [hb, e]
+  dsimp [z]
+  split <;> split <;> first | rfl | omega
+
+private theorem squareRoot (A : EndV) (hA : ∀ x, A (A x) = 0)
+    {k : ℕ} (hk : 0 < k) (sk : δ A.range ≤ k) (km : k ≤ δ A.ker) :
+    ∃ X : EndV, X ^ k = A := by
+  classical
+  let s := δ A.range
+  let m := δ A.ker
+  have hRK : A.range ≤ A.ker := by
+    rintro _ ⟨v,rfl⟩
+    exact hA v
+  let R := A.range.comap A.ker.subtype
+  have eR : R.map A.ker.subtype = A.range := map_comap_eq_self (by rwa [range_subtype])
+  have dR : δ R = s := by rw [← A.ker.finrank_map_subtype_eq R, eR]
+  obtain ⟨b, hb⟩ := shifted_basis (R := R) (m := m) dR rfl sk km
+  let u (i : Fin s) := b ⟨k + i.val - s, by omega⟩
+  have hu : span F (Set.range u) = R := hb
+  have hx (i : Fin s) : ∃ v, A v = (u i : V) := by
+    have hui : u i ∈ R := hu ▸ subset_span (Set.mem_range_self i)
+    exact hui
+  choose x hx using hx
+  let v (i : Fin (s+m)) : V :=
+    if hi : i.val < s then x ⟨i.val,hi⟩ else (b ⟨i.val-s,by omega⟩ : V)
+  let T := span F (Set.range v)
+  have hK : A.ker ≤ T := by
+    have h : (⊤ : Submodule F A.ker) ≤ T.comap A.ker.subtype := by
+      rw [← b.span_eq, span_le]
+      rintro _ ⟨i,rfl⟩
+      change (b i : V) ∈ T
+      apply subset_span
+      refine ⟨⟨s+i.val, by omega⟩, ?_⟩
+      simp [v]
+    exact fun z hz => h (show (⟨z, hz⟩ : A.ker) ∈ ⊤ from mem_top)
+  have hT : A.range ≤ T.map A := by
+    rw [← eR, ← hu, Submodule.map_span, span_le]
+    rintro _ ⟨_, ⟨i,rfl⟩, rfl⟩
+    refine ⟨x i, subset_span ?_, hx i⟩
+    exact ⟨⟨i.val,by omega⟩, by simp [v, i.isLt]⟩
+  have hs : ⊤ ≤ T := by
+    have eq := comap_map_eq A T
+    rw [sup_eq_left.mpr hK] at eq
+    intro z _
+    rw [← eq]
+    exact hT (mem_range_self A z)
+  let B := basisOfTopLeSpanOfCardEqFinrank v hs
+    (by rw [Fintype.card_fin]; exact A.finrank_range_add_finrank_ker)
+  have hB : ⇑B = v := coe_basisOfTopLeSpanOfCardEqFinrank ..
+  apply shift_root sk km hk A B
+  intro i
+  rw [hB]
+  by_cases hi : i.val < s
+  · rw [dif_pos hi]
+    have hn : ¬ i.val + k < s := by omega
+    simp only [v, dif_pos hi, dif_neg hn, hx]
+    simp only [u, Nat.add_comm i.val k]
+  · rw [dif_neg hi, show v i = _ from dif_neg hi]
+    exact (b _).property
+
+omit [FiniteDimensional F V] in
+private theorem pow_part {P : Sp} (X : EndV) (Y : Module.End F P)
+    (h : ∀ v : P, X v = (Y v : V)) (k : ℕ) (v : P) :
+    (X ^ k) v = ((Y ^ k) v : V) := by
+  induction k with
+  | zero => simp
+  | succ k ih => rw [pow_succ', pow_succ' Y, Module.End.mul_apply, Module.End.mul_apply, ih, h]
+
+private def RegularZero (A : EndV) := ∀ x, A (A x) = 0 → A x = 0
+
+section Root
+variable [CharZero F] [IsAlgClosed F]
+
+-- The third kernel has stabilized. Split off ker A², where the remaining
+-- operator is square-zero. On im A² the restriction is invertible.
+private theorem root (A : EndV) {k : ℕ} (hk : 0 < k)
+    (hs : ∀ x, A (A (A x)) = 0 → A (A x) = 0)
+    (hd : δ ↥(A.range ⊓ A.ker) ≤ k)
+    (hm : RegularZero A ∨ k ≤ δ A.ker) :
+    ∃ X : EndV, X ^ k = A := by
+  let P := ker (A * A)
+  let Q := range (A * A)
+  have pq : Disjoint P Q := by
+    rw [Submodule.disjoint_def]
+    rintro _ hp ⟨v,rfl⟩
+    exact hs v (hs (A v) hp)
+  have eq : IsCompl P Q := by
+    have h := (A * A).finrank_range_add_finrank_ker
+    exact ⟨pq, codisjoint_iff.mpr (P.eq_top_of_disjoint Q (by rw [add_comm]; exact h.ge) pq)⟩
+  have hp (v : V) (hv : v ∈ P) : A v ∈ P := by
+    change A (A v) = 0 at hv
+    change A (A (A v)) = 0
+    rw [hv, map_zero]
+  have hq (v : V) (hv : v ∈ Q) : A v ∈ Q := by
+    obtain ⟨x,rfl⟩ := hv
+    exact ⟨A x, rfl⟩
+  let B := A.restrict hp
+  let D := A.restrict hq
+  have hd' : Injective D := by
+    rw [← ker_eq_bot, ker_eq_bot']
+    intro v hv
+    obtain ⟨w, hw⟩ := v.property
+    apply Subtype.ext
+    change (v : V) = 0
+    have hz : A v = 0 := congrArg Subtype.val hv
+    rw [← hw] at hz ⊢
+    exact hs w hz
+  obtain ⟨Y, hy⟩ := invertibleRoot D hd' hk
+  have hx : ∃ X : Module.End F P, X ^ k = B := by
+    rcases hm with hreg | hlarge
+    · refine ⟨0, ?_⟩
+      rw [zero_pow hk.ne']
+      exact LinearMap.ext (fun v => Subtype.ext (hreg v v.property).symm)
+    · have hb : B.range.map P.subtype ≤ A.range ⊓ A.ker := by
+        rintro _ ⟨_, ⟨v,rfl⟩, rfl⟩
+        exact ⟨⟨v,rfl⟩,v.property⟩
+      have he : A.ker ≤ B.ker.map P.subtype := by
+        intro v hv
+        have hz : A v = 0 := hv
+        have hvp : v ∈ P := by change A (A v) = 0; rw [hz, map_zero]
+        exact ⟨⟨v,hvp⟩, show B ⟨v,hvp⟩ = 0 from Subtype.ext hz, rfl⟩
+      apply squareRoot B (fun v => Subtype.ext v.property) hk
+      · rw [← P.finrank_map_subtype_eq]
+        exact (finrank_mono hb).trans hd
+      · rw [← P.finrank_map_subtype_eq]
+        exact hlarge.trans (finrank_mono he)
+  obtain ⟨X,hX⟩ := hx
+  let Z := ofIsCompl eq (P.subtype.comp X) (Q.subtype.comp Y)
+  refine ⟨Z, LinearMap.ext (fun v => ?_)⟩
+  obtain ⟨a,b,rfl,-⟩ := Submodule.existsUnique_add_of_isCompl eq v
+  rw [map_add, map_add,
+    pow_part Z X (fun u => ofIsCompl_apply_left eq u) k a,
+    pow_part Z Y (fun u => ofIsCompl_apply_right eq u) k b, hX, hy]
+  rfl
+
+private theorem regRoot (A : EndV) {k : ℕ} (hk : 0 < k) (h : RegularZero A) :
+    ∃ X : EndV, X ^ k = A := by
+  apply root A hk (fun v => h (A v)) _ (.inl h)
+  have e : A.range ⊓ A.ker = ⊥ := by
+    rw [← disjoint_iff, Submodule.disjoint_def]
+    rintro _ ⟨x,rfl⟩ hx
+    exact h x hx
+  rw [e, finrank_bot]
+  exact Nat.zero_le _
+
+end Root
+
+private def Represents (b : EndV) (k : ℕ) (C : EndV) :=
+  ∃ X Y : EndV, X ^ k + Y ^ k * b = C
+
+omit [FiniteDimensional F V] in
+private theorem complement_over {U T : Sp} (h : Disjoint U T) :
+    ∃ S : Sp, T ≤ S ∧ IsCompl U S := by
+  obtain ⟨R, hR⟩ := (U ⊔ T).exists_isCompl
+  exact ⟨T ⊔ R, le_sup_left, h.isCompl_sup_right_of_isCompl_sup_left hR⟩
+
+private theorem onto_killing [Infinite F] (D T W : Sp) (h : δ T + δ W ≤ δ D) :
+    ∃ f : EndV, D.map f = W ∧ T ≤ f.ker ∧ f.range ≤ W := by
+  obtain ⟨R, rd, dimr, rt, -⟩ :=
+    avoid3 D T T T (m := δ W) (by omega) (by omega) (by omega)
+  obtain ⟨S,ts,rs⟩ := complement_over rt
+  let e := LinearEquiv.ofFinrankEq R W dimr
+  let f := W.subtype.comp (e.toLinearMap.comp (R.projectionOnto S rs))
+  have rf : f.range ≤ W := by
+    rintro _ ⟨x,rfl⟩
+    exact (e (R.projectionOnto S rs x)).property
+  refine ⟨f, le_antisymm (by rintro _ ⟨v,_,rfl⟩; exact rf (mem_range_self _ _)) ?_, ?_, rf⟩
+  · intro x hx
+    let y := e.symm ⟨x,hx⟩
+    exact ⟨y, rd y.property, by simp [f, y]⟩
+  · intro x hx
+    simp only [mem_ker, f, LinearMap.comp_apply, projectionOnto_apply_of_mem_right rs (ts hx), map_zero]
+
+private theorem chain_bound (X : EndV) {k : ℕ} (h : ¬ RegularZero (X ^ k)) :
+    k ≤ δ ↥(ker (X ^ k)) := by
+  have noeq (i : ℕ) (hi : i < k) : ker (X ^ i) ≠ ker (X ^ (i+1)) := by
+    intro he
+    apply h
+    intro v hv
+    have eq (j : ℕ) (hj : i ≤ j) : ker (X ^ i) = ker (X ^ j) := by
+      simpa only [Nat.add_sub_of_le hj] using Module.End.ker_pow_constant he (j-i)
+    change v ∈ ker (X ^ k)
+    rw [← eq k hi.le, eq (k+k) (by omega), pow_add]
+    exact hv
+  have aux (i : ℕ) (hi : i ≤ k) : i ≤ δ ↥(ker (X ^ i)) := by
+    induction i with
+    | zero => exact Nat.zero_le _
+    | succ i ih =>
+      have lt : ker (X ^ i) < ker (X ^ (i+1)) := by
+        refine lt_of_le_of_ne ?_ (noeq i hi)
+        rw [pow_succ']
+        exact ker_le_ker_comp _ _
+      exact Nat.succ_le_of_lt ((ih (by omega)).trans_lt (finrank_lt_finrank_of_lt lt))
+  exact aux k le_rfl
+
+-- R is the agreement space. The two disjoint subspaces of K below bound the
+-- dimension of every zero chain space T in f(D) by the rank of the discrepancy.
+private theorem perturbation (f N : EndV) (D T : Sp)
+    (hf : T ≤ D.map f) (ht : T ≤ D ⊓ f.ker) (hn : RegularZero N) :
+    δ T ≤ δ ↥(D.map (f - N)) := by
+  let R := D ⊓ ker (f - N)
+  let K := D ⊓ ker f
+  have same (x : V) (hx : x ∈ R) : f x = N x := sub_eq_zero.mp hx.2
+  have dis : Disjoint (R.map f ⊓ T) (R ⊓ f.ker) := by
+    rw [Submodule.disjoint_def]
+    rintro _ ⟨⟨x,hx,rfl⟩,_⟩ ⟨hr,hk⟩
+    have hz : N (f x) = 0 := (same _ hr).symm.trans hk
+    rw [same _ hx] at hz ⊢
+    exact hn x hz
+  have hi : (R.map f ⊓ T) ⊔ (R ⊓ f.ker) ≤ K :=
+    sup_le (inf_le_right.trans ht) (inf_le_inf_right _ inf_le_left)
+  have hj : R.map f ⊔ T ≤ D.map f := sup_le (Submodule.map_mono inf_le_left) hf
+  have a := finrank_mono hi
+  rw [disjDim dis] at a
+  have b := finrank_mono hj
+  have c := (R.map f).finrank_sup_add_finrank_inf_eq T
+  have e := rn R f
+  have g : δ ↥(D.map f) + δ K = δ D := rn D f
+  have l : δ ↥(D.map (f-N)) + δ R = δ D := rn D (f-N)
+  omega
+
+private theorem obstruct [Infinite F] (b : EndV) {k d : ℕ}
+    (hd : 2 ≤ d) (dk : d + k = δ V) (hl : δ b.ker = 2) (hp : 3*d < δ b.range) :
+    ¬ ∀ C : EndV, Represents b k C := by
+  let D := b.range
+  let L := b.ker
+  obtain ⟨J, -, jl, dj⟩ := between (L := ⊥) (H := L) (m := 1) bot_le
+    (by simp) (by change 1 ≤ δ b.ker; omega)
+  obtain ⟨W, wd, dw, wj, -⟩ := avoid3 D J J J (m := 2*d)
+    (by unfold D; omega) (by unfold D; omega) (by unfold D; omega)
+  obtain ⟨T, -, tw, dt⟩ := between (L := ⊥) (H := W) (m := d+1) bot_le
+    (by simp) (by omega)
+  obtain ⟨f, df, tf, -⟩ := onto_killing D T W (by unfold D; omega)
+  obtain ⟨A, la, ja, ra⟩ := onto_killing L J J (by unfold L; omega)
+  intro hon
+  obtain ⟨X,Y,h⟩ := hon (A + f*b)
+  let M := X ^ k
+  let N := Y ^ k
+  have val (v : V) : M v + N (b v) = A v + f (b v) := LinearMap.congr_fun h v
+  have onL (v : V) (hv : v ∈ L) : M v = A v := by
+    simpa only [show b v = 0 from hv, map_zero, add_zero] using val v
+  have jm : J ≤ M.range := by
+    intro v hv
+    obtain ⟨x,hx,rfl⟩ := show v ∈ L.map A from la.symm ▸ hv
+    exact ⟨x,onL x hx⟩
+  have bad : ¬ RegularZero M := by
+    intro hr
+    have h0 : J = ⊥ := by
+      refine eq_bot_iff.mpr ?_
+      intro v hv
+      have hz : M v = 0 := (onL v (jl hv)).trans (ja hv)
+      obtain ⟨x,rfl⟩ := jm hv
+      exact hr x hz
+    rw [h0, finrank_bot] at dj
+    omega
+  have dm : δ M.range ≤ d := by
+    have hm : k ≤ δ M.ker := chain_bound X bad
+    have := M.finrank_range_add_finrank_ker
+    omega
+  have diff : D.map (f-N) ≤ M.range := by
+    rintro _ ⟨_,⟨v,rfl⟩,rfl⟩
+    have e : (f-N) (b v) = M v - A v := by
+      rw [LinearMap.sub_apply, sub_eq_sub_iff_add_eq_add]
+      exact (add_comm _ _).trans (val v).symm
+    rw [e]
+    exact M.range.sub_mem (mem_range_self _ _) (jm (ra (mem_range_self _ _)))
+  have cover : W ⊔ J ≤ M.range ⊔ N.range := by
+    refine sup_le ?_ (jm.trans le_sup_left)
+    rw [← df]
+    rintro _ ⟨v,hv,rfl⟩
+    exact mem_sup.mpr ⟨(f-N) v,diff (mem_map_of_mem hv), N v,mem_range_self _ _,
+      by rw [LinearMap.sub_apply,sub_add_cancel]⟩
+  have dn : d < δ N.range := by
+    have he := (finrank_mono cover).trans (M.range.finrank_add_le_finrank_add_finrank N.range)
+    rw [disjDim wj] at he
+    omega
+  have nr : RegularZero N := by
+    by_contra hbad
+    have hm : k ≤ δ N.ker := chain_bound Y hbad
+    have := N.finrank_range_add_finrank_ker
+    omega
+  have ht' := perturbation f N D T (by rw [df]; exact tw) (le_inf (tw.trans wd) tf) nr
+  have := ht'.trans (finrank_mono diff)
+  omega
+
+private theorem dimProd (A B : Sp) : δ ↥(A.prod B) = δ A + δ B := by
+  have hi : Injective (A.subtype.prodMap B.subtype) := by rw [← ker_eq_bot]; simp
+  have d := finrank_range_of_inj hi
+  rw [range_prodMap, range_subtype, range_subtype, Module.finrank_prod] at d
+  exact d
+
+-- A graph in D × U simultaneously avoids the vertical, I × J, and the graph
+-- of g over K. This replaces an argument using generic nonvanishing minors.
+private theorem graphChoice [Infinite F] (D U I J K : Sp) (g : EndV)
+    (ha : δ I + δ J ≤ δ U) (hb : δ K ≤ δ U) :
+    ∃ P : EndV, (∀ x ∈ D, P x ∈ U) ∧
+      (∀ x ∈ D, x ∈ I → P x ∈ J → x = 0) ∧ (∀ x ∈ K, x ∈ D → P x = g x → x = 0) := by
+  let G := K.map (LinearMap.id.prod g)
+  have dg : δ G ≤ δ U := (finrank_map_le _ K).trans hb
+  obtain ⟨R, hr, dr, rv, ri, rg⟩ := avoid3 (D.prod U) ((⊥ : Sp).prod U) (I.prod J) G
+      (m := δ D) (by rw [dimProd, dimProd, finrank_bot]; omega)
+      (by rw [dimProd, dimProd]; omega) (by rw [dimProd]; omega)
+  let a := (LinearMap.fst F V V).domRestrict R
+  have ia : Injective a := by
+    rw [← ker_eq_bot, ker_eq_bot']
+    intro v hv
+    exact Subtype.ext (Submodule.disjoint_def.mp rv _ v.property ⟨hv,(hr v.property).2⟩)
+  have ra : a.range = D := by
+    refine eq_of_le_of_finrank_le ?_ (by rw [finrank_range_of_inj ia, dr])
+    rintro _ ⟨v,rfl⟩
+    exact (hr v.property).1
+  obtain ⟨t,ht⟩ := a.exists_leftInverse_of_injective (ker_eq_bot.mpr ia)
+  let P := ((LinearMap.snd F V V).domRestrict R).comp t
+  have mem (x : V) (hx : x ∈ D) : (x, P x) ∈ R := by
+    obtain ⟨y,rfl⟩ := show x ∈ a.range from ra.symm ▸ hx
+    have h : t (a y) = y := LinearMap.congr_fun ht y
+    rw [show P (a y) = (y : V × V).2 from congrArg (fun z : R => (z : V × V).2) h]
+    exact y.property
+  refine ⟨P, fun x hx => (hr (mem x hx)).2, ?_, ?_⟩
+  · intro x hx hi hj
+    exact congrArg Prod.fst (Submodule.disjoint_def.mp ri _ (mem x hx) ⟨hi,hj⟩)
+  · intro x hx hd he
+    exact congrArg Prod.fst (Submodule.disjoint_def.mp rg _ (mem x hd)
+      ⟨x,hx,Prod.ext rfl he.symm⟩)
+
+private theorem regularExtension (D : Sp) (f : EndV)
+    (h : Disjoint (D ⊓ ker f) (D.map f)) :
+    ∃ N : EndV, RegularZero N ∧ ∀ x ∈ D, N x = f x := by
+  obtain ⟨R,im,hr⟩ := complement_over h
+  let p := R.projectionOnto _ hr.symm
+  let S := D.comap R.subtype
+  let u := (p.comp (f.comp R.subtype)).domRestrict S
+  have val (x : S) : (u x : V) = f (x : R) := by
+    have hx : (x : R).val ∈ D := x.property
+    exact projection_apply_of_mem_left hr.symm (im (mem_map_of_mem hx))
+  have iu : Injective u := by
+    rw [← ker_eq_bot, ker_eq_bot']
+    intro x hx
+    have hz : f (x : R) = 0 := (val x).symm.trans (congrArg Subtype.val hx)
+    exact Subtype.ext (Subtype.ext (Submodule.disjoint_def.mp hr.disjoint _
+      ⟨x.property,hz⟩ (x : R).property))
+  obtain ⟨e,he⟩ := Submodule.exists_linearEquiv_restrict_eq (LinearEquiv.ofInjective u iu)
+  let N := R.subtype.comp (e.toLinearMap.comp p)
+  refine ⟨N, ?_, ?_⟩
+  · intro v hv
+    have hv' : e (p (N v)) = 0 := Subtype.ext hv
+    have hz : p (N v) = 0 := e.injective (hv'.trans e.map_zero.symm)
+    have hn : N v ∈ R := (e (p v)).property
+    rw [show p (N v) = ⟨N v,hn⟩ from projectionOnto_apply_of_mem_left hr.symm hn] at hz
+    exact congrArg Subtype.val hz
+  · intro v hv
+    have hk : v - (p v : V) ∈ D ⊓ ker f := sub_projection_mem hr.symm v
+    have hs : p v ∈ S := by
+      change (p v : V) ∈ D
+      simpa only [sub_sub_cancel] using D.sub_mem hv hk.1
+    have hz : f v = f (p v) := sub_eq_zero.mp ((map_sub f v (p v)).symm.trans hk.2)
+    have eq : u ⟨p v,hs⟩ = e (p v) := he ⟨p v,hs⟩
+    change (e (p v) : V) = f v
+    exact (congrArg Subtype.val eq.symm).trans ((val ⟨p v,hs⟩).trans hz.symm)
+
+omit [FiniteDimensional F V] in
+private theorem factor (b C : EndV) :
+    ∃ g : EndV, g.range ≤ C.range ∧ (∀ v, C v - g (b v) ∈ b.ker.map C) ∧
+      Disjoint (b.ker.map C) (b.range.map g) ∧ b.ker.map C ⊔ b.range.map g = C.range := by
+  let J := b.ker.map C
+  have jw : J ≤ C.range := by rintro _ ⟨x,_,rfl⟩; exact mem_range_self C x
+  obtain ⟨R, jr⟩ := J.exists_isCompl
+  obtain ⟨t,ht⟩ := b.rangeRestrict.exists_rightInverse_of_surjective
+    (range_eq_top.mpr b.surjective_rangeRestrict)
+  obtain ⟨s, hs⟩ := t.exists_extend
+  let g := (R.projection J jr.symm).comp (C.comp s)
+  have sub (x : V) : C (s x) - g x ∈ J := sub_projection_mem jr.symm _
+  have gw : g.range ≤ C.range := by
+    rintro _ ⟨x,rfl⟩
+    simpa only [sub_sub_cancel] using C.range.sub_mem (mem_range_self C (s x)) (jw (sub x))
+  have val (v : V) : C v - g (b v) ∈ J := by
+    have e : b (s (b v)) = b v := by
+      have e1 : s (b v) = t (b.rangeRestrict v) := LinearMap.congr_fun hs (b.rangeRestrict v)
+      rw [e1]
+      exact congrArg Subtype.val (LinearMap.congr_fun ht (b.rangeRestrict v))
+    have hi : v - s (b v) ∈ b.ker := by rw [mem_ker, map_sub, e, sub_self]
+    have h := J.add_mem (show C (v - s (b v)) ∈ J from mem_map_of_mem hi) (sub (b v))
+    rwa [map_sub, sub_add_sub_cancel] at h
+  refine ⟨g, gw, val, jr.disjoint.mono_right ?_, le_antisymm (sup_le jw ?_) ?_⟩
+  · rintro _ ⟨x,_,rfl⟩
+    exact projection_apply_mem _ _
+  · rintro _ ⟨x,_,rfl⟩
+    exact gw (mem_range_self g x)
+  · rintro _ ⟨x,rfl⟩
+    exact mem_sup.mpr ⟨_, val x, _, mem_map_of_mem (mem_range_self b x), sub_add_cancel _ _⟩
+
+private theorem split_regular [Infinite F] (b C g : EndV) (U S : Sp)
+    (gw : g.range ≤ C.range) (val : ∀ v, C v - g (b v) ∈ b.ker.map C)
+    (ju : b.ker.map C ≤ U) (cap : δ ↥(S.map b) + δ ↥(b.ker.map C) ≤ δ U)
+    (small : δ ↥((b.range ⊓ U.comap g) ⊓ (C.range ⊔ U)) ≤ δ U) :
+    ∃ M N : EndV, M + N*b = C ∧ RegularZero N ∧ M.range ≤ U ∧
+      (∀ v ∈ b.ker, M v = C v) ∧ (∀ v ∈ S, M v ∈ b.ker.map C → v ∈ b.ker) := by
+  obtain ⟨P, pu, inj, safe⟩ := graphChoice b.range U (S.map b) (b.ker.map C)
+    _ g cap small
+  have dis : Disjoint (b.range ⊓ ker (g-P)) (b.range.map (g-P)) := by
+    rw [Submodule.disjoint_def]
+    rintro _ ⟨h1,h2⟩ ⟨x,hx,rfl⟩
+    have he : P ((g-P) x) = g ((g-P) x) := (sub_eq_zero.mp h2).symm
+    refine safe _ ⟨⟨h1, ?_⟩, ?_⟩ h1 he
+    · change g ((g-P) x) ∈ U
+      rw [← he]
+      exact pu _ h1
+    · rw [LinearMap.sub_apply]
+      exact sub_mem (mem_sup_left (gw (mem_range_self g _))) (mem_sup_right (pu _ hx))
+  obtain ⟨N,rn',hn⟩ := regularExtension _ _ dis
+  let M := C - N*b
+  have eq (v : V) : M v = C v - g (b v) + P (b v) := by
+    change C v - N (b v) = _
+    rw [hn _ (mem_range_self b v), LinearMap.sub_apply, sub_sub_eq_add_sub, add_sub_right_comm]
+  refine ⟨M, N, sub_add_cancel C _, rn', ?_, ?_, ?_⟩
+  · rintro _ ⟨v,rfl⟩
+    rw [eq]
+    exact U.add_mem (ju (val v)) (pu _ (mem_range_self b v))
+  · intro v hv
+    change C v - N (b v) = _
+    rw [show b v = 0 from hv, map_zero, sub_zero]
+  · intro v hv h
+    refine inj (b v) (mem_range_self b v) (mem_map_of_mem hv) ?_
+    rw [eq] at h
+    exact (b.ker.map C).add_mem_iff_right (val v) |>.mp h
+
+private theorem regular_target [CharZero F] [IsAlgClosed F] (b C g : EndV)
+    {k : ℕ} (hk : 0 < k)
+    (gw : g.range ≤ C.range) (val : ∀ v, C v - g (b v) ∈ b.ker.map C)
+    (good : Disjoint (b.ker ⊓ C.ker) (b.ker.map C)) : Represents b k C := by
+  obtain ⟨U,ju,hu⟩ := complement_over good
+  have du := finrank_add_eq_of_isCompl hu
+  have rn1 := rn b.ker C
+  have rn2 := b.finrank_range_add_finrank_ker
+  have cap : δ ↥((⊤ : Sp).map b) + δ ↥(b.ker.map C) ≤ δ U := by
+    rw [Submodule.map_top]
+    omega
+  have small : δ ↥((b.range ⊓ U.comap g) ⊓ (C.range ⊔ U)) ≤ δ U := by
+    apply (finrank_mono (inf_le_left.trans inf_le_left)).trans
+    omega
+  obtain ⟨M,N,eq,rN,mu,onL,test⟩ := split_regular b C g U ⊤ gw val ju cap small
+  have rM : RegularZero M := by
+    intro x hx
+    have hL := test (M x) mem_top (hx.symm ▸ zero_mem _)
+    have hC : C (M x) = 0 := (onL _ hL).symm.trans hx
+    exact Submodule.disjoint_def.mp hu.disjoint _ ⟨hL,hC⟩ (mu (mem_range_self _ _))
+  obtain ⟨X,rfl⟩ := regRoot M hk rM
+  obtain ⟨Y,rfl⟩ := regRoot N hk rN
+  exact ⟨X,Y,eq⟩
+
+-- K is the kernel on D. General position with respect to W + K suffices.
+-- The exact identity dim B + dim (W + U) = dim D + dim U controls the defect.
+private theorem small_choice [Infinite F] (L D J W : Sp) (g : EndV)
+    {d : ℕ} (dj : δ J = 1) (ld : d + δ L ≤ δ V) (hd : 1 ≤ d)
+    (pd : δ D ≤ δ V) (jl : J ≤ L)
+    (dis : Disjoint J (D.map g)) (sum : J ⊔ D.map g = W)
+    (few : δ ↥(W ⊓ (D ⊓ g.ker)) ≤ d) :
+    ∃ U : Sp, J ≤ U ∧ δ U = d ∧ U ⊓ L = J ∧
+      δ ↥((D ⊓ U.comap g) ⊓ (W ⊔ U)) ≤ δ U := by
+  let K := D ⊓ g.ker
+  let H := W ⊔ K
+  have h0 : δ D + 1 ≤ δ H + d := by
+    have t : δ H + δ ↥(W ⊓ K) = δ W + δ K := W.finrank_sup_add_finrank_inf_eq K
+    have a := disjDim dis
+    rw [sum] at a
+    have b : δ ↥(D.map g) + δ K = δ D := rn D g
+    change δ ↥(W ⊓ K) ≤ d at few
+    omega
+  obtain ⟨U,ju,-,du,ul,uh,-⟩ := general3 L H H (L := J) (H := ⊤) (m := d)
+    le_top (by omega) (by rw [finrank_top]; omega)
+  have e : U ⊓ L = J := by
+    refine le_antisymm ?_ (le_inf ju jl)
+    rcases ul with a | a
+    · exact (disj_of_cover a (by rw [finrank_top]; omega)).le_bot.trans bot_le
+    · exact a
+  refine ⟨U,ju,du,e,?_⟩
+  let B := D ⊓ U.comap g
+  have big : δ D ≤ δ ↥(B ⊔ (W ⊔ U)) := by
+    have kb : K ≤ B := by
+      intro x hx
+      exact ⟨hx.1, show g x ∈ U by rw [show g x = 0 from hx.2]; exact zero_mem _⟩
+    have inc : U ⊔ H ≤ B ⊔ (W ⊔ U) :=
+      sup_le (le_sup_right.trans le_sup_right)
+        (sup_le (le_sup_left.trans le_sup_right) (kb.trans le_sup_left))
+    apply le_trans _ (finrank_mono inc)
+    rcases uh with h | h
+    · rw [top_le_iff.mp h, finrank_top]; exact pd
+    · have := U.finrank_sup_add_finrank_inf_eq H
+      have := finrank_mono h
+      omega
+  have bker : B ⊓ g.ker = K := by
+    unfold B K
+    rw [inf_assoc, inf_eq_right.mpr (show g.ker ≤ U.comap g by
+      intro x hx
+      change g x ∈ U
+      rw [show g x = 0 from hx]; exact zero_mem _)]
+  have bdim := rn B g
+  rw [bker, show B.map g = D.map g ⊓ U from map_inf_eq_map_inf_comap.symm] at bdim
+  have dker : δ ↥(D.map g) + δ K = δ D := rn D g
+  have eq : D.map g ⊔ U = W ⊔ U := by
+    rw [← sum, sup_right_comm J, sup_eq_right.mpr ju, sup_comm]
+  have a := (D.map g).finrank_sup_add_finrank_inf_eq U
+  rw [eq] at a
+  have b := B.finrank_sup_add_finrank_inf_eq (W ⊔ U)
+  change δ ↥(B ⊓ (W ⊔ U)) ≤ δ U
+  omega
+
+private theorem small_target [CharZero F] [IsAlgClosed F] (b C g : EndV)
+    {k d : ℕ} (hk : 2 ≤ k) (hd : 2 ≤ d) (dk : d + k = δ V)
+    (hl : δ b.ker = 2) (gw : g.range ≤ C.range)
+    (val : ∀ v, C v - g (b v) ∈ b.ker.map C)
+    (dis : Disjoint (b.ker.map C) (b.range.map g))
+    (sum : b.ker.map C ⊔ b.range.map g = C.range)
+    (dj : δ ↥(b.ker.map C) = 1) (jl : b.ker.map C ≤ b.ker)
+    (jc : b.ker.map C ≤ C.ker) (few : δ ↥(C.range ⊓ (b.range ⊓ g.ker)) ≤ d) :
+    Represents b k C := by
+  obtain ⟨U,ju,du,ul,small⟩ :=
+    small_choice b.ker b.range _ _ g (d := d) dj (by omega) (by omega)
+      b.range.finrank_le jl dis sum few
+  have cap : δ ↥(U.map b) + δ ↥(b.ker.map C) ≤ δ U := by
+    have h := rn U b
+    rw [ul] at h
+    exact h.le
+  obtain ⟨M,N,eq,rN,mu,onL,test⟩ := split_regular b C g U U gw val ju cap small
+  have inj (x : V) (hx : x ∈ U) (hv : M x ∈ b.ker.map C) : x ∈ b.ker.map C := by
+    rw [← ul]
+    exact ⟨hx,test x hx hv⟩
+  have inter : M.range ⊓ M.ker ≤ b.ker.map C := by
+    intro x hx
+    exact inj x (mu hx.1) (by rw [show M x = 0 from hx.2]; exact zero_mem _)
+  have hs (x : V) (hx : M (M (M x)) = 0) : M (M x) = 0 := by
+    have jj := inj (M x) (mu (mem_range_self _ _)) (inter ⟨mem_range_self _ _,hx⟩)
+    exact (onL _ (jl jj)).trans (jc jj)
+  have dm := finrank_mono mu
+  have dj' := finrank_mono inter
+  have r := M.finrank_range_add_finrank_ker
+  obtain ⟨X,rfl⟩ := root M (by omega : 0 < k) hs (by omega) (Or.inr (by omega))
+  obtain ⟨Y,rfl⟩ := regRoot N (by omega : 0 < k) rN
+  exact ⟨X,Y,eq⟩
+
+-- Cut W by pulling back a hyperplane avoiding J and a line in A(Z).
+-- Consequently H + Z still covers W and A(H) misses J.
+private theorem cut_one [Infinite F] (W J Z : Sp) (A : EndV)
+    (dj : δ J = 1) (jw : J ≤ W) (ja : J ≤ A.ker)
+    (zw : Z ≤ W) (nz : ¬ Z ≤ A.ker) :
+    ∃ H : Sp, J ≤ H ∧ H ≤ W ∧ δ H + 1 = δ W ∧ W ≤ H ⊔ Z ∧
+      Disjoint (H.map A) J ∧ δ ↥(H.map A) + 1 ≤ δ ↥(W.map A) := by
+  have pos : 1 ≤ δ ↥(Z.map A) := by
+    rw [Submodule.one_le_finrank_iff]
+    intro e
+    apply nz
+    intro x hx
+    exact show A x ∈ (⊥ : Sp) from e ▸ mem_map_of_mem hx
+  obtain ⟨I,-,iz,di⟩ := between (L := ⊥) (H := Z.map A) (m := 1) bot_le (by simp) pos
+  have vj := J.finrank_le
+  obtain ⟨R,-,dr,rj,ri,-⟩ := avoid3 (⊤ : Sp) J I I (m := δ V - 1)
+    (by rw [finrank_top]; omega) (by rw [finrank_top]; omega) (by rw [finrank_top]; omega)
+  let H := W ⊓ R.comap A
+  have jh : J ≤ H := by
+    intro x hx
+    exact ⟨jw hx, show A x ∈ R by rw [show A x = 0 from ja hx]; exact zero_mem _⟩
+  have hr : H.map A ≤ R := by
+    rintro _ ⟨v,hv,rfl⟩
+    exact hv.2
+  have ni : ¬ I ≤ R := by
+    intro h
+    have l := ri.symm.le_bot
+    rw [inf_eq_left.mpr h] at l
+    have := finrank_mono l
+    rw [finrank_bot] at this
+    omega
+  have zh : ¬ Z ≤ H := fun h => ni (iz.trans ((Submodule.map_mono h).trans hr))
+  have hlt : H < W := lt_of_le_of_ne inf_le_left (fun e => zh (zw.trans e.ge))
+  have hd := finrank_lt_finrank_of_lt hlt
+  have dc := (W.map A).finrank_sup_add_finrank_inf_eq R
+  have db := (W.map A ⊔ R : Sp).finrank_le
+  have h1 := rn W A
+  have h2 := rn H A
+  have e : H ⊓ A.ker = W ⊓ A.ker := by
+    unfold H
+    rw [inf_assoc, inf_eq_right.mpr (show A.ker ≤ R.comap A by
+      intro x hx
+      change A x ∈ R
+      rw [show A x = 0 from hx]
+      exact zero_mem _)]
+  rw [e] at h2
+  rw [show W.map A ⊓ R = H.map A from map_inf_eq_map_inf_comap] at dc
+  have cov : W ≤ H ⊔ Z := by
+    have hlt' : H < H ⊔ Z := lt_of_le_of_ne le_sup_left (fun e => zh (le_sup_right.trans e.ge))
+    have := finrank_lt_finrank_of_lt hlt'
+    exact (eq_of_le_of_finrank_le (sup_le hlt.le zw) (by omega)).ge
+  exact ⟨H,jh,hlt.le,by omega,cov,rj.mono_left hr,by omega⟩
+
+-- Once g(U + T) = g(W), the subspace (U + T) ∩ g⁻¹(U) has dimension u.
+-- Using the preimage of U, instead of only ker g, accounts for all projected zeros.
+private theorem choose_inside [Infinite F] (W J H P T : Sp) (g : EndV) {u : ℕ}
+    (dj : δ J = 1) (jh : J ≤ H) (hw : H ≤ W) (jp : J ≤ P)
+    (hu : u ≤ δ H) (jpdim : δ P + u ≤ δ H + 1)
+    (te : T = J ⊔ W.map g) (tw : T ≤ W)
+    (rank : δ ↥(W.map g) < u) (cov : W ≤ H ⊔ ((W ⊓ g.ker) ⊔ T)) :
+    ∃ U : Sp, J ≤ U ∧ U ≤ H ∧ δ U = u ∧ U ⊓ P ≤ J ∧
+      δ ↥((U ⊔ T) ⊓ U.comap g) ≤ u := by
+  let K := W ⊓ g.ker
+  let Z := K ⊔ T
+  obtain ⟨U,ju,uh,du,up,uz,-⟩ := general3 P Z Z (m := u) jh (by omega) hu
+  have uw := uh.trans hw
+  have eq : U ⊓ P ≤ J := by
+    rcases up with a | a
+    · have := finrank_mono a
+      have := U.finrank_sup_add_finrank_inf_eq P
+      exact (eq_of_le_of_finrank_le (le_inf ju jp) (by omega)).ge
+    · exact a
+  have big : W ≤ U ⊔ Z := by
+    rcases uz with a | a
+    · exact cov.trans (sup_le a le_sup_right)
+    · have b := finrank_mono a
+      have c := U.finrank_sup_add_finrank_inf_eq Z
+      have f : δ ↥(W.map g) + δ K = δ W := rn W g
+      have h := finrank_mono (show K ≤ Z from le_sup_left)
+      have uu : U ⊔ Z ≤ W := sup_le uw (sup_le inf_le_left tw)
+      exact (eq_of_le_of_finrank_le uu (by omega)).ge
+  have img : W.map g ≤ (U ⊔ T).map g := by
+    rw [Submodule.map_le_iff_le_comap, comap_map_eq]
+    exact big.trans (sup_le (le_sup_left.trans le_sup_left)
+      (sup_le (inf_le_right.trans le_sup_right) (le_sup_right.trans le_sup_left)))
+  have e : (U ⊔ T).map g = W.map g :=
+    le_antisymm (Submodule.map_mono (sup_le uw tw)) img
+  let B := (U ⊔ T) ⊓ U.comap g
+  have bker : B ⊓ g.ker = (U ⊔ T) ⊓ g.ker := by
+    unfold B
+    rw [inf_assoc, inf_eq_right.mpr (show g.ker ≤ U.comap g by
+      intro x hx
+      change g x ∈ U
+      rw [show g x = 0 from hx]; exact zero_mem _)]
+  have bd := rn B g
+  rw [bker, show B.map g = (U ⊔ T).map g ⊓ U from map_inf_eq_map_inf_comap.symm, e] at bd
+  have sum : W.map g ⊔ U = U ⊔ T := by
+    rw [te, ← sup_assoc, sup_eq_left.mpr ju, sup_comm]
+  have h2 := rn (U ⊔ T) g
+  rw [e] at h2
+  have h3 := (W.map g).finrank_sup_add_finrank_inf_eq U
+  rw [sum] at h3
+  have db : δ B ≤ u := by omega
+  exact ⟨U,ju,uh,du,eq,db⟩
+
+private theorem choose_first [Infinite F] (W J T : Sp) (C g : EndV) {u : ℕ}
+    (dj : δ J = 1) (jw : J ≤ W) (jc : J ≤ C.ker) (te : T = J ⊔ W.map g) (tw : T ≤ W)
+    (dt : δ T ≤ δ ↥(W.map g) + 1) (du : 2*u ≤ δ W + 1)
+    (rank : δ ↥(W.map g) < u) (rank' : δ ↥(W.map g) + u < δ W) :
+    ∃ U : Sp, J ≤ U ∧ U ≤ W ∧ δ U = u ∧
+      Disjoint (U.map C) (U ⊓ C.ker) ∧ δ ↥((U ⊔ T) ⊓ U.comap g) ≤ u := by
+  let P := W ⊓ J.comap C
+  let K := W ⊓ g.ker
+  have jp : J ≤ P := by
+    intro x hx
+    exact ⟨jw hx, show C x ∈ J by rw [show C x = 0 from jc hx]; exact zero_mem _⟩
+  by_cases high : δ P + u ≤ δ W + 1
+  · obtain ⟨U,ju,uw,eu,up,ug⟩ := choose_inside W J W P T g dj jw le_rfl jp
+      (by omega) high te tw rank le_sup_left
+    have uk : U ⊓ C.ker ≤ J := by
+      intro x hx
+      exact up ⟨hx.1,uw hx.1,show C x ∈ J by rw [show C x = 0 from hx.2]; exact zero_mem _⟩
+    refine ⟨U,ju,uw,eu,?_,ug⟩
+    rw [Submodule.disjoint_def]
+    rintro _ ⟨x,hx,rfl⟩ h
+    exact jc (up ⟨hx,uw hx,uk h⟩)
+  by_cases zero : K ⊔ T ≤ C.ker
+  · have hw : K ≤ W ⊓ C.ker := le_inf inf_le_left (le_sup_left.trans zero)
+    have hdim := finrank_mono hw
+    have f : δ ↥(W.map g) + δ K = δ W := rn W g
+    obtain ⟨U,tu,uw,eu⟩ := between (m := u) (le_inf tw (le_sup_right.trans zero))
+      (by omega) (by omega)
+    have jt : J ≤ T := by rw [te]; exact le_sup_left
+    refine ⟨U,jt.trans tu,uw.trans inf_le_left,eu,?_,?_⟩
+    · rw [Submodule.disjoint_def]
+      rintro _ ⟨x,hx,rfl⟩ _
+      exact (uw hx).2
+    · rw [sup_eq_left.mpr tu, ← eu]
+      exact finrank_mono inf_le_left
+  obtain ⟨H,jh,hw,dh,hc,hj,dc⟩ :=
+    cut_one W J (K ⊔ T) C dj jw jc (sup_le inf_le_left tw) zero
+  have da : δ ↥(W.map C) < u := by
+    have a := rn W C
+    have b := rn P C
+    have e : P ⊓ C.ker = W ⊓ C.ker := by
+      unfold P
+      rw [inf_assoc, inf_eq_right.mpr (show C.ker ≤ J.comap C by
+        intro x hx
+        change C x ∈ J
+        rw [show C x = 0 from hx]; exact zero_mem _)]
+    rw [e] at b
+    have hi : P.map C ≤ J := by rintro _ ⟨x,hx,rfl⟩; exact hx.2
+    have := finrank_mono hi
+    omega
+  have hp : δ ↥(H.map C ⊔ J) + u ≤ δ H + 1 := by rw [disjDim hj]; omega
+  obtain ⟨U,ju,uh,eu,up,ug⟩ := choose_inside W J H (H.map C ⊔ J) T g dj jh hw
+    le_sup_right (by omega) hp te tw rank hc
+  refine ⟨U,ju,uh.trans hw,eu,?_,ug⟩
+  rw [Submodule.disjoint_def]
+  intro x hx hy
+  have hi := Submodule.map_mono uh hx
+  exact Submodule.disjoint_def.mp hj x hi (up ⟨hy.1,mem_sup_left hi⟩)
+
+private theorem boundedRoot [CharZero F] [IsAlgClosed F] (M : EndV) (U : Sp)
+    {k d : ℕ} (hk : 0 < k) (dk : d + k = δ V) (du : δ U ≤ d) (uk : δ U ≤ k)
+    (mu : ∀ x, M x ∈ U) (h : ∀ x, M (M (M x)) = 0 → M (M x) = 0) :
+    ∃ X : EndV, X ^ k = M := by
+  have m : M.range ≤ U := by rintro _ ⟨x,rfl⟩; exact mu _
+  have a := finrank_mono m
+  have b := M.finrank_range_add_finrank_ker
+  exact root M hk h ((finrank_mono inf_le_left).trans (a.trans uk)) (.inr (by omega))
+
+omit [FiniteDimensional F V] in
+private theorem compress (C M : EndV) (U E : Sp) (mu : ∀ v, M v ∈ U)
+    (diff : ∀ v, C v - M v ∈ E) (dis : Disjoint (U.map C) (U ⊓ C.ker))
+    (avoid : Disjoint E (U.map C ⊔ (U ⊓ C.ker))) :
+    ∀ x, M (M (M x)) = 0 → M (M x) = 0 := by
+  intro x hx
+  have hz := diff (M (M x))
+  rw [hx,sub_zero] at hz
+  have ez : M (M x) ∈ U ⊓ C.ker := ⟨mu _, Submodule.disjoint_def.mp avoid _
+    hz (mem_sup_left (mem_map_of_mem (mu _)))⟩
+  have he : C (M x) - M (M x) = 0 :=
+    Submodule.disjoint_def.mp avoid _ (diff (M x))
+      (sub_mem (mem_sup_left (mem_map_of_mem (mu x))) (mem_sup_right ez))
+  exact Submodule.disjoint_def.mp dis _ (by rw [← sub_eq_zero.mp he]; exact mem_map_of_mem (mu _)) ez
+
+-- The second summand uses projection onto E. Choose E to avoid U and both
+-- subspaces that could cause a nonzero third step in a zero chain.
+private theorem hard_split [CharZero F] [IsAlgClosed F] (b C g : EndV)
+    (J W : Sp) (gw : g.range ≤ W) (cw : C.range ≤ W)
+    (val : ∀ v, C v - g (b v) ∈ J) (dj : δ J = 1) (jw : J ≤ W) (jc : J ≤ C.ker)
+    {k d : ℕ} (hk : 0 < k) (dk : d + k = δ V) (wd : δ W ≤ 2*d) (wk : δ W ≤ k)
+    (low : δ ↥(W.map g) + d < δ W) : Represents b k C := by
+  let u := (δ W + 1) / 2
+  let t := δ W - u
+  let T := J ⊔ W.map g
+  have tw : T ≤ W := sup_le jw (by rintro _ ⟨x,_,rfl⟩; exact gw (mem_range_self _ _))
+  have dt : δ T ≤ δ ↥(W.map g) + 1 := by
+    have := J.finrank_add_le_finrank_add_finrank (W.map g)
+    unfold T; omega
+  obtain ⟨U,ju,uw,du,dis,cap⟩ := choose_first W J T C g (u := u) dj jw jc rfl tw dt
+    (by unfold u; omega) (by unfold u; omega) (by unfold u; omega)
+  have ds := disjDim dis
+  rw [rn U C] at ds
+  have ut : u + t = δ W := by unfold t u; omega
+  obtain ⟨E,ew,de,eu,em,en⟩ := avoid3 W U (U.map C ⊔ (U ⊓ C.ker))
+    ((U ⊔ T) ⊓ U.comap g) (m := t) (by omega) (by omega) (by omega)
+  have sum : U ⊔ E = W := by
+    exact eq_of_le_of_finrank_le (sup_le uw ew) (by rw [disjDim eu.symm]; omega)
+  obtain ⟨R,ur,er⟩ := complement_over eu
+  let q := E.projection R er
+  have q0 (x : V) (hx : x ∈ U) : q x = 0 := projection_apply_of_mem_right er (ur hx)
+  have rem (x : V) (hx : x ∈ W) : x - q x ∈ U := by
+    rw [← sum] at hx
+    obtain ⟨y,hy,z,hz,rfl⟩ := mem_sup.mp hx
+    rw [map_add, q0 _ hy, show q z = z from projection_apply_of_mem_left er hz,
+      zero_add, add_sub_cancel_right]
+    exact hy
+  let N := q * g
+  let M := C - N*b
+  have ne (x : V) : N x ∈ E := projection_apply_mem er _
+  have cm (x : V) : C x - M x ∈ E := by
+    change C x - (C x - N (b x)) ∈ E
+    rw [sub_sub_cancel]; exact ne _
+  have mu (v : V) : M v ∈ U := by
+    have e := q0 _ (ju (val v))
+    rw [map_sub,sub_eq_zero] at e
+    change C v - q (g (b v)) ∈ U
+    rw [← e]
+    exact rem _ (cw (mem_range_self _ _))
+  have ng (x : V) : g x - N x ∈ U := rem _ (gw (mem_range_self _ _))
+  have hn (x : V) (hx : N (N (N x)) = 0) : N (N x) = 0 := by
+    have hz := ng (N (N x))
+    rw [hx, sub_zero] at hz
+    refine Submodule.disjoint_def.mp en _ (ne _) ⟨?_,hz⟩
+    have hm : g (N x) ∈ T := mem_sup_right (mem_map_of_mem (ew (ne _)))
+    have hi : g (N x) - (g (N x) - N (N x)) ∈ U ⊔ T :=
+      sub_mem (mem_sup_right hm) (mem_sup_left (ng _))
+    rwa [sub_sub_cancel] at hi
+  have ud : u ≤ d := by unfold u; omega
+  have td : t ≤ d := by unfold t u; omega
+  obtain ⟨X,hX⟩ := boundedRoot M U hk dk (by omega) (by omega) mu (compress C M U E mu cm dis em)
+  obtain ⟨Y,hY⟩ := boundedRoot N E hk dk (by omega) (by omega) ne hn
+  exact ⟨X,Y,by rw [hX,hY]; exact sub_add_cancel _ _⟩
+
+private theorem positive [CharZero F] [IsAlgClosed F] (b : EndV) {k d : ℕ}
+    (hk : 2 ≤ k) (hd : 2 ≤ d) (dk : d + k = δ V) (hl : δ b.ker = 2)
+    (hp : δ b.range ≤ 3*d) (C : EndV) : Represents b k C := by
+  obtain ⟨g,gw,val,dis,sum⟩ := factor b C
+  by_cases good : Disjoint (b.ker ⊓ C.ker) (b.ker.map C)
+  · exact regular_target b C g (by omega) gw val good
+  have zero : 1 ≤ δ ↥((b.ker ⊓ C.ker) ⊓ b.ker.map C) := by
+    exact Submodule.one_le_finrank_iff.mpr (fun he => good (disjoint_iff.mpr he))
+  have a := finrank_mono (show (b.ker ⊓ C.ker) ⊓ b.ker.map C ≤ b.ker ⊓ C.ker from inf_le_left)
+  have f := finrank_mono (show (b.ker ⊓ C.ker) ⊓ b.ker.map C ≤ b.ker.map C from inf_le_right)
+  have s := rn b.ker C
+  have dj : δ ↥(b.ker.map C) = 1 := by omega
+  have le : b.ker.map C ≤ b.ker ⊓ C.ker :=
+    (eq_of_le_of_finrank_le (show (b.ker ⊓ C.ker) ⊓ b.ker.map C ≤ b.ker.map C
+      from inf_le_right) (by omega)).ge.trans inf_le_left
+  have jl := le.trans inf_le_left
+  have jc := le.trans inf_le_right
+  by_cases few : δ ↥(C.range ⊓ (b.range ⊓ g.ker)) ≤ d
+  · exact small_target b C g hk hd dk hl gw val dis sum dj jl jc few
+  have t1 := finrank_mono (show C.range ⊓ (b.range ⊓ g.ker) ≤ b.range ⊓ g.ker from inf_le_right)
+  have t2 := finrank_mono (show C.range ⊓ (b.range ⊓ g.ker) ≤ C.range ⊓ g.ker
+    from inf_le_inf_left _ inf_le_right)
+  have eg := disjDim dis
+  rw [sum] at eg
+  have i := rn b.range g
+  have j := rn C.range g
+  have r := b.finrank_range_add_finrank_ker
+  have jw : b.ker.map C ≤ C.range := le_sup_left.trans sum.le
+  exact hard_split b C g _ _ gw le_rfl val dj jw jc (by omega : 0 < k) dk
+    (by omega) (by omega) (by omega)
+
+open Matrix
+
+/-- The classification for the original left coefficient and all matrix targets.
+    Nullity is computed on column vectors over the given field. -/
+theorem classification [CharZero F] [IsAlgClosed F] {n k : ℕ}
+    (_hn : 7 ≤ n) (hk : 2 ≤ k) (hkn : k ≤ n - 2)
+    (B : Matrix (Fin n) (Fin n) F) (nullity : finrank F B.mulVecLin.ker = 2) :
+    Surjective (fun p : Matrix (Fin n) (Fin n) F × Matrix (Fin n) (Fin n) F =>
+      p.1 ^ k + B * p.2 ^ k) ↔ 3 * k ≤ 2 * n + 2 := by
+  let e : Matrix (Fin n) (Fin n) F ≃ₐ[F] Module.End F (Fin n → F) := Matrix.toLinAlgEquiv'
+  let b := e Bᵀ
+  have dn : finrank F (Fin n → F) = n := by simp
+  have r : finrank F b.range = finrank F B.mulVecLin.range := Matrix.rank_transpose B
+  have rb := b.finrank_range_add_finrank_ker
+  have rB := B.mulVecLin.finrank_range_add_finrank_ker
+  have hl : finrank F b.ker = 2 := by omega
+  let d := n - k
+  have hd : 2 ≤ d := by unfold d; omega
+  have dk : d + k = finrank F (Fin n → F) := by unfold d; omega
+  have bridge (X Y : Matrix (Fin n) (Fin n) F) :
+      e (X ^ k + B * Y ^ k)ᵀ = e Xᵀ ^ k + e Yᵀ ^ k * b := by
+    rw [transpose_add, transpose_mul, transpose_pow, transpose_pow, map_add, map_mul,
+      map_pow, map_pow]
+  constructor
+  · intro hon
+    by_contra h
+    apply obstruct b hd dk hl (by omega)
+    intro C
+    obtain ⟨⟨X,Y⟩,hxy⟩ := hon (e.symm C)ᵀ
+    change X ^ k + B * Y ^ k = (e.symm C)ᵀ at hxy
+    exact ⟨e Xᵀ,e Yᵀ,by rw [← bridge, hxy, transpose_transpose, e.apply_symm_apply]⟩
+  · intro h C
+    obtain ⟨X,Y,hxy⟩ := positive b hk hd dk hl (by omega) (e Cᵀ)
+    refine ⟨((e.symm X)ᵀ,(e.symm Y)ᵀ), ?_⟩
+    apply Matrix.transpose_injective
+    apply e.injective
+    change e (((e.symm X)ᵀ) ^ k + B * ((e.symm Y)ᵀ) ^ k)ᵀ = e Cᵀ
+    rw [bridge, transpose_transpose, transpose_transpose, e.apply_symm_apply,
+      e.apply_symm_apply, hxy]
+
+end Saini
+
+#print axioms Saini.classification

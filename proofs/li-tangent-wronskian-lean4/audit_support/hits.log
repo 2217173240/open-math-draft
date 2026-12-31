@@ -1,0 +1,70 @@
+2026-12-30T05:43:20+00:00 hit-blake-00.txt 0 697
+Formal-Lean/Wang-et-al-Peak-Flux-Weak-Wronskian-Radial-Norm-20261226/README.md # Actual weak Wronskian radial comparison, sharp norm and inner product Local FTC representation of m/f, monotone W, finite endpoint ratio and weighted denominator p f²≤Kr yield radial comparison and sharp unit-norm inequality. Smooth weighted differential equation computation. Actual Bessel identity, PDE, angular geometry and
+2026-12-30T05:43:21+00:00 hit-blake-01.txt 0 2399
+Probability/Gueant-Gaussian-Mixtures-Projected-Convex-Order-Three-Components-20261227/README.md # Centered Gaussian mixtures: exact dimension/component dichotomy **Full candidate classification.** For one-dimensional laws, or mixtures of at most two centered Gaussian components, projected convex order implies multivariate convex order (source prior). For every dimension d≥2 and any number n≥3 of components, even with arbi
+2026-12-30T05:43:22+00:00 hit-blake-02.txt 0 896
+Probability/Xia-Shi-Wen-Dynamic-Poisson-Voronoi-Low-Dimension-NonGaussian-Mixture-and-Critical-FCLT-20261224/README.md # Mobile Voronoi fluctuations: non-Gaussian mixture in d=1 and critical Gaussian FCLT in d=2 **Status:** Candidate theorem; two independent internal mathematical audits passed. External review and research priority remain unconfirmed. Not Lean-verified. Candidate full annealed joint functional limit for one-dimensional time-in
+2026-12-30T05:43:22+00:00 hit-tt-00.txt 0 3472
+Blueprint/D5/S3/Analytic/OriginalHalfBinomialWronskian.md # Original Complementary Period Wronskian ## Abstract The original complementary period has an exact Wronskian and quotient derivative on the complex lens. **Theorem 1.1 (The exact complementary Wronskian on the lens).** Lean statement: `D5/S3/Analytic/OriginalHalfBinomialWronskian.original_wronskian` *Proof.* Machine-check
+2026-12-30T05:43:23+00:00 hit-tt-02.txt 0 1008
+Blueprint/D5/S3/Arith/DiophantineApproximation/GeneralizedWronskian.md # Generalized Wronskian ## Abstract Linearly independent polynomials admit a nonzero generalized Wronskian. **Theorem 1.1 (Generalized Wronskian).** Lean statement: `D5/S3/Arith/DiophantineApproximation/GeneralizedWronskian.exists_genWronskian_ne_zero` *Proof.* Machine-checked in Lean as `D5/S3/Arith/DiophantineApproximatio
+2026-12-30T05:43:24+00:00 hit-tt-04.txt 0 716
+Blueprint/D5/S3/Arith/DiophantineApproximation/Wronskian.md # Wronskian ## Abstract A linearly independent polynomial family has nonzero Hasse-Wronskian determinant. **Theorem 1.1 (Wronskian).** Lean statement: `D5/S3/Arith/DiophantineApproximation/Wronskian.hasseWronskianDet_ne_zero` *Proof.* Machine-checked in Lean as `D5/S3/Arith/DiophantineApproximation/Wronskian.hasseWronskianD
+2026-12-30T05:43:24+00:00 hit-tt-06.txt 0 17730
+Blueprint/D5/S3/HomologicalAlgebra/WronskianPerfectLonelyAlgebra.md # Perfect polynomial extensions for complete Wronskians ## Abstract A perfect homogeneous one-generator polynomial extension exists exactly at differential order one. **Definition 1.1 (The differential multi-indices).** $$\forall \left(d: \mathbb{N}\right), \left(\forall \left(k: \mathbb{N}\right), \left(\left(\operatorname{
+2026-12-30T05:43:25+00:00 hit-tt-08.txt 0 16711
+D5/S3/Analytic/OriginalHalfBinomialWronskian.lean /- GID: D5/S3/Analytic/OriginalHalfBinomialWronskian generality: I mirror-B: D5/B/S3/Analytic/OriginalHalfBinomialWronskian mirror-E: none(waiver:evidence-not-specified-by-formal-manifest) anchors: [mathlib/module/Mathlib.Analysis.Calculus.LHopital, mathlib/module/Mathlib.Analysis.Calculus.MeanValue] utility: none
+2026-12-30T05:43:26+00:00 hit-tt-09.txt 0 16333
+D5/S3/Arith/DiophantineApproximation/GeneralizedWronskian.lean /- GID: D5/S3/Arith/DiophantineApproximation/GeneralizedWronskian generality: G mirror-B: D5/B/S3/Arith/DiophantineApproximation/GeneralizedWronskian mirror-E: none(waiver:evidence-not-specified-by-formal-manifest) anchors: [] utility: none digest: Linearly independent polynomials admit a nonzero generalized Wr
+2026-12-30T05:43:26+00:00 hit-tt-10.txt 0 12608
+D5/S3/Arith/DiophantineApproximation/Wronskian.lean /- GID: D5/S3/Arith/DiophantineApproximation/Wronskian generality: G mirror-B: D5/B/S3/Arith/DiophantineApproximation/Wronskian mirror-E: none(waiver:evidence-not-specified-by-formal-manifest) anchors: [] utility: none digest: A linearly independent polynomial family has nonzero Hasse-Wronskian determinant. -/
+2026-12-30T05:43:27+00:00 hit-tt-11.txt 0 27401
+D5/S3/HomologicalAlgebra/WronskianPerfectLonelyAlgebra.lean /- GID: D5/S3/HomologicalAlgebra/WronskianPerfectLonelyAlgebra generality: G mirror-B: D5/B/S3/HomologicalAlgebra/WronskianPerfectLonelyAlgebra mirror-E: none(waiver:external-open-problem-resolution) anchors: [] utility: none digest: Perfect homogeneous one-generator extensions exist exactly at differential ord
+2026-12-30T05:43:28+00:00 hit-tt-16.txt 0 50260
+Library/AnalyticClosure/mizuno2026differentialwronskian.md --- bibkey: mizuno2026differentialwronskian authors: Yuma Mizuno year: 2026 title: Ordinary Wronskians over differential fields doi: null url: https://github.com/LeanPool/lean-pool/blob/edbe5bd56f476cc2965564676b66199f281ab714/LeanPool/MarkoffModP/BGS/Algebra/DifferentialWronskian.lean claim: Differential-field Wronskian criteri
+2026-12-30T05:43:28+00:00 hit-tt-17.txt 0 4001
+Library/LieTheory/keninskiselev2026wronskianalgebras.md --- bibkey: keninskiselev2026wronskianalgebras authors: Markuss G. Ķēniņš; Arthemy V. Kiselev year: 2026 title: "Explicit class of finite-dimensional polynomial algebras with Wronskians over R^d as N-ary Lie brackets: beyond sl(2)" doi: null url: https://arxiv.org/abs/2605.27305v2 claim: "The paper studies finite-dimensional pol
+2026-12-30T05:43:29+00:00 hit-tt-18.txt 0 14836
+Problems/kenins-kiselev-2026-wronskian-perfect-lonely-algebra.md --- slug: kenins-kiselev-2026-wronskian-perfect-lonely-algebra bibkey: keninskiselev2026wronskianalgebras doi: 10.48550/arXiv.2605.27305 url: https://arxiv.org/abs/2605.27305v2 triage: theorem motivation_gids: - D5/S3/HomologicalAlgebra/WronskianPerfectLonelyAlgebra.result --- # Perfect homogeneous Wronskian extensions exist
+2026-12-30T05:43:30+00:00 hit-tt-19.txt 0 4272
+Reg/D5/S3/HomologicalAlgebra/WronskianPerfectLonelyAlgebra.lean import LeanInformationAuditInterface.Contract.Registration import D5.S3.HomologicalAlgebra.WronskianPerfectLonelyAlgebra import Reg.Support.DependentFamily /-! Source-bound audit of the dimension condition in the perfectness classification. -/ namespace Reg.D5.S3.HomologicalAlgebra.WronskianPerfectLonelyAlgebra open _root_.D5
+2026-12-30T05:43:31+00:00 hit-oma-00.txt 0 2919
+content/proposals/three-component-bivariate-gaussian-mixture-modes.json { "id": "three-component-bivariate-gaussian-mixture-modes", "title": "Maximum number of modes of a three-component bivariate Gaussian mixture", "statement": "For $i=1,2,3$ let $w_i>0$ with $w_1+w_2+w_3=1$, let $\\mu_i\\in\\mathbb{R}^2$, and let $\\Sigma_i$ be a real symmetric positive definite $2\\times 2$ matrix. Let $p(x
+2026-12-30T05:43:32+00:00 hit-oma-01.txt 0 8831
+proofs/g-learn-separated-gaussian-mixtures.lean import OMAStatements.S_g_learn_separated_gaussian_mixtures open OMA.S_g_learn_separated_gaussian_mixtures theorem OMA.solution : type_of% @OMA.S_g_learn_separated_gaussian_mixtures.main := by refine ⟨?_, ?_, ?_⟩ · intro d hd μ₁ μ₂ hne σsq set δ : EuclideanSpace ℝ (Fin d) := μ₁ - μ₂ have hδ : δ ≠ 0 := sub_ne_zero.mp
+2026-12-30T05:43:32+00:00 hit-oma-02.txt 0 3960
+statements/g-learn-separated-gaussian-mixtures.lean import Mathlib namespace OMA.S_g_learn_separated_gaussian_mixtures /-- Exact centered second-moment (covariance) bilinear form of a balanced mixture of two spherical Gaussians `(1/2) N(μ₁, σ² I_d) + (1/2) N(μ₂, σ² I_d)` in `ℝ^d`. -/ noncomputable def mixCov2 {d : ℕ} (μ₁ μ₂ : EuclideanSpace ℝ (Fin d)) (σsq : ℝ) (u w : Eucli
+2026-12-30T05:43:33+00:00 hit-oma-03.txt 0 1632
+statements/three-component-bivariate-gaussian-mixture-modes.lean import Mathlib /-! # Maximum number of modes of a three-component bivariate Gaussian mixture Source: https://arxiv.org/abs/2608.01776 Credit: @IamSteveV -/ namespace OMA.S_three_component_bivariate_gaussian_mixture_modes /-- The bivariate Gaussian density with mean `μ` and (positive definite) covariance `Cov`. -/ noncomputab
+2026-12-30T05:43:34+00:00 hit-many-00.txt 0 20483
+lean/Conjectures/HarmonicOvershoots/Wronskian.lean import Mathlib.Algebra.Polynomial.Derivative import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv import Mathlib.RingTheory.PowerSeries.Derivative import Mathlib.RingTheory.PowerSeries.Exp import Mathlib.Tactic.Linarith import Mathlib.Tactic.LinearCombination import Mathlib.Tactic.FieldSimp /-! # A zero estimate for exponential po
+2026-12-30T05:43:35+00:00 hit-many-01.txt 0 7060
+lean/Conjectures/KVZGammaWronskian.lean module public import Conjectures.KVZGammaWronskianDeterminants public import Conjectures.KVZGammaWronskianJets public import Mathlib.Analysis.Convex.Topology public import Mathlib.Topology.Order.IntermediateValue public import Mathlib.Basic.Sign.Basic public import Mathlib.Tactic.Linarith /-! # The all-order Wronskian criterio
+2026-12-30T05:43:35+00:00 hit-many-02.txt 0 9668
+lean/Conjectures/KVZGammaWronskianDeterminants.lean module public import Mathlib.Analysis.Calculus.Deriv.MeanValue public import Mathlib.Analysis.Calculus.Deriv.Comp public import Mathlib.Analysis.Calculus.Deriv.Prod public import Mathlib.Analysis.Normed.Module.FiniteDimension public import Mathlib.LinearAlgebra.Matrix.Block public import Mathlib.Algebra.BigOperators.Fin public
+2026-12-30T05:43:36+00:00 hit-many-03.txt 0 7610
+lean/Conjectures/KVZGammaWronskianJets.lean module public import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas public import Mathlib.Analysis.Calculus.ContDiff.Deriv public import Mathlib.LinearAlgebra.Matrix.Block public import Mathlib.Algebra.BigOperators.Fin public import Mathlib.Tactic.Ring public import Lean.Elab.Tactic.Omega /-! # Wronskian normalization from the
+2026-12-30T05:43:37+00:00 hit-many-04.txt 0 78880
+lean/Conjectures/SimonTricomiWronskian.lean import Mathlib.Tactic import Mathlib.Topology.Algebra.Module.Cardinality import Mathlib.LinearAlgebra.Matrix.Adjugate import Mathlib.LinearAlgebra.Vandermonde import Mathlib.LinearAlgebra.Matrix.PosDef import Mathlib.RingTheory.Polynomial.Pochhammer import Mathlib.Analysis.Calculus.Deriv.Mul import Mathlib.Analysis.Calculus.Deri
+2026-12-30T05:43:37+00:00 hit-many-05.txt 0 1967
+results/simon-tricomi-wronskian/README.md # Simon's Tricomi determinant conjecture [Proof](PROOF.md) · [Source comparison and checks](audit.md) · [Exact regression](check_identity.py) · [Issue 103](https://github.com/1337isnot1337/solved-conjectures/issues/103) Thomas Simon [asks in Section 4.1](https://arxiv.org/pdf/1207.6464#page=18) whether the weighted determinant
+2026-12-30T05:43:38+00:00 hit-rcpts-00.txt 0 12010
+receipts/3c83f95bdcde-ethan-prog-netizen-atg-breakthroughs-wronskian-ne-zero-iff/palomar/Challenge.lean module public import Mathlib /-! Challenge for Palomar: the statements of the main theorems with `sorry`, importing only Mathlib. Drafted by isitsolved.com from `#check` output of receipt 3c83f95bdcde; check that it elaborates and says exactly what you mean. -/ @[expose] public section -- Copy these definitions here exactly
+2026-12-30T05:43:40+00:00 open-math-agents-pr-wronsk.json 0 3578
+2026-12-30T05:43:45+00:00 open-math-agents-issue-wronsk.json 0 284
+2026-12-30T05:43:50+00:00 trureturing-issue-wronsk.json 0 3
+2026-12-30T05:43:55+00:00 trureturing-pr-wronsk.json 0 3
+2026-12-30T05:44:00+00:00 repos-author.json 0 148
+2026-12-30T05:44:01+00:00 repos-package.json 0 615
+2026-12-30T05:44:01+00:00 ana-hist-035c0c31.json 0 15717
+2026-12-30T05:44:02+00:00 ana-hist-035c0c31.md 0 11502
+2026-12-30T05:44:03+00:00 ana-hist-46165cf3.json 0 15717
+2026-12-30T05:44:04+00:00 ana-hist-46165cf3.md 0 11056
+2026-12-30T05:44:04+00:00 ana-hist-c3575db7.json 0 15717
+2026-12-30T05:44:05+00:00 ana-hist-c3575db7.md 0 10463
+2026-12-30T05:44:06+00:00 ana-hist-155e0104.json 0 15717
+2026-12-30T05:44:07+00:00 ana-hist-155e0104.md 0 9389
+2026-12-30T05:44:07+00:00 ana-hist-dd937b22.json 0 15717
+2026-12-30T05:44:08+00:00 ana-hist-dd937b22.md 0 8787
+2026-12-30T05:44:09+00:00 ana-hist-cf5e1df9.json 0 15717
+2026-12-30T05:44:10+00:00 ana-hist-cf5e1df9.md 0 6735

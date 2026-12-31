@@ -1,0 +1,19 @@
+Wed Dec 30 06:36:52 UTC 2026
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+eb0c2b62173d4a90c854183787ba559a7e67e137f84cfb32b6a641c3131fb624 inputs/Lemmas45.lean
+453ee2993ae26b154a20dea61754d460591b0cff348a48b989acfcead3bedbe8 inputs/BalancedFlow.lean
+4bfb482d42568922331fc87fd32d27314a97fb47c611a50bb306c42143ca1f8e inputs/Absorbers.lean
+5104e1df93d6fb01f00028bb379e6277046bc6fba52c7ca1c7cb9647877261b3 Transfer.lean
+60effbc18a61c61c39c7dfbce3fbc3dec9fa0e9246d7aa4b9dd7abb1a6067279 NearFull.lean
+d9d52fa91f86b40843bf02f37156a7012fa54f08c70676cf0cf2c63f5c9ec8bb Solution_Full.lean
+109 distinct public theorems checked with one dependency report each.
+Mathlib imports only. No diagnostics. Dependency union ['Classical.choice', 'Quot.sound', 'propext']
+'DistinctSums.lu_wang_zhang' depends on axioms: [propext, Classical.choice, Quot.sound]
+note: Running TeX ...
+note: Rerunning TeX because "distinct_sums.out" changed ...
+note: Running xdvipdfmx ...
+note: Writing `distinct_sums.pdf` (127.966796875 KiB)
+note: Writing `distinct_sums.log` (18.6533203125 KiB)
+note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)
+Pages:           13
+Wed Dec 30 06:37:18 UTC 2026

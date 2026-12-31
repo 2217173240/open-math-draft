@@ -1,0 +1,5 @@
+02 stationary pair at r=0 [0, 0, 1/3, 4/9] energy 11/3 Hessian Matrix([[81/5, -16, 0, 0], [-16, 81/5, 0, 0], [0, 0, 168/5, 24], [0, 0, 24, 18]]) derivative [484/805, 32/161, 0, 0]
+two bottom affine traces at vertex (1,1,0) [1, 1]
+13 stationary pair at r=0 [0, 0, 1/3, -4/9] energy 11/3 Hessian Matrix([[81/5, 16, 0, 0], [16, 81/5, 0, 0], [0, 0, 168/5, -24], [0, 0, -24, 18]]) derivative [484/805, -32/161, 0, 0]
+two bottom affine traces at vertex (1,1,0) [-3, 1]
+Different spatial derivatives. By the implicit function theorem and convexity, the choice can change the center. PASS

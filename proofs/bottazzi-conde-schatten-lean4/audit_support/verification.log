@@ -1,0 +1,35 @@
+Wed Dec 30 05:42:33 UTC 2026
+Both Gram factorizations, fourth powers, means and rational comparisons passed.
+Midpoint gap exceeds 193/2550 and triangle excess exceeds 193/1275 > 3/20.
+Source restrictions met. Found 15 public theorems and matching requests.
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'SymmetricModulus.endpoint_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SymmetricModulus.exact_violation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SymmetricModulus.trace_not_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SymmetricModulus.not_universally_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SymmetricModulus.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SymmetricModulus.trace_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SymmetricModulus.operator_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SymmetricModulus.self_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SymmetricModulus.finite_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SymmetricModulus.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SymmetricModulus.classification_infty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SymmetricModulus.traceNorm_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SymmetricModulus.Q_eq_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SymmetricModulus.Q_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SymmetricModulus.no_nondegenerate_Q_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 15 axiom receipts. No extra dependencies or warnings.
+Tectonic 0.17.0
+note: using only cached resource files
+note: Running TeX ...
+note: Rerunning TeX because "main.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `main.pdf` (82.6826171875 KiB)
+note: Writing `main.log` (11.810546875 KiB)
+note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)
+Pages:           5
+Page size:       595.28 x 841.89 pts (A4)
+File size:       84667 bytes
+All checks passed.
+verify.sh exit 0
+Wed Dec 30 05:43:31 UTC 2026

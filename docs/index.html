@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Open Math Draft — Lean 4 Formal Proofs Showcase</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --panel: #111827;
+      --panel-2: #161f31;
+      --border: #243047;
+      --text: #e5ecf6;
+      --muted: #93a4bd;
+      --accent: #60a5fa;
+      --accent-2: #34d399;
+      --warn: #fbbf24;
+      --rose: #fb7185;
+      --purple: #a78bfa;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at top right, #13213b 0%, var(--bg) 52%);
+      color: var(--text);
+      font-family: var(--sans);
+      line-height: 1.5;
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 1260px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+    }
+    .title-block h1 {
+      margin: 0 0 6px;
+      font-size: 1.85rem;
+      letter-spacing: -0.02em;
+    }
+    .title-block p {
+      margin: 0;
+      color: var(--muted);
+      max-width: 740px;
+      font-size: 0.95rem;
+    }
+    .header-links {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--panel);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.86rem;
+      font-weight: 500;
+      transition: border-color .15s, background .15s;
+    }
+    .btn:hover {
+      border-color: var(--accent);
+      background: var(--panel-2);
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+    .stat {
+      background: rgba(17, 24, 39, 0.88);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .stat .label {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .stat .value {
+      font-size: 1.55rem;
+      font-weight: 700;
+      margin-top: 4px;
+      font-variant-numeric: tabular-nums;
+    }
+    .stat .sub {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+      align-items: center;
+    }
+    input[type="search"], select {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 9px 12px;
+      font-size: 0.9rem;
+      outline: none;
+    }
+    input[type="search"] {
+      flex: 1 1 280px;
+    }
+    input[type="search"]:focus, select:focus {
+      border-color: var(--accent);
+    }
+    .count-pill {
+      margin-left: auto;
+      font-size: 0.84rem;
+      color: var(--muted);
+      font-family: var(--mono);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      background: rgba(17, 24, 39, 0.92);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: transform .12s, border-color .15s;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      border-color: #3b82f6;
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .track {
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      color: var(--accent);
+      background: rgba(96, 165, 250, 0.12);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+    .badges {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .badge {
+      font-size: 0.72rem;
+      padding: 2px 8px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      font-weight: 500;
+    }
+    .badge.proof { color: #6ee7b7; background: rgba(52, 211, 153, 0.12); border-color: rgba(52, 211, 153, 0.25); }
+    .badge.disproof { color: #fda4af; background: rgba(251, 113, 133, 0.12); border-color: rgba(251, 113, 133, 0.25); }
+    .badge.classification { color: #c4b5fd; background: rgba(167, 139, 250, 0.12); border-color: rgba(167, 139, 250, 0.25); }
+    .badge.clean { color: #93c5fd; background: rgba(59, 130, 246, 0.12); border-color: rgba(59, 130, 246, 0.25); }
+    .badge.announced { color: #fcd34d; background: rgba(251, 191, 36, 0.12); border-color: rgba(251, 191, 36, 0.25); }
+    .badge.prior { color: #fdba74; background: rgba(249, 115, 22, 0.12); border-color: rgba(249, 115, 22, 0.25); }
+    .card h3 {
+      margin: 0;
+      font-size: 1.02rem;
+      line-height: 1.35;
+    }
+    .authors {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .summary {
+      font-size: 0.86rem;
+      color: #cdd8ea;
+      margin: 0;
+      flex: 1;
+    }
+    .meta-row {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-family: var(--mono);
+      font-size: 0.76rem;
+      color: var(--muted);
+      padding-top: 4px;
+      border-top: 1px dashed rgba(255,255,255,0.08);
+    }
+    .links {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .links a {
+      font-size: 0.8rem;
+      color: var(--accent);
+      text-decoration: none;
+      padding: 4px 9px;
+      border-radius: 6px;
+      background: rgba(96, 165, 250, 0.09);
+      border: 1px solid rgba(96, 165, 250, 0.2);
+    }
+    .links a:hover {
+      background: rgba(96, 165, 250, 0.2);
+    }
+    footer {
+      margin-top: 36px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.82rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="title-block">
+        <h1>Open Math Draft</h1>
+        <p>Consolidated Lean 4.33.1 formal proofs, disproofs &amp; classifications of open mathematical conjectures — zero custom axioms, warning-free PDFs, and independent four-pillar audits.</p>
+      </div>
+      <div class="header-links">
+        <a class="btn" href="https://github.com/2217173240/open-math-draft" target="_blank" rel="noopener">GitHub Monorepo</a>
+        <a class="btn" href="https://github.com/2217173240/open-math-draft/blob/main/registry.json" target="_blank" rel="noopener">registry.json</a>
+      </div>
+    </header>
+
+    <section class="stats" id="stats"></section>
+    <section id="status-banner" style="background:rgba(17,24,39,0.72);border:1px solid var(--border);border-radius:10px;padding:10px 14px;margin-bottom:18px;font-size:0.83rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;"></section>
+
+    <section class="controls">
+      <input id="q" type="search" placeholder="Search title, author, arXiv ID, track (e.g. c51, Han, Alexa, operad)..." />
+      <select id="domain"><option value="">All Domains</option></select>
+      <select id="kind">
+        <option value="">All Types</option>
+        <option value="Proof">Proof</option>
+        <option value="Disproof">Disproof</option>
+        <option value="Classification">Classification</option>
+      </select>
+      <select id="priority">
+        <option value="">All Priority Status</option>
+        <option value="verified_open">Clean at Release</option>
+        <option value="earlier_announcement">Earlier Announcement Only</option>
+        <option value="prior_art_wrs">Prior WRS Paper</option>
+      </select>
+      <select id="sort">
+        <option value="id_desc">Newest First (#45 → #1)</option>
+        <option value="id_asc">Chronological (#1 → #45)</option>
+        <option value="lines_desc">Largest Lean Proof</option>
+        <option value="axioms_desc">Most Verified Theorems</option>
+      </select>
+      <span class="count-pill" id="shown"></span>
+    </section>
+
+    <section class="grid" id="grid"></section>
+
+    <footer>
+      <span id="footer-meta"></span>
+      <span>Strictly verified in Lean 4.33.1 · Standard axioms only: <code>[propext, Classical.choice, Quot.sound]</code></span>
+    </footer>
+  </div>
+
+  <script id="registry-fallback" type="application/json">{"meta": {"repo": "2217173240/open-math-draft", "pages_url": "https://2217173240.github.io/open-math-draft/", "lean_version": "4.33.1", "standard_axioms": ["propext", "Classical.choice", "Quot.sound"], "published_count": 45, "held_private_count": 4, "excluded_prior_art_count": 13, "active_workers": 0, "last_updated": "2026-12-31T02:26:00Z"}, "proofs": [{"id": 1, "track": "c15", "slug": "shah-kiselev-conj-predict-cp-lean4", "title": "Shah–Kiselev Pinned-Sum Conjecture (ConjPredictCp)", "authors": "Shah & Kiselev", "arxiv": "2610.35779v1", "domain": "Combinatorics & Posets", "kind": "Proof", "lean_lines": 1271, "theorem_reports": 26, "lean_path": "Solution_Full.lean", "pdf_path": "paper/proof_conj_predict_cp.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T03:06:29Z", "legacy_commit": "cfd5761d0c96540dc7bc02514116573f80a4fd86", "priority_status": "prior_art_wrs", "priority_note": "Independent Lean 4 formalization; supplementary audit later located Zixuan He (WRS-P002962, 2026-12-03).", "summary": "Proves pinned T_k=0 weighted permutation sum equals ε(p,k)c(p) via alternating differential operators."}, {"id": 2, "track": "c25", "slug": "anshelevich-huang-goe-integrality-lean4", "title": "Anshelevich–Huang GOE Eulerian Integrality", "authors": "Anshelevich & Huang", "arxiv": "2612.40890v1", "domain": "Combinatorics & Posets", "kind": "Proof", "lean_lines": 606, "theorem_reports": 10, "lean_path": "Solution_Full.lean", "pdf_path": "paper/proof_goe_integrality.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T03:40:20Z", "legacy_commit": "31053afc38509c3cfafc9920d53b4bbb1498611f", "priority_status": "prior_art_wrs", "priority_note": "Independent Lean 4 formalization; supplementary audit later located Zixuan He (WRS-P012735, 2026-12-27).", "summary": "Proves a_j^(n)[2] ∈ Z_{>0} from both the restriction recurrence and full complex Jack extreme characters."}, {"id": 3, "track": "c24", "slug": "chebotarev-c-harm-lean4", "title": "Chebotarev Conjecture 1 (c:harm)", "authors": "P. Chebotarev", "arxiv": "2611.02249v1", "domain": "Analysis & Operator Theory", "kind": "Proof", "lean_lines": 873, "theorem_reports": 2, "lean_path": "Solution_Full.lean", "pdf_path": "paper/proof_chebotarev_harm.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T03:41:59Z", "legacy_commit": "5563fe266ecf7b99f339711adc1cc45c68eb084a", "priority_status": "prior_art_wrs", "priority_note": "Independent Lean 4 formalization; supplementary audit later located Zixuan He (WRS-P007828, 2026-12-12).", "summary": "Proves denominator nonvanishing and c_j(τ)+c_{n-j}(τ) ≤ 0 on [τ_m*, 1] by completing a trigonometric square."}, {"id": 4, "track": "c22", "slug": "han-conj-c1-lean4", "title": "Han Conjecture 2.5 (conj:C1)", "authors": "G.-N. Han", "arxiv": "2612.42464v1", "domain": "Number Theory", "kind": "Proof", "lean_lines": 831, "theorem_reports": 3, "lean_path": "Solution_Full.lean", "pdf_path": "paper/proof_han_C1.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T03:48:55Z", "legacy_commit": "9933b29ed4149c3591d8e5614d593ca1202b799e", "priority_status": "earlier_announcement", "priority_note": "Earlier README-only announcement (anaxia-research PR #3, no public proof text at merge).", "summary": "Universal 3-parameter law ν_2(H_n((G-1)/x)) = tn + u‖n‖_m for m=3 or powers of 2."}, {"id": 5, "track": "c30", "slug": "han-conj-a4-lean4", "title": "Han Conjecture 2.3 (conj:A4)", "authors": "G.-N. Han", "arxiv": "2612.42464v1", "domain": "Number Theory", "kind": "Proof", "lean_lines": 352, "theorem_reports": 1, "lean_path": "Solution_Full.lean", "pdf_path": "paper/proof_han_A4.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T03:54:49Z", "legacy_commit": "ea11f6d183f6a4974aee24d5f48ed3d3dfefede0", "priority_status": "earlier_announcement", "priority_note": "Earlier README-only announcement (anaxia-research PR #3, no public proof text at merge).", "summary": "Proves ν_3(H_n(G)) = n-1 for all lifts ρ ≡ 1+6x+6x^3+3x^4 (mod 9) via mod-9 linearization."}, {"id": 6, "track": "c29", "slug": "han-conj-a1-lean4", "title": "Han Conjecture 2.1 (conj:A1)", "authors": "G.-N. Han", "arxiv": "2612.42464v1", "domain": "Number Theory", "kind": "Proof", "lean_lines": 629, "theorem_reports": 5, "lean_path": "Solution_Full.lean", "pdf_path": "paper/proof_han_A1.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T03:59:44Z", "legacy_commit": "4e4c08cfca5bcaaf73827c562c6999e8ab89d53a", "priority_status": "earlier_announcement", "priority_note": "Earlier README-only announcement (anaxia-research PR #3, no public proof text at merge).", "summary": "Universal 3-parameter law ν_2(H_n(G)) = t(n-1) + u min(‖n‖_m, ‖n-1‖_m) via unique dyadic permutation."}, {"id": 7, "track": "c35", "slug": "prabha-pattekar-d1gen4-disproof-lean4", "title": "Prabha–Pattekar Open Question D1^gen(4)", "authors": "Prabha & Pattekar", "arxiv": "2612.27459v1", "domain": "Algebra & Matrix Theory", "kind": "Disproof", "lean_lines": 511, "theorem_reports": 2, "lean_path": "Solution_Full.lean", "pdf_path": "paper/proof_prabha_pattekar_D1.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T03:59:44Z", "legacy_commit": "14a2f07166f2f0a8c56fb94a41989b58410bcb9b", "priority_status": "verified_open", "priority_note": "No prior public solution located across audited platforms at merge.", "summary": "Exact integer counterexample in dimension 100,003 (three rank-100,002 quadrics, gap -2,285,529,600,000)."}, {"id": 8, "track": "c27", "slug": "han-conj-m2-lean4", "title": "Han Conjecture 2.21 (conj:M2)", "authors": "G.-N. Han", "arxiv": "2612.42464v1", "domain": "Number Theory", "kind": "Proof", "lean_lines": 1240, "theorem_reports": 2, "lean_path": "Solution_Full.lean", "pdf_path": "paper/proof_han_M2.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T04:06:55Z", "legacy_commit": "373561e53f3118a4a6fd482a6040e8d165c60335", "priority_status": "earlier_announcement", "priority_note": "Earlier README-only announcement (anaxia-research PR #4, no public proof text at merge).", "summary": "Dual-prime slope-1 laws ν_3(H_n(G)) = n-1 (mod 9) and ν_7(H_n(G)) = n-1 (mod 49) for base 5."}, {"id": 9, "track": "c34", "slug": "han-conj-c3-lean4", "title": "Han Conjecture 2.7 (conj:C3)", "authors": "G.-N. Han", "arxiv": "2612.42464v1", "domain": "Number Theory", "kind": "Proof", "lean_lines": 777, "theorem_reports": 4, "lean_path": "Solution_Full.lean", "pdf_path": "paper/proof_han_C3.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T04:06:58Z", "legacy_commit": "5e646c10b5f78210f46c5a30f2fbf60a6e5ba8cd", "priority_status": "earlier_announcement", "priority_note": "Earlier README-only announcement (anaxia-research PR #3, no public proof text at merge).", "summary": "Period-4 valuation law ν_2(H_n((G-1)/x)) = 3n-1+E(n) for ρ ≡ 1-4x-4x^2 (mod 64)."}, {"id": 10, "track": "c32", "slug": "han-conj-e2-lean4", "title": "Han Conjecture 2.11 (conj:E2)", "authors": "G.-N. Han", "arxiv": "2612.42464v1", "domain": "Number Theory", "kind": "Proof", "lean_lines": 1022, "theorem_reports": 2, "lean_path": "Solution_Full.lean", "pdf_path": "paper/proof_han_E2.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T04:19:27Z", "legacy_commit": "ff040924de552ffbe5481e99261a327229f65cbd", "priority_status": "earlier_announcement", "priority_note": "Earlier README-only announcement (anaxia-research, no public proof text at merge).", "summary": "Quartic-moment proof of ν_2(H_n(xG)) = 2n-4+[n≡1 mod 4] for ρ ≡ 1+3x+9x^2 (mod 16)."}, {"id": 11, "track": "c45", "slug": "han-conj-d1-lean4", "title": "Han Conjecture 2.8 (conj:D1, Family I)", "authors": "G.-N. Han", "arxiv": "2612.42464v1", "domain": "Number Theory", "kind": "Proof", "lean_lines": 1502, "theorem_reports": 3, "lean_path": "Solution_Full.lean", "pdf_path": "paper/proof_han_D1.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T04:43:36Z", "legacy_commit": "c484099754c78f8e3c10092bc2daaf9101a1186c", "priority_status": "verified_open", "priority_note": "No prior public solution or announcement located at merge.", "summary": "Period-8 valuation law ν_2(H_n((G-1)/x)) = 2n-4+E(n) with c_1=0, confirming H_1 is the sole zero."}, {"id": 12, "track": "c46", "slug": "han-conj-e1-lean4", "title": "Han Conjecture 2.10 (xG Period-8 Law)", "authors": "G.-N. Han", "arxiv": "2612.42464v1", "domain": "Number Theory", "kind": "Proof", "lean_lines": 1491, "theorem_reports": 2, "lean_path": "Solution_Full.lean", "pdf_path": "paper/proof_han_E1_open.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T04:43:36Z", "legacy_commit": "5f8b5d6a87feb69a94e41d1ec00aca8671537bae", "priority_status": "earlier_announcement", "priority_note": "Earlier README-only announcement (anaxia-research branch row 33, no public proof text at merge).", "summary": "Period-8 law ν_2(H_n(xG)) = n-2+E(n) for ρ ≡ 1-x+4x^2-2x^4-2x^5 (mod 8)."}, {"id": 13, "track": "c44", "slug": "han-conj-c2-lean4", "title": "Han Conjecture 2.6 (conj:C2)", "authors": "G.-N. Han", "arxiv": "2612.42464v1", "domain": "Number Theory", "kind": "Proof", "lean_lines": 1279, "theorem_reports": 4, "lean_path": "Solution_Full.lean", "pdf_path": "paper/proof_han_C2.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T04:43:46Z", "legacy_commit": "dd62074d09ccc0bbc6c4a8b62a83964288a771a4", "priority_status": "verified_open", "priority_note": "No prior public solution at merge (Anaxia PR #7 posted 5.5h after merge).", "summary": "Period-6 law ν_2(H_n((G-1)/x)) = n-2+E(n) for ρ ≡ 1-2x-x^2 (mod 16) via 9-state automaton."}, {"id": 14, "track": "c43", "slug": "han-conj-a3-lean4", "title": "Han Conjecture 2.2 (conj:A3)", "authors": "G.-N. Han", "arxiv": "2612.42464v1", "domain": "Number Theory", "kind": "Proof", "lean_lines": 2538, "theorem_reports": 3, "lean_path": "Solution_Full.lean", "pdf_path": "paper/proof_han_A3.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T04:50:45Z", "legacy_commit": "d38238de25525054fbb0d461562733d4315562bc", "priority_status": "verified_open", "priority_note": "No prior public solution at merge (Anaxia PR #7 posted 5.5h after merge).", "summary": "Period-12 excess-3 valuation law ν_2(H_n(G)) = n-4+E(n) for ρ ≡ 1+8x+2x^2-x^4 (mod 16)."}, {"id": 15, "track": "c48", "slug": "sanyal-cm-supports-counterexample-lean4", "title": "Sanyal Cohen–Macaulay Lattice Supports (q:cm-supports)", "authors": "R. Sanyal", "arxiv": "2612.45590v1", "domain": "Combinatorics & Posets", "kind": "Disproof", "lean_lines": 1732, "theorem_reports": 7, "lean_path": "Solution_Full.lean", "pdf_path": "paper/counterexample.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T05:01:56Z", "legacy_commit": "94fe64f6c5739b8d454d4d039b1e73b73c05e147", "priority_status": "verified_open", "priority_note": "No prior public solution located across audited platforms at merge.", "summary": "Rank-5 unconditional lattice over Q missing a triple support for the specified involution action."}, {"id": 16, "track": "c41", "slug": "symmetric-operad-gk-gap-lean4", "title": "Li et al. Symmetric Operad GK-Dimension Gap (Q0.6)", "authors": "Li, Qi, Xu, Zhang, Zhang & Zhao", "arxiv": "2612.43387v1", "domain": "Algebra & Matrix Theory", "kind": "Proof", "lean_lines": 3330, "theorem_reports": 4, "lean_path": "Solution_Full.lean", "pdf_path": "paper/proof_li_operad_gk.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T05:09:20Z", "legacy_commit": "21b5f035da6fdd45e159626a7e446d5740a050fd", "priority_status": "verified_open", "priority_note": "No prior public solution located across audited platforms at merge.", "summary": "Resolves both prime and just-infinite symmetric operad alternatives in (2, 3) negatively."}, {"id": 17, "track": "c50", "slug": "khamseh-safarpour-blocker-number-lean4", "title": "Khamseh–Salmani Safarpour Exact Blocker Number", "authors": "Khamseh & Salmani Safarpour", "arxiv": "2612.46422v1", "domain": "Combinatorics & Posets", "kind": "Proof", "lean_lines": 1420, "theorem_reports": 5, "lean_path": "Solution_Full.lean", "pdf_path": "paper/blockers.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T05:16:08Z", "legacy_commit": "55b71e5c8cb19be595d563d6d202124eb94f2edf", "priority_status": "verified_open", "priority_note": "No prior public solution located across audited platforms at merge.", "summary": "Proves both integral and fractional blocker minima equal 1 + k⌈k/2⌉ for all t ≥ 1, k = t+2."}, {"id": 18, "track": "c37", "slug": "bouhali-louhichi-yousef-affine-commutant-lean4", "title": "Bouhali Bergman Toeplitz Commutant (conj:affine)", "authors": "A. Bouhali", "arxiv": "2612.43333v1", "domain": "Analysis & Operator Theory", "kind": "Proof", "lean_lines": 6368, "theorem_reports": 208, "lean_path": "Solution_Full.lean", "pdf_path": "paper/proof_bouhali_toeplitz.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T05:26:37Z", "legacy_commit": "13354b1d8ae1d36090422fb0026ced10d91d0e56", "priority_status": "verified_open", "priority_note": "No prior public solution located across audited platforms at merge.", "summary": "Proves Crt(z^m + |z|^2 ḡ(z)) = span{1, φ} for all m ≥ 3 and bounded analytic g with g(0) ≠ 0."}, {"id": 19, "track": "c58", "slug": "couch-boolean-witnesses-lean4", "title": "Couch et al. Boolean Witness Families (Q6.1 & Q6.2)", "authors": "Couch et al.", "arxiv": "2612.41817v1", "domain": "Combinatorics & Posets", "kind": "Classification", "lean_lines": 876, "theorem_reports": 16, "lean_path": "Solution_Full.lean", "pdf_path": "paper/witnesses.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T05:30:03Z", "legacy_commit": "c648755d4018c187bdd2bb2758ae07e999d869ef", "priority_status": "verified_open", "priority_note": "No prior public solution located across audited platforms at merge.", "summary": "Complete recursive classification of all Boolean witness families including non-product witnesses."}, {"id": 20, "track": "c64", "slug": "grau-ribas-power-symmetry-lean4", "title": "Grau Ribas Ring Power Symmetry", "authors": "J. M. Grau Ribas", "arxiv": "2612.46269v1", "domain": "Algebra & Matrix Theory", "kind": "Proof", "lean_lines": 104, "theorem_reports": 7, "lean_path": "Solution_Full.lean", "pdf_path": "paper/main.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T05:42:26Z", "legacy_commit": "2b21c9fd586651bb6bd7a0be153dc24ec2ffaa98", "priority_status": "verified_open", "priority_note": "No prior public solution located across audited platforms at merge.", "summary": "Proves square and cube tests completely characterize power symmetry for all unital associative rings."}, {"id": 21, "track": "c62", "slug": "ueno-charge-counterexample-lean4", "title": "Ueno CHARGE Conjecture", "authors": "K. Ueno", "arxiv": "2612.46238v1", "domain": "Graph Theory", "kind": "Disproof", "lean_lines": 868, "theorem_reports": 7, "lean_path": "Solution_Full.lean", "pdf_path": "paper/charge.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T05:44:24Z", "legacy_commit": "c1bbf67d6e626dfbed77c5b0cb1671082ce81174", "priority_status": "verified_open", "priority_note": "No prior public solution located across audited platforms at merge (preserves Righi MIT notice).", "summary": "68-vertex extension of Righi’s disk yielding a nonpersistent class with 768 colourings and slack -576."}, {"id": 22, "track": "c66", "slug": "savchenko-transient-gap-lean4", "title": "Savchenko §7 Transient Matrix Spectral Gap", "authors": "S. V. Savchenko", "arxiv": "2612.17583v1", "domain": "Algebra & Matrix Theory", "kind": "Proof", "lean_lines": 567, "theorem_reports": 4, "lean_path": "Solution_Full.lean", "pdf_path": "paper/main.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T05:55:06Z", "legacy_commit": "643990fb04acdf2ff4611383b3f35019ae4fb587", "priority_status": "verified_open", "priority_note": "No prior public solution located across audited platforms at merge.", "summary": "Proves scaled spectral gap diverges to infinity for all principal-section suprema of transient matrices."}, {"id": 23, "track": "c67", "slug": "li-tangent-wronskian-lean4", "title": "Li Gaussian Tangent Wronskian (Conjs. 2.15 & F.6)", "authors": "Li", "arxiv": "2611.32270v3", "domain": "Analysis & Operator Theory", "kind": "Proof", "lean_lines": 572, "theorem_reports": 6, "lean_path": "Solution_Full.lean", "pdf_path": "paper/Tangent_Wronskian.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T06:01:31Z", "legacy_commit": "c9478da70c30ca339983d94ff52b070b9efa6354", "priority_status": "verified_open", "priority_note": "No prior public solution located at merge (credits Papanicolaou confluent Vandermonde).", "summary": "Exact reduced Gaussian tangent Wronskian determinant identity at every order."}, {"id": 24, "track": "c65", "slug": "bottazzi-conde-schatten-lean4", "title": "Bottazzi–Conde Schatten Norm Admissibility (Prob. 4.18c)", "authors": "Bottazzi & Conde", "arxiv": "2612.45539v1", "domain": "Analysis & Operator Theory", "kind": "Classification", "lean_lines": 1417, "theorem_reports": 15, "lean_path": "Solution_Full.lean", "pdf_path": "paper/main.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T06:06:19Z", "legacy_commit": "e69ad72711dea3c53f441219ea7afb6a56d41cab", "priority_status": "verified_open", "priority_note": "No prior public solution at merge (credits Eriksson & mxym operator-norm methods).", "summary": "Proves Schatten admissibility set is {p} for n ≥ 3, p ∈ [1,∞)\\{2}, with explicit 1<p<2 trace counterexample."}, {"id": 25, "track": "c68", "slug": "qi-polygamma-counterexample-lean4", "title": "Qi Polygamma Remainder Complete Monotonicity (Conj. 12.1)", "authors": "F. Qi", "arxiv": "2612.47060v1", "domain": "Analysis & Operator Theory", "kind": "Disproof", "lean_lines": 837, "theorem_reports": 5, "lean_path": "Solution_Full.lean", "pdf_path": "paper/qi.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T06:06:47Z", "legacy_commit": "3596bac4e0e541d00338308eff99cd6d75a6360f", "priority_status": "verified_open", "priority_note": "No prior public solution located across audited platforms at merge.", "summary": "Disproves complete monotonicity at m=0 for all sufficiently large orders k (plus explicit k=y=100 witness)."}, {"id": 26, "track": "c70", "slug": "savchenko-power-law-limit-lean4", "title": "Savchenko §4 Power-Law Taylor-Section Root Limit", "authors": "S. V. Savchenko", "arxiv": "2612.17583v1", "domain": "Analysis & Operator Theory", "kind": "Proof", "lean_lines": 613, "theorem_reports": 14, "lean_path": "Solution_Full.lean", "pdf_path": "paper/power-law.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T06:26:27Z", "legacy_commit": "4aecba2cc385ff17f3d97cc9a0bdfdea0f793464", "priority_status": "verified_open", "priority_note": "No prior public solution at merge (credits Lew, Bar et al., Munday–Knight, Bacher–Sportiello).", "summary": "Proves scaled positive-root limit lies strictly below the conjectured ratio limit for every δ ∈ (0,1)."}, {"id": 27, "track": "c71", "slug": "murad-median-powers-lean4", "title": "Murad Invariant Median Powers in Poncelet Families", "authors": "Murad", "arxiv": "2612.47043v1", "domain": "Geometry", "kind": "Classification", "lean_lines": 1612, "theorem_reports": 1, "lean_path": "Solution_Full.lean", "pdf_path": "paper/median_powers.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T06:41:05Z", "legacy_commit": "44734ab73e9e0aa46a673ff43331dcf6bf799778", "priority_status": "verified_open", "priority_note": "No prior public solution located across audited platforms at merge.", "summary": "Proves exponents 2 and 4 are the sole invariant median powers across the Poncelet tangent family."}, {"id": 28, "track": "c73", "slug": "keller-saturation-counterexample-lean4", "title": "Keller Critical Seed Saturation (Conj. 8.1)", "authors": "Keller", "arxiv": "2612.46338v1", "domain": "Graph Theory", "kind": "Disproof", "lean_lines": 746, "theorem_reports": 15, "lean_path": "Solution_Full.lean", "pdf_path": "paper/keller.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T06:49:35Z", "legacy_commit": "4634c45b5a4eb377da96e55917888f979594e722", "priority_status": "verified_open", "priority_note": "No prior public solution located across audited platforms at merge.", "summary": "16-vertex counterexample excluding all 18 admissible orientations and arbitrary generating pairs."}, {"id": 29, "track": "c75", "slug": "jalan-pinwheel-agents-lean4", "title": "Jalan Pinwheel Scheduling Problem 3 (Fixed Agents)", "authors": "Jalan", "arxiv": "2612.45509v1", "domain": "Combinatorics & Posets", "kind": "Proof", "lean_lines": 1330, "theorem_reports": 70, "lean_path": "Solution_Full.lean", "pdf_path": "paper/ruler.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T06:53:56Z", "legacy_commit": "fbe22e378c7ee12fbcedee7566bc7821223c499e", "priority_status": "verified_open", "priority_note": "No prior public solution at merge (preserves AFTD MIT license & attribution).", "summary": "Proves the ruler list attains exact maximum unschedulable density for every fixed label count."}, {"id": 30, "track": "c51", "slug": "lu-wang-zhang-distinct-sums-lean4", "title": "Lu–Wang–Zhang Distinct Sums in Cyclic Groups (Conj. 8.13)", "authors": "Lu, Wang & Zhang", "arxiv": "2612.44549v1", "domain": "Combinatorics & Posets", "kind": "Proof", "lean_lines": 9402, "theorem_reports": 109, "lean_path": "Solution_Full.lean", "pdf_path": "paper/distinct_sums.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T07:02:50Z", "legacy_commit": "76de0468da70d03f6a7aadd39d0b192badaf3696", "priority_status": "verified_open", "priority_note": "No prior public solution located across audited platforms at merge.", "summary": "9,402-line integrated Lean 4 proof (109 declarations) for all sufficiently large cyclic groups with |supp| ≥ (1/2+ε)n."}, {"id": 31, "track": "c78", "slug": "keller-critical-certificates-lean4", "title": "Keller Critical Certificates & Unbounded Cores (Q8.4)", "authors": "Keller", "arxiv": "2612.46338v1", "domain": "Graph Theory", "kind": "Classification", "lean_lines": 1432, "theorem_reports": 7, "lean_path": "Solution_Full.lean", "pdf_path": "paper/certificates.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T07:06:24Z", "legacy_commit": "34c08735c3a276766415f2d7d3d179f9938a7838", "priority_status": "verified_open", "priority_note": "No prior public solution located across audited platforms at merge.", "summary": "Finite occurrence criterion (≤ n+1 labels, host order ≤ n+8) and critical family with unbounded twin-free cores."}, {"id": 32, "track": "c80", "slug": "lawless-sharp-constant-margin-lean4", "title": "Lawless Open Problem 4 (Sharp Disk Constant & Margin)", "authors": "Lawless", "arxiv": "2612.43618v1", "domain": "Analysis & Operator Theory", "kind": "Proof", "lean_lines": 1759, "theorem_reports": 100, "lean_path": "Solution_Full.lean", "pdf_path": "paper/lawless.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T07:07:29Z", "legacy_commit": "f340f75267c7580433b331d4faec1bccb664fe6b", "priority_status": "verified_open", "priority_note": "No prior public solution located across audited platforms at merge.", "summary": "Determines exact optimal disk constant and radial margin across 100 Lean 4 theorem reports."}, {"id": 33, "track": "c81", "slug": "saini-nullity-two-lean4", "title": "Saini Question 6.1 (Nullity-Two Matrix Power Sums)", "authors": "Saini", "arxiv": "2611.19228", "domain": "Algebra & Matrix Theory", "kind": "Classification", "lean_lines": 1083, "theorem_reports": 1, "lean_path": "Solution_Full.lean", "pdf_path": "paper/saini.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T07:14:44Z", "legacy_commit": "1d59dfd3d7c44d8aee71e20f7192892dd75eb525", "priority_status": "verified_open", "priority_note": "No prior public solution located across audited platforms at merge.", "summary": "Exact characterization 3k ≤ 2n+2 for n ≥ 7, 2 ≤ k ≤ n-2 over algebraically closed fields of char 0."}, {"id": 34, "track": "c77", "slug": "jalan-pinwheel-windows-lean4", "title": "Jalan Pinwheel Scheduling Problem 1 (Finite Windows)", "authors": "Jalan", "arxiv": "2612.45509v1", "domain": "Combinatorics & Posets", "kind": "Proof", "lean_lines": 1811, "theorem_reports": 76, "lean_path": "Solution_Full.lean", "pdf_path": "paper/windows.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T07:14:55Z", "legacy_commit": "5c4edc4e6cb3a6efd4a095376b941c6700e7e5b8", "priority_status": "verified_open", "priority_note": "No prior public solution at merge (full joint attribution preserved).", "summary": "Attained exact rational algorithm for finite-window density, proving equality holds precisely at powers of 2."}, {"id": 35, "track": "c84", "slug": "chen-zhang-li-odd-spanning-trees-lean4", "title": "Chen–Zhang–Li Prescribed-Edge Odd Spanning Trees (Prob. 6.3)", "authors": "Chen, Zhang & Li", "arxiv": "2612.42630v1", "domain": "Graph Theory", "kind": "Classification", "lean_lines": 797, "theorem_reports": 4, "lean_path": "Solution_Full.lean", "pdf_path": "paper/odd-spanning.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T08:23:08Z", "legacy_commit": "2c2a8532088bb4cc43533db0ed38e56064020aaf", "priority_status": "verified_open", "priority_note": "No prior public solution located across audited platforms at merge.", "summary": "Finite forest-profile & binary sumset characterization across all permitted clique attachments."}, {"id": 36, "track": "c86", "slug": "okada-rational-runs-counterexample-lean4", "title": "Okada Conjecture 8.2 (Rational-Run Hankel Positivity)", "authors": "S. Okada", "arxiv": "2612.37252v1", "domain": "Combinatorics & Posets", "kind": "Disproof", "lean_lines": 2155, "theorem_reports": 153, "lean_path": "Solution_Full.lean", "pdf_path": "paper/okada.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T08:49:43Z", "legacy_commit": "3848a4869c93993a2b96530d144886a9ff3f1aee", "priority_status": "verified_open", "priority_note": "No prior public solution located across audited platforms at merge.", "summary": "Negative 508-digit shifted order-17 Hankel minor at (m,p,q)=(3,3,2) with full literal source equivalence."}, {"id": 37, "track": "c92", "slug": "tran-napoleonic-classifications-lean4", "title": "Tran Napoleonic Triangle Classifications (Q8.2 & Q8.3)", "authors": "Tran", "arxiv": "2610.21408v1", "domain": "Geometry", "kind": "Classification", "lean_lines": 2016, "theorem_reports": 111, "lean_path": "Solution_Full.lean", "pdf_path": "paper/main.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T09:24:37Z", "legacy_commit": "803c378392fa1d3629e4b9afbca7b3b7b60a6432", "priority_status": "verified_open", "priority_note": "No prior public solution located across audited platforms at merge.", "summary": "Joint hyperbolic (exact threshold < π/3) and spherical (two inward isosceles roots) classifications in 111 theorems."}, {"id": 38, "track": "c88", "slug": "lee-hornich-hlawka-counterexample-lean4", "title": "Lee Conjecture 6.6 (Variable-Exponent Hornich–Hlawka)", "authors": "Lee", "arxiv": "2610.23785v2", "domain": "Analysis & Operator Theory", "kind": "Disproof", "lean_lines": 4442, "theorem_reports": 188, "lean_path": "Solution_Full.lean", "pdf_path": "paper/lee.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T09:49:40Z", "legacy_commit": "f3b393795a0b783c9209c924445c51ece598e80b", "priority_status": "verified_open", "priority_note": "No prior public solution located across audited platforms at merge.", "summary": "Unconditional counterexample on the real Nakano space across 188 public Lean 4 declarations."}, {"id": 39, "track": "c96", "slug": "series-parallel-convex-closures-lean4", "title": "George–Yeats Series-Parallel Convex Closures", "authors": "George & Yeats", "arxiv": "2610.23399v1", "domain": "Combinatorics & Posets", "kind": "Proof", "lean_lines": 1220, "theorem_reports": 15, "lean_path": "Solution_Full.lean", "pdf_path": "paper/closures.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T09:49:40Z", "legacy_commit": "8abf443d4de2cd32ceffff3b50c048305110c30f", "priority_status": "verified_open", "priority_note": "No prior public solution at merge (credits earlier TrureTuring & He projections).", "summary": "Proves sizes of a convex subset and its two inclusive closures determine every finite SP poset."}, {"id": 40, "track": "c39", "slug": "chen-fixed-charge-congruences-lean4", "title": "Chen Conjecture 4.3 (Noncanonical Frobenius Partition Congruences)", "authors": "R. Chen", "arxiv": "2612.44033v1", "domain": "Number Theory", "kind": "Proof", "lean_lines": 7532, "theorem_reports": 112, "lean_path": "Solution_Full.lean", "pdf_path": "paper/transport.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T09:57:00Z", "legacy_commit": "b6cbfbd32b795ede7019b655e40b90d88049e298", "priority_status": "verified_open", "priority_note": "No prior public solution located across audited platforms at merge.", "summary": "Proves cp_{k,β}(ℓn+δ) ≡ 0 (mod ℓ) iff δ = δ_{ℓ,k,β} for all Theorem 1.1 pairs across 128 Lean declarations."}, {"id": 41, "track": "c90", "slug": "hou-miao-rainbow-profiles-lean4", "title": "Hou–Miao Problem 3.1 (Rainbow Independent Set Profiles)", "authors": "Hou & Miao", "arxiv": "2612.38967v1", "domain": "Graph Theory", "kind": "Proof", "lean_lines": 991, "theorem_reports": 10, "lean_path": "Solution_Full.lean", "pdf_path": "paper/profiles.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T10:01:47Z", "legacy_commit": "c5df6a88cf56a8c31f0ddeb007b5633246ea97c9", "priority_status": "verified_open", "priority_note": "No prior public solution located across audited platforms at merge.", "summary": "Exact finite recurrence for every admissible parameter triple via reduced support profiles."}, {"id": 42, "track": "c98", "slug": "alexa-cotangent-nonvanishing-lean4", "title": "Alexa Remark 1 (Signed Cotangent Sum Nonvanishing)", "authors": "M. Alexa", "arxiv": "2609.00917v1", "domain": "Geometry", "kind": "Proof", "lean_lines": 348, "theorem_reports": 3, "lean_path": "Solution_Full.lean", "pdf_path": "paper/cotangents.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T10:09:31Z", "legacy_commit": "a1f30690b5c2d65d34cca138b6023cc5e96f5f5f", "priority_status": "verified_open", "priority_note": "No prior public solution at merge (removes explicit nonvanishing premises in prior proof).", "summary": "Proves nonvanishing of the signed cotangent sum at finite opposite-corner fixed points of every simple quad."}, {"id": 43, "track": "c99", "slug": "alexa-harmonic-center-counterexample-lean4", "title": "Alexa §9 Strictly Interior Harmonic Fans", "authors": "M. Alexa", "arxiv": "2609.00917v1", "domain": "Geometry", "kind": "Disproof", "lean_lines": 1148, "theorem_reports": 31, "lean_path": "Solution_Full.lean", "pdf_path": "paper/center.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T10:12:18Z", "legacy_commit": "a762d0c11855d70279c582f3fcfc011707b48415", "priority_status": "verified_open", "priority_note": "No prior public solution located across audited platforms at merge.", "summary": "Rational triangular bipyramid with unattained interior infimum 2534/195 attained on trace-compatible boundary."}, {"id": 44, "track": "c97", "slug": "italian-domination-polynomial-lean4", "title": "Shao–Zhao Italian Domination Polynomial Collisions", "authors": "Shao & Zhao", "arxiv": "2610.00108v1", "domain": "Graph Theory", "kind": "Proof", "lean_lines": 633, "theorem_reports": 8, "lean_path": "Solution_Full.lean", "pdf_path": "paper/italian.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T10:18:03Z", "legacy_commit": "6adce074b4177395998b4c351e1e3fa33c769753", "priority_status": "verified_open", "priority_note": "No prior public solution at merge (credits 2021 weak-defender theorem).", "summary": "All-graph divisibility/nonnegative criteria plus 9-vertex pair separating ordinary and Italian domination polynomials."}, {"id": 45, "track": "c102", "slug": "series-parallel-antichain-closures-lean4", "title": "George–Yeats Series-Parallel Antichain Closures", "authors": "George & Yeats", "arxiv": "2610.23399v1", "domain": "Combinatorics & Posets", "kind": "Proof", "lean_lines": 1074, "theorem_reports": 4, "lean_path": "Solution_Full.lean", "pdf_path": "paper/antichains.pdf", "audit_path": "AUDIT_ENDSTATE.md", "merged_at": "2026-12-30T10:26:41Z", "legacy_commit": "ccc826ae24f607ea7212dfca1fc505bf04b089eb", "priority_status": "verified_open", "priority_note": "No prior public solution located across audited platforms at merge.", "summary": "Proves both inclusive closure sizes of antichains together determine every finite SP poset up to isomorphism."}]}</script>
+  <script>
+    const REPO_BASE = "https://github.com/2217173240/open-math-draft/blob/main/";
+    const REPO_TREE = "https://github.com/2217173240/open-math-draft/tree/main/";
+
+    const PRIO_LABEL = {
+      verified_open: ["Clean", "clean"],
+      earlier_announcement: ["Announced", "announced"],
+      prior_art_wrs: ["Prior WRS", "prior"],
+    };
+
+    function esc(s) {
+      return String(s ?? "").replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    }
+
+    function render(data) {
+      const proofs = data.proofs || [];
+      const meta = data.meta || {};
+      const totalLines = proofs.reduce((a, p) => a + (p.lean_lines || 0), 0);
+      const totalTheorems = proofs.reduce((a, p) => a + (p.theorem_reports || 0), 0);
+      const cleanCount = proofs.filter(p => p.priority_status === "verified_open").length;
+      const proofsCnt = proofs.filter(p => p.kind === "Proof").length;
+      const disproofsCnt = proofs.filter(p => p.kind === "Disproof").length;
+      const classCnt = proofs.filter(p => p.kind === "Classification").length;
+
+      document.getElementById("stats").innerHTML = `
+        <div class="stat"><div class="label">Verified Packages</div><div class="value">${proofs.length}</div><div class="sub">${proofsCnt} proofs · ${disproofsCnt} disproofs · ${classCnt} classifications</div></div>
+        <div class="stat"><div class="label">Lean 4.33.1 Lines</div><div class="value">${totalLines.toLocaleString()}</div><div class="sub">Zero sorry · Zero custom axioms</div></div>
+        <div class="stat"><div class="label">Axiom-Checked Decls</div><div class="value">${totalTheorems.toLocaleString()}</div><div class="sub">[propext, Classical.choice, Quot.sound]</div></div>
+        <div class="stat"><div class="label">Clean at Release</div><div class="value">${cleanCount} / ${proofs.length}</div><div class="sub">${meta.held_private_count || 0} held private · ${meta.excluded_prior_art_count || 0} excluded</div></div>
+      `;
+
+      const announcedCnt = proofs.filter(p => p.priority_status === "earlier_announcement").length;
+      const priorCnt = proofs.filter(p => p.priority_status === "prior_art_wrs").length;
+      document.getElementById("status-banner").innerHTML = `
+        <span><strong style="color:var(--text);">Global Pipeline Status:</strong> ${cleanCount} Clean · ${announcedCnt} Announced-only README · ${priorCnt} Independent Formalizations (Prior WRS) · ${meta.held_private_count || 0} Held Private (c69, c95, c103, c104) · ${meta.excluded_prior_art_count || 0} Excluded Pre-Release</span>
+        <span style="font-family:var(--mono);font-size:0.78rem;">Active Workers: ${meta.active_workers ?? 0}</span>
+      `;
+
+      document.getElementById("footer-meta").textContent =
+        `Updated ${meta.last_updated || ""} · Lean ${meta.lean_version || "4.33.1"} · Active workers: ${meta.active_workers ?? 0}`;
+
+      const domSelect = document.getElementById("domain");
+      const domains = [...new Set(proofs.map(p => p.domain))].sort();
+      domains.forEach(d => {
+        const opt = document.createElement("option");
+        opt.value = d;
+        opt.textContent = `${d} (${proofs.filter(p => p.domain === d).length})`;
+        domSelect.appendChild(opt);
+      });
+
+      const qEl = document.getElementById("q");
+      const kindEl = document.getElementById("kind");
+      const prioEl = document.getElementById("priority");
+      const sortEl = document.getElementById("sort");
+      const grid = document.getElementById("grid");
+      const shown = document.getElementById("shown");
+
+      function update() {
+        const q = qEl.value.trim().toLowerCase();
+        const dom = domSelect.value;
+        const kind = kindEl.value;
+        const prio = prioEl.value;
+        let list = proofs.filter(p => {
+          if (dom && p.domain !== dom) return false;
+          if (kind && p.kind !== kind) return false;
+          if (prio && p.priority_status !== prio) return false;
+          if (q) {
+            const hay = `${p.id} ${p.track} ${p.slug} ${p.title} ${p.authors} ${p.arxiv} ${p.domain} ${p.summary} ${p.priority_note}`.toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+
+        const s = sortEl.value;
+        list = [...list].sort((a, b) => {
+          if (s === "id_asc") return a.id - b.id;
+          if (s === "lines_desc") return b.lean_lines - a.lean_lines;
+          if (s === "axioms_desc") return b.theorem_reports - a.theorem_reports;
+          return b.id - a.id;
+        });
+
+        shown.textContent = `Showing ${list.length} / ${proofs.length}`;
+        grid.innerHTML = list.map(p => {
+          const [pLabel, pClass] = PRIO_LABEL[p.priority_status] || ["Verified", "clean"];
+          const kClass = p.kind.toLowerCase();
+          const arxivBase = (p.arxiv || "").split("v")[0];
+          const arxivLink = p.arxiv ? `<a href="https://arxiv.org/abs/${esc(arxivBase)}" target="_blank" rel="noopener">arXiv:${esc(p.arxiv)}</a>` : "";
+          const pdfLink = p.pdf_path ? `<a href="${REPO_BASE}proofs/${esc(p.slug)}/${esc(p.pdf_path)}" target="_blank" rel="noopener">PDF</a>` : "";
+          const auditLink = p.audit_path ? `<a href="${REPO_BASE}proofs/${esc(p.slug)}/${esc(p.audit_path)}" target="_blank" rel="noopener">Audit</a>` : "";
+          return `
+            <article class="card">
+              <div class="card-top">
+                <span class="track">#${p.id} · ${esc(p.track)}</span>
+                <div class="badges">
+                  <span class="badge ${kClass}">${esc(p.kind)}</span>
+                  <span class="badge ${pClass}" title="${esc(p.priority_note)}">${pLabel}</span>
+                </div>
+              </div>
+              <h3>${esc(p.title)}</h3>
+              <div class="authors">${esc(p.authors)} · ${esc(p.domain)}</div>
+              <p class="summary">${esc(p.summary)}</p>
+              <div class="meta-row">
+                <span>${(p.lean_lines || 0).toLocaleString()} Lean lines</span>
+                <span>${p.theorem_reports || 0} axiom reports</span>
+                <span>${esc((p.merged_at || "").slice(0, 10))}</span>
+              </div>
+              <div class="links">
+                <a href="${REPO_TREE}proofs/${esc(p.slug)}" target="_blank" rel="noopener">Package</a>
+                <a href="${REPO_BASE}proofs/${esc(p.slug)}/${esc(p.lean_path)}" target="_blank" rel="noopener">Lean 4</a>
+                ${pdfLink}
+                ${auditLink}
+                ${arxivLink}
+              </div>
+            </article>
+          `;
+        }).join("");
+      }
+
+      [qEl, domSelect, kindEl, prioEl, sortEl].forEach(el => el.addEventListener("input", update));
+      update();
+    }
+
+    (async () => {
+      const fallback = JSON.parse(document.getElementById("registry-fallback").textContent);
+      try {
+        if (location.protocol.startsWith("http")) {
+          const resp = await fetch("./registry.json", { cache: "no-cache" });
+          if (resp.ok) {
+            render(await resp.json());
+            return;
+          }
+        }
+      } catch (_) {}
+      render(fallback);
+    })();
+  </script>
+</body>
+</html>

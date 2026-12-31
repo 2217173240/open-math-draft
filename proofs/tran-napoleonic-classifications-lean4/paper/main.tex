@@ -1,0 +1,295 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm,top=25mm,bottom=25mm,headheight=15pt,headsep=10mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,xcolor}
+\usepackage[hidelinks]{hyperref}
+\definecolor{ink}{HTML}{163B51}
+\definecolor{accent}{HTML}{00685E}
+\linespread{1.065}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 1pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 1pt}
+\setlength{\emergencystretch}{1.5em}
+\raggedbottom
+\pagestyle{myheadings}
+\markright{\small\textcolor{ink}{NAPOLEONIC TRIANGLES}\quad\textcolor{accent}{\textit{Two classifications}}}
+\newcommand{\sect}[2]{\par\noindent{\large\bfseries\color{ink}#1\quad #2}\par
+  \vspace{4pt}{\color{accent}\hrule height .6pt}\vspace{4pt}}
+\newcommand{\lead}[1]{\textcolor{ink}{\textbf{#1}}\enspace}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Q}{\mathcal Q}
+\newcommand{\ip}[2]{#1\mathbin{\cdot}#2}
+\newcommand{\vol}[3]{[#1,#2,#3]}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\sq}{\operatorname{sq}}
+\newcommand{\sides}{p,q,r}
+\newcommand{\rr}{\rho}
+\newcommand{\unit}{\mathbb S^2}
+\begin{document}
+\thispagestyle{plain}
+{\color{accent}\small\bfseries GEOMETRY\quad/\quad QUESTIONS 8.2 AND 8.3 OF TRAN}\par
+\vspace{5pt}
+{\color{ink}\LARGE\bfseries Equilateral apices in two Napoleonic\\[3pt] constructions\par}
+\vspace{4pt}
+\vspace{3pt}{\color{accent}\hrule height 1pt}\vspace{6pt}
+\textbf{Abstract.}
+We classify the inputs and side choices that give equilateral apices in two constructions of Quang Hung Tran. For hyperbolic isosceles triangles of apex angle $2\beta$, non-equilateral inputs exist for each side choice precisely when $\beta<\pi/3$. For spherical points erected by a Euclidean chord angle $\beta$, the scalene case satisfies a converse to Tran's Proposition 4.7. An additional quadratic describes the isosceles exceptions. Both roots can work for the same side choice and give the same output size. We distinguish coincidence and great-circle degeneracy throughout.
+
+\medskip
+\sect{1}{The questions and the input data}
+Fix $0<\beta<\pi/2$, put $c=\cos\beta$, $k=\sin\beta$ and $T=k/c$. Tran's two questions \cite[p.~14]{Tran} concern different operations on an ordered noncollinear triangle $ABC$.
+
+\lead{Hyperbolic plane, Question 8.2.}
+On $BC,CA,AB$ erect intrinsic isosceles triangles with apex angle $2\beta$. Call their apices $X,Y,Z$. Which inputs make $XYZ$ equilateral?
+
+\lead{Unit sphere, Question 8.3.}
+All three shorter arcs have length less than $2\beta$. Choose $D\in\unit$ so that the straight chords $DB,DC$ have equal length and enclose the Euclidean angle $\beta$ at $D$. Define $E,F$ cyclically. Which inputs make $DEF$ equilateral? The short-radius spherical circumcentres of $DBC,ECA,FAB$ will be denoted by $X,Y,Z$ only when comparing the two spherical outputs.
+
+Use ordinary scalar products on $\unit$ and the product with matrix $\operatorname{diag}(1,-1,-1)$ on the future unit hyperboloid. In the two models the product of points is respectively the cosine and the hyperbolic cosine of distance. Order the input so that its coordinate determinant $\delta=\vol ABC$ is positive. Choose \emph{one} $\eps$ throughout. Outward means $\eps=1$ and inward means $\eps=-1$. A point $P$ erected on $BC$ must satisfy $\eps\vol PBC<0$, with cyclic analogues. This tests the side of the geodesic, without requiring containment in $ABC$.
+
+Write $p=\ip BC$, $q=\ip CA$, $r=\ip AB$. Define positive $x,y,z$ by
+\[
+  1+p=2c^2(1+x^2),\quad 1+q=2c^2(1+y^2),\quad 1+r=2c^2(1+z^2).
+\]
+The domain is $x,y,z>T$ in the hyperbolic plane, and $0<x,y,z<T$ on the sphere. In either case the remaining input condition is
+\[
+   \Delta=1+2pqr-p^2-q^2-r^2>0. \tag{1}
+\]
+Equality of two coordinates is equivalent to equality of the corresponding sides. We use \emph{equidistant} for equality of the three products, including degeneracies. A \emph{proper} equilateral triangle additionally has nonzero determinant.
+
+\newpage
+\sect{2}{Two explicit tests}
+Put
+\[
+ E_1=x+y+z,\quad E_2=xy+yz+zx,\quad G=1-E_2,\quad H=E_1-xyz,
+ \qquad R=4c^3.
+\]
+Write $\alpha=1+p+q+r=2c^2(3+x^2+y^2+z^2)-2$ and use the quadric
+\[
+  \Q_a:\quad a^2(x^2+y^2+z^2)+2a^3E_2=(1-a)^2(1+2a).
+\]
+
+\lead{Theorem 1 (hyperbolic).}
+An equilateral input is always equidistant after erection. The only collapse is the inward choice at $\beta=\pi/3$. All other equidistant outputs are proper. For a non-equilateral input the necessary and sufficient conditions are
+\[
+ \boxed{\quad c>\tfrac12,\qquad (x,y,z)\in\Q_{-c},\qquad \eps H>0.\quad} \tag{2}
+\]
+The common product is $c/(1-c)$. Both choices occur at every $\beta<\pi/3$.
+
+\lead{Theorem 2 (spherical chord apices).}
+The complete list for equidistance consists of the following cases, with cyclic permutation allowed.
+\begin{enumerate}
+\setlength\itemsep{2pt}
+\item The input is equilateral.
+\item The input is non-equilateral and satisfies the principal test
+\[
+  (x,y,z)\in\Q_c,\qquad \eps H>0. \tag{3}
+\]
+The output is proper, with common product $c(1-c+cE_2)/(1-c)\in(c,1)$. Precisely here among non-equilateral inputs the centres form a proper equilateral triangle of side greater than $\pi/2$.
+\item The input has $x=y=t$, $z=u\ne t$. Put $a=ct$, $b=1-c$, and set
+\[
+ L_t=R\,\frac{a^2-b^2}{a^2+b^2},\qquad M_t=R\,\frac{2ab}{a^2+b^2}.
+\]
+Use the quadratic and side test
+\begin{gather}
+ 2c^2(3+2t^2+u^2)-2
+   =L_t(1-t^2-2tu)+M_t(2t+u-t^2u),\tag{4}\\
+ \eps\{L_t(2t+u-t^2u)-M_t(1-t^2-2tu)\}>0.\notag
+\end{gather}
+The centres are not equidistant. The common product of the apices is
+$\rr=(1+p-2c)/(2(1-c))$. The output is proper exactly when $p>3c-2$.
+\end{enumerate}
+For the diagonal in case 1, compute $\rr$ by (10) on page 4. On any branch retain exactly $-1/2<\rr<1$ for proper equilateral triangles. The endpoints $-1/2$ and $1$ mean a great-circle triple and total coincidence, respectively. Collapse occurs precisely on the diagonal satisfying (3).
+
+All tests retain the strict coordinate bounds. For (2), (3) or (4) together with its sign inequality, condition (1) follows automatically. Thus one can use these tests to construct inputs as well as recognize them.
+
+\newpage
+\sect{3}{From coordinates to the prescribed points}
+Let $s=1$ on the sphere and $s=-1$ on the hyperboloid. Write $J_s=\operatorname{diag}(1,s,s)$. Its determinant is one. The ordinary determinant of the Gram matrix of the three columns $A,B,C$ is therefore $\delta^2=\Delta$. Conversely set $w=\sqrt{s(1-r^2)}$ and take
+\[
+ A=(1,0,0),\qquad B=(r,w,0),\qquad
+ C=\left(q,\frac{s(p-qr)}{w},\frac{\sqrt\Delta}{w}\right).
+\]
+The strict side bounds give $w>0$. Expansion using (1) gives three unit vectors with the desired products and positive determinant. Their time coordinates are positive in the hyperbolic case. This proves realizability. The linear map identifying any two such bases preserves the form, and in the hyperbolic case preserves the future sheet.
+
+\lead{One edge.}
+For $BC$ put $U=B+C$ and $V=J_s(B\times C)$. Then $\ip PV=\vol PBC$, $U^2=2(1+p)$, $V^2=1-p^2$ and $\ip UV=0$, where squares of vectors denote products. Since $p\ne\pm1$, $U,V$ span the plane perpendicular to $B-C$. Each equidistant point $P$ is uniquely of the form
+\[
+ P=\frac{bU+nV}{1+p},\qquad b=\ip PB=\ip PC,\qquad
+ \vol PBC=(1-p)n,\qquad 2b^2+(1-p)n^2=1+p. \tag{5}
+\]
+The last identity is the unit condition. The side test fixes the sign of $n$.
+
+\lead{On the sphere.}
+The equal squared chord lengths are $2(1-b)$, and the two chord vectors have product $1+p-2b$. Their cosine is $c$ exactly when
+\[
+ b=b_x=\frac{1+p-2c}{2(1-c)}=\frac{c[c(1+x^2)-1]}{1-c},
+ \qquad n=n_x=-\frac{\eps cx}{1-c}.
+\]
+Here $b_x<1$, and the expression for $n_x$ follows from (5) and the prescribed side. In fact the chord equation alone gives
+$2(1-c)^2\vol DBC^2=(1-p)^2(1+p-2c^2)$.
+Thus at side $2\beta$ the point lies on the separating great circle, and beyond it there is no real solution. The strict domain has exactly one solution per side.
+
+\lead{On the hyperboloid.}
+At $X$ the tangent directions to $B,C$ are positive multiples of $B-bX,C-bX$. The tangent metric is minus the ambient form. Hence their angle has cosine $(b^2-p)/(b^2-1)$. Setting this equal to $2c^2-1$ gives
+\[
+ b=\frac{cx}{k}>1,\qquad n=\frac{\eps c}{k}. \tag{6}
+\]
+The sign reversal relative to the sphere is forced by $1-p<0$. Substitution proves (5), and $\ip XB>0$ puts $X$ on the future sheet. Indeed, for future unit vectors the product is at least one, with equality only for identical vectors. For a direct check, write the two points as $(t,u,v)$ and $(t',u',v')$. Since $t,t'\ge 1$,
+\[
+  (tt'-1)^2-(uu'+vv')^2=(t-t')^2+(uv'-vu')^2\ge0.
+\]
+Equality of their product with one forces $t=t'$, and then $(u-u')^2+(v-v')^2=0$. A past unit vector consequently has negative product with $B$. Thus (6) constructs the unique intrinsic apex on the chosen side for every positive base length.
+
+\newpage
+\sect{4}{The common determinant and product calculation}
+The signed determinant variable is $d=s\eps\delta$. There is a unique pair $L,M$ with
+\[
+ \alpha=LG+MH,\qquad d=LH-MG,\qquad L^2+M^2=R^2. \tag{7}
+\]
+Indeed $G^2+H^2=(1+x^2)(1+y^2)(1+z^2)>0$ and the single Gram calculation
+\[
+ \alpha^2+\Delta=2(1+p)(1+q)(1+r)=R^2(G^2+H^2)
+\]
+proves the circle relation. Explicitly $L=(\alpha G+dH)/(G^2+H^2)$ and $M=(\alpha H-dG)/(G^2+H^2)$. For proposed $L,M$ on this circle the first equation of (7) implies $\Delta=(LH-MG)^2$. Thus
+\[
+                 s\eps(LH-MG)>0 \tag{8}
+\]
+both forces realizability and recovers the unsquared equation for $d$. Taking the opposite orientation in this step would admit reflected false positives.
+
+Write $U_x,V_x$ for the edge vectors on $BC$, and $U_y,V_y$ for those on $CA$. Direct expansion gives
+\[
+ U_x\cdot U_y=\alpha,\qquad U_x\cdot V_y=V_x\cdot U_y=\delta,\qquad
+ V_x\cdot V_y=pq-r=(1+p)(1+q)-\alpha .
+\]
+The last identity uses
+$(J_s(B\times C))\cdot(J_s(C\times A))=(B\cdot C)(C\cdot A)-(B\cdot A)(C\cdot C)$.
+Hence for any two points in (5) the product multiplied by $(1+p)(1+q)$ is
+\[
+       b_x b_y\alpha+(b_xn_y+n_xb_y)\delta+n_xn_y(pq-r).
+\]
+Set $W=(1+x^2)(1+y^2)$. Expanding (7) gives
+$\alpha(1-xy)+d(x+y)=W(L+Mz)$.
+
+\lead{Intrinsic apices and spherical centres.}
+In the hyperbolic case (6) now gives
+\[
+        4c^2 k^2\,X\cdot Y=4c^4-L-Mz. \tag{9}
+\]
+The same formula holds on the sphere for the centres with $b=cx/k$, $n=-\eps c/k$. Indeed these numbers satisfy (5). Inserting the chord values into
+$(1+p)X\cdot D=2b b_x+n(1-p)n_x$ gives $X\cdot D=b=X\cdot B=X\cdot C>0$.
+Since $\vol DBC\ne0$, the unit normals to the affine plane through $D,B,C$ are antipodal, and the positive common product selects exactly one. This is the short-radius centre. In particular, when $\beta=\pi/3$ it is the spherical centroid in \cite[Theorem 1.7]{DNVS}.
+
+\lead{Chord apices.}
+Put $K=4c^2(1-c)^2$ and $w_x=c(1+x^2)-1$. The chord values in (5) give
+\[
+ WK\,D\cdot E=w_xw_y\alpha-d(w_xy+w_yx)+xy(4c^4W-\alpha).
+\]
+Replace $\alpha,d$ by (7), expand and divide by $W$. The result is
+\begin{align}
+ K\,D\cdot E &= B_0+c(R-L)xy+(1-c)Mz,\tag{10}\\
+ B_0&=c^2\alpha+L(1-2c+cE_2)-cME_1.\notag
+\end{align}
+Equations (9) and (10) apply with the same $L,M$ under cyclic permutations.
+
+\newpage
+\sect{5}{Proof of the hyperbolic classification}
+For equal pairwise products $\rr$, the Gram determinant is $(1-\rr)^2(1+2\rr)$. On the future sheet $\rr\ge1$, so the only degenerate equidistant output is a common point.
+
+\lead{Non-equilateral inputs.}
+The three cyclic values in (9) are equal exactly when $M=0$, since $x,y,z$ are not all equal. Then $L=\pm R$. The choice $L=R$ gives the negative product $-c/(1+c)$ and is impossible. The choice $L=-R$ gives $\rr=c/(1-c)$. If $\rr=1$ all three points agree, so their common products with $A,B,C$ in (6) force $x=y=z$. Thus $\rr>1$ and $c>1/2$. The real equation $\alpha=-RG$ expands to $\Q_{-c}$. Condition (8) is $\eps H>0$. Conversely, (2) and the first equation of (7) yield $\Delta=R^2 H^2>0$ and $d=-RH$. This recovers $L=-R,M=0$ and proves sufficiency, including realizability.
+
+\lead{Explicit families at every angle below the cutoff.}
+For $c>1/2$, write $b=(1+c)/(2c^2)$. On $x=y=t$, with $z=u$, the equation of $\Q_{-c}$ becomes
+\[
+          (u-2ct)^2=2(2c-1)(1+c)(t^2-b). \tag{11}
+\]
+Since $b-T^2=(1+c)(2c-1)/(2c^2)>0$, take $t=\sqrt b$ and $u=2ct>t$. Here $H=2t(1+c-ct^2)>0$. For the inward sign take
+\[
+ t=\sqrt{b+4},\qquad u=2ct+\sqrt{8(2c-1)(1+c)}.
+\]
+Now $u>t$ and $t^2>3$, so $H=2t+u-t^2u<0$. More generally take $t^2=b+j$ and $u=2ct+\sqrt{2(2c-1)(1+c)j}$ for $j>0$. Continuity gives the outward sign for all sufficiently small $j$. The condition $t^2>3$ gives the inward sign for all sufficiently large $j$.
+
+\lead{Scalene perturbations.} Indeed for $j>0$ the derivative of the quadric polynomial in $u$ is $2c^2(u-2ct)\ne0$, so one may move $x,y$ independently in a sufficiently small open set.
+
+\lead{Equilateral inputs and collapse.}
+If $x=y=z$, (9) gives equidistance. For a common apex, apply (5) to $X$ and take its product with $A$. Using (6) gives $(1-p)x=\eps\delta$. Thus $\eps=-1$. Since $\delta^2=(p-1)^2(1+2p)$, this forces $x^2=1+2p$ and hence $c=1/2$. Conversely at $c=1/2$ these identities hold with the inward sign. Substituting $\delta=(p-1)x$ into the original pair product gives $\ip XY=1$, proving coincidence.
+
+At $\beta=\pi/3$ this recovers the obstruction for equilateral attachments in Dipierro, Noakes and Valdinoci \cite[Theorem 1.1]{DNVH}. To see the match, normalize the sum of the three vertices of each equilateral attachment. Their tangent projections at this centroid have equal lengths and sum to zero. The intervening angles are $2\pi/3$. The centroid is on the same side of the base as the attached vertex, so uniqueness in (6) identifies it with the intrinsic apex. McKay's fixed-offset construction \cite{McKay} uses different data.
+
+\newpage
+\sect{6}{Proof of the spherical classification}
+For spherical points the Gram determinant $(1-\rr)^2(1+2\rr)$ is nonnegative. The product $\rr=1$ means coincidence. At $\rr=-1/2$ the points are distinct and linearly dependent, hence lie on one great circle. The open interval in Theorem 2 is exactly the proper case.
+
+\lead{Differences.}
+The term $B_0$ in (10) is symmetric. Subtraction yields
+\[
+   K(D\cdot E-E\cdot F)=(x-z)\{cy(R-L)-(1-c)M\}. \tag{12}
+\]
+On the diagonal the three products agree. For scalene input the affine expression in braces vanishes at three distinct arguments, so $L=R,M=0$. This pair works for every input. The real equation in (7) gives $\Q_c$ and (8) gives $\eps H>0$. Conversely these conditions recover precisely that pair.
+
+\lead{Principal size and centres.}
+With $L=R,M=0$, (10) simplifies to
+\[
+       (1-c)\rr=c(1-c+cE_2).
+\]
+Off the diagonal, $x^2+y^2+z^2>E_2$. On $\Q_c$ it follows that $c^2E_2<(1-c)^2$, so $c<\rr<1$. On the diagonal this is equality in the upper bound and all three apices coincide. For any non-equilateral input, (9) gives equidistant centres only when $M=0$. The two possible products are $-c/(1+c)$ at $L=R$ and $c/(1-c)$ at $L=-R$. Only the first is negative, and it is greater than $-1/2$. This establishes the converse to Tran's Proposition 4.7 for scalene inputs and explains its restriction in the isosceles case.
+
+\lead{The missing intersection.}
+For $x=y=t\ne z=u$, (12) and its cyclic companions reduce to $a(R-L)=bM$, where $a=ct$ and $b=1-c$. Multiplying the circle equation by $b^2$ and eliminating $M$ gives
+\[
+  (R-L)\big((a^2+b^2)(R-L)-2Rb^2\big)=0 .
+\]
+The first factor gives the principal pair. The second gives exactly $L_t,M_t$ in (4), with $M_t>0$. Applying (7) and (8) proves the equation and its sign test in both directions. The quadratic has leading coefficient $2c^2>0$. No other possibilities remain. The centres in this case cannot be equidistant by (9).
+
+\lead{Why the size is independent of the root.}
+Insert $\alpha=L_tG+M_tH$ in (10). The coefficient of $u$ is
+$2abL_t+(b^2-a^2)M_t=0$.
+The constant term is
+\[
+ (b^2-a^2)L_t-2abM_t+cRt^2
+       =R(ct^2-a^2-b^2).
+\]
+Division by $K$ yields $\rr=c^2t^2/(1-c)-c=b_t$, the product of $D$ with $B$. It is strictly less than one. Hence the proper test on (4) reduces to $p>3c-2$, with equality exactly at a great-circle output.
+
+\newpage
+\sect{7}{Collapse, sharpness and checks}
+\lead{Complete spherical collapse.}
+If $D=E=F$, the common products with the input vertices force $x=y=z=t$, because $b_t$ is strictly increasing for $t>0$. Taking the product of (5) with $A$ then gives $(1-p)b_t=n_t\delta$. Since $\delta^2=(1-p)^2(1+2p)$, this implies $b_t^2=n_t^2(1+2p)$. The unit equation in (5) reduces to $3n_t^2=1$, or
+\[
+      3c^2t^2=(1-c)^2.
+\]
+This is precisely the diagonal equation of $\Q_c$. To restore the sign, substitute the chord values into $(1-p)b_t=n_t\delta$. It gives
+$t\eps\delta=-(1-p)[c(1+t^2)-1]$.
+Subtract $RtH$ from both sides and factor the right side as
+$-2(1+c-ct^2)[3c^2t^2-(1-c)^2]$.
+Thus $\eps\delta=RH$, proving (3). The converse was proved on page 6. Equivalently $p=(8c^2-4c-1)/3$ and $\eps=\sgn(4c-1)$. At $c=1/4$ this prescription has $\Delta=0$ and is excluded.
+
+\lead{Two roots with one sign.}
+For $c=2/3$ and $t^2=3/20$, one has $L_t=-8/27$ and $M_t=80t/27$. Substitution into (4) gives $u/t=8/3$ or $5/6$. Both satisfy the inward sign and the strict side bounds, with $p=q=1/45$ and $r=113/135$ or $-1/54$. Each gives $\rr=-7/15$. In contrast, the inward example $c=2/3$, $(p,q,r)=(0,0,1/3)$ is also on (4) but gives the excluded endpoint $-1/2$.
+
+\lead{Orientation checks.}
+The following products use the coordinate realization on page 3. The last column reverses only the erection on $BC$. The triples are ordered cyclically starting with $D\cdot E$ or $X\cdot Y$.
+\begin{center}
+\small
+\begin{tabular}{@{}llcl@{}}
+\toprule
+Model and $c$ & Outward input $(p,q,r)$ & Common product & One reversal\\
+\midrule
+Sphere, $1/2$ & $(-23,-17,-7)/50$ & $47/50$ & $(341/1350,47/50,7/18)$\\
+Hyperboloid, $2/3$ & $(14/9,14/9,77/27)$ & $2$ & $(38/23,2,26/23)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+A single reversal can also preserve equality. At $c=1/5$, $p=q=-3/5$ and $r=9/25$, the outward products and those after reversing just $D$ are all zero. The two classifications address the uniform side choices only.
+
+\small
+\begin{thebibliography}{4}
+\setlength{\itemsep}{1pt}
+\bibitem{Tran} Q.~H.~Tran, \emph{Napoleonic triangles on the sphere from similar chord triangles}, \href{https://arxiv.org/abs/2610.21408v1}{arXiv:2610.21408v1}, 15 October 2026, especially pp.~4--8 and 14.
+\bibitem{DNVH} S.~Dipierro, L.~Noakes and E.~Valdinoci, \emph{Napoleonic constructions in the hyperbolic plane}, \href{https://arxiv.org/abs/2502.16964}{arXiv:2502.16964}, 2025.
+\bibitem{DNVS} S.~Dipierro, L.~Noakes and E.~Valdinoci, \emph{Napoleonic triangles on the sphere}, Bull.\ Braz.\ Math.\ Soc.\ \textbf{55} (2024), 19, \href{https://arxiv.org/abs/2403.02830}{arXiv:2403.02830}. 
+\bibitem{McKay} A.~McKay, \emph{An analogue of Napoleon's theorem in the hyperbolic plane}, Canad.\ Math.\ Bull.\ \textbf{44} (2001), 292--297.
+\end{thebibliography}
+\end{document}

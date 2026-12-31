@@ -1,0 +1,256 @@
+[
+  {
+    "batch": 1,
+    "UTC_minute": "2026-12-30 05:36",
+    "queries": [
+      "\"2611.32270\" \"Wronskian\" Li conjecture solution general K",
+      "\"tangent-Wronskian\" \"pure-monomial\" logistic normal conjecture proof Li",
+      "\"Certified minimax normal-scale mixtures\" Li normal scale mixture Wronskian 2026",
+      "\"LogisNormIntegral\" github Ruijie Li manuscript pdf"
+    ],
+    "hits": [
+      "https://brieger.esalq.usp.br/CRAN/web/packages/LogisNormIntegral/LogisNormIntegral.pdf#page=1",
+      "https://cran.r-universe.dev/LogisNormIntegral/doc/manual.pdf#page=2",
+      "https://arxiv.org/abs/2611.32270",
+      "https://brieger.esalq.usp.br/CRAN/web/packages/LogisNormIntegral/LogisNormIntegral.pdf#page=2",
+      "https://cloud.r-project.org/web/packages/LogisNormIntegral/refman/LogisNormIntegral.html",
+      "https://cran.r-universe.dev/LogisNormIntegral/doc/manual.html",
+      "https://cran.r-project.org/web/packages/LogisNormIntegral/readme/README.html",
+      "https://cran.r-universe.dev/LogisNormIntegral/citation.html",
+      "https://arxiv.cnoctave.top/pdf/2611.32270#page=1",
+      "https://brieger.esalq.usp.br/CRAN/web/packages/LogisNormIntegral/LogisNormIntegral.pdf#page=5",
+      "https://borowiecki.dev/pdf/2611.32270#page=21",
+      "https://mirror.math.princeton.edu/pub/CRAN/web/packages/LogisNormIntegral/vignettes/certified-minimax.html",
+      "https://arxiv.cnoctave.top/abs/2611.32270",
+      "https://cran.r-project.org/web/packages/LogisNormIntegral/refman/LogisNormIntegral.html",
+      "https://githubhelp.com/li-ruijie?page=1",
+      "https://cran.r-universe.dev/articles/LogisNormIntegral/certified-minimax.html"
+    ]
+  },
+  {
+    "batch": 2,
+    "UTC_minute": "2026-12-30 05:39",
+    "queries": [
+      "\"tangent Wronskian\" \"normal\" \"mixtures\" determinant \"Li\"",
+      "\"logistic-normal integral\" \"Wronskian\" \"Conjecture\" pure monomial proof minimax",
+      "\"2611.32270\" solution \"F.6\" Wronskian conjecture site:github.com OR site:zenodo.org OR site:arxiv.org",
+      "\"2611.32270\" \"conjecture 2.15\" \"Li\""
+    ],
+    "hits": [
+      "https://arxiv.cnoctave.top/pdf/2611.32270#page=7",
+      "https://borowiecki.dev/pdf/2611.32270#page=21",
+      "https://borowiecki.dev/pdf/2611.32270#page=3",
+      "https://arxiv.cnoctave.top/pdf/2611.32270#page=6",
+      "https://borowiecki.dev/pdf/2611.32270#page=6",
+      "https://dokumen.pub/a-first-course-in-differential-equations-modeling-and-simulation-2nbsped-9781482257229-9781482257236-9780429170065.html",
+      "https://studylib.net/doc/28318686/advancedengineeringmathematics",
+      "https://studylib.net/doc/27082471/differantial-equations",
+      "https://studylib.net/doc/28158808/advanced-engineering-mathematics-10th-edition"
+    ]
+  },
+  {
+    "batch": 3,
+    "UTC_minute": "2026-12-30 05:39",
+    "queries": [
+      "\"Wronskian\" \"confluent Vandermonde\" \"exponential\" repeated roots determinant functions t exp direct formula",
+      "Wronskian exponential polynomials x^r exp(lambda x) formula determinant generalized Vandermonde repeated roots explicit theorem",
+      "Wronskian composition identity change of variable derivatives power binomial determinant Wronskian formula",
+      "\"Wronskian\" \"normal scale mixtures\" or \"Gaussian scale mixtures\" tangent CDF determinant"
+    ],
+    "hits": [
+      "https://dlmf.nist.gov/draft1/1.13",
+      "https://zaguan.unizar.es/record/121575/files/texto_completo.pdf?version=1#page=7",
+      "https://www.math.purdue.edu/~eremenko/Pdf/vanderwaall.pdf#page=22",
+      "https://www.dbraulibrary.org.in/RareBooks/The%20differential%20calculus.pdf#page=121",
+      "https://www.cur.ac.rw/mis/main/library/documents/book_file/digital-682af9ee3b57c4.30031515.pdf#page=139",
+      "https://www.gacbe.ac.in/images/E%20books/A%20Concise%20Handbook%20of%20Math%2C%20Physics%20and%20Engineering%20Sciences%20-%20A.%20Polyanin%2C%20et%20al.%2C%20%28CRC%2C%202011%29%20Wbb.pdf#page=325",
+      "https://websites.umich.edu/jrs/papers/appell.pdf#page=14",
+      "https://math.ucla.edu/~njhu/notes/quals-ubc/diffeqs/",
+      "https://en.wikipedia.org/wiki/Wronskian",
+      "https://mochizuki-tus.github.io/UnivMath_Textbook_EN/ch37_higher_order_linear.html",
+      "https://www.cfm.brown.edu/people/dobrush/am33/python/html/p4/fundset.html",
+      "https://course-notes.org/textbooks/advanced-engineering-mathematics-international-adaptation/edition-11/chapter-3",
+      "https://en.wikipedia.org/wiki/Abel%27s_identity",
+      "https://onlinelibrary.wiley.com/doi/10.1155/2013/645752",
+      "https://en.wikipedia.org/wiki/Determinant",
+      "https://www.researchgate.net/publication/228631638_Wronskians_and_Linear_Independence",
+      "https://www.researchgate.net/publication/386820668_Recurrence_Relations_for_Wronskian_Hermite_Polynomials",
+      "https://www.cfm.brown.edu/people/dobrush/am34/Mathematica/ch2/exp.html",
+      "https://mathoverflow.net/questions/440240/a-bialternant-formula-for-wronskian/441113",
+      "https://prepalot.in/learn/differential-equations-numerical-analysis-and-mechanics-csir-net/variation-of-parameters-and-green-s-functions/",
+      "https://www.youtube.com/watch?v=gg58KbrhNkg",
+      "https://www.youtube.com/watch?v=GG54SsHc1EA"
+    ]
+  },
+  {
+    "batch": 4,
+    "UTC_minute": "2026-12-30 05:39",
+    "queries": [
+      "\"Wronskian\" \"confluent Vandermonde\" \"exponential\" powers determinant repeated roots ODE exponential-polynomial basis \"determinant\"",
+      "\"confluent Vandermonde\" \"Wronskian\" repeated eigenvalues ODE formula \"exp\"  Vandermonde determinant binomial arbitrary multiplicities"
+    ],
+    "hits": [
+      "https://www.scribd.com/document/1033962282/Confluent-Vandermonde-02",
+      "https://mathlog.info/articles/fkgGIOOaG7ZjlIvVggRy",
+      "https://www.academia.edu/73952401/Matrix_Exponentials_Another_Approach",
+      "https://www.researchgate.net/publication/357013617_Explicit_solutions_to_some_fragmentation_equations_with_growth_or_decay",
+      "https://www.researchgate.net/publication/352016729_The_Partition_Function_of_Log-Gases_with_Multiple_Odd_Charges",
+      "https://mochizuki-tus.github.io/UnivMath_Textbook_EN/ch37_higher_order_linear.html",
+      "https://onlinelibrary.wiley.com/doi/10.1111/sapm.12649",
+      "https://www.researchgate.net/publication/409184495_Construction_and_Optimization_of_Summation-by-Parts_Operators_for_General_Function_Spaces_Using_an_Improved_Generalized_Gaussian_Quadrature_Algorithm",
+      "https://www.researchgate.net/publication/395355157_Hyperpfaffian_Correlations_for_Beta-Ensembles_Beta_an_Even_Square_Integer",
+      "https://www.researchgate.net/publication/375908856_The_spectrum_of_self-adjoint_extensions_associated_with_exceptional_Laguerre_differential_expressions",
+      "https://hexagonmath.org/pdf/2612.02923v2#page=8",
+      "https://www.academia.edu/4648337/Determinants_and_Their_Applications_in_Mathematical_Physics"
+    ]
+  },
+  {
+    "batch": 5,
+    "UTC_minute": "2026-12-30 05:39",
+    "queries": [
+      "\"normal scale mixtures\" \"Wronskian\" Gaussian exponential scale family tangent nondegeneracy cofactor",
+      "\"logistic-normal integral\" \"tangent-Wronskian\" solved proof author arXiv Ruijie Li \"pure-monomial\" unbounded K",
+      "\"Wronskian\" \"Monahan\" Stefanski equioscillation normal mixture minimax conjecture proof Gaussian tangent determinant"
+    ],
+    "hits": [
+      "https://arxiv.cnoctave.top/pdf/2611.32270#page=3",
+      "https://borowiecki.dev/pdf/2611.32270#page=7",
+      "https://arxiv.cnoctave.top/pdf/2611.32270#page=27",
+      "https://borowiecki.dev/pdf/2611.32270#page=26",
+      "https://borowiecki.dev/pdf/2611.32270#page=6",
+      "https://arxiv.cnoctave.top/pdf/2611.32270#page=6",
+      "https://studylib.net/doc/27894704/dean-g.-duffy---advanced-engineering-mathematics-with-mat..."
+    ]
+  },
+  {
+    "batch": 6,
+    "UTC_minute": "2026-12-30 05:40",
+    "queries": [
+      "\"As an application we compute the Wronskian\" Vandermonde determinant \"confluent\" pdf \"generalized\" author",
+      "\"generalized Vandermonde\" \"Wronskian\" determinant linear constant coefficients repeated roots author pdf 2000",
+      "Wronskian of composition of functions power N(N-1)/2 W(f1(g) change of variables theorem \"Wronskian\" determinant binomial"
+    ],
+    "hits": [
+      "https://www.scribd.com/document/1033962282/Confluent-Vandermonde-02",
+      "https://math.stackexchange.com/questions/3855567/about-a-chain-rule-for-wronskians",
+      "https://www.cfm.brown.edu/people/dobrush/am33/python/html/p4/fundset.html",
+      "https://www.imsc.res.in/~hiteshw/files/msc_thesis_hitesh.pdf#page=43",
+      "https://azusa.shinshu-u.ac.jp/~odake/paper/2003.00219v2.pdf#page=4",
+      "https://downloads.hindawi.com/journals/jmath/2013/645752.pdf#page=4",
+      "https://onlinelibrary.wiley.com/doi/10.1155/2013/645752",
+      "https://www.math.purdue.edu/~eremenko/Pdf/vanderwaall.pdf#page=22",
+      "https://specfun.inria.fr/bostan/publications/BoDu09.pdf#page=5",
+      "https://dlmf.nist.gov/draft1/1.13",
+      "https://mathoverflow.net/questions/440240/a-bialternant-formula-for-wronskian",
+      "https://www.researchgate.net/publication/388231803_On_Gegenbauer_polynomials_and_Wronskian_determinants_of_trigonometric_functions",
+      "https://en.wikipedia.org/wiki/Determinant",
+      "https://www.academia.edu/27755847/A_block_Hankel_generalized_confluent_Vandermonde_matrix",
+      "https://www.mathprobvault.com/navigation/algebra/linear-algebra/matrices-determinants/determinants/wronskian",
+      "https://www.mdpi.com/2075-1680/13/9/589",
+      "https://www.researchgate.net/publication/352483441_Determinantal_evaluation_of_four_Wronskian_matrices",
+      "https://set-p-dsb-zomercursus-latest.cloud-ext.icts.kuleuven.be/differentialequations/main/linearHigherOrder/linearHigherOrderExercises",
+      "https://ru.wikipedia.org/wiki/%D0%92%D1%80%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D0%B0%D0%BD",
+      "https://www.youtube.com/watch?v=GG54SsHc1EA",
+      "https://www.youtube.com/watch?v=bTeWAkfPbYY"
+    ]
+  },
+  {
+    "batch": 7,
+    "UTC_minute": "2026-12-30 05:42",
+    "queries": [
+      "\"Vassilis G. Papanicolaou\" \"Generalized (or Confluent) Vandermonde Determinants\" pdf NTUA",
+      "\"Vandermonde\" \"Wronskian\" Papanicolaou confluent \"Wronskian\" PDF site:ntua.gr",
+      "\"confluent Vandermonde\" Wronskian exponential polynomials \"Papanicolaou\" determinant solutions"
+    ],
+    "hits": [
+      "https://www.scribd.com/document/1033962282/Confluent-Vandermonde-02",
+      "https://cosec.nju.edu.cn/_upload/article/files/01/4c/5090bdb549e289bbfb8847253066/cb1e09ad-055e-4746-849e-99cb4b78a6ea.pdf#page=19",
+      "https://ring-theory-japan.com/cjk2019/pdf/abstract/Nielsen.pdf#page=1",
+      "https://mathdept.byu.edu/~pace/CoefficientsNilpotent_web.pdf#page=29"
+    ]
+  },
+  {
+    "batch": 8,
+    "UTC_minute": "2026-12-30 05:42",
+    "queries": [
+      "\"Gaussian\" \"Wronskian\" \"scale mixture\" determinant Chebyshev tangent \"confluent\" Gaussian dilates CDF nondegenerate",
+      "\"normal-scale\" \"Wronskian\" minimax Gaussian scale mixtures generalized determinant z monomial equation solutions proof Li 2026 before:2026-12-31",
+      "\"2611.32270\" conjecture solution proof arXiv blog Zenodo Li \"Wronskian\" -site:arxiv.org -site:cran.r-project.org -site:r-universe.dev",
+      "\"tangent-Wronskian\" \"Li\" cofactor -site:arxiv.org -site:arxiv.cnoctave.top -site:borowiecki.dev"
+    ],
+    "hits": [
+      "https://borowiecki.dev/pdf/2611.32270#page=21",
+      "https://borowiecki.dev/pdf/2611.32270#page=7",
+      "https://borowiecki.dev/pdf/2611.32270#page=6",
+      "https://arxiv.cnoctave.top/pdf/2611.32270#page=6",
+      "https://borowiecki.dev/pdf/2611.32270#page=3",
+      "https://arxiv.cnoctave.top/pdf/2611.32270#page=27",
+      "https://www.scribd.com/document/434008784/m255-notes-2019",
+      "https://en.wikipedia.org/wiki/Determinant"
+    ]
+  },
+  {
+    "batch": 9,
+    "UTC_minute": "2026-12-30 05:42",
+    "queries": [
+      "\"2611.32270\" proof paper conjecture solution site:hexagonmath.org OR site:research.luminaryoddities.org OR site:lefttosolve.com OR site:github.com OR site:zenodo.org",
+      "\"logistic-normal integral\" \"conjecture\" \"Wronskian\" site:github.com OR site:zenodo.org OR site:research.luminaryoddities.org OR site:hexagonmath.org",
+      "\"tangent-Wronskian\" \"proof\" (Li OR \"Gaussian\") \"Vandermonde\" -site:arxiv.cnoctave.top -site:borowiecki.dev"
+    ],
+    "hits": [
+      "https://en.wikipedia.org/wiki/Vandermonde_matrix",
+      "https://mathoverflow.net/questions/29252/geometric-proof-of-the-vandermonde-determinant/216281",
+      "https://mathoverflow.net/questions/29252/geometric-proof-of-the-vandermonde-determinant",
+      "https://de.scribd.com/doc/295744662/N-Finizio-G-Ladas-an-Introduction-to-Differen-BookFi-org",
+      "https://www.scribd.com/document/953424343/Funadamentals-of-ODE",
+      "https://mathoverflow.net/questions/29252/geometric-proof-of-the-vandermonde-determinant/165379",
+      "https://mathoverflow.net/questions/29252/geometric-proof-of-the-vandermonde-determinant/166235",
+      "https://github.com/gecrooks/PhysicsAI/blob/main/dft-moment-body/paper/main.tex",
+      "https://www.researchgate.net/publication/392198242_Etudes_on_the_methods_of_designing_efficient_circuits",
+      "https://centipedia.org/articles/vandermonde-matrix"
+    ]
+  },
+  {
+    "batch": 10,
+    "UTC_minute": "2026-12-30 05:42",
+    "queries": [
+      "\"Ruijie Li\" \"logistic-normal\" minimax December 2026 article tangent Wronskian preprint extension Li Monahan",
+      "\"Ruijie Li\" logistic normal \"minimax\" GitHub revised paper 2026 proof author site:arxiv.org OR site:github.com OR site:osf.io OR site:zenodo.org",
+      "\"logistic-normal integral\" \"Li\" \"Wronskian\" site:arxiv.org OR site:arxiv.org/html OR site:semanticscholar.org OR site:openalex.org \"2611.32270\""
+    ],
+    "hits": [
+      "https://arxiv.org/abs/2611.32270",
+      "https://borowiecki.dev/pdf/2611.32270#page=1",
+      "https://brieger.esalq.usp.br/CRAN/web/packages/LogisNormIntegral/LogisNormIntegral.pdf#page=2",
+      "https://brieger.esalq.usp.br/CRAN/web/packages/LogisNormIntegral/LogisNormIntegral.pdf#page=1",
+      "https://cran.r-universe.dev/LogisNormIntegral/doc/manual.pdf#page=2",
+      "https://cran.stat.auckland.ac.nz/web/packages/LogisNormIntegral/index.html",
+      "https://arxiv.cnoctave.top/abs/2611.32270",
+      "https://dirk.eddelbuettel.com/cranberries/cran/new/",
+      "https://cran.r-universe.dev/articles/LogisNormIntegral/certified-minimax.html",
+      "https://cran.r-universe.dev/LogisNormIntegral/doc/manual.html",
+      "https://stat.ethz.ch/CRAN/web/packages/LogisNormIntegral/refman/LogisNormIntegral.html",
+      "https://cran.stat.unipd.it/web/packages/LogisNormIntegral/readme/README.html",
+      "https://cran.ms.unimelb.edu.au/web/packages/LogisNormIntegral/refman/LogisNormIntegral.html",
+      "https://arxiv.itsnick.co/new/math.ST",
+      "https://cran.r-universe.dev/LogisNormIntegral/citation.html",
+      "https://arxiv-troller.com/paper/3398759/",
+      "https://scirate.com/search?q=au%3ALi_R+in%3Astat"
+    ]
+  },
+  {
+    "batch": 11,
+    "UTC_minute": "2026-12-30 05:45",
+    "queries": [
+      "\"Confluent_Vandermonde\" \"papanico\" determinant pdf math.ntua.gr vandermonde Papanicolaou",
+      "\"math.ntua.gr\" \"Confluent\" \"Vandermonde\" filetype:pdf",
+      "\"Generalized (or confluent) Vandermonde determinants\" Papanicolaou link math.ntua.gr.pdf"
+    ],
+    "hits": [
+      "https://www.scribd.com/document/1033962282/Confluent-Vandermonde-02",
+      "https://cosec.nju.edu.cn/_upload/article/files/01/4c/5090bdb549e289bbfb8847253066/cb1e09ad-055e-4746-849e-99cb4b78a6ea.pdf#page=19",
+      "https://mathdept.byu.edu/~pace/CoefficientsNilpotent_web.pdf#page=29",
+      "https://nhigham.com/2021/page/2/"
+    ]
+  }
+]

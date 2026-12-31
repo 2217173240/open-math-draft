@@ -1,0 +1,28 @@
+Solution_Full.lean e17e3e085ed08a981501a7420c7d9cd55e6d086fa2cce8ff4e691980d33db587
+verify.sh 1ead5130f1e9ad18ac4cf15cc15343714df8d868935f5dddba18533c12ebedfd
+check-lean.sh d533d308bea8c678980edfaf9a621bb8adcf2898a3293dc4f7fb94598b29cb79
+tests/audit.py b46b8206f9aecf9aa6dfb55b982d6a1436e9af153e076d7366d802651c65f285
+tests/exact.py 9e5d42ecc9c146b8a5ea010cb3f5958d5e3bfb3ad66c77ac83653446ba733ef7
+tests/locked.py ff72f5c8002bd3c3fba2468bbb8e79421feef81bf0e49ed05853aa143977cebd
+paper/check.sh 6289a37ce9f05bda6ccb8591fb244b1bc7fbcb63e540692deda1642ad1c68de5
+paper/lee.tex 4a0bced435a09c0afa15798e79ac0a2e85409bd3838c7d17a5d754d9e4df5159
+tests/pages.sha256 f08c4f411f0a9b9f4c52d1c9171ade9d96ea6b071012b26f24145e80df8da5b4
+paper/lee.pdf 16cc17329a80d00bcd4531f2c41f3b6ae49b450519dde066d9cf60b3055f6247
+paper/lee.log fda8d86a6de58643fcb10f87b9070790697ac83dceea79484d0b2d5cc372bda9
+paper/build.log 7fc9935111a162babd28ced541f47034dd9f9b27340135cccdfc07e38a11a5d0
+Lee TeX and PDF 9959f1ccfc0415d8c168473135f5a3e0cd3c365924dc7431dd947686440ffb38 804ef6c131fdacd436a7e32879e928648313cb4d80e2b952998fe33eeac7330e
+page 1 269ffdc07c90ca188097b057a14e9f4147750ee4c279046b61ca16add7c6117a
+page 2 61f23a94be905bf4d4e7fa30e4f8c6d9a3d425901c5e42f0ef8309548bcd8b3c
+page 3 376bae30a40e93ef19d964c6a38bdb34af9b129b626dd09d42645050b8bb43e0
+page 4 1a3c925bb03f9ed7c9389796984c05577a0b771395e1226bd5cba46ad999480f
+page 5 8d113d9bfb6bde782088a94b044f8456b898dbe8d4c76d2e8b646b6f948c3aef
+page 6 33683639aec5ac4772c68336350dfb89a8ecc999ca719d27bb513ca6b89e4789
+page 7 5adc07417a0987c9f9264be6f06b80aeb9412dcc19cb0ebcbf96fb4266afacf4
+page 8 54d17df9f37ed7860648131c43b75779ada68cf522143e92616ec1268c716fba
+. build.log no diagnostic, only []
+. lee.log no diagnostic, only ['Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)']
+audit_support/replay build.log no diagnostic, only []
+audit_support/replay lee.log no diagnostic, only ['Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)']
+command leaders Counter({'#print': 188, 'private': 174, 'theorem': 119, 'def': 56, 'import': 30, 'open': 19, 'end': 17, 'omit': 13, 'abbrev': 11, 'variable': 8, 'namespace': 7, 'section': 6, 'noncomputable': 6}) public Counter({'theorem': 119, 'def': 58, 'abbrev': 11}) private Counter({'lemma': 117, 'def': 27, 'theorem': 25, 'abbrev': 4, 'structure': 1})
+Every ordered axiom report matched, no unmatched diagnostics. LeeSolution.disproof
+Integrability via nonzero values at [3473, 3944, 4174]

@@ -1,0 +1,34 @@
+Rational enclosures for d = 1/2, true infinite tail
+n=  64  0.910177 < n theta_n < 0.916093    1.087274 < n R_n < 1.095736
+n= 256  0.882213 < n theta_n < 0.883663    1.044709 < n R_n < 1.046748
+n=1024  0.868159 < n theta_n < 0.868519    1.022596 < n R_n < 1.023096
+n=4096  0.861106 < n theta_n < 0.861196    1.011354 < n R_n < 1.011479
+Rational enclosures for the implicit limit
+d=1/10  3.170280229973 < u < 3.170280229974    proposed = 9
+d= 1/4  1.847432010975 < u < 1.847432010976    proposed = 3
+d= 1/2  0.854032656598 < u < 0.854032656599    proposed = 1
+d= 3/4  0.322289954113 < u < 0.322289954114    proposed = 1/3
+d=9/10  0.110544725049 < u < 0.110544725050    proposed = 1/9
+note: Running TeX ...
+note: Rerunning TeX because "power-law.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `power-law.log` (7.0068359375 KiB)
+note: Writing `power-law.pdf` (51.4189453125 KiB)
+note: Skipped writing 1 intermediate files (use --keep-intermediates to keep them)
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'SavchenkoPower.normalizer_eq_zeta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SavchenkoPower.normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SavchenkoPower.full_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SavchenkoPower.ratio_as_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SavchenkoPower.root_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SavchenkoPower.theta_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SavchenkoPower.ratio_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SavchenkoPower.kernel_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SavchenkoPower.kernel_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SavchenkoPower.root_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SavchenkoPower.corrected_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SavchenkoPower.strict_limsup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SavchenkoPower.not_proposed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SavchenkoPower.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+14 public theorems checked. No unexpected Lean output.
+Exact enclosures, two-page Tectonic output, Lean elaboration and all public dependencies checked.

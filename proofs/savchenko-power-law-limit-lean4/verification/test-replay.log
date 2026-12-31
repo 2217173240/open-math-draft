@@ -1,0 +1,11 @@
+Rational enclosures for d = 1/2, true infinite tail
+n=  64  0.910177 < n theta_n < 0.916093    1.087274 < n R_n < 1.095736
+n= 256  0.882213 < n theta_n < 0.883663    1.044709 < n R_n < 1.046748
+n=1024  0.868159 < n theta_n < 0.868519    1.022596 < n R_n < 1.023096
+n=4096  0.861106 < n theta_n < 0.861196    1.011354 < n R_n < 1.011479
+Rational enclosures for the implicit limit
+d=1/10  3.170280229973 < u < 3.170280229974    proposed = 9
+d= 1/4  1.847432010975 < u < 1.847432010976    proposed = 3
+d= 1/2  0.854032656598 < u < 0.854032656599    proposed = 1
+d= 3/4  0.322289954113 < u < 0.322289954114    proposed = 1/3
+d=9/10  0.110544725049 < u < 0.110544725050    proposed = 1/9

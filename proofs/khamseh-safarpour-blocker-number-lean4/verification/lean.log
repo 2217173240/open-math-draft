@@ -1,0 +1,5 @@
+'Khamseh.fractional_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Khamseh.exact_fractional_number' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Khamseh.blocker_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Khamseh.blocker_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Khamseh.exact_blocker_number' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,113 @@
+[
+  {
+    "now": "2026-12-30 09:21:10 UTC",
+    "qs": [
+      "\"Seokbin Lee\" \"Hornich\" \"Nakano\" conjecture site:github.com OR site:arxiv.org OR site:research.luminaryoddities.org",
+      "\"2610.23785\" \"6.6\" Hornich Hlawka Nakano counterexample variable exponent isometric L1",
+      "\"Hornich-Hlawka\" \"variable exponents\" near constant Nakano inequality Sobolev spaces robust exponents",
+      "\"Seokbin Lee\" GitHub homepage mathematics preprints Seokbin Hlawka"
+    ],
+    "links": [
+      "Constructions and reductions on the Hornich-Hlawka inequality and its generalizations (https://arxiv.org/abs/2610.23785)",
+      "Constructions and reductions on the Hornich-Hlawka inequality and its generalizations (https://pith.science/paper/2610.23785)",
+      "Classification of Hornich–Hlawka Nakano spaces (https://www.emergentmind.com/open-problems/classification-hornich-hlawka-nakano-spaces)",
+      "Variable-exponent Lebesgue spaces and the Hornich–Hlawka inequality | trureturing (https://www.trureturing.org/research/marinescu-niculescu-2024-variable-exponent-hornich-hlawka/)",
+      "The Hlawka-Schatten inequality: an exposition of recent progress (https://borowiecki.dev/abs/2611.30356)",
+      "Constructions and reductions on the Hornich-Hlawka inequality and its generalizations (https://borowiecki.dev/abs/2610.23785)",
+      "Seokbin Lee | aco.gatech.edu | Georgia Institute of Technology | Atlanta, GA (https://aco25.gatech.edu/users/seokbin-lee)",
+      "User Seokbin Lee - Mathematics Stack Exchange (https://math.stackexchange.com/users/seokbin-lee)",
+      "A New Look at the Hornich-Hlawka Inequality (https://link.springer.com/article/10.1007/s00025-025-02464-9)",
+      "The Hlawka-Schatten inequality: an exposition of recent progress (https://scixplorer.org/abs/2026arXiv261130356L/abstract?ads_compat=1&fromADS=true)",
+      "User Seokbin Lee - English Language & Usage Stack Exchange (https://english.stackexchange.com/users/315145/seokbin-lee)",
+      "User Seokbin Lee - Computer Science Stack Exchange (https://cs.stackexchange.com/users/84732/seokbin-lee)",
+      "Jose Acevedo - Personal Website (https://jgacevedoh.github.io/)"
+    ]
+  },
+  {
+    "now": "2026-12-30 09:14:46 UTC",
+    "qs": [
+      "\"Nakano spaces\" \"Hornich\" inequality power nearly constant disproof Seokbin Lee conjecture 6.6",
+      "\"Hornich-Hlawka\" \"variable exponent\" inequality analytical proof near one trureturing Sobolev",
+      "\"Nakano spaces\" isometrically embedded in L1 mixed powers equivalent zonoids unit ball Luxemburg negative type",
+      "\"Musielak-Orlicz\" \"isometric\" embedding in L1 variable exponents quadrilateral spaces"
+    ],
+    "links": [
+      "alherk.dvi (https://cmuc.karlin.mff.cuni.cz/pdf/cmuc9401/alherk.pdf#page=7)",
+      "Variable-exponent Lebesgue spaces and the Hornich–Hlawka inequality | trureturing (https://www.trureturing.org/research/marinescu-niculescu-2024-variable-exponent-hornich-hlawka/)",
+      "alherk.dvi (https://cmuc.karlin.mff.cuni.cz/pdf/cmuc9401/alherk.pdf#page=1)",
+      "Gateaux Differentiable Norms in Musielak-Orlicz Spaces (https://www.math.bas.bg/infres/MathBalk/MB-20/MB-20-299-313.pdf#page=13)",
+      "*Hidegoro Nakano*　　　　　　　　　　　　　　　　　　　　　　　　　119 (https://www.diva-portal.org/smash/get/diva2%3A1001415/FULLTEXT01.pdf#page=21)",
+      "### 2.3. Nakano spaces \\( (https://projecteuclid.org/journals/journal-of-integral-equations-and-applications/volume-15/issue-3/Fredholmness-of-Singular-Integral-Operators-with-Piecewise-Continuous-Coefficients-on/10.1216/jiea/1181074970.pdf#page=6)",
+      "with variable exponents SPIN Springer’s internal project number, if known – Monograph – (https://www.academia.edu/127365864/with_variable_exponents_SPIN_Springer_s_internal_project_number_if_known_Monograph_)",
+      "A New Look at the Hornich-Hlawka Inequality (https://link.springer.com/article/10.1007/s00025-025-02464-9)",
+      "On some geometric properties of generalized Orlicz&#x2013;Lorentz sequence spaces (https://www.sciencedirect.com/science/article/pii/S001935771200122X/pdf#page=3)",
+      "Note on Order-Isomorphic Isometric Embeddings of Some Recent Function Spaces (https://www.researchgate.net/publication/267157410_Note_on_Order-Isomorphic_Isometric_Embeddings_of_Some_Recent_Function_Spaces)",
+      "The τ-fixed point property for left reversible semigroups (https://link.springer.com/article/10.1186/s13663-015-0357-7)",
+      "Asymptotically isometric copies of c<sub>0</sub> in Musielak-Orlicz spaces | Opuscula Mathematica (https://opuscula.agh.edu.pl/archives/vol-34-2014/vol-1/10/)",
+      "A new class of double phase variable exponent problems: Existence and uniqueness (https://www.sciencedirect.com/science/article/abs/pii/S0022039622002078)",
+      "Constructions and reductions on the Hornich-Hlawka inequality and its generalizations (https://pith.science/paper/2610.23785)",
+      "Variable-exponent Hornich–Hlawka refutation · trureturing knowledge (https://www.trureturing.org/knowledge/node/436304dd64d3217124df026564df0bc4cc80ce5e28d2c380094c6130432d3068/)"
+    ]
+  },
+  {
+    "now": "2026-12-30 09:14:50 UTC",
+    "qs": [
+      "\"Seokbin Lee\" math github \"Hlawka\" preprints TheNitromeFan",
+      "\"2610.23785\" \"conjecture\" solution Hlawka \"Lee\" zonoids near one",
+      "\"Nakano\" \"Hlawka\" site:github.com OR site:worldresearchstate.com OR site:hexagonmath.org OR site:research.luminaryoddities.org",
+      "\"analytic\" \"Hornich-Hlawka\" \"Sobolev\" counterexamples site:github.com OR site:trureturing.org"
+    ],
+    "links": [
+      "The Hlawka-Schatten inequality: an exposition of recent progress (https://borowiecki.dev/abs/2611.30356)",
+      "Constructions and reductions on the Hornich-Hlawka inequality and its generalizations (https://borowiecki.dev/abs/2610.23785)",
+      "The Hlawka-Schatten inequality: an exposition of recent progress (https://scixplorer.org/abs/2026arXiv261130356L/abstract?ads_compat=1&fromADS=true)",
+      "Constructions and reductions on the Hornich-Hlawka inequality and its generalizations (https://pith.science/paper/2610.23785)",
+      "Classification of Hornich–Hlawka Nakano spaces (https://www.emergentmind.com/open-problems/classification-hornich-hlawka-nakano-spaces)",
+      "Endpoint Hornich–Hlawka property of ℓp0(3) (https://www.emergentmind.com/open-problems/endpoint-hornich-hlawka-property-lp0-three)",
+      "Hornich–Hlawka failure for three-dimensional ℓp spaces (https://www.emergentmind.com/open-problems/hornich-hlawka-failure-lp3-subcritical-exponents)",
+      "Hornich–Hlawka open problems | MathDB (https://mathdb.com/p/m64b317eba95/hornich-hlawka-open-problems)",
+      "The Hlawka-Schatten inequality: an exposition of recent progress (https://slimjectvitamins.com/accel-vitamin-b-complex-capsules/?_=%2Fabs%2F2611.30356%23CD3DgejCa2b3OIySVEszRQc%3D)",
+      "Constructions and reductions on the Hornich-Hlawk… - arXiv (https://arxiv-troller.com/paper/3348126/)",
+      "The Hlawka-Schatten inequality: an exposition of recent progress (https://arcxiv.org/abs/2611.30356)",
+      "AI-assisted results in the 19 Oct 2026 arXiv listing | Post-Cutoff (https://postcutoff.com/e/2026-10-19-ai-assisted-results-october-19-listing/)",
+      "The Hlawka-Schatten inequality: an exposition of recent progress (https://borowiecki.dev/pdf/2611.30356#page=1)"
+    ]
+  },
+  {
+    "now": "2026-12-30 09:20:58 UTC",
+    "qs": [
+      "\"Nakano\" \"Hornich-Hlawka\" \"constant\" conjecture not constant quadrilateral norm variable exponent disproof",
+      "\"Luxemburg\" \"Hornich\" isometric L1 power sums Luxemburg gauges zonoid norm quadrilateral Hlawka",
+      "\"Seokbin Lee\" \"Hornich\" Nakano site:github.com OR site:alphaxiv.org OR site:zenodo.org OR site:prove2.me",
+      "\"Hlawka\" \"variable-exponent\" disproof counterexample near-constant Nakano closed band"
+    ],
+    "links": [
+      "Constructions and reductions on the Hornich-Hlawka inequality and its generalizations (https://arxiv.cnoctave.top/pdf/2610.23785#page=26)",
+      "Constructions and reductions on the Hornich-Hlawka inequality and its generalizations (https://pith.science/paper/2610.23785)",
+      "Constructions and reductions on the Hornich-Hlawka inequality and its generalizations (https://arxiv.cnoctave.top/pdf/2610.23785#page=25)",
+      "Constructions and reductions on the Hornich-Hlawka inequality and its generalizations (https://arxiv.cnoctave.top/pdf/2610.23785#page=27)",
+      "Constructions and reductions on the Hornich-Hlawka inequality and its generalizations (https://arxiv.cnoctave.top/pdf/2610.23785#page=1)",
+      "Variable-exponent Lebesgue spaces and the Hornich–Hlawka inequality | trureturing (https://www.trureturing.org/research/marinescu-niculescu-2024-variable-exponent-hornich-hlawka/)",
+      "Constructions and reductions on the Hornich-Hlawka inequality and its generalizations (https://arxiv.cnoctave.top/pdf/2610.23785#page=3)",
+      "Variable-exponent Hornich–Hlawka refutation · trureturing knowledge (https://www.trureturing.org/knowledge/node/436304dd64d3217124df026564df0bc4cc80ce5e28d2c380094c6130432d3068/)"
+    ]
+  },
+  {
+    "now": "2026-12-30 09:21:02 UTC",
+    "qs": [
+      "\"Seokbin Lee\" \"Hlawka\" Nakano site:github.io OR site:gatech.edu",
+      "\"Hornich-Hlawka\" \"near\" analytic \"Sobolev\" exponent trureturing \"constant\" problem 4",
+      "\"Nakano space\" \"negative type\" \"isometric\" \"L1\" mixed unit ball Banach geometry isometric subspace L1 Koldobsky",
+      "\"Nakano\" \"quadrilateral spaces\" Banach Hlawka inequality essential constancy nonconstant powers"
+    ],
+    "links": [
+      "Classical Analysis and ODEs · Papers · Peer Revenue (https://peerrevenue.com/papers/math.CA?before=2026-10-17_2610.24465)",
+      "Research notes - trureturing — Discovering truth (https://the-omega-institute.github.io/trureturing-mdbook/Library/Weil/suzuki2026screwgeometricwindowsadmitexponential.html)",
+      "Real-quadratic Hecke construction and the complete golden tower - trureturing — Discovering truth (https://the-omega-institute.github.io/trureturing-mdbook/Library/notes/tanaka2026maass.html)",
+      "Discrete and convex geometry · Luminary Research Archive (https://research.luminaryoddities.org/list/math/discrete-convex-geometry)",
+      "The Tenth Congress of Romanian Mathematicians (https://www.imar.ro/~congmatro10/interactiveprogram.html)",
+      "Functional Analysis Oct 2026 (https://borowiecki.dev/list/math.FA/2026-10?show=50&skip=150)",
+      "Concepts | Babel Bible (https://babelbible.org/concepts)"
+    ]
+  }
+]

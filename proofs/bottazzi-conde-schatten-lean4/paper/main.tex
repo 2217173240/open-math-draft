@@ -1,0 +1,311 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=25mm,top=26mm,bottom=23mm,headheight=16pt,headsep=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Schatten admissibility for power-mean symmetric moduli},pdfauthor={}}
+\definecolor{ink}{RGB}{20,63,79}
+\definecolor{muted}{RGB}{67,88,98}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{muted}\textsc{Power-mean symmetric moduli}}
+\fancyhead[R]{\small\color{muted}Schatten admissibility}
+\fancyfoot[L]{\small\color{muted}Research note \enspace / \enspace 30 December 2026}
+\fancyfoot[R]{\small\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlength{\emergencystretch}{1.5em}
+\raggedbottom
+\newcommand{\head}[2]{\par{\color{ink}\Large\bfseries #1\quad #2\par}\vspace{3pt}}
+\newcommand{\topic}[1]{\par\smallskip{\color{ink}\bfseries #1.}\enspace}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\M}{\mathbb M}
+\newcommand{\C}{\mathbb C}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\sym}[1]{A_p(#1)}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\fref}[1]{\texttt{\small #1}}
+\begin{document}
+{\color{ink}\LARGE\bfseries Schatten admissibility for\\[2pt]power-mean symmetric moduli\par}
+\vspace{5pt}
+\textit{An exact trace-norm counterexample and a classification in dimension at least three}
+
+\topic{Question}
+For \(X\in\M_n(\C)\) write \( |X|=(X^*X)^{1/2}\), using the positive square root.
+For \(1\le p<\infty\) consider
+\[
+  \sym{X}=\frac{|X|^p+|X^*|^p}{2},\qquad
+  M_p(X)=\sym{X}^{1/p},\qquad F_{p,q}(X)=\norm{M_p(X)}_q .
+\]
+Powers of positive matrices act on their eigenvalues. Here
+\(\norm{Y}_q=(\Tr |Y|^q)^{1/q}\) for \(1\le q<\infty\), and
+\(\norm{Y}_\infty\) is the Euclidean operator norm. Let \(Q_n(p)\) consist
+of those \(q\in[1,\infty]\) for which \(F_{p,q}\) is subadditive on all
+of \(\M_n(\C)\). Does \(1\in Q_n(p)\) always hold for \(1<p<2\) and
+\(n\ge2\)? This is the trace question in [1, Problem 4.18(c)],
+[2, \S6, Question 1] and [3, \S7, Question 1(ii)].
+
+\topic{Theorem 1}
+The answer is negative. Set \(F=F_{3/2,1}\) and take
+\[
+ X_\pm=\begin{pmatrix}0&1&0\\0&0&1024\\1&\pm15/4&0\end{pmatrix},
+ \qquad X_0=\tfrac12(X_++X_-).
+\]
+Then
+\[
+ F(X_0)-F(X_\pm)>\frac{193}{2550}>\frac3{40},\qquad
+ F(X_++X_-)>F(X_+)+F(X_-)+\frac3{20}.
+\]
+The proof on the next page is independent of the general classification.
+
+\topic{Theorem 2}
+For every \(n\ge3\) and \(1\le p<\infty\) with \(p\ne2\),
+\[
+ \boxed{\displaystyle Q_n(p)=\{p\}.}
+\]
+Consequently the set in [1, Problem 4.18(a)] is a degenerate interval,
+and the nondegenerate interval in part (b) cannot occur. For \(1<p<2\)
+the trace inequality fails in \emph{every} dimension at least three.
+These statements leave the separate endpoint \(1\in Q_2(p)\) undecided.
+
+\topic{Scope}
+The arithmetic case appears in [1,3], and [3] gives a stronger
+all-norm rigidity result for \(p>2\). We include proofs in these ranges
+to give one self-contained classification. The intermediate range
+\(1<p<2\) is the focus here. The operator-norm obstruction in [2,4] alone
+does not decide the trace question.
+
+\topic{Reduction}
+Positivity gives \(|M_p(X)|=M_p(X)\), so for finite \(q\),
+\(F_{p,q}(X)^q=\Tr \sym{X}^{q/p}\), and for \(q=\infty\) we have
+\(F_{p,\infty}(X)^p=\norm{\sym{X}}_\infty\).
+The definitions give \(F_{p,q}(cX)=|c|F_{p,q}(X)\).
+Thus a convex combination with value strictly above both endpoints
+contradicts subadditivity. Appending a zero block preserves these values
+and sums, so every failure in dimension three extends to all \(n\ge3\).
+
+\newpage
+\head{1}{The three-dimensional calculation}
+For \(L>0\) and \(x,z\in\RR\) put
+\[
+ X(x,z,L)=\begin{pmatrix}x&1&0\\0&0&L\\1&z&0\end{pmatrix},
+ \qquad B=\begin{pmatrix}x&1\\1&z\end{pmatrix},\qquad w=L^p/2.
+\]
+Direct multiplication places \(B^2\) on coordinates \(1,2\) of \(X^*X\)
+and on \(1,3\) of \(XX^*\), with \(L^2\) in each remaining position.
+Since \(((X^*X)^{1/2})^p=(X^*X)^{p/2}\), writing
+\((B^2)^{p/2}=\left(\begin{smallmatrix}a&2b\\2b&d\end{smallmatrix}\right)\)
+gives
+\[
+ \sym{X(x,z,L)}=R(a,b,w+d/2),\qquad
+ R(a,b,h)=\begin{pmatrix}a&b&b\\b&h&0\\b&0&h\end{pmatrix}.
+\]
+At \(x=z=0\) this is \(\diag(1,w+1/2,w+1/2)\). At
+\(x=0,\ z=\sigma\,15/4\) with \(\sigma=\pm1\), the orthogonal vectors
+\((1,4\sigma)^t,(-4\sigma,1)^t\) are eigenvectors of \(B^2\) with
+eigenvalues \(16,1/16\). Both have squared length \(17\). Hence, for
+\(u=16^{p/2}\), \(v=16^{-p/2}\),
+\[
+ a=\frac{u+16v}{17},\qquad d=\frac{16u+v}{17},\qquad
+ b=\sigma\,\frac{2(u-v)}{17}.
+ \tag{1}
+\]
+Moving the signed entry from \(z\) to \(x\) interchanges \(a,d\) because
+the coordinate swap conjugates \(B\), hence also \((B^2)^{p/2}\).
+
+\topic{Diagonal Jensen inequality}
+For a Hermitian \(T=U\diag(\lambda_j)U^*\),
+\(T_{ii}=\sum_j |U_{ij}|^2\lambda_j\). The row and column sums of the
+weights equal one. Applying scalar Jensen to each row and summing gives
+\(\Tr f(T)\le\sum_i f(T_{ii})\) for concave \(f\) on the spectral interval,
+with the reverse inequality for convex \(f\).
+
+\topic{Proof of Theorem 1}
+Take \(p=3/2,\ L=1024\). Then \(u=8,\ v=1/8,\ w=16384\), so
+\(a=10/17,\ d=1025/136,\ b=\pm63/68\). Let \(H=w+1/2\),
+\(K=w+1025/272\). The diagonal midpoint and concavity give
+\[
+ F(X_0)=1+2H^{2/3},\qquad
+ F(X_\pm)\le (10/17)^{2/3}+2K^{2/3}.
+\]
+Now \((10/17)^2<(3/4)^3\) and \(K>H>25^3\).
+For \(s=K^{1/3},\ t=H^{1/3}\) one has
+\(2(s^2+st+t^2)\ge75(s+t)\), as follows by adding the three inequalities
+\(2s^2\ge50s,\ 2t^2\ge50t,\ 2st\ge25(s+t)\).
+Multiplication by \(s-t\) yields
+\(75(K^{2/3}-H^{2/3})\le2(K-H)\). Therefore
+\[
+ F(X_0)-F(X_\pm)>\frac14-\frac{4}{75}(K-H)
+ =\frac{193}{2550}>\frac3{40}.
+\]
+Homogeneity at the midpoint proves the claimed strict violation. \(\square\)
+
+\newpage
+\head{2}{Exclusion when \(1\le p<2\)}
+Keep \(a,d\) from (1) and put \(b=2(u-v)/17\).
+The two distinct numbers \(16,1/16\) have weighted mean one with
+weights \(1/17,16/17\). Strict concavity of \(s^{p/2}\) gives \(0<a<1\).
+We may prescribe any \(w>0\) by choosing \(L=(2w)^{1/p}\).
+Write \(H=w+1/2\). For finite \(q\), let \(r=q/p\).
+The midpoint \(X(0,0,L)\) has \(q\)-th power of its value equal to
+\(1+2H^r\).
+
+\topic{Smaller outer exponents}
+If \(1\le q<p\), use \(X(0,\pm15/4,L)\).
+By diagonal Jensen the \(q\)-th power at each endpoint is at most
+\[
+ a^r+2(w+d/2)^r\le a^r+2w^r+d\,w^{r-1}.
+\]
+The second inequality follows by replacing
+\((w+d/2)^{r-1}\) by \(w^{r-1}\) in
+\((w+d/2)(w+d/2)^{r-1}\).
+Choose \(w^{1-r}>d/(1-a^r)\). The resulting bound is strictly less than
+\(1+2w^r<1+2H^r\). This already excludes the trace norm whenever \(1<p<2\).
+
+\topic{Larger outer exponents}
+Use \(X(\pm15/4,0,L)\), so that the two large diagonal entries now
+contain \(a/2\). Put
+\[
+ \delta=(1-a)/4,\qquad t=a/2+\delta<1/2,\qquad C=d+2b^2/\delta .
+\]
+For either sign of \(b\), the positive semidefinite order gives
+\[
+ R(d,b,w+a/2)\ \le\ \diag(C,w+t,w+t).
+ \tag{2}
+\]
+Indeed, the difference is \(V^*V/\delta\), where \(V\) has rows
+\((b,-\delta,0)\) and \((b,0,-\delta)\).
+
+For \(0\le A\le D\) and \(s>0\), one has \(\Tr A^s\le\Tr D^s\).
+For \(s\ge1\), take diagonal entries in an eigenbasis of \(A\), use
+scalar monotonicity, then convex diagonal Jensen for \(D\).
+For \(s\le1\) take an eigenbasis of \(D\) and use concave diagonal
+Jensen for \(A\) first. The largest eigenvalue is also monotone by the
+Rayleigh quotient.
+
+If \(p<q<\infty\), (2) bounds the endpoint moments by \(C^r+2(w+t)^r\).
+Since \(r-1>0\), factoring one copy of each base gives
+\[
+ H^r-(w+t)^r\ \ge\ (1/2-t)(w+t)^{r-1}\ \ge\ (1/2-t)w^{r-1}.
+\]
+Choose \(w^{r-1}>C^r/(1/2-t)\) to get strict failure at the midpoint.
+For \(q=\infty\), take \(w=C\). The largest eigenvalue in (2) is at
+most \(w+t<H\), while the midpoint has an eigenvalue \(H\).
+This proves all the required exclusions below \(p=2\).
+
+\newpage
+\head{3}{Exclusion when \(p>2\)}
+Strict convexity in (1) now gives \(a>1\).
+Choose \(y>1\) with \(y^p<a\), set \(s=1/y\), and write \(m=1-s\). Both weights
+are positive. Put \(v_0=y^p\), \(T=(15/(4m))^p\), and define
+\[
+ Y=\begin{pmatrix}0&y&0\\0&0&L\\y&0&0\end{pmatrix},\qquad
+ Z(x,z)=\begin{pmatrix}x/m&0&0\\0&0&L\\0&z/m&0\end{pmatrix}.
+\]
+Then \(X(x,z,L)=sY+mZ(x,z)\).
+Writing \(D(c,h)=\diag(c,h,h)\), the two diagonal Gram matrices for each
+endpoint give
+\[
+ \begin{aligned}
+ \sym{Y}&=D(v_0,w+v_0/2),\\
+ \sym{Z(0,15/4)}&=D(0,w+T/2),\\
+ \sym{Z(15/4,0)}&=D(T,w).
+ \end{aligned}
+\]
+We compare the value at this convex combination to both endpoint values.
+
+\topic{Smaller outer exponents}
+Let \(r=q/p<1\) and use \(x=0,\ z=15/4\). Put
+\(\varepsilon=(a-v_0)/2\), \(K=2b^2/\varepsilon\) and \(w=W+K\), with \(W>0\).
+A lower bound follows from the same square-completion idea as (2),
+\[
+ D(a-\varepsilon,W+d/2)\le R(a,b,w+d/2).
+\]
+The difference is \(V^*V/(2\varepsilon)\) for the two rows
+\((\varepsilon,2b,0),(\varepsilon,0,2b)\). Trace monotonicity gives a
+moment at least \((a-\varepsilon)^r+2W^r\) at the combination.
+With \(D_0=2K+v_0+T\), both endpoint moments are at most
+\[
+ v_0^r+2(W+D_0/2)^r\le v_0^r+2W^r+D_0 W^{r-1}.
+\]
+Since \(v_0<a-\varepsilon\), choosing
+\(W^{1-r}>D_0/((a-\varepsilon)^r-v_0^r)\) suffices.
+
+\topic{Larger outer exponents}
+Take \(x=15/4,\ z=0\) and put \(C=v_0+T\).
+When \(1<r=q/p<\infty\), convex diagonal Jensen gives a moment at least
+\(2(w+a/2)^r\) at the combination. Each endpoint moment is at most
+\(C^r+2(w+v_0/2)^r\). As on the preceding page,
+\[
+ (w+a/2)^r-(w+v_0/2)^r\ge ((a-v_0)/2)w^{r-1}.
+\]
+Thus \(w^{r-1}>2C^r/(a-v_0)\) suffices. For \(q=\infty\) choose \(w=C\).
+The largest endpoint eigenvalues are at most \(w+v_0/2\), strictly below
+the diagonal entry \(w+a/2\) at the combination. This completes the
+exclusion of every \(q\ne p\) in the superquadratic range.
+
+\newpage
+\head{4}{Why the exponent \(q=p\) survives}
+We prove the positive direction directly in every dimension.
+For Hermitian \(T\), convex diagonal Jensen with \(f(t)=|t|^p\) gives
+\[
+ \Tr |T|^p=\max_{U\ \mathrm{unitary}}\sum_i |(U^*TU)_{ii}|^p.
+\]
+Indeed each sum is bounded by the trace, and an eigenbasis gives
+equality. Each sum is a convex function of \(T\) on the real space of
+Hermitian matrices. The maximum is therefore convex as well.
+
+Apply this to the Hermitian dilation
+\[
+ \mathcal H(X)=\begin{pmatrix}0&X\\X^*&0\end{pmatrix},
+ \qquad
+ \mathcal H(X)^2=\begin{pmatrix}XX^*&0\\0&X^*X\end{pmatrix}.
+\]
+The dilation is real-linear. Taking the \(p/2\)-power of its square
+block by block gives
+\[
+ F_{p,p}(X)^p
+ =\Tr \sym{X}
+ =\tfrac12\Tr|\mathcal H(X)|^p .
+\]
+Thus \(F_{p,p}\) has a convex unit ball. Explicitly, choose
+\(\alpha>F_{p,p}(X)\) and \(\beta>F_{p,p}(Y)\). By homogeneity
+\(X/\alpha,Y/\beta\) belong to that ball, hence so does
+\[
+ \frac{X+Y}{\alpha+\beta}
+ =\frac{\alpha}{\alpha+\beta}\,\frac{X}{\alpha}
+   +\frac{\beta}{\alpha+\beta}\,\frac{Y}{\beta}.
+\]
+It follows that \(F_{p,p}(X+Y)\le\alpha+\beta\). Taking the infimum
+over these positive upper bounds gives the triangle inequality,
+including when either input vanishes. Together with the preceding
+exclusions and zero padding, this proves Theorem 2. \(\square\)
+
+\topic{Formal verification}
+The accompanying \fref{Solution\_Full.lean} defines both matrix
+moduli with the continuous functional calculus over complex matrices.
+The theorem \fref{exact\_violation} proves Theorem 1's strict sum bound.
+The theorem \fref{Q\_eq\_singleton} includes the operator norm as the top
+element. The file proves the positive direction by the dilation above.
+
+\bigskip
+{\large\bfseries\color{ink}References\par}
+\small
+\newcommand{\refitem}[2]{\par\hangindent=1.7em\hangafter=1\makebox[1.7em][l]{[#1]}#2\par}
+\refitem{1}{T. Bottazzi and C. Conde, \emph{Admissible Schatten exponents for power-mean
+symmetric moduli}, \href{https://arxiv.org/abs/2612.45539v1}{arXiv:2612.45539v1},
+28 December 2026, Problem 4.18.}
+\refitem{2}{L. Eriksson, \emph{Complete Resolution of Bourin--Zhang's Power-Mean Symmetric
+Modulus Conjecture, Exact Subadditivity Constants, and Weak Log-Majorization Dichotomies},
+\href{https://airr.science/papers/ARR-2026-3SF00MJFXJ81ZA83/}{AIRR Science, ARR-2026-3SF00MJFXJ81ZA83, v1},
+14 December 2026.}
+\refitem{3}{L. Eriksson, \emph{All-Norm Rigidity for Power-Mean Symmetric Moduli, the Exact
+Two-Dimensional Bourin--Lee--Zhang Constant, and the \(2\times2\) Weak Log-Majorization Phase Transition},
+\href{https://github.com/lluiseriksson/symmetric-modulus-norm-rigidity/blob/e07f27d025ce591c7b392e0f6a5be74283707b44/paper/main.tex}{author's manuscript},
+15 December 2026.}
+\refitem{4}{a1ua, \emph{Disproof and Sharp Characterization of Bourin--Zhang Conjecture 8.7},
+\href{https://github.com/a1ua/bourin-zhang-conj87-lean4/tree/cc54d582541e1e5920c3cc413426548152fff556}{Lean 4 repository, revision cc54d58}, November 2026.}
+\end{document}

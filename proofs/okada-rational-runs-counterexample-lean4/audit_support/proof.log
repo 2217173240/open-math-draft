@@ -1,0 +1,184 @@
+manifest ../SHA256SUMS 8 OK
+manifest ../REFERENCES.sha256 6 OK
+manifest ../../SHA256SUMS 17 OK
+manifest ../../audit_support/AUDIT_SHA256SUMS 437 OK
+primary TeX identical across original, live v1 and author 3d777f8afbb6d232ccebdab6c75308efd26e88e938610ea5144490988d6671e7
+latest.pdf 2e40fd99f3f8ac7ed8a4cf5a898ad1713a72413330ffd9fef2a35bdfda54ffc5
+author.pdf 6040d45e5d682726fabd06db11039eba4fa6b4d1762725187a61858066a4656a
+euler.pdf bbab2a85b7d4fc2b707f0f8a82985f90dddc4af215812c375e4e478e3b1c76bf
+euler-arxiv.pdf 5f28c5af5efbe5a482575ef4b11bab5849f094c3c32287df6c40e1c74e4702e1
+phases.pdf aa5a67531d7a173a8a58fdd6ea9aeed8555b27d06d39b14cc648f193113b4cac
+replayed regenerated.json e63395af70ed19e61ebc09124a44fdff756847a1a386b2e6c97dbcd10297d04d
+replayed excursions-replay.log 6ae17c599b1506b807bb6c91dd58ff9e8f578823ab5e300ae0a6538015fbe4d9
+replayed paper-check.log 8b59a059838105008b4a18989e18675e4ee10f0e0588cc1c0b779c28697065f1
+clean okada.log 6633 characters
+clean tectonic.log 276 characters
+rendered original matches prior rebuild note-1.png 49d2989c028a99b2dc636a29b1c928f1952f7ad0ea3f11d67777a784aeb6e02e
+rendered original matches prior rebuild note-2.png 02425c909839defbf93de274413cdc31b94b5d8c40017828c3ec7fe4b0986ec4
+rendered original matches prior rebuild note-3.png f33af9d3f609c6b6cf951e4954769b09a6c73ddcd5a9e5fbcfe2ee22222bbeec
+unchanged prefix 77961 304419ad433b8e105e9a37bd758e47d458b48ac59ff9892e0a2920f9f3e0150b whole 111609 5d5fc37d4b80d1e13c85329939b536ae9b5a6d91e97e32819f01df3e0e7667f9
+imports ['Mathlib.LinearAlgebra.Matrix.Block', 'Mathlib.Algebra.BigOperators.Fin', 'Mathlib.Tactic.Ring', 'Mathlib.Data.Nat.Choose.Basic', 'Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset']
+options ['autoImplicit false', 'maxRecDepth 10000', 'maxHeartbeats 1400000']
+section data ['{x : Trace} {n b c r t : ℕ}', '{s : Stack}']
+top-level inventory Counter({'#print': 153, 'theorem': 114, 'def': 78, 'import': 5, 'noncomputable': 5, 'abbrev': 4, '|': 4, 'set_option': 3, 'namespace': 2, 'open': 2, 'instance': 2, ']': 2, 'end': 2, 'structure': 2, 'variable': 2, 'termination_by': 1, 'decreasing_by': 1, '@[simp]': 1, 'inductive': 1})
+declaration group 0 Counter({'theorem': 115, 'def': 78, 'noncomputable def': 5, 'abbrev': 4, 'instance': 2, 'structure': 2, 'inductive': 1})
+declaration group 1 Counter({'theorem': 65})
+declaration group 2 Counter({'theorem': 50, 'def': 29, 'noncomputable def': 5, 'structure': 2, 'inductive': 1, 'instance': 1})
+../verification.log single acquire/release ['27576', '27576'] Lean 4.33.1
+replay/verify.out single acquire/release ['43748', '43748'] Lean 4.33.1
+1 65 theorem down_length propext,Classical.choice,Quot.sound
+2 70 theorem spend_length propext,Classical.choice,Quot.sound
+3 77 theorem graft_length propext
+4 82 theorem collect_sum propext,Classical.choice,Quot.sound
+5 89 theorem collect_congr propext,Quot.sound
+6 95 theorem bags_step propext,Quot.sound
+7 108 theorem bags_zero propext,Quot.sound
+8 110 theorem count_down propext,Classical.choice,Quot.sound
+9 115 theorem count_bump propext,Classical.choice,Quot.sound
+10 122 theorem count_spend propext,Classical.choice,Quot.sound
+11 128 theorem count_graft propext,Classical.choice,Quot.sound
+12 199 theorem split_long propext,Classical.choice,Quot.sound
+13 205 theorem split_direct propext,Classical.choice,Quot.sound
+14 244 theorem triangle propext,Classical.choice,Quot.sound
+15 257 theorem split_closed propext,Classical.choice,Quot.sound
+16 266 theorem split_children propext,Classical.choice,Quot.sound
+17 295 theorem pending_split propext,Classical.choice,Quot.sound
+18 317 theorem connected_eq propext,Classical.choice,Quot.sound
+19 330 theorem bags_bound propext,Classical.choice,Quot.sound
+20 381 theorem bags_small propext,Classical.choice,Quot.sound
+21 391 theorem enc_append propext
+22 396 theorem enc_zeros propext
+23 401 theorem enc_map propext
+24 409 theorem enc_bump propext,Quot.sound
+25 412 theorem enc_graft propext
+26 417 theorem enc_split propext,Quot.sound
+27 427 theorem enc_mod propext,Quot.sound
+28 431 theorem enc_down propext,Quot.sound
+29 438 theorem enc_spend propext,Classical.choice,Quot.sound
+30 445 theorem bags_invalid propext,Classical.choice,Quot.sound
+31 472 theorem bags_periodic propext,Quot.sound
+32 519 theorem sumN_eq propext,Classical.choice,Quot.sound
+33 524 theorem force_eq -
+34 527 theorem get_spec propext,Classical.choice,Quot.sound
+35 533 theorem enc_row propext,Classical.choice,Quot.sound
+36 564 theorem enc_table propext,Classical.choice,Quot.sound
+37 587 theorem count_readout propext,Classical.choice,Quot.sound
+38 641 theorem pay_hit propext,Classical.choice,Quot.sound
+39 659 theorem push_hit propext
+40 664 theorem rise_hit propext,Classical.choice,Quot.sound
+41 676 theorem direct_words propext,Classical.choice,Quot.sound
+42 711 theorem merged_hit propext,Classical.choice,Quot.sound
+43 748 theorem resume_live propext,Quot.sound
+44 767 theorem run_next propext
+45 771 theorem words_pending propext,Classical.choice,Quot.sound
+46 811 theorem gradingCount_eq propext,Classical.choice,Quot.sound
+47 1054 theorem allBelow_spec propext,Quot.sound
+48 1077 theorem sign_check propext
+49 1080 theorem checked propext,Quot.sound
+50 1086 theorem prod_entry propext,Classical.choice,Quot.sound
+51 1094 theorem lower propext,Quot.sound
+52 1100 theorem upper propext,Classical.choice,Quot.sound
+53 1106 theorem diagonals propext,Classical.choice,Quot.sound
+54 1112 theorem determinant_neg propext,Classical.choice,Quot.sound
+55 1135 theorem table_check propext
+56 1137 theorem first_34 propext,Classical.choice,Quot.sound
+57 1151 theorem eligible -
+58 1153 theorem floor_word -
+59 1155 theorem phase_eq propext,Quot.sound
+60 1161 theorem grade_colors propext,Quot.sound
+61 1169 theorem letter_multiplicity propext,Classical.choice,Quot.sound
+62 1193 theorem rows_strict propext
+63 1194 theorem cols_strict propext
+64 1196 theorem shifted_negative propext,Classical.choice,Quot.sound
+65 1209 theorem counterexample propext,Classical.choice,Quot.sound
+66 1296 structure Trace -
+67 1301 def height -
+68 1306 def balance -
+69 1311 theorem height_prefix propext,Classical.choice,Quot.sound
+70 1321 theorem balance_prefix propext,Classical.choice,Quot.sound
+71 1331 def Nonnegative -
+72 1335 def LastBoundary -
+73 1340 def Assigned -
+74 1343 def HasPrecursors -
+75 1347 noncomputable def fiber propext,Classical.choice,Quot.sound
+76 1351 def NodeRoot propext,Classical.choice,Quot.sound
+77 1355 def NodeEnd propext,Classical.choice,Quot.sound
+78 1359 def Spanning propext,Classical.choice,Quot.sound
+79 1362 def NodeBalances propext,Classical.choice,Quot.sound
+80 1366 def SourceTrace propext,Classical.choice,Quot.sound
+81 1371 theorem mem_fiber propext,Classical.choice,Quot.sound
+82 1375 theorem assigned_unique propext
+83 1383 theorem assigned_exists propext,Classical.choice,Quot.sound
+84 1395 theorem assigned_east propext,Quot.sound
+85 1414 def slot -
+86 1416 theorem slot_lt propext,Quot.sound
+87 1421 theorem slot_injective propext,Quot.sound
+88 1435 theorem slot_hit propext,Classical.choice,Quot.sound
+89 1476 theorem fiber_full_iff propext,Classical.choice,Quot.sound
+90 1501 def FirstReturn -
+91 1504 def PaidStep -
+92 1507 def Paid -
+93 1510 theorem return_nonnegative propext,Quot.sound
+94 1519 theorem return_precursors propext,Classical.choice,Quot.sound
+95 1522 theorem return_node propext,Classical.choice,Quot.sound
+96 1528 theorem spanning_iff_return propext,Classical.choice,Quot.sound
+97 1564 theorem node_balances_iff_paid propext,Classical.choice,Quot.sound
+98 1573 theorem source_trace_iff propext,Classical.choice,Quot.sound
+99 1592 inductive Frames -
+100 1601 def Live -
+101 1604 def LiveStep -
+102 1607 def Closes -
+103 1610 theorem live_nonnegative propext,Quot.sound
+104 1616 theorem paid_succ propext,Quot.sound
+105 1624 theorem live_succ propext,Quot.sound
+106 1637 theorem source_succ propext,Classical.choice,Quot.sound
+107 1647 theorem top_owner propext,Quot.sound
+108 1673 def Represents -
+109 1679 theorem east_transition propext,Quot.sound
+110 1714 theorem north_transition propext,Classical.choice,Quot.sound
+111 1764 theorem transition propext,Classical.choice,Quot.sound
+112 1778 structure Colored -
+113 1784 theorem colored_grade_le propext,Quot.sound
+114 1792 def colorBox propext,Quot.sound
+115 1808 instance coloredFintype propext,Classical.choice,Quot.sound
+116 1811 def colorRank -
+117 1814 theorem color_rank_bounds -
+118 1820 def decodeLetter -
+119 1823 def encodeLetter propext,Quot.sound
+120 1831 theorem encode_decode propext,Quot.sound
+121 1835 theorem decode_encode propext,Quot.sound
+122 1846 def palette propext,Quot.sound
+123 1851 def chronological propext,Quot.sound
+124 1860 theorem chronological_last propext,Quot.sound
+125 1866 theorem chronological_earlier propext,Quot.sound
+126 1872 def projected -
+127 1876 def sourceOK propext,Classical.choice,Quot.sound
+128 1879 def Reads propext,Quot.sound
+129 1882 theorem reads_projected propext,Quot.sound
+130 1887 theorem reads_init propext,Quot.sound
+131 1893 theorem reads_last propext,Quot.sound
+132 1900 theorem run_represents propext,Classical.choice,Quot.sound
+133 1923 theorem final_iff_source propext,Classical.choice,Quot.sound
+134 1939 theorem sourceOK_iff propext,Classical.choice,Quot.sound
+135 1943 theorem source_empty propext,Classical.choice,Quot.sound
+136 1948 theorem sourceOK_on propext,Classical.choice,Quot.sound
+137 1958 theorem chronological_iff propext,Classical.choice,Quot.sound
+138 1963 noncomputable def sourceCount propext,Classical.choice,Quot.sound
+139 1967 theorem sourceCount_eq propext,Classical.choice,Quot.sound
+140 1981 noncomputable def ctdColCount propext,Classical.choice,Quot.sound
+141 1985 theorem ctdColCount_eq propext,Classical.choice,Quot.sound
+142 1996 def runPower -
+143 2000 theorem runPower_length propext
+144 2006 theorem runPower_lookup propext,Quot.sound
+145 2024 theorem period_direction_eq propext,Quot.sound
+146 2029 noncomputable def ratCtdColCount propext,Classical.choice,Quot.sound
+147 2032 theorem ratCtdColCount_eq propext,Classical.choice,Quot.sound
+148 2036 theorem source_first_34 propext,Classical.choice,Quot.sound
+149 2041 noncomputable def sourceMinor propext,Classical.choice,Quot.sound
+150 2044 theorem sourceMinor_eq propext,Classical.choice,Quot.sound
+151 2047 theorem source_shifted_negative propext,Classical.choice,Quot.sound
+152 2051 theorem source_counterexample propext,Classical.choice,Quot.sound
+153 2061 theorem okada_conjecture_false propext,Classical.choice,Quot.sound
+axiom sets Counter({('propext', 'Classical.choice', 'Quot.sound'): 77, ('propext', 'Quot.sound'): 38, (): 25, ('propext',): 13}) raw SHA f3749d4ebbefa07b7d64c7b0f6a448d0346ac465c191490b1a11baf942de8373
+textually reached from final theorem 196 including ['source_counterexample', 'source_shifted_negative', 'sourceMinor_eq', 'sourceMinor', 'ratCtdColCount_eq', 'period_direction_eq', 'runPower_lookup', 'ctdColCount_eq', 'sourceCount_eq', 'chronological', 'sourceOK_iff', 'final_iff_source', 'run_represents', 'transition', 'top_owner', 'source_trace_iff', 'spanning_iff_return', 'slot_injective', 'slot_hit', 'node_balances_iff_paid', 'SourceTrace', 'NodeRoot', 'Spanning', 'NodeEnd', 'Assigned', 'LastBoundary', 'balance', 'height', 'eligible', 'rows_strict', 'cols_strict', 'table_check', 'sign_check', 'determinant_neg', 'gradingCount_eq', 'connected_eq', 'enc_table']
+other named results (not needed by the final statement): ['bags_zero', 'floor_word', 'letter_multiplicity', 'counterexample', 'height_prefix', 'balance_prefix', 'chronological_iff', 'source_first_34']

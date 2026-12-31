@@ -1,0 +1,15 @@
+n   dense repeated failures exactHalfMiss charged prescribedMiss evenExample injections fullMiss
+2 0 0 0 0 0 0 0 4 1
+3 9 0 0 0 9 0 0 15 6
+4 16 0 0 4 16 0 1 76 9
+5 275 150 0 0 375 0 0 405 60
+6 621 360 0 0 963 9 0 3096 151
+7 7840 6125 0 0 19502 147 0 23023 924
+8 19888 15904 0 36 60304 192 1 227704 2265
+9 221247 196938 0 0 1189845 11205 0 2315673 12930
+Totals {'dense': 249896, 'repeated': 219477, 'failures': 0, 'exactHalfMiss': 40, 'charged': 1271014, 'prescribedMiss': 11553, 'evenExample': 2, 'injections': 2569996, 'fullMiss': 16346}
+Constrained-output first examples [(6, 4, ((1, 2, 4, 5), (0, 1, 3, 4), (0, 1, 3, 4))), (7, 4, ((2, 3, 4, 5), (0, 1, 2, 3), (0, 1, 2, 3))), (8, 5, ((0, 2, 3, 6, 7), (0, 1, 2, 4, 5), (0, 1, 2, 5, 6)))]
+Checked 60 dense charged but impossible prescribed targets.
+Transfer matrices 20 zero-sum basis vectors 148 signed rectangle contributions 130272
+Residual charge trials 329665 bank/remainder common row labels 135240 non-edge first residual triples 277316
+Closed nonzero difference lists 200937 two-vertex triangles 532752 order-two entries 52124

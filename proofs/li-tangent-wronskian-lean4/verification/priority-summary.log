@@ -1,0 +1,73 @@
+Primary TeX c6a6dd0cf49f4eb63ea94397791492c4fb08a418f5b297d94f53f5b9da807221
+arXiv v1 [529, 2228, 2237]
+arXiv v2 [529, 2304, 2313]
+arXiv v3 [889, 3195, 3204]
+OpenAlex count 0
+DataCite count 0
+Zenodo [('zen-0.json', 0), ('zen-1.json', 0), ('zen-2.json', 0), ('zen-3.json', 0), ('zen-title.json', 0)]
+DataCite [('dc-0.json', 0), ('dc-1.json', 0), ('dc-2.json', 0), ('dc-3.json', 1), ('dc-extra-0.json', 0), ('dc-extra-1.json', 0), ('dc-extra-2.json', 4)]
+2611.32270 Hexagon 0, Luminary 0, LeftToSolve 196 unique items in 1 pages. Matches []
+tangent-Wronskian Hexagon 0, Luminary 0, LeftToSolve 811 unique items in 5 pages. Matches []
+pure-monomial identity Hexagon 0, Luminary 0, LeftToSolve 2036 unique items in 11 pages. Matches []
+Monahan-Stefanski Hexagon 0, Luminary 0, LeftToSolve 1 unique items in 1 pages. Matches []
+normal-scale mixtures Hexagon 0, Luminary 0, LeftToSolve 1 unique items in 1 pages. Matches []
+Ruijie Li Hexagon 0, Luminary 0, LeftToSolve 2283 unique items in 12 pages. Matches []
+hex sitemap URL count 13780 matches []
+lum sitemap URL count 1732 matches []
+GitHub Code API 39 items. Incomplete False
+Repositories ['DNYoussef/gcc-lean-lab', 'Javiops/open-lemma', 'RCZhao/ArxivDaily', 'cran4linux/cran2copr', 'cxy0714/research-news', 'ehijano/rss_fetch', 'engimatic-systems/cffg', 'li-ruijie/LogisNormIntegral', 'pjscience46/Multi_Resource1', 'pjscience46/OnlineTaskScheduling-BO', 'pragyaangaur/paperlane', 'tsegall/semantic-types', 'yizhuan/research-radar']
+code-0.json 5
+code-1.json 0
+code-2.json 0
+code-3.json 0
+code-4.json 0
+issues-global-0.json 0
+issues-global-1.json 1
+issues-global-2.json 0
+literal-b-1.json 0
+literal-b-2.json 0
+literal-iis-1.json 0
+literal-iis-2.json 0
+literal-solved-1.json 0
+literal-solved-2.json 0
+literal-ttoma-1.json 0
+literal-ttoma-2.json 0
+open-math-agents-pr-0.json 0
+open-math-agents-pr-1.json 4
+open-math-agents-pr-4.json 0
+repo-0.json 0
+repo-1.json 0
+repo-4.json 0
+scope-0.json 0
+scope-1.json 0
+scope-2.json 0
+scope-3.json 0
+scope-4.json 0
+scope-5.json 0
+trureturing-issue-0.json 0
+trureturing-issue-1.json 0
+trureturing-issue-4.json 0
+trureturing-pr-0.json 0
+trureturing-pr-1.json 0
+trureturing-pr-4.json 0
+journal 344ffb66e19a27eca5ea1bb35bc1cc1ab9ee75b1 12784 paths. Candidate names []
+lean-receipts 6923c6a007ced06c223a46aab54a821712c59ce8 26979 paths. Candidate names ['receipts/3c83f95bdcde-ethan-prog-netizen-atg-breakthroughs-wronskian-ne-zero-iff']
+solved-conjectures f696f2571625ecf10d8b6735fdd91850f8edfae7 26082 paths. Candidate names ['lean/Conjectures/HarmonicOvershoots/Wronskian.lean', 'lean/Conjectures/KVZGammaWronskian.lean', 'lean/Conjectures/KVZGammaWronskianDeterminants.lean', 'lean/Conjectures/KVZGammaWronskianJets.lean', 'lean/Conjectures/SimonTricomiWronskian.lean', 'results/simon-tricomi-wronskian']
+author be082495a7c4e1b6cb8d27c47d3005d0f18ef653 157 paths. Candidate names ['R/logistic_normal.R', 'man/logistic_normal.Rd', 'man/logistic_normal_integral.Rd']
+trureturing 17ac19750704ea7b7c431d05e38572c9895468af
+Blueprint 54539 paths. Candidate names ['D5/S3/Analytic/OriginalHalfBinomialWronskian.md', 'D5/S3/Analytic/OriginalHalfBinomialWronskian.scribe.cs', 'D5/S3/Arith/DiophantineApproximation/GeneralizedWronskian.md', 'D5/S3/Arith/DiophantineApproximation/GeneralizedWronskian.scribe.cs', 'D5/S3/Arith/DiophantineApproximation/Wronskian.md', 'D5/S3/Arith/DiophantineApproximation/Wronskian.scribe.cs', 'D5/S3/HomologicalAlgebra/WronskianPerfectLonelyAlgebra.md', 'D5/S3/HomologicalAlgebra/WronskianPerfectLonelyAlgebra.scribe.cs']
+D5 35619 paths. Candidate names ['S3/Analytic/OriginalHalfBinomialWronskian.lean', 'S3/Arith/DiophantineApproximation/GeneralizedWronskian.lean', 'S3/Arith/DiophantineApproximation/Wronskian.lean', 'S3/HomologicalAlgebra/WronskianPerfectLonelyAlgebra.lean']
+Golden 26070 paths. Candidate names ['Frozen/state/D5/S3/Analytic/OriginalHalfBinomialWronskian.lean.json', 'Frozen/state/D5/S3/Arith/DiophantineApproximation/GeneralizedWronskian.lean.json', 'Frozen/state/D5/S3/Arith/DiophantineApproximation/Wronskian.lean.json', 'Frozen/state/D5/S3/HomologicalAlgebra/WronskianPerfectLonelyAlgebra.lean.json']
+Library 4811 paths. Candidate names ['AnalyticClosure/mizuno2026differentialwronskian.md', 'LieTheory/keninskiselev2026wronskianalgebras.md']
+Problems 3242 paths. Candidate names ['kenins-kiselev-2026-wronskian-perfect-lonely-algebra.md']
+Reg 10781 paths. Candidate names ['D5/S3/HomologicalAlgebra/WronskianPerfectLonelyAlgebra.lean']
+open-math-agents b9f9b55954f3e4a1a22d477d1395810ccf397f00
+content 1700 paths. Candidate names ['proposals/three-component-bivariate-gaussian-mixture-modes.json']
+data 36 paths. Candidate names []
+research 9 paths. Candidate names []
+evidence 86 paths. Candidate names []
+statements 60193 paths. Candidate names ['g-learn-separated-gaussian-mixtures.lean', 'three-component-bivariate-gaussian-mixture-modes.lean']
+proofs 127007 paths. Candidate names ['g-learn-separated-gaussian-mixtures.lean']
+reductions 76965 paths. Candidate names []
+Separately fetched subtrees [('Algebra', 1107), ('Algebraic-Statistics', 50), ('Analysis', 3340), ('Applied-Mathematics', 117), ('Combinatorics', 1808), ('Convex-Geometry', 123), ('Formal-Lean', 70), ('Fractal-Geometry', 11), ('Geometry', 3923), ('Graph-Theory', 3234), ('Group-Theory', 34), ('Harmonic-Analysis', 15), ('Linear-Algebra', 224), ('Mathematical-Audits', 39), ('Mathematical-Physics', 1700), ('Metric-Geometry', 47), ('Number-Theory', 889), ('Numerical-Analysis', 57), ('Orthogonal-Polynomials', 7), ('Papers', 160), ('Permutation-Patterns', 29), ('Probability', 11123), ('Statistics', 30), ('Theoretical-Computer-Science', 332), ('Topology', 214), ('papers', 89)]
+blakestone-x/math c9555c6ab5d3178c3961ef2da2d5b0d643fa812b 78134 paths. Candidate names ['Formal-Lean/Wang-et-al-Peak-Flux-Weak-Wronskian-Radial-Norm-20261226', 'Probability/Gueant-Gaussian-Mixtures-Projected-Convex-Order-Three-Components-20261227', 'Probability/Xia-Shi-Wen-Dynamic-Poisson-Voronoi-Low-Dimension-NonGaussian-Mixture-and-Critical-FCLT-20261224']

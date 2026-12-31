@@ -1,0 +1,5 @@
+selected orders: 88 cut checks: 469 connected expressions: 85
+pairs: 3655 adjacent-row ties: 168 positive evaluation W=1 loses distinction: (('s', 'o', 'o'), ('s', ('p', 'o', ('p', 'o', 'o')), ('p', 'o', 'o')), 4, 7, (2, 1), (3, 1))
+one-sided bound fails: ('s', ('p', ('s', 'o', 'o'), ('p', 'o', 'o')), 'o') U= 3 F= [((0, 0), 1), ((1, 2), 2), ((1, 3), 1), ((2, 2), 1), ((2, 3), 1), ((2, 4), 2), ((3, 3), 2), ((3, 5), 1), ((4, 4), 1), ((5, 1), 1)]
+witness rows (2,2), (3,5) both grade 4 at U=3, separated at U=5
+chain of two: full convex-set projection includes (2,2), surviving projection does not

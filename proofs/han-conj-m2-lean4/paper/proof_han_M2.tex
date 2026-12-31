@@ -1,0 +1,273 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in,headheight=14pt,headsep=20pt,footskip=30pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,xcolor,fancyhdr,verbatim}
+\definecolor{ink}{HTML}{18334D}
+\definecolor{accent}{HTML}{166862}
+\definecolor{muted}{HTML}{556774}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{muted}\textsc{Hankel determinants of Mahler products}}
+\fancyhead[R]{\small\color{muted}Base five}
+\fancyfoot[C]{\small\color{muted}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\newcommand{\sect}[2]{\par\medskip\noindent{\Large\bfseries\color{ink}%
+  {\color{accent}#1}\hspace{0.6em}#2}\par\smallskip}
+\newcommand{\lead}[1]{\par\smallskip\noindent\textbf{\color{accent}#1}\enspace}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Ev}{\mathcal E}
+\newcommand{\val}{\nu}
+\newcommand{\cmark}[1]{\texttt{#1}}
+\setlength{\parindent}{1em}
+\setlength{\parskip}{3pt}
+\linespread{1.09}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 2pt}
+\setlength{\abovedisplayshortskip}{4pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\setlength{\emergencystretch}{1em}
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\noindent{\small\sffamily\bfseries\color{accent} CONJECTURE 2.21 OF GUO-NIU HAN}\par
+\vspace{0.7em}
+\noindent{\LARGE\bfseries\color{ink} Two exact valuation laws for the Hankel\\[3pt]
+determinants of base-five Mahler products}\par
+\vspace{0.65em}
+\noindent\textit{Abstract.}
+We prove that two classes of integer polynomials give Hankel determinants
+of valuation exactly $n-1$ at $3$ and $7$, respectively. After an integer
+reduction, a length-five substitution controls the leading coefficients
+of the transformed Hankel rows. The substitutions have $9$ and $208$ edges.
+We give a reproducible finite check and an independent Lean verification.
+
+\lead{Theorem.}
+Let $\rho\in\Z[x]$ have $\rho(0)=1$. Set
+\[
+ G(x)=\prod_{k\ge0}\rho(x^{5^k})=\sum_{j\ge0}g_jx^j,
+ \qquad H_n(G)=\det(g_{i+j})_{0\le i,j<n}.
+\]
+For every $n\ge1$ the following implications hold.
+\begin{align*}
+ \rho&\equiv 1-4x+x^2+2x^3-8x^4\pmod{9}
+        &&\Longrightarrow &\val_3(H_n(G))&=n-1,\\
+ \rho&\equiv 1+x-6x^2+8x^3-6x^4\pmod{49}
+        &&\Longrightarrow &\val_7(H_n(G))&=n-1.
+\end{align*}
+Both congruences are coefficientwise. The degree of $\rho$ is unrestricted.
+This settles both assertions of Han's Conjecture 2.21~[1].
+
+\sect{1}{Reduction to a digit sum}
+Choose the row of the following table corresponding to the congruence in the theorem.
+\[
+\begin{array}{c|r|rrrrr}
+p&\varepsilon& c_0& c_1&c_2&c_3&c_4\\\hline
+3&-1&0&1&0&-1&-3\\
+7& 1&0&0&-1&1&-1
+\end{array}
+\]
+The prescribed polynomial is exactly
+$\sum_{d=0}^4 \varepsilon^d(1+pc_d)x^d$. The product converges
+coefficientwise since its $k$th factor differs from $1$ only in degrees
+at least $5^k$. Splitting off the first factor gives $G=\rho G(x^5)$, whence
+\[
+ g_{5m+d}\equiv\varepsilon^d(1+pc_d)g_m\pmod{p^2}
+ \qquad (0\le d<5).
+\]
+In particular, $G(x)\equiv(1-\varepsilon x)^{-1}\pmod p$. To retain the
+next digit of precision, write $\sigma_m$ for the sum of the weights $c_d$ of the base-five digits of $m$, with $\sigma_0=0$.
+Since $\sigma_{5m+d}=\sigma_m+c_d$ and $\varepsilon^5=\varepsilon$,
+multiplication by $\varepsilon^{5m+d}$ cancels the factor
+$\varepsilon^d$ and retains $\varepsilon^m$. Multiplying the remaining
+factors modulo $p^2$ adds their weights. Induction from $g_0=1$ gives
+\begin{equation}
+ \varepsilon^m g_m=1+p r_m,\qquad r_m\in\Z,\qquad r_m\equiv \sigma_m\pmod p.
+ \tag{1}
+\end{equation}
+Twisting by $\varepsilon^m$ multiplies the determinant by
+$\bigl(\prod_{i<n}\varepsilon^i\bigr)^2=1$.
+
+\newpage
+\sect{2}{The reduced moments}
+Let $\Delta r_m=r_{m+1}-r_m$. In the twisted matrix first subtract row
+$i-1$ from row $i$ in decreasing order of $i\ge1$, then perform the same
+operations on the columns. Extract $p$ from each row except the first.
+The resulting integral matrix has top left entry $1+p r_0$, first row
+entries $p\Delta r_j$ to its right, and lower right block
+$(\Delta^2 r_{i+j})_{0\le i,j<n-1}$. Expanding along the first row modulo $p$
+and applying (1) gives
+\begin{equation}
+ p^{1-n}H_n(G)\in\Z,\qquad
+ p^{1-n}H_n(G)\equiv H_{n-1}(F)\pmod p,
+ \qquad F(x)=\sum_{m\ge0}(\Delta^2 \sigma_m)x^m\in\F_p[[x]].
+ \tag{2}
+\end{equation}
+Here $H_0=1$. It suffices to prove that all the determinants of $F$ are nonzero.
+
+\lead{A short functional equation.}
+Put $d_m=\Delta \sigma_m$ and $S=1+x+x^2+x^3+x^4$. The digit recursion gives
+\[
+ d_{5m+j}=c_{j+1}-c_j\quad(0\le j<4),\qquad d_{5m+4}=d_m-c_4.
+\]
+Thus $[x^{k+4}]SF=d_{k+5}-d_k$ vanishes unless $k=5m+4$, when it is
+$d_{m+1}-d_m$. The four initial coefficients are $d_{j+1}-d_0$ for
+$0\le j<4$. They are $(-2,-2,-3,3)$ before reduction at $3$ and
+$(-1,2,-2,1)$ before reduction at $7$. Writing $\Ev P=P(x^5)$, we obtain
+\begin{equation}
+ SF=I+x^8\Ev F,\qquad
+ I=\begin{cases}1+x & (p=3),\\
+ 6+2x+5x^2+x^3 &(p=7).
+ \end{cases}\tag{3}
+\end{equation}
+
+\sect{3}{A criterion using five consecutive steps}
+Work over a field $K$. For a label $t=(a,b)\in K\times K^\times$ put
+$D_t=1+ax$. Define the continuant $Q(\varnothing)=1$, $Q(t)=D_t$ and
+\[
+ Q(t_0,\ldots,t_j)
+ =D_{t_j}Q(t_0,\ldots,t_{j-1})-b_j x^2Q(t_0,\ldots,t_{j-2})\quad(j\ge1).
+\]
+Suppose we have labels $s_n$ and polynomials $W_n$ of degree at most three
+with $W_0=I$. For each $n$ write $s_n=(a,b)$, $t_j=s_{5n+j}=(a_j,b_j)$,
+and $Q_{ij}=Q(t_i,\ldots,t_j)$. Require, for every $n$,
+\begin{align}
+ a_4&=-1, & b&=b_0b_1b_2b_3b_4, &Q_{03}&=S,\notag\\
+ W_n&=b_0 Q_{13}, && W_{n+1}=-b_4 Q_{02}-(1+a)x^3.\tag{4}
+\end{align}
+\noindent\textbf{Criterion.} If (3) and (4) hold, then $H_N(F)\ne0$ for every $N\ge0$.
+We first prove this implication, then construct finite tables supplying (4).
+
+\newpage
+\sect{4}{Proof of the criterion}
+Write $s_n=(\alpha_n,\beta_n)$. Introduce series
+\[
+ B_0=1,\qquad B_1=x^2F,\qquad
+ B_{n+2}=(1+\alpha_n x)B_{n+1}-\beta_n x^2 B_n.
+\]
+We claim that the following identities hold for all $n$.
+\begin{equation}
+ B_{5n}=\Ev B_n,\qquad
+ S B_{5n+1}=\Ev B_{n+1}+x^2 W_n\Ev B_n. \tag{5}
+\end{equation}
+For $n=0$ they follow from (3). Assume (5) at $n$ and set
+$Y=B_{5n}$, $Z=B_{5n+1}$ and $T=\Ev B_{n+1}$. Iteration gives
+\[
+ B_{5n+4}=Q_{02}Z-b_0x^2Q_{12}Y,\qquad
+ B_{5n+5}=Q_{03}Z-b_0x^2Q_{13}Y=T.
+\]
+Expanding the last slot of the continuants twice gives
+\begin{align*}
+ Q_{02}Q_{13}-Q_{03}Q_{12}
+ &=b_3x^2(Q_{01}Q_{12}-Q_{02}D_{t_1})\\
+ &=b_2b_3x^4(D_{t_0}D_{t_1}-Q_{01})=b_1b_2b_3x^6.
+\end{align*}
+Substitute $SZ=T+x^2W_nY$ in the formula for $S B_{5n+4}$ to obtain
+\[
+ S B_{5n+4}=Q_{02}T+b_0b_1b_2b_3x^8Y.
+\]
+Using $(1-x)S=1-x^5$ and (4), the fifth step now reads
+\begin{align*}
+ S B_{5n+6}
+  &=(1-x^5)T-b_4x^2 Q_{02}T-bx^{10}Y\\
+  &=(1+ax^5)T-bx^{10}Y+x^2W_{n+1}T
+   =\Ev B_{n+2}+x^2 W_{n+1}\Ev B_{n+1}.
+\end{align*}
+This proves (5) at $n+1$.
+
+\lead{Divisibility in every degree.}
+Let $P(m)$ mean that $x^{2m}$ divides both $B_m$ and $B_{m+1}$.
+Equation (5) implies $P(m)\Rightarrow P(5m)$ since $S(0)=1$.
+The recurrence and $\beta_m\ne0$ give $P(m+1)\Rightarrow P(m)$.
+Both $P(0)$ and $P(1)$ hold directly. For $m\ge2$ put $k=\lceil m/5\rceil<m$.
+By strong induction $P(k)$ holds, so $P(5k)$ holds and descends to $P(m)$.
+With $L_m=[x^{2m}]B_m$ we now get $L_0=1$ and
+$L_{m+1}=\beta_m L_m\ne0$ by taking degree $2m+2$ in the recurrence.
+
+\lead{Triangular rows.}
+Put $R_m(j)=[x^{m+j+2}]B_{m+1}$. With $R_{-1}=0$, the recurrence gives
+$R_{m+1}(j)=R_m(j+1)+\alpha_m R_m(j)-\beta_m R_{m-1}(j)$.
+Thus $R_m$ is the $m$th shift of $R_0(j)=[x^j]F$ plus a linear combination
+of earlier shifts. This unit lower triangular row operation preserves the
+determinant. The resulting matrix is upper triangular since $R_m(j)=0$
+for $j<m$, with diagonal $R_m(m)=L_{m+1}\ne0$. In particular
+$H_N(F)=\prod_{j=0}^{N-1}\beta_j^{N-j}\ne0$, proving the criterion.\hfill$\square$
+
+\lead{Jacobi fractions.}
+The units $U_n=x^{-2n}B_n$ also recover the continued fraction directly.
+The quotients $F_n=U_{n+1}/U_n$ satisfy $F_0=F$ and
+$F_n=\beta_n/(1+\alpha_nx-x^2F_{n+1})$. Thus the same labels give
+a regular Jacobi fraction over each field.
+
+\newpage
+\sect{5}{Constructing the finite substitutions}
+A vertex is a polynomial $v$ of degree at most three. An edge $(v,s)$ carries
+a label $s=(a,b)$ and has a target $w$ determined below. We assign a vertex
+map $\psi$ and replace each edge from $v$ to $w$ by a path of five edges
+from $\psi(v)$ to $\psi(w)$. This boundary condition is what makes the
+local identities valid across consecutive blocks.
+
+\lead{Computing a block.}
+Start with $U_{-1}=S$ and $U_0=v$. For $j=0,1,2,3$ use
+\[
+ b_j=\frac{U_j(0)}{U_{j-1}(0)},\qquad
+ a_j=\frac{b_j[x]U_{j-1}-[x]U_j}{U_j(0)},\qquad
+ U_{j+1}=\frac{(1+a_jx)U_j-b_jU_{j-1}}{x^2}.
+\]
+The two lowest coefficients cancel. The calculation checks every divisor
+and verifies $Q_{03}=S$ and $b_0Q_{13}=v$ directly. Define
+\[
+ (a_4,b_4)=\left(-1,\frac{b}{b_0b_1b_2b_3}\right),\qquad
+ w=-b_4Q_{02}-(1+a)x^3.
+\]
+This defines the output word $(t_0,\ldots,t_4)$ and target $w$ of the edge.
+
+For example, over $\F_3$ the initial edge has $v=1+x$ and $s=(0,1)$.
+Its first three labels give $Q_{01}=1+x^2$ and $Q_{02}=1+x+x^3$.
+The fourth gives $Q_{03}=S$ and $Q_{13}=1+x$. Since $b_4=1$, the
+target is $2+2x+x^3$.
+
+\lead{Closing the tables.}
+Initialize $\psi(I)=I$ and start with the edge $e_*=(I,t_0)$,
+where $t_0$ is computed from $I$ alone. For an unprocessed edge $(v,s)$
+with known $\psi(v)$, compute its word and target $w$. Start at $u=\psi(v)$
+and, for each successive output label $t_j$, register the edge $(u,t_j)$
+and move $u$ to its target. Assign $\psi(w)=u$, checking agreement if
+already assigned. The calculation on the next page ends with every edge
+processed and the following sizes.
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Field & Vertices & Edges & Labels of the first five edges\\
+\midrule
+$\F_3$ & 5 & 9 & $(0,1),(0,2),(1,1),(0,2),(2,1)$\\
+$\F_7$ & 111 & 208 & $(3,6),(3,2),(1,2),(1,3),(6,3)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\lead{From the tables to all indices.}
+The first child of $e_*$ is $e_*$. Set $e_0=e_*$ and let $e_{5m+j}$
+be child $j$ of $e_m$. Adjacent edges meet within a block by construction.
+Across a boundary the vertices are $\psi(\mathrm{target}(e_m))$ and
+$\psi(\mathrm{source}(e_{m+1}))$, equal by strong induction on the
+left index $5m+4$. Taking $s_n$ and $W_n$ to be the label and source of
+$e_n$ proves (4) everywhere. The criterion and (2) prove the theorem,
+including $n=1$.\hfill$\square$
+
+\newpage
+\sect{6}{Reproducible finite check}
+The following Python 3.8+ program uses coefficient tuples in ascending
+order. Nine passes suffice for both fields. Each pass processes a snapshot
+of the known edges. The final assertions check closure and the initial edge.
+\begingroup
+\fontsize{8.8}{9.15}\selectfont
+\verbatiminput{check.py}
+\endgroup
+\noindent\textbf{Formal verification.}
+The standalone file \cmark{Solution\_Full.lean} embeds both tables and checks
+all equations and boundary links by kernel reduction. Its theorems
+\cmark{HanM2.han\_M2\_three} and \cmark{HanM2.han\_M2\_seven} cover the
+infinite products over $\Z$ and use no output of the Python calculation.
+\par\smallskip
+\noindent[1] G.-N. Han, \textit{Nonvanishing of the Hankel determinants of Mahler products},
+arXiv:2612.42464v1 (26 December 2026), Part M and Conjecture 2.21.
+\end{document}

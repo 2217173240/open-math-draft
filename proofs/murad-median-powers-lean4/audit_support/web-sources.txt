@@ -1,0 +1,123 @@
+{
+  "day": "2026-12-30",
+  "method": "web search batches and direct opens. Times bounded by surrounding local UTC steps. Returned result headings and URLs only.",
+  "batches": [
+    {
+      "approximate_utc_window": "06:05-06:06",
+      "queries": [
+        "\"Mohammad Hassan Murad\" Poncelet triangles \"github\" proof papers power sum geometry",
+        "\"2612.47043\" Poncelet Murad median powers invariant triangles solution preprint",
+        "\"Poncelet\" triangles \"median powers\" fixed circle general invariants",
+        "site:github.com \"Murad\" Poncelet conjectures invariants medians"
+      ],
+      "returned": [
+        "Top arXiv papers (https://scirate.com/?date=2025-02-18&page=168&range=182)",
+        "Circle Geometry (https://www.amsi.org.au/teacher_modules/Circle_Geometry.html)",
+        "forum-geometricorum-all-volumes2013-25-omegaleph - Flipbook by Zuckinsky | FlipHTML5 (https://fliphtml5.com/dkln/ssnj/forum-geometricorum-all-volumes2013-25-omegaleph/)",
+        "Visual Thinking by Rudolf Arnheim (https://studylib.net/doc/28321072/dokumen.pub-visual-thinking-1-frontisp-reprint-2020nbsped...)",
+        "Libros Didácticos Gratuitos Toomates | PDF | Geometría | Matemáticas (https://es.scribd.com/document/968083023/Compendium-TST)",
+        "Theorem of the Day (https://theoremoftheday.org/Resources/TheoremNotes.htm)",
+        "Topics in Elementary Geometry Textbook (https://studylib.net/doc/27591855/topics-in-elementary-geometry---bottema)",
+        "100 great problems of elementary mathematics their history and solution - Dörrie Heinrich - 1965 (https://djvu.online/file/wI0tt0M7DaWni)",
+        "ELMO Shortlist: Math Problem Solutions | PDF | Triangle | Euclidean Geometry (https://www.scribd.com/document/966032761/ELMO-Shortlist-2010-14-17-19)",
+        "Tlxdyd | PDF | Angle | Elementary Geometry (https://www.scribd.com/document/1055154223/tlxdyd)"
+      ]
+    },
+    {
+      "approximate_utc_window": "06:08-06:09",
+      "queries": [
+        "\"Power Circles and Power Sums of Odd-Sided Poncelet Polygons\"",
+        "\"A Classification of Power-Sum Invariants of Poncelet Triangles and the Golden Ratio\" \"Murad\"",
+        "\"Mohammad Hassan Murad\" mathematics author arlington math homepage geometry Poncelet manuscripts github.io",
+        "site:github.com \"Mohammad Hassan Murad\" math geometry"
+      ],
+      "returned": [
+        "Mohammad Hassan Murad | BRAC University (https://www.bracu.ac.bd/about/people/mohammad-hassan-murad)",
+        "Mohammad Hassan Murad's lab | The University of Texas at Dallas (UTD) (https://www.researchgate.net/lab/Mohammad-Hassan-Murad-Lab-2)",
+        "Maltitudes and Cyclic Quadrilaterals (https://www.preprints.org/manuscript/202607.1333)",
+        "A Symmetric Polynomial Approach to Poncelet Triangles Inscribed in a circle and circumscribed about Central Conics | alphaXiv (https://www.alphaxiv.org/ko/abs/2603.28822)",
+        "Parable of the parabola (https://www.sciencedirect.com/science/article/abs/pii/S0723086925000726)",
+        "Parable of the parabola - MaRDI portal (https://portal.mardi4nfdi.de/wiki/Parable_of_the_parabola)",
+        "Poncelet pairs of a circle and parabolas from a confocal family and Painlevé VI equations (https://www.mathnet.ru/links/0717e3f74b6150354c7e0d439add69f8/im9697_eng.pdf#page=25)",
+        "Some families of relativistic anisotropic compact stellar models embedded in pseudo-Euclidean space (https://scoap3-prod-backend.s3.cern.ch/media/files/24837/10.1140/epjc/s10052-018-5712-5_a.pdf#page=1)",
+        "A Vector Generalization of Euler's Quadrilateral Theorem (https://www.researchgate.net/publication/402611866_A_Vector_Generalization_of_Euler%27s_Quadrilateral_Theorem)",
+        "Paper page - Generalized Chapple-Euler Relation (https://huggingface.co/papers/2603.00001)",
+        "- ArxivLens (https://arxivlens.com/paperview/viewpdf/poncelet-pairs-of-a-circle-and-parabolas-from-a-confocal-family-and-painlevas-vi-equations-6381-6297dff2)",
+        "Poncelet pairs of a circle and parabolas from a confocal family and Painlevé VI equations (https://www.researchgate.net/publication/400609468_Poncelet_pairs_of_a_circle_and_parabolas_from_a_confocal_family_and_Painleve_VI_equations)",
+        "Triangles Circumscribed about Central Conics and Their... (https://arxivlens.com/paperview/details/triangles-circumscribed-about-central-conics-and-their-invariants-2492-89f41ecd)",
+        "| BRAC University (https://www.bracu.ac.bd/academic/research-list-areas/305)",
+        "Course Syllabus (https://dox.utdallas.edu/syl146165#page=1)",
+        "# MATH 1325 APPLIED CALCULUS I (https://dox.utdallas.edu/syl154097#page=1)",
+        "untitled (https://www.aub.edu.lb/SHARP/PublishingImages/Pages/publications/How-to-Read-a-Systematic-Review-and-Meta-analysis.pdf#page=1)",
+        "# MATH 1325 APPLIED CALCULUS I (https://dox.utdallas.edu/syl152619#page=1)"
+      ]
+    },
+    {
+      "approximate_utc_window": "06:08-06:09",
+      "queries": [
+        "\"Poncelet triangles\" \"powers of the medians\" invariant circle conic sideline exponent Jp",
+        "\"median power sums\" triangle invariants bicentric poristic Poncelet \"equilateral family\"",
+        "\"Outside the equilateral family\" Poncelet J_p invariant equilateral medians",
+        "\"Poncelet\" \"power-sum\" median proof 2612.47043 site:github.com"
+      ],
+      "returned": [
+        "forum-geometricorum-all-volumes2013-25-omegaleph - Flipbook by Zuckinsky | FlipHTML5 (https://fliphtml5.com/dkln/ssnj/forum-geometricorum-all-volumes2013-25-omegaleph/)",
+        "100 great problems of elementary mathematics their history and solution - Dörrie Heinrich - 1965 (https://djvu.online/file/wI0tt0M7DaWni)",
+        "33CBM06-eBook Ronaldo | PDF | Ellipse | Triangle (https://www.scribd.com/document/808489309/33CBM06-eBook-ronaldo)",
+        "Libros Didácticos Gratuitos Toomates | PDF | Geometría | Matemáticas (https://es.scribd.com/document/968083023/Compendium-TST)",
+        "Topics in Elementary Geometry Textbook (https://studylib.net/doc/27591855/topics-in-elementary-geometry---bottema)",
+        "Obp 0526 | PDF | Osmosis | Quantum Tunnelling (https://www.scribd.com/document/1037769363/obp-0526)",
+        "Elementary Geometry: From Euclid to Projective Methods Textbook (https://studylib.net/doc/29015703/book-en)",
+        "ENCYCLOPEDIA OF TRIANGLE CENTERS Part16 (https://faculty.evansville.edu/ck6/encyclopedia/Guide_to_preambles_in_ETC.html)",
+        "Volume 4 - 2004 | PDF | Triangle | Euclidean Vector (https://www.scribd.com/document/1068806390/Volume-4-2004)",
+        "Geometry with Computers - radio (https://doczz.net/doc/2677214/geometry-with-computers)",
+        "An Introduction to the Modern Geometry of the Triangle and the Circle Altshiller Court N. College Geometry (Dover 2007) (https://www.academia.edu/39680982/An_Introduction_to_the_Modern_Geometry_of_the_Triangle_and_the_Circle_Altshiller_Court_N_College_Geometry_Dover_2007_)"
+      ]
+    },
+    {
+      "approximate_utc_window": "06:15-06:16",
+      "queries": [
+        "\"Mohammad Hassan Murad\" Poncelet site:github.io OR site:github.com",
+        "\"Mohammad Hassan Murad\" arlington mathematics author manuscripts preprints 2026 site:uta.edu OR site:researchgate.net",
+        "\"Poncelet\" \"Murad\" median sums invariant \"corollary\" preprint 2612.47043 solution site:arxiv.org OR site:mathoverflow.net OR site:alphaxiv.org",
+        "\"Poncelet\" invariant sum powers medians circle central conic arXiv \"2026\""
+      ],
+      "returned": [
+        "On Some Geometric Conjectures for Poncelet Polygons (https://arxiv.org/abs/2607.28653)",
+        "Conic locus of inversive Poncelet circumcenter and two points of invariant circle power (https://arxiv.org/abs/2604.26035)",
+        "Triangles Circumscribed about Central Conics and Their Invariants (https://arxiv.org/abs/2603.28822)",
+        "Tangent lengths and invariants of Poncelet polygons between two circles (https://arxiv.org/abs/2611.20477)",
+        "Conic locus of inversive Poncelet circumcenter and two points of invariant circle power (https://rt.http3.lol/index.php?q=aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2MDQuMjYwMzU)",
+        "Mohammad Hassan Murad's lab | The University of Texas at Dallas (UTD) (https://www.researchgate.net/lab/Mohammad-Hassan-Murad-Lab-2)",
+        "On Some Geometric Conjectures for Poncelet Polygons (https://papers.cool/arxiv/2607.28653)",
+        "Poncelet property of planar elliptic integrable Kepler billiards (https://arxiv.org/pdf/2511.06464#page=1)",
+        "A Symmetric Polynomial Approach to Poncelet Triangles Inscribed in a Circle and Circumscribed About Central Conics (https://www.preprints.org/manuscript/202607.1485)",
+        "Tangent lengths and invariants of Poncelet polygons between two circles (https://borowiecki.dev/pdf/2611.20477#page=1)",
+        "Uniqueness of the conic-sweeping triangle center for inversive Poncelet triangles | MathDB (https://mathdb.com/p/374445/uniqueness-of-the-conic-sweeping-triangle-center-for-inversi)",
+        "A Class of Exact Isotropic Solutions of Einstein’s Equations and Relativistic Stellar Models in General Relativity (https://www.researchgate.net/publication/258351793_A_Class_of_Exact_Isotropic_Solutions_of_Einstein%27s_Equations_and_Relativistic_Stellar_Models_in_General_Relativity)",
+        "- ArxivLens (https://arxivlens.com/paperview/viewpdf/marden-s-theorem-symmetric-parametrizations-and-triangles-circumscribed-about-central-conics-2488-ea47c445)",
+        "Dan Reznik - MaRDI portal (https://portal.mardi4nfdi.de/wiki/Dan_Reznik)",
+        "Triangles Circumscribed about Central Conics and Their... (https://arxivlens.com/paperview/details/triangles-circumscribed-about-central-conics-and-their-invariants-2492-89f41ecd)",
+        "Tangent lengths and invariants of Poncelet polygons between two circles (https://borowiecki.dev/abs/2611.20477)",
+        "A family of well behaved charge analogues of Durgapal’s perfect fluid exact solution in general relativity (https://www.researchgate.net/publication/236021698_A_family_of_well_behaved_charge_analogues_of_Durgapal%27s_perfect_fluid_exact_solution_in_general_relativity)",
+        "Some families of relativistic anisotropic compact stellar models embedded in pseudo-Euclidean space $$E^5$$ E 5 : an algorithm (https://www.researchgate.net/publication/322765561_Some_families_of_relativistic_anisotropic_compact_stellar_models_embedded_in_pseudo-Euclidean_space_E5_E_5_an_algorithm)",
+        "Acta Mathematica Scientia, 2026, **46B**(4): 1683–1693 (https://www.math.ch/norbert.hungerbuehler/publications/The_excenters_of_bicentric_polygons_are_concyclic.pdf#page=1)",
+        "Dynamics of planar integrable Kepler billiards with a focused hyperbolic branch (https://arxiv.cnoctave.top/pdf/2609.18705#page=1)"
+      ]
+    }
+  ],
+  "opened_utc_window": "06:15-06:16",
+  "opened": [
+    "A Symmetric Polynomial Approach to Poncelet Triangles Inscribed in a Circle and Circumscribed About Central Conics[v1] | Preprints.org (https://www.preprints.org/manuscript/202607.1485)",
+    "An Affine Approach to Metric Invariants of Poncelet Polygons[v1] | Preprints.org (https://www.preprints.org/manuscript/202607.1243)",
+    "[2612.47043] A Classification of Power-Sum Invariants of Poncelet Triangles and the Golden Ratio (https://arxiv.org/abs/2612.47043)",
+    "[2604.26035] Conic locus of inversive Poncelet circumcenter and two points of invariant circle power (https://arxiv.org/abs/2604.26035)",
+    "Mohammad Hassan Murad's lab | The University of Texas at Dallas (UTD) (https://www.researchgate.net/lab/Mohammad-Hassan-Murad-Lab-2)"
+  ],
+  "find": [
+    "202607.1485 v1 under Corollary 4.3 addresses the squared median lengths.",
+    "202607.1243 v1 uses quadratic sums of median vectors.",
+    "2604.26035 treats invariant circle power and an inversive circumcenter.",
+    "ResearchGate lab page did not supply a newer median manuscript or GitHub location."
+  ]
+}

@@ -1,0 +1,15 @@
+All 12 components of the lifted moment vector agree for n = 0,…,127.
+degree  4  leading coefficient   -1  orders 61–72 reduced mod 16   8843fae37488
+degree 14  leading coefficient  -80  orders 61–72 reduced mod 16   884bfae3f488
+degree 15  leading coefficient  -16  orders 61–72 reduced mod 16   8843726bf488
+degree 16  leading coefficient  -96  orders 61–72 reduced mod 16   88c3f26b7488
+degree 17  leading coefficient  -16  orders 61–72 reduced mod 16   88c3fae3f488
+degree 18  leading coefficient  -64  orders 61–72 reduced mod 16   884b726b7488
+degree 19  leading coefficient  -16  orders 61–72 reduced mod 16   88cb7ae3fc88
+degree 20  leading coefficient  -96  orders 61–72 reduced mod 16   88c3f26b7c88
+degree 21  leading coefficient  -80  orders 61–72 reduced mod 16   88cbf2637488
+degree 22  leading coefficient  -32  orders 61–72 reduced mod 16   884b72637c88
+degree 23  leading coefficient  -32  orders 61–72 reduced mod 16   88cbfaeb7c88
+degree 24  leading coefficient  -16  orders 61–72 reduced mod 16   88c3726b7c88
+degree 25  leading coefficient  -80  orders 61–72 reduced mod 16   88cbfaebf488
+936 exact determinants and 1300 modular comparisons passed.

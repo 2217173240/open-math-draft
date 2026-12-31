@@ -1,0 +1,126 @@
+atom.xml 2 ['http://arxiv.org/abs/2311.13340v1', 'http://arxiv.org/abs/2612.17583v1']
+atom-author.xml 4 ['http://arxiv.org/abs/2612.17583v1', 'http://arxiv.org/abs/2311.13340v1', 'http://arxiv.org/abs/gr-qc/0204071v1', 'http://arxiv.org/abs/gr-qc/9809048v2']
+atom-topic.xml 1 ['http://arxiv.org/abs/2311.13340v1']
+atom-other.xml unavailable
+2612.17583 ['v1'] OpenAlex citations 0 DataCite citations 0
+2311.13340 ['v1'] OpenAlex citations 1 DataCite citations 0
+Reference 19 listed by the main paper in OpenAlex: True
+
+Repository math root bffadc89f0c3e6f1684ee0df902a8fdfaad12ecc
+Statistics 086306bba3e98ace81b72e5a4ca2b7a758d02b06 items 25 path/title hits 0
+Metric-Geometry 16dc9076d3369ade157f8a58572dada668c3d884 items 47 path/title hits 0
+Linear-Algebra 1f504cf85952513334260da6039d9409307bf4ee items 218 path/title hits 0
+Geometry 2663062aa3b7697a8b21d0a450f8d4307478f77b items 3918 path/title hits 0
+Fractal-Geometry 33284c9d8017cecf28524fe96f7cd4660f74f961 items 11 path/title hits 0
+Numerical-Analysis 5689608818346d5af404ba718c893fc48a682bbd items 57 path/title hits 0
+Spectral-Theory 903bf686e313c54da647b26018f058aad74b48f8 items 42 path/title hits 0
+Random-Matrices 90813104e5921d5d91d891a099a6c7724866ec44 items 9 path/title hits 0
+Harmonic-Analysis 9b036b257237714bd39e8a4b261e8dc9f9907827 items 15 path/title hits 0
+Number-Theory a9447def0cb1323617e786210fe64090fae73e35 items 880 path/title hits 0
+Graph-Theory b3814c33639a5c461c16ab59be46853e3ce61afe items 3218 path/title hits 0
+Probability bd17325109292de37a0ef09bcb5725d13c9b4e3e items 11113 path/title hits 0
+Analysis cfc50c39d616d0dec1291f68e7d82c9a1cc2b8ae items 3332 path/title hits 0
+Mathematical-Physics de36e7f91d8885c7027285b87aa373b2dd29f724 items 1690 path/title hits 0
+Dynamical-Systems e83ff44efbd3a9148e0bae249cde25f441fe7963 items 76 path/title hits 0
+Combinatorics ebed0f51625bfa4d1255a9aaefaf9ca09ee03c8c items 1786 path/title hits 0
+Discrete-Mathematics ee007c0e1fbb450cdb03274fffee511489eb109e items 877 path/title hits 0
+Applied-Mathematics f7ecfac9624b4079a9484c2ffe5fd83cc6642f8c items 117 path/title hits 0
+Theoretical-Computer-Science f954c86001ead9f419d6be1a8593e621f571da4e items 309 path/title hits 0
+Algebra fb65ef618d0208b80660ad0238fda627e7bb25a9 items 1084 path/title hits 0
+All paths after replacing changed branches items 77970 path/title hits 0
+
+Repository journal root 344ffb66e19a27eca5ea1bb35bc1cc1ab9ee75b1
+whole repository 344ffb66e19a27eca5ea1bb35bc1cc1ab9ee75b1 items 12784 path/title hits 0
+
+Repository lean-receipts root 6923c6a007ced06c223a46aab54a821712c59ce8
+whole repository 6923c6a007ced06c223a46aab54a821712c59ce8 items 26979 path/title hits 0
+
+Repository solved-conjectures root 939828692d35d0538dc78bd6064c1963b8cb08ac
+whole repository 939828692d35d0538dc78bd6064c1963b8cb08ac items 26044 path/title hits 0
+
+Repository trureturing root 562886493b08c37dda1d59a6eb61be0f675edf3a
+Library 33ceb9724fe5266107af72fcc7beae50c9e0548b items 4811 path/title hits 1 Analysis/savchenko2026finitesections.md
+Blueprint 8071c8f5ec63af35c7825dd70ef73b2b738db9ed items 54533 path/title hits 5 D5/S3/Analytic/PowerSeries/SavchenkoConjectureOne.md D5/S3/Analytic/PowerSeries/SavchenkoConjectureOne.scribe.cs D5/S3/Quantum/Analysis/Hankel/FiniteSections D5/S3/Quantum/Analysis/Hankel/FiniteSections/CyclicApproximation.md D5/S3/Quantum/Analysis/Hankel/FiniteSections/CyclicApproximation.scribe.cs
+Problems 84acbfe4dfcc2a112ed85a4c9cb4abdff464fa37 items 3242 path/title hits 1 savchenko-2026-finite-section-summability.md
+D5 da1606b207098a86375e4388e397f4d0fb38c553 items 35616 path/title hits 8 S3/Analytic/PowerSeries/SavchenkoConjectureOne.lean S3/Quantum/Analysis/Hankel/FiniteSections S3/Quantum/Analysis/Hankel/FiniteSections/BlockDiagonal.lean S3/Quantum/Analysis/Hankel/FiniteSections/CyclicApproximation.lean S3/Quantum/Analysis/Hankel/FiniteSections/CyclicDiagonalization.lean S3/Quantum/Analysis/Hankel/FiniteSections/FourierCoordinates.lean S3/Quantum/Analysis/Hankel/FiniteSections/PhaseQuadrature.lean S3/Quantum/Analysis/Hankel/FiniteSections/WrappedCrossings.lean
+
+Repository OpenProblemsInNLA root 42134995e24e736d5a6bfd916736e9b0e09b1779
+lean-statements 4ac38134ee1d29e21ce6bb5219245b91e0c0ddeb items 753 path/title hits 0
+matrix-functions-and-stability 54b730b17d9d76881375c592cab7f872fedbe885 items 8708 path/title hits 0
+nonnegative-and-positive-factorizations 7570c62555574e50cc5863464b7a0e8d559da7c3 items 1752 path/title hits 2 NR-04/lean/NLA/NR04/FiniteSection.lean NR-04/lean/verification/local-2026-09-19/logs/recovery-043/NLA.NR04.FiniteSection.log
+matrix-inequalities-and-norms daa32bea2dba860c15d25c3209c8a0a3db95265d items 6455 path/title hits 0
+eigenvalues-and-inverse-problems ffa5e9f56507e4631cbd9311e0b3fb982e41e070 items 9816 path/title hits 0
+
+Repository open-math-agents root a4f2a49f8499efd5d2cf6c226c770ba4514f976a
+statements 21a700c2c80c89b85af0732498b60c9ca315785b items 60193 path/title hits 1 opg-odd-cycle-transversal-in-triangle-free-graphs.lean
+content 6dc128c29deb21ee2e60c60f4c0496382c6ad331 items 1700 path/title hits 0
+EXCLUDED truncated tree-open-math-agents-a4f2a49f8499efd5d2cf6c226c770ba4514f976a.json
+EXCLUDED truncated tree-open-math-agents-b0ad496210684ae1fde972594739044dee8b91ef.json
+research e316969ca25ab654f4f226eb807ba705727b5a62 items 9 path/title hits 0
+
+Flat supplementary OMA proofs listing truncated: True
+code-0.json 16 reported, 16 returned, incomplete = False
+  the-omega-institute/trureturing Library/Analysis/savchenko2026finitesections.md
+  the-omega-institute/trureturing Problems/savchenko-2026-finite-section-summability.md
+  ehijano/rss_fetch rss_data/math.SP/2026-12-14_math.SP.xml
+  the-omega-institute/trureturing Blueprint/D5/S3/Analytic/PowerSeries/SavchenkoConjectureOne.md
+  pragyaangaur/paperlane data/days/2026-12-14.json
+  lean4human/L4H-20261218-000846-BFC5-SavchenkoWeightedSummabilityOfPowerSeriesTruncationRoots lean/preparation/portal-publication/README.md
+  lean4human/L4H-20261218-000846-BFC5-SavchenkoWeightedSummabilityOfPowerSeriesTruncationRoots README.md
+  the-omega-institute/trureturing D5/S3/Analytic/PowerSeries/SavchenkoConjectureOne.lean
+  tinyThyssen/bachelor_project geometry_optimization/PSI_instrument/scan_folder_5meV/scan_h15mm_r15mm_t1.0mm/sample_flux_hitting_sample.dat
+  lean4human/L4H-20261218-000846-BFC5-SavchenkoWeightedSummabilityOfPowerSeriesTruncationRoots lean/targets.json
+  ejbshp/DarkSide Neutrino spectrum/grid_jobs_input/g_0.00123/mutau_er_spec_g_0.00123_m_0.152.txt
+  ejbshp/DarkSide Neutrino spectrum/grid_jobs_input/g_0.00129/mutau_er_spec_g_0.00129_m_0.152.txt
+  lean4human/L4H-20261218-000846-BFC5-SavchenkoWeightedSummabilityOfPowerSeriesTruncationRoots lean/preparation/proposition/proposal.json
+  CaptiveSchemer/Portfolio-Simulator ConsoleApplication1/HistoricalStockData/nyse etfs/1/fxh.us.txt
+  random-streak/Internship_Work_Renga data/sunnic/forecasts_neuhardenberg/forecast_202510140830.csv
+  cjoyy/cleaning-robots-gym experiments/logs/kaggle/stage1_4x4_remaining_high/remaining-high-credit/stage1_4x4_remaining_high_long_credit/4x4/map2026_seed0_h500_3m_localglobal_remaining_q100a20_m0005_ns512_lam099_nopen/learning_curve.csv
+code-1.json 0 reported, 0 returned, incomplete = False
+code-2.json 219 reported, 100 returned, incomplete = False
+code-3.json 0 reported, 0 returned, incomplete = False
+code-4.json 0 reported, 0 returned, incomplete = False
+code-5.json 0 reported, 0 returned, incomplete = False
+extra-0.json 0 reported, 0 returned, incomplete = False
+extra-1.json 0 reported, 0 returned, incomplete = False
+extra-2.json 0 reported, 0 returned, incomplete = False
+open-math-agents-pr-0.json []
+open-math-agents-pr-1.json []
+open-math-agents-pr-2.json []
+open-math-agents-pr-3.json []
+plus-0.json 221 reported, 100 returned, incomplete = False
+plus-1.json 231 reported, 31 returned, incomplete = False
+plus-2.json 0 reported, 0 returned, incomplete = False
+plus-3.json 2 reported, 2 returned, incomplete = False
+repo-0.json []
+repo-1.json []
+repo-2.json []
+repo-3.json []
+trureturing-issue-0.json []
+trureturing-issue-1.json ['Preregister Savchenko’s finite-section summability conjecture']
+trureturing-issue-2.json []
+trureturing-issue-3.json []
+trureturing-pr-0.json []
+trureturing-pr-1.json ['math(power series): freeze Savchenko’s finite-section summability theorem (#44801)']
+trureturing-pr-2.json []
+trureturing-pr-3.json []
+left 0 153 []
+lum 0 []
+hex 0 []
+left 1 0 []
+lum 1 []
+hex 1 []
+left 2 2 []
+lum 2 []
+hex 2 []
+left 3 19 ['Odd-cycle transversal in triangle-free graphs']
+lum 3 ['The Bermond–Thomassen conjecture for vertex-transitive digraphs: two-cycles, dense digraphs and disjoint translates']
+hex 3 ['Subexponential Parameterized Algorithms and Polynomial Kernels for Graph Deletion Problems', 'Subexponential Parameterized Algorithms for Pseudoforest Deletion and Almost Forest Deletion', 'A Polynomial Half-Integral Erdős–Pósa Theorem for Directed Odd Cycles']
+left 4 17 []
+lum 4 []
+hex 4 []
+Luminary locations 1732
+Luminary papers 855
+Luminary matching lines items 1 path/title hits 0
+Hexagon child maps 7 unique locations 13780
+Hexagon URL check items 13780 path/title hits 0

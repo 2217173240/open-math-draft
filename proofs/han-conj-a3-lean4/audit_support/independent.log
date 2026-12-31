@@ -1,0 +1,10 @@
+base H_1,H_2,H_3 [1, -54, 3794] excess by n mod 12 (3, 3, 3, 2, 0, 0, 1, 1, 0, 0, 2, 3)
+raw pairing before (17), representative, difference -1648 -160 -1488
+k -> measured deficient offsets and extra columns {0: ([], []), 1: ([], []), 2: ([1], []), 3: ([1], []), 4: ([], []), 5: ([], []), 6: ([5], [5]), 7: ([5, 6], [5]), 8: ([5, 6, 7], []), 9: ([5, 6, 7], []), 10: ([5, 6], [5]), 11: ([5], [5])}
+base degree 4 all orders through 148 full vectors and Gram checks passed
+minus8 degree 4 all orders through 100 full vectors and Gram checks passed
+high degree 521 all orders through 148 full vectors and Gram checks passed
+dense degree 243 all orders through 112 full vectors and Gram checks passed
+mod8 first mismatch n, determinant, valuation, proposed 10 1651200 9 8
+wrong sign first mismatch n, determinant, valuation, proposed 5 -2033673232 4 1
+PASS 36 polynomials 2160 exact determinants 216 Leibniz checks 1052 complete 12-vectors 496 normalized full-rank prefixes

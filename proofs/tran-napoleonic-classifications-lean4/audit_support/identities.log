@@ -1,0 +1,39 @@
+OK Gram determinant
+OK Gram completion
+OK phase radius
+OK central product reduction
+OK quadric identity -1
+OK symmetric output determinant -1
+OK unsigned quadric strict-domain -1
+OK H zero -1
+OK impossible positive determinant -1
+OK quadric identity 1
+OK symmetric output determinant 1
+OK unsigned quadric strict-domain 1
+OK H zero 1
+OK impossible positive determinant 1
+OK chord determinant
+OK hyperbolic unit
+OK hyperbolic supplementary exclusion
+OK chord raw to P
+OK cyclic gap
+OK principal output
+OK circle factor
+OK other intersection
+OK other intersection line
+OK exceptional size
+OK exceptional leading coefficient
+OK exceptional discriminant
+OK both roots 3/20
+ratio 5/6 signed determinant -209*sqrt(15)/810
+ratio 8/3 signed determinant -286*sqrt(15)/2025
+OK both roots 1/8
+ratio 2 signed determinant -2*sqrt(2)/3
+ratio 2 signed determinant -2*sqrt(2)/3
+OK hyper family completion
+OK hyper derivative
+OK spherical diagonal factor
+OK diagonal side relation
+OK diagonal sign
+OK diagonal Gram exception
+PASS

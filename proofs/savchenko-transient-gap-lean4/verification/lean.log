@@ -1,0 +1,4 @@
+'Savchenko.transient_iff_reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Savchenko.almost_iff_sup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Savchenko.power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Savchenko.transient_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

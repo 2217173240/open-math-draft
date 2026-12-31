@@ -1,0 +1,44 @@
+
+#check @Savchenko.principal
+#print axioms Savchenko.principal
+#check @Savchenko.eigs
+#print axioms Savchenko.eigs
+#check @Savchenko.radius
+#print axioms Savchenko.radius
+#check @Savchenko.radii
+#print axioms Savchenko.radii
+#check @Savchenko.intrinsic
+#print axioms Savchenko.intrinsic
+#check @Savchenko.lambdaN
+#print axioms Savchenko.lambdaN
+#check @Savchenko.AlmostQuasiNilpotent
+#print axioms Savchenko.AlmostQuasiNilpotent
+#check @Savchenko.entryPow
+#print axioms Savchenko.entryPow
+#check @Savchenko.term
+#print axioms Savchenko.term
+#check @Savchenko.Transient
+#print axioms Savchenko.Transient
+#check @Savchenko.transient_iff_reciprocal
+#print axioms Savchenko.transient_iff_reciprocal
+#check @Savchenko.almost_iff_sup
+#print axioms Savchenko.almost_iff_sup
+#check @Savchenko.greenTail
+#print axioms Savchenko.greenTail
+#check @Savchenko.power_bound
+#print axioms Savchenko.power_bound
+#check @Savchenko.transient_gap
+#print axioms Savchenko.transient_gap
+#check @Savchenko.transient_gap ℕ inferInstance
+#check @Savchenko.power_bound ℕ
+#print Savchenko.principal
+#print Savchenko.eigs
+#print Savchenko.radius
+#print Savchenko.radii
+#print Savchenko.intrinsic
+#print Savchenko.lambdaN
+#print Savchenko.AlmostQuasiNilpotent
+#print Savchenko.entryPow
+#print Savchenko.term
+#print Savchenko.Transient
+#print Savchenko.greenTail

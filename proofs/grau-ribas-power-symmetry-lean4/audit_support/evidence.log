@@ -1,0 +1,32 @@
+All 14 initial file hashes rechecked.
+live/source.tgz 3ed208289e0e15ce6c50d517171ac8204b8e21a8c234c0080c4bafc9f49cfd6f
+live/latest.pdf 151ae48969d1b9093038968e04575f9ba3be50a0d1468988cbb479eb7ceec107
+source member 00README.json 756913396a50dee7f16cd36398d679754cbacfffcae5b46321ee6c0aa5642d59
+source member anc/verify.py a15953899eabc8d1c24c1fff384fc6a23a249e7b13034507d107a6eeda2b34c1
+source member main.tex 322080445c68ac6617d7d734cc867eb2a64f64933b5d0c9968563fc4e1958f45
+source PDF 2 Definition 3.1
+source PDF 8 Definition 9.1
+source PDF 12 Open problems
+identical Solution_Full.lean 857666a6f04f41a105dba246b1a2c8397edbf50c9aec7bfca7d415cf4fa04c64
+identical check.py 173bcad4d651ac4a03cf44ac0df666f009d7548aad30c0dac79d55fad08e5de4
+identical verify.sh 21be097d0de8851784c77ecf8247dffeff86cb529e726c3b38c4d4cff5ae099e
+identical paper/main.tex 825295dc53c12e3e0e49de85f7fbca87e87476e4f216d9b6762069730f505b36
+identical lean.log 78d9b8bac830fc13f9fa3c6eb38714ede3ecb952b3320c5d622edb9f36c52d99
+identical paper/main.log ae531e704e91b681747b99a4573bf898556870b4201dbb852f9a299583c1b041
+checked 'GrauRibas.KSymmetric' does not depend on any axioms
+checked 'GrauRibas.PowerSymmetric' does not depend on any axioms
+checked 'GrauRibas.reversible_of_kSymmetric' does not depend on any axioms
+checked 'GrauRibas.kSymmetric_add' does not depend on any axioms
+checked 'GrauRibas.two_inter_three_iff' depends on axioms: [propext]
+checked 'GrauRibas.two_inter_three_iff_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+checked 'GrauRibas.finite_prime_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+../paper/main.log diagnostics 0
+../paper/tectonic.log diagnostics 0
+../lean.log diagnostics 0
+recheck/paper/main.log diagnostics 0
+recheck/paper/tectonic.log diagnostics 0
+recheck/lean.log diagnostics 0
+tectonic transcripts have identical lines ignoring order
+../paper/main.pdf dadf113f67bad856490fcbd62c8517143513bf31cbb39dfa8468860f7ac9f255 D:20261230051635-00'00' decoded content db5e39f367a1cc71d9154906e8e2f2eebef31e7a2fd1163e2a9d099a81909d1d render 4694084c2e3134e1271418ae5bff8c16c1f52176c6bff7989eb1833d829b8c8b
+recheck/paper/main.pdf 7cb28879c9bb89670783219c7cbc62ba23958687d146b4d26a5de0ea4e4537fc D:20261230052221-00'00' decoded content db5e39f367a1cc71d9154906e8e2f2eebef31e7a2fd1163e2a9d099a81909d1d render 4694084c2e3134e1271418ae5bff8c16c1f52176c6bff7989eb1833d829b8c8b
+Same extracted text, links, decoded page operators and pixels.

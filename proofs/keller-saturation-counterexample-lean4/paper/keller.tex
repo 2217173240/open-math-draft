@@ -1,0 +1,259 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm,top=25mm,bottom=26mm,headheight=14pt,headsep=9mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,xcolor}
+\usepackage{fancyhdr}
+\definecolor{ink}{RGB}{18,63,83}
+\definecolor{accent}{RGB}{22,103,104}
+\definecolor{muted}{RGB}{79,93,104}
+\linespread{1.08}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.4pt plus 0.7pt minus 0.4pt}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\setlength{\emergencystretch}{1.3em}
+\newcommand{\sect}[1]{\par\vspace{6pt}{\large\bfseries\color{ink}#1\par}\nobreak}
+\newcommand{\tagline}[1]{{\sffamily\bfseries\color{accent}#1}}
+\newcommand{\lab}[1]{\textbf{\color{ink}#1.}}
+\newcommand{\Far}{\mathcal F}
+\newcommand{\NN}{N}
+\newcommand{\GG}{G_{12}}
+\newcommand{\cX}{\mathcal X}
+\newcommand{\cZ}{\mathcal Z}
+\newcommand{\refK}{\textnormal{[1]}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{muted}GRAPH THEORY \quad / \quad MINIMAL PRIME GRAPHS}
+\fancyhead[R]{\sffamily\footnotesize\color{muted}KELLER'S CONJECTURE 8.1}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}30 DECEMBER 2026}
+\fancyfoot[R]{\sffamily\footnotesize\color{muted}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\raggedbottom
+\begin{document}
+{\LARGE\bfseries\color{ink}A sixteen-vertex counterexample to\\[2pt]
+Keller's saturation conjecture\par}
+\vspace{5pt}
+
+\tagline{Theorem.}
+Keller's Conjecture 8.1 in \refK\ is false. There is a minimal prime graph
+complement on 16 vertices with minimum degree three and 18 ordered pairs
+of a degree-three vertex and a far vertex. No choice of pair realizes this
+graph, even up to isomorphism, as a saturation from either Theorem 5.3 or
+Theorem 5.5 of \refK\ with a 4-critical certificate.
+
+The example triples two vertices of Keller's twelve-vertex graph. Whichever
+pair is chosen, two further vertices must belong to the critical certificate.
+They have only three possible neighbors, the same three for both vertices.
+Edge criticality forces both vertices to use all three, and then also
+rules out their coexistence.
+
+\sect{1\quad The precise generation problem}
+
+All graphs are finite and simple. Call a graph \emph{good} if it is
+triangle-free and 3-colorable. An \emph{MPGC} is a good graph on at least
+two vertices whose complement is connected and in which adding any missing
+edge destroys goodness. Indeed, adding that edge amounts to deleting the
+corresponding edge of the minimal prime graph. Write
+\[
+ \Far_G(x)=\{z\notin N_G[x]\mid N_G(x)\cap N_G(z)=\varnothing\}.
+\]
+Call $(x,z)$ admissible if $\deg_G(x)=3$ and $z\in\Far_G(x)$. Two distinct
+vertices with equal open neighborhoods are \emph{twins}. We use three
+available colors throughout.
+
+A \emph{seed} for $(x,z)$ is a good graph $S$ with an admissible pair
+satisfying the following three conditions from Definition 5.1 of \refK.
+\begin{enumerate}
+\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}
+\item[(S1)] $S+xz$ has no 3-coloring.
+\item[(S2)] Each $w\notin N_S[x]\cup\{z\}$ has a neighbor in $N_S(x)$
+or $S+xw$ has no 3-coloring.
+\item[(S3)] Each $y\in N_S(x)$ has a common neighbor with $z$.
+\end{enumerate}
+A \emph{saturation} is an edge-maximal good supergraph on the same vertex
+set. The star at $x$ persists in every saturation. Indeed, (S1) and (S2)
+block every missing edge at $x$, since triangles persist and colorings
+restrict to subgraphs. Then (S3) prevents $z$ from acquiring any neighbor
+in that star's leaf set. Thus the generating pair stays admissible.
+
+The conjecture requires a triangle-free \emph{4-critical} graph $K$ with an
+edge $xz$. In the convention of \refK, Section 2, this means $\chi(K)=4$
+and $\chi(K-e)<4$ for every edge $e$. This definition allows isolated
+vertices. The graph $K-xz$ has a 3-coloring. Call a vertex \emph{forced}
+if its color equals that of $x$ in every such coloring.
+
+\newpage
+\sect{2\quad A restriction on every generated graph}
+Put $L=N_K(x)\setminus\{z\}$. The following are the two permitted starts.
+
+\lab{Theorem 5.3 of \refK} If $\deg_K(x)=4$, start with $K-xz$ and
+leaf set $L$. Hypothesis (H) requires every $w\notin N_K[x]$ to have a
+neighbor in $L$ or to be forced.
+
+\lab{Theorem 5.5 of \refK} If $\deg_K(x)=3$, let $W$ consist of those
+$w\notin N_K[x]$ having no neighbor in $L$ and not forced. It must be
+independent, and some 3-coloring of $K-xz$ must use at most two colors on
+$W\cup\{x\}$. Adjoin a new vertex $a$ to $K-xz$, joining it to $x$ and to
+every member of $W$. The leaf set is now $L\cup\{a\}$.
+
+In either case each further vertex must be adjacent to at least one leaf
+and cannot be joined to $x$. Additional edges are permitted away from $x$,
+except between $z$ and a leaf. The result must be good, and each leaf
+must have a common neighbor with $z$. In particular, \emph{all} edges of
+$K-xz$ persist. The construction allows extra edges between old vertices.
+
+These rules imply the seed conditions. The equality of the colors of $x,z$
+in $K-xz$ follows from the impossibility of coloring $K$, giving (S1).
+The other vertices far from $x$ must be old and forced, giving (S2).
+Indeed, no new vertex is far. An old far vertex other than $z$ lies
+outside $N_K[x]$ and sees no member of $L$. In the first construction (H)
+forces its color. In the second, an unforced vertex would belong to $W$
+and see $a$. Condition (S3) is a finishing requirement. Any vertex still far after saturation was already far in the seed,
+since all existing edges and common neighbors persist.
+
+\lab{Obstruction lemma}
+Suppose $G$ is a saturation produced by one of these constructions for
+$(x,z)$. Then $\Far_G(x)\setminus\{z\}$ cannot contain two twins of
+degree three in $G$.
+
+\emph{Proof.}
+Identify all old vertices with their images in $G$, transporting them
+through any isomorphism of the saturation. The only containment needed is
+\[
+       K-xz\ \subseteq\ S\ \subseteq\ G,\qquad K\ \subseteq\ G+xz.
+\]
+Both are subgraph containments, with no inducedness requirement. Suppose
+$b,d$ are such twins.
+They are old and forced by the preceding argument. Neither can be isolated
+in $K$, since a coloring of $K-xz$ would then allow its color to be
+changed independently of $x$.
+
+Every nonisolated vertex $v$ of $K$ has degree at least three. Delete an
+edge incident with $v$ and take a 3-coloring of the resulting graph.
+Every color must occur on $N_K(v)$, since assigning a missing color to
+$v$ would color $K$. For $v=b,d$ we have $N_K(v)\subseteq N_G(v)$ because
+the deleted edge $xz$ misses $v$. Hence
+\[
+             N_K(b)=N_G(b)=N_G(d)=N_K(d).
+\]
+Delete an edge at $b$ and 3-color the result. Since $b,d$ are nonadjacent,
+all edges at $d$ remain. Recoloring $b$ to match $d$ now colors $K$, a
+contradiction.\nobreak\hfill$\square$
+
+\newpage
+\sect{3\quad The graph and its maximality}
+Begin with a pentagon $u_0u_1u_2u_3u_4u_0$, reading indices modulo five.
+Give each $w_i$ neighbors $u_{i-1},u_{i+1},c$. Delete $u_0w_1$ and
+adjoin $t$ with neighbors $u_1,u_4,w_1$. This is $\GG$ of \refK,
+Proposition 4.5. Replace $u_0$ and $w_1$ by independent triples $\cX$ and
+$\cZ$, respectively, each copy inheriting the original neighbors. Call
+the result $G$. In the table a triple in a neighbor list means all its
+members. The first row describes each member individually.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.13}
+\begin{tabular}{@{}ll@{\hspace{12mm}}ll@{}}
+\toprule
+$v$ & $N_G(v)$ & $v$ & $N_G(v)$\\
+\midrule
+$x\in\cX$ & $u_1,u_4,w_4$ & $z\in\cZ$ & $u_2,c,t$\\
+$u_1$ & $\cX,u_2,w_0,w_2,t$ & $w_0$ & $u_1,u_4,c$\\
+$u_2$ & $u_1,u_3,\cZ,w_3$ & $w_2$ & $u_1,u_3,c$\\
+$u_3$ & $u_2,u_4,w_2,w_4$ & $w_3$ & $u_2,u_4,c$\\
+$u_4$ & $\cX,u_3,w_0,w_3,t$ & $w_4$ & $\cX,u_3,c$\\
+$c$ & $w_0,\cZ,w_2,w_3,w_4$ & $t$ & $u_1,u_4,\cZ$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The table gives 16 vertices, 34 edges and minimum degree three. The
+pentagon has independent neighborhoods, so adding the $w_i$ and $c$
+creates no triangle. The neighbors of $t$ are independent after the
+deletion. Any triangle in $G$ would project to a triangle before
+duplication. A proper coloring has classes
+\[
+ \{u_1,u_4,c\},\qquad \{u_2,w_0,w_2,w_4,t\},\qquad
+ \cX\cup\cZ\cup\{u_3,w_3\}.
+\]
+If the complement were disconnected, all cross edges would be present
+between two nonempty parts of $G$. Both parts would be independent by
+triangle-freeness, contrary to the surviving pentagon.
+
+\lab{Missing edges}
+For clarity, the following table gives the far sets in $\GG$ by direct
+union of the open neighborhoods in the preceding table, using singleton
+classes. For a vertex $v$ remove $N[v]$ and every $N(y)$ with $y\in N(v)$.
+\[
+\begin{array}{c|ccccc}
+v & u_0 & w_1 & w_4 & t & \text{all others}\\ \hline
+\Far_{\GG}(v)&\{w_1\}&\{u_0\}&\{t\}&\{w_4\}&\varnothing
+\end{array}
+\]
+Distinct copies of one vertex share a neighbor. Between different classes,
+existence of a common neighbor is preserved in both directions. Thus all
+missing edges except the nine $\cX$--$\cZ$ pairs and $tw_4$ close triangles.
+
+Adding $xz$ for $x\in\cX,z\in\cZ$ restores the original pentagon with its
+five shadows $w_i$ and center $c$ on representatives, omitting $t$. This
+graph has no 3-coloring. Given such a coloring $f$, change each
+$u_i$ of color $f(c)$ to color $f(w_i)$. No two replaced vertices
+are adjacent, and each shadow sees both cycle neighbors. This gives a
+two-coloring of an odd cycle, which is impossible.
+
+\newpage
+\sect{4\quad The last missing edge and the contradiction}
+On representatives of the two triples, including $t$, the permutation
+\[
+       (u_0\ t)(w_1\ w_4)(u_1\ u_4)(u_2\ u_3)(w_2\ w_3)
+\]
+fixes $w_0,c$ and preserves the table for $\GG$. It carries $u_0w_1$ to
+$tw_4$. Thus joining $t$ to $w_4$ also gives a graph containing the
+uncolorable eleven-vertex graph of Section 3. This argument only uses an
+automorphism on representatives. It does not require an automorphism of
+the sixteen-vertex graph. All 86 missing edges have now been accounted
+for, and $G$ is an MPGC.
+
+Both $t$ and $w_4$ have degree five. Thus the full set of admissible ordered pairs is
+\[
+              (\cX\times\cZ)\ \cup\ (\cZ\times\cX).
+\]
+For each such pair $(x,z)$ the two unchosen members of the triple of
+$z$ are far from $x$, have degree three and are twins. The obstruction
+lemma excludes this pair. Since every generating pair stays admissible
+after saturation and under isomorphism, even allowing the construction
+to choose its own pair cannot help. This proves the theorem.\hfill$\square$
+
+\sect{5\quad Scope of the conclusion}
+\lab{Criticality}
+Theorems 5.3 and 5.5 in \refK\ allow more general starting graphs than
+Conjecture 8.1 does. Dropping criticality makes generation automatic.
+Indeed, for any MPGC $H$ and admissible $(x,z)$ put $K=H+xz$. It is
+triangle-free since $x,z$ have no common neighbor, and uncolorable with
+three colors by maximality. Also $\deg_K(x)=4$.
+
+If $w\notin N_K[x]$ sees no member of $N_H(x)$, adding $xw$ to $H$ likewise
+prevents 3-coloring. Hence $w$ is forced, proving (H). For each neighbor
+$y$ of $x$, the nonadjacent pair $y,z$ has different colors in every
+coloring of $H$ because $z$ is forced. Adding $yz$ preserves colorability,
+so maximality implies a common neighbor. Thus Theorem 5.3 applies with
+no additions, yielding $H$ as its own seed and saturation.
+
+\lab{Twins and other questions}
+Conjecture 8.1 has no twin-free hypothesis. Question 8.2 explicitly
+has one. Restricting generation to twin-free targets or permitting
+duplications after saturation would change the problem. Our example is
+itself a blow-up of $\GG$. Question 8.3 asks for a uniform bound on the
+number of far vertices. Our fixed example has three at each admissible
+center and does not settle that separate question. The reported coverage
+of orders at most 13 in \refK\ is consistent with the counterexample.
+
+\lab{Reproducibility} In the order $\cX,u_1,u_2,u_3,u_4,w_0,\cZ,w_2,w_3,w_4,c,t$,
+expanding each triple into consecutive vertices, the graph6 string is
+\texttt{OFCNGcGA?OA\_A\_x??Nwdo}. The accompanying Lean proof checks the
+adjacency table and the exclusion of both constructions without using
+any enumeration of critical graphs.
+
+\sect{Reference}
+[1] Thomas Michael Keller, \emph{Vertices of degree three in minimal prime
+graph complements}, arXiv:2612.46338v1 (29 December 2026), especially
+Definition 1.1, Sections 2, 4 and 5, and Conjecture 8.1 on page 14.
+\end{document}

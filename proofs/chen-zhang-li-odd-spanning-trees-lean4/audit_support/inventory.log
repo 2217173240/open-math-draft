@@ -1,0 +1,378 @@
+0 A401329-six-trap-period5-parity-988 3 312def91686eeb45ed7b75957240a7b42f01d7c4
+0 Additive-Combinatorics 53 1adf923859c8d6cb839bd570edb61b647ad16ba1
+0 Combinatorial-Games 1110 3dc72f686107d22fe26bd823620ad48d4045cec9
+0 Combinatorial-Topology 7 60bd8bebe1575584b41087d1a3a2921e62a2e2a4
+0 Combinatorics 1879 c5216f3519cf40554d362f172b2022d8c64673ed
+0 Discrete-Geometry 232 255646b39c489a6f663117992f04f5e4e8daa621
+0 Discrete-Mathematics 889 b53b0e9e610feec46d4792cfe2dfcc2a64b3741b
+0 Discrete-Tomography 60 a7bab25f4cb3c1d80a0ae6c1739829acb1a22532
+0 Equitable-Graph-Coloring 16 872ce5a631b487a522ce65e03cd87821471b54bc
+0 Formal-Lean 70 a68cf82a24d25d78277e57f2019e8eb9ade22cb5
+0 Graph-Algorithms 401 46c69d74bb625611b8ce90ccfcae0ccda468477f
+0 Graph-Burning 122 a8892765c13bb9b734d68fa971032cafc6dca270
+0 Graph-Coloring 271 b4074b5abfa90cea732a1dc351f28287b4c7f1a7
+0 Graph-Parity 2 ec0b0158ecb762e79e110f38667e34c82934e752
+0 Graph-Theory 3302 1df0d97906f5f861e416060c1a296412d5e69b8c
+0 Graphon-Theory 90 e447e811567ebe450246f6ad460a2a767e1230b2
+0 Line-graph-signature 2956 46d0fe29d73f7077c2b8692543f825596ab37ffd
+0 Multicolor-Trees 7 fb5ede006f3d8c68098ab1563339fa0c0fb2354e
+0 Positive-Graph-Conjecture 46 350b1dc79ef6a765a0985a1cb3bbf3b802126cc7
+0 Random-Cayley-Sum-Graphs 18 4428ab6ea376abbb2f93302c2f50d1c9c1e48a66
+0 Rational-Sphere-Graphs 22 44a9e544fc73b1e16628996a8639bf41ebea1d77
+0 Rooted-Tree-Blowups 5 b0ad439f514d48ee938bca747a78d9d371b016ca
+0 SymmetricBooleanCircuits 2 662a4a96f3c73bb780ddcc5b51c07e4bffb605ec
+0 Token-Graph-Domination 39 880f23fbf4b07f391c713de24bc504053c913f4a
+0 Transposition-graph-spectrum 9 ffdfb9528e9fbd3576160552266793a2295d42fe
+0 Tree-Homomorphisms 311 0633bf684f101c9b7d66e23faae27bd4a3c9f685
+0 Tree-transmission 182 7052a07cad37540fb36770a05bcd4bcd0b710386
+0 Weighted-Graph-Burning 22 67b48f2de0855be1f9d250d4e1a04bd70f9656f5
+LIST blakestone-x/math 12126 matching paths 88
+Graph-Algorithms/Komusiewicz-Majumdar-Morawietz-Sommer-TemporalSpanningTree-Combined-FPT-20261229
+Graph-Algorithms/Komusiewicz-Majumdar-Morawietz-Sommer-TemporalSpanningTree-TreewidthFeedbackConnection-FPT-20261230
+Graph-Algorithms/Reversible-Critical-Set-Strict-Majority-2140
+Graph-Theory/Hollom-et-al-Conjecture52-Two-Degree-Regimes-Exact-Independent-Spanning-Trees-20261224
+Graph-Theory/Jain-SpanningTreeSpectrum-ThreeCopyOneThirdExponent-20261229
+Graph-Theory/Kelvin-DH-Degree-Interval-Spanning-Trees-20261229
+Graph-Theory/Yang-Xu-Gao-Sun-Kahl-Planar-SpanningTree-Dependence-Upward-Closure-20261227
+Graphon-Theory/Prescribed-Edge-Density-Host-Undecidability-2337
+6 Blueprint 54603 98b2e5f3d7433c833e1385f4acd4067db68183f4
+6 D5 35652 7c71946cf4159d8a3521dacdeadf0286c2b101d8
+6 Library 4811 33ceb9724fe5266107af72fcc7beae50c9e0548b
+6 Problems 3242 84acbfe4dfcc2a112ed85a4c9cb4abdff464fa37
+LIST the-omega-institute/trureturing 98308 matching paths 50
+Blueprint/D5/S1/Recurrence/Parity/CompositionalSquareAllOddCoefficients.md
+Blueprint/D5/S1/Recurrence/Parity/CompositionalSquareAllOddCoefficients.scribe.cs
+Blueprint/D5/S1/Recurrence/Parity/HannaA381361AllOdd.md
+Blueprint/D5/S1/Recurrence/Parity/HannaA381361AllOdd.scribe.cs
+Blueprint/D5/S1/Recurrence/Residue/DiagonalPowerRatioAllOdd.md
+Blueprint/D5/S1/Recurrence/Residue/DiagonalPowerRatioAllOdd.scribe.cs
+Blueprint/D5/S3/Analytic/Polynomial/DencilLargeOddDegree.md
+Blueprint/D5/S3/Analytic/Polynomial/DencilLargeOddDegree.scribe.cs
+Blueprint/D5/S3/Combinatorics/Games/CapitelliSommaAllOddNonconvergence.md
+Blueprint/D5/S3/Combinatorics/Games/CapitelliSommaAllOddNonconvergence.scribe.cs
+Blueprint/D5/S3/Combinatorics/Graph/SpanningTree
+Blueprint/D5/S3/Combinatorics/Graph/SpanningTree/AdjacentDegreeBranches.md
+Blueprint/D5/S3/Combinatorics/Graph/SpanningTree/AdjacentDegreeBranches.scribe.cs
+Blueprint/D5/S3/Combinatorics/Graph/SpanningTree/AdjacentDegreeExtension.md
+Blueprint/D5/S3/Combinatorics/Graph/SpanningTree/AdjacentDegreeExtension.scribe.cs
+Blueprint/D5/S3/Combinatorics/Graph/SpanningTree/AdjacentDegreeExtremal.md
+Blueprint/D5/S3/Combinatorics/Graph/SpanningTree/AdjacentDegreeExtremal.scribe.cs
+Blueprint/D5/S3/Combinatorics/Graph/SpanningTree/AdjacentDegreeIncidenceCounting.md
+Blueprint/D5/S3/Combinatorics/Graph/SpanningTree/AdjacentDegreeIncidenceCounting.scribe.cs
+Blueprint/D5/S3/Combinatorics/Graph/SpanningTree/AdjacentDegreeIncidenceExchanges.md
+Blueprint/D5/S3/Combinatorics/Graph/SpanningTree/AdjacentDegreeIncidenceExchanges.scribe.cs
+Blueprint/D5/S3/Combinatorics/Graph/SpanningTree/AdjacentDegreePartialTrees.md
+Blueprint/D5/S3/Combinatorics/Graph/SpanningTree/AdjacentDegreePartialTrees.scribe.cs
+Blueprint/D5/S3/Combinatorics/Graph/SpanningTree/HaProblem41.md
+Blueprint/D5/S3/Combinatorics/Graph/SpanningTree/HaProblem41.scribe.cs
+Blueprint/D5/S3/Combinatorics/Polycubes/GroupedRounding/SmallOddRadiusOnset.md
+Blueprint/D5/S3/Combinatorics/Polycubes/GroupedRounding/SmallOddRadiusOnset.scribe.cs
+D5/S1/Recurrence/Parity/CompositionalSquareAllOddCoefficients.lean
+D5/S1/Recurrence/Parity/HannaA381361AllOdd.lean
+D5/S1/Recurrence/Residue/DiagonalPowerRatioAllOdd.lean
+D5/S3/Analytic/Polynomial/DencilLargeOddDegree.lean
+D5/S3/Combinatorics/Games/CapitelliSommaAllOddNonconvergence.lean
+D5/S3/Combinatorics/Graph/SpanningTree
+D5/S3/Combinatorics/Graph/SpanningTree/AdjacentDegreeBranches.lean
+D5/S3/Combinatorics/Graph/SpanningTree/AdjacentDegreeExtension.lean
+D5/S3/Combinatorics/Graph/SpanningTree/AdjacentDegreeExtremal.lean
+D5/S3/Combinatorics/Graph/SpanningTree/AdjacentDegreeIncidenceCounting.lean
+D5/S3/Combinatorics/Graph/SpanningTree/AdjacentDegreeIncidenceExchanges.lean
+D5/S3/Combinatorics/Graph/SpanningTree/AdjacentDegreePartialTrees.lean
+D5/S3/Combinatorics/Graph/SpanningTree/HaProblem41.lean
+D5/S3/Combinatorics/Polycubes/GroupedRounding/SmallOddRadiusOnset.lean
+Library/Combinatorics/zheng2025oddspanning.md
+Problems/calderini-odd-degree-differential-spectrum.md
+Problems/capitelli-somma-2024-all-odd-nonconvergence.md
+Problems/dencil-2026-odd-degree-endpoint-minimum.md
+Problems/ha-2026-adjacent-degree-spanning-tree.md
+Problems/oeis-a381361-hanna-all-odd.md
+Problems/oeis-a396843-compositional-square-all-odd-coefficients.md
+LIST isitsolved/journal@9e5edb81 12823 matching paths 27
+papers/iis-2611-00108-conjecture-1-28-fibonacci-integral-means-holds-for-all-odd-m
+papers/iis-2611-00108-conjecture-1-28-fibonacci-integral-means-holds-for-all-odd-m/README.md
+papers/iis-2611-00108-conjecture-1-28-fibonacci-integral-means-holds-for-all-odd-m/metadata.json
+papers/iis-2612-01616-odd-degree-descent-from-the-fricke-macbeath-curve-and-the
+papers/iis-2612-01616-odd-degree-descent-from-the-fricke-macbeath-curve-and-the/README.md
+papers/iis-2612-01616-odd-degree-descent-from-the-fricke-macbeath-curve-and-the/files
+papers/iis-2612-01616-odd-degree-descent-from-the-fricke-macbeath-curve-and-the/files/Parity.lean
+papers/iis-2612-01616-odd-degree-descent-from-the-fricke-macbeath-curve-and-the/files/Residue.lean
+papers/iis-2612-01616-odd-degree-descent-from-the-fricke-macbeath-curve-and-the/files/Residue.py
+papers/iis-2612-01616-odd-degree-descent-from-the-fricke-macbeath-curve-and-the/files/Signature.lean
+papers/iis-2612-01616-odd-degree-descent-from-the-fricke-macbeath-curve-and-the/files/Tate.lean
+papers/iis-2612-01616-odd-degree-descent-from-the-fricke-macbeath-curve-and-the/files/Trace.lean
+papers/iis-2612-01616-odd-degree-descent-from-the-fricke-macbeath-curve-and-the/files/Triangle.md
+papers/iis-2612-01616-odd-degree-descent-from-the-fricke-macbeath-curve-and-the/files/iis-2612-01616.pdf
+papers/iis-2612-01616-odd-degree-descent-from-the-fricke-macbeath-curve-and-the/files/replay.py
+papers/iis-2612-01616-odd-degree-descent-from-the-fricke-macbeath-curve-and-the/metadata.json
+papers/iis-2612-01617-odd-degree-descent-for-the-2-3-9-triangle-and-the-two-point
+papers/iis-2612-01617-odd-degree-descent-for-the-2-3-9-triangle-and-the-two-point/README.md
+papers/iis-2612-01617-odd-degree-descent-for-the-2-3-9-triangle-and-the-two-point/files
+papers/iis-2612-01617-odd-degree-descent-for-the-2-3-9-triangle-and-the-two-point/files/Marked15.lean
+papers/iis-2612-01617-odd-degree-descent-for-the-2-3-9-triangle-and-the-two-point/files/Orbit.py
+papers/iis-2612-01617-odd-degree-descent-for-the-2-3-9-triangle-and-the-two-point/files/Polar.lean
+papers/iis-2612-01617-odd-degree-descent-for-the-2-3-9-triangle-and-the-two-point/files/TwoPoint.lean
+papers/iis-2612-01617-odd-degree-descent-for-the-2-3-9-triangle-and-the-two-point/files/TwoPoint.md
+papers/iis-2612-01617-odd-degree-descent-for-the-2-3-9-triangle-and-the-two-point/files/iis-2612-01617.pdf
+papers/iis-2612-01617-odd-degree-descent-for-the-2-3-9-triangle-and-the-two-point/files/replay.py
+papers/iis-2612-01617-odd-degree-descent-for-the-2-3-9-triangle-and-the-two-point/metadata.json
+LIST isitsolved/lean-receipts@6923c6a0 26979 matching paths 0
+
+LIST 1337isnot1337/solved-conjectures@c806432f 26226 matching paths 8
+integrations/mission-proofs/odd_degree_component_bounds.lean
+lean/Conjectures/HadamardLegendreOddDegree.lean
+results/behzad-vizing-total-coloring/ROOT-EDGE-CLIQUE-ATTACHMENTS.md
+results/uniqueness-threshold-invariant-spanning-trees
+results/uniqueness-threshold-invariant-spanning-trees/PROOF.md
+results/uniqueness-threshold-invariant-spanning-trees/README.md
+results/uniqueness-threshold-invariant-spanning-trees/REVIEW.md
+results/uniqueness-threshold-invariant-spanning-trees/check.py
+LIST 1337isnot1337/solved-conjectures@2e06bd5e 26099 matching paths 8
+lean/Conjectures/HadamardLegendreOddDegree.lean
+research/behzad-vizing-root-edge-clique-attachments.md
+research/ellzey-circular-arc/cyclic-almost-clique-chains.md
+research/uniqueness-threshold-invariant-spanning-trees
+research/uniqueness-threshold-invariant-spanning-trees/PROOF.md
+research/uniqueness-threshold-invariant-spanning-trees/README.md
+research/uniqueness-threshold-invariant-spanning-trees/REVIEW.md
+research/uniqueness-threshold-invariant-spanning-trees/check.py
+LIST sparklesviii23/solved-conjectures@35f56111 29413 matching paths 0
+
+LIST Infinilux/xiaoti-kuangzuo@10f5bbb8 4143 matching paths 9
+adjacent-math/invariant-spanning-trees
+adjacent-math/invariant-spanning-trees/paper
+adjacent-math/invariant-spanning-trees/paper/InvariantTreesConjecture1.md
+adjacent-math/invariant-spanning-trees/paper/InvariantTreesDeterminantCheck.py
+adjacent-math/invariant-spanning-trees/paper/InvariantTreesSmallCheck.cpp
+adjacent-math/map-spanning-trees
+adjacent-math/map-spanning-trees/paper
+adjacent-math/map-spanning-trees/paper/RepresentativeTreeHardness.md
+adjacent-math/ore-subcubic-spanning/paper/SmallOddSetsAndCliqueObstruction.md
+LIST Matthew-Eucaristo/math-problems@2a452303 2460 matching paths 4
+problems/ore-odd-tree
+problems/ore-odd-tree/README.md
+problems/ore-odd-tree/Transfer.lean
+problems/ore-odd-tree/verify.py
+LIST rainwangphy/aftd-platform@8a38053f 45758 matching paths 11
+lean/AFTD/Kb/GameTheoryEconomics/DoublingKOddAllOdd.lean
+lean/AFTD/Kb/Tcs/GraphPartitionableIntoTwoSpanningTrees.lean
+lean/AFTD/Kb/Tcs/HasOddSpanningTree.lean
+lean/AFTD/Kb/Tcs/Op1525OddDegreeBelowMiddleOfBlockCount.lean
+lean/AFTD/Kb/Tcs/Op309ComponentHostCliqueGraph.lean
+lean/AFTD/Kb/Tcs/Op3926Coherent2ColoringOfSpanningTrees.lean
+lean/AFTD/Kb/Tcs/Op3926DegreeEqOfTwoSpanningTrees.lean
+lean/AFTD/Kb/Tcs/SpanningTreeCongestion.lean
+web/data/traces/doubling_k_odd_all_odd.json
+web/data/traces/op_3926_coherent_2_coloring_of_spanning_trees.json
+web/data/traces/op_3926_degree_eq_of_two_spanning_trees.json
+LIST Anaxia#6 347 matching paths 2
+Thirty-Eight_Conjectures/S21_Spanning_trees
+Thirty-Eight_Conjectures/S21_Spanning_trees/greedy_maximal_sizes.py
+LIST Anaxia#5 213 matching paths 0
+
+LIST Anaxia#4 213 matching paths 0
+
+LIST Anaxia#3 213 matching paths 0
+
+LIST Anaxia#2 211 matching paths 0
+
+LIST Anaxia#1 211 matching paths 0
+
+LIST branches blakestone-x/math 6371 matching paths 2
+10143c4fe67a9ead34f1b80dfefc19088b94dc4d	refs/heads
+84e12cf3f1358952a02bf6d83efa923afda35e35	refs/heads
+LIST branches the-omega-institute/trureturing 21568 matching paths 5
+4f146050c3915c9b1b4e9494c5f7ee026cb6ccaf	refs/heads/lane/math/ha-adjacent-degree-spanning-tree-41369
+77f91564a6b0bf306fc9d0ecc681c4841cfa6ed5	refs/heads/lane/theory/token-odd-degree
+7f125d60b90ca4c9bed7651c1ace86cfcb3af1c0	refs/heads/lane/math/barnes-wall-odd-ground-01a124c6
+aa153fe418fe8e88d64318db43d348bc890e2d72	refs/heads/lane/math/barnes-wall-odd-gauss-01a124c6
+af96c1ca1da67a9a1a99f239255fb9c0ca221d01	refs/heads/lane/math/barnes-wall-odd-modular-01a124c6
+LIST branches lefttosolve2/open-math-agents 1606 matching paths 0
+
+LIST branches anaxia-research/ten-conjectures-combinatorics 4 matching paths 0
+
+SUMMARY readme0.md 1 0
+SUMMARY readme1.md 1 0
+SUMMARY readme2.md 1 0
+SUMMARY readme4.md 1 0
+SUMMARY readme5.md 1 0
+SUMMARY readme8.md 1 0
+SUMMARY readme9.md 1 0
+SUMMARY 1337-main.md 1 0
+SUMMARY 1337-research.md 1 0
+SUMMARY a1-root.md 1 0
+SUMMARY a2-root.md 1 0
+SUMMARY a3-Fifty_Conjectures-README.md 1 0
+SUMMARY a3-root.md 1 0
+SUMMARY a4-Forty_Conjectures-README.md 1 0
+SUMMARY a4-root.md 1 0
+SUMMARY a5-Forty_Conjectures-README.md 1 0
+SUMMARY a5-root.md 1 0
+SUMMARY a6-Thirty-Eight_Conjectures-README.md 1 0
+SUMMARY a6-root.md 1 0
+SUMMARY anaxia-035c0c31.md 1 0
+SUMMARY anaxia-155e0104.md 1 0
+SUMMARY anaxia-4489536c.md 1 0
+SUMMARY anaxia-46165cf3.md 1 0
+SUMMARY anaxia-c3575db7.md 1 0
+SUMMARY anaxia-cf5e1df9.md 1 0
+SUMMARY anaxia-dd937b22.md 1 0
+SUMMARY a6-Thirty-Eight_Conjectures-README.txt 1 0
+SUMMARY stone0.md 1 0
+SUMMARY stone1.md 1 0
+SUMMARY stone2.md 1 0
+SUMMARY stone3.md 1 0
+SUMMARY stone4.md 1 0
+wrs-near10333.txt wrs-near10333.txt ->  an exact degree vector.  [#p2-b2] Xu and Xu give enumeration formulas for odd spanning trees, in which every degree must be odd [1]. That restriction omits the even degrees of four and above
+SUMMARY wrs-near10333.txt 1 1
+wrs-near10358.txt wrs-near10358.txt -> ost 1/(pα) = 1 −ε. When the right-hand sums are added over all vertices, a prescribed edge contributes at most twice. An edge outside F can contribute only at its endpoint with the smaller vertex value, and its
+SUMMARY wrs-near10358.txt 1 1
+SUMMARY wrs-near11015.txt 1 0
+wrs-near12731.txt wrs-near12731.txt -> Prescribing all minimum dominating cliques on a fixed vertex set He, Zixuan 2026-12-27 · WRS-P012731-v1 https://worldresearchstate.com/resear
+SUMMARY wrs-near12731.txt 1 1
+wrs-near3167.txt wrs-near3167.txt -> acy of K on W, counting the empty form as nondegenerate. This recovers the odd spanning-tree criterion. For multiple components add the counts.  [#p3-b2] The integral reduced dual Laplacian ha
+SUMMARY wrs-near3167.txt 1 1
+wrs-near8628.txt wrs-near8628.txt -> e vertices. At every such order, equality is attained by a four-cycle with clique attachments on two adjacent edges, allowing one attachment to be empty. There are also exactly ten additional
+SUMMARY wrs-near8628.txt 1 1
+candidate0.md candidate0.md -> # Behzad–Vizing Total Colouring Conjecture: clique attachments along a root clique  **Status: finite fixed-palette theorem, direct written self-audit.** This is
+SUMMARY candidate0.md 1 1
+SUMMARY candidate1.md 1 0
+SUMMARY anaxia-035c0c31.md 1 0
+SUMMARY anaxia-155e0104.md 1 0
+SUMMARY anaxia-4489536c.md 1 0
+SUMMARY anaxia-46165cf3.md 1 0
+SUMMARY anaxia-c3575db7.md 1 0
+SUMMARY anaxia-cf5e1df9.md 1 0
+SUMMARY anaxia-dd937b22.md 1 0
+MAP 3 27 2605.26916 2606.26776 2606.28198 2609.03566 2609.25128 2610.16724 2610.17988 2611.11191 2611.39941 2612.10138 2612.12044 2612.21035 2612.23569 2612.24104 2612.32121 2612.35244 2612.35794 2612.37901 2612.38449 2612.42464
+Graph rows [('4', '| 4 | 2612.10138 | The Cayley graph of PSL_2(q)^2 on C_q is not diagonalizable for every odd prime power q ≡ 3'), ('5', '| 5 | 2612.35794, conjecture "change" | The staircase offset law for the graphs H(k^2 + h) and H(k(k+1) + h). '), ('18', '| 18 | 2612.12044, final conjecture | Every connected, locally finite, bridgeless graph with a 2-basis has a c'), ('19', '| 19 | 2609.03566, conjecture "Cn-full-CM" | The Cohen–Macaulay classification of the Inc-invariant chains of '), ('23', '| 23 | 2606.28198, conjecture "extremal size" | Every τ_k-maximal graph on n ≥ 2k + 2 vertices has (k+1)(n−1) ')]
+MAP 4 32 2605.26916 2606.26776 2606.28198 2609.03566 2609.25128 2610.16724 2610.17988 2611.11191 2611.39941 2612.10138 2612.12044 2612.21035 2612.23569 2612.24104 2612.32121 2612.35244 2612.35794 2612.37901 2612.38449 2612.42464
+Graph rows [('4', '| 4 | 2612.10138 | The Cayley graph of PSL_2(q)^2 on C_q is not diagonalizable for every odd prime power q ≡ 3'), ('5', '| 5 | 2612.35794, conjecture "change" | The staircase offset law for the graphs H(k^2 + h) and H(k(k+1) + h). '), ('18', '| 18 | 2612.12044, final conjecture | Every connected, locally finite, bridgeless graph with a 2-basis has a c'), ('19', '| 19 | 2609.03566, conjecture "Cn-full-CM" | The Cohen–Macaulay classification of the Inc-invariant chains of '), ('23', '| 23 | 2606.28198, conjecture "extremal size" | Every τ_k-maximal graph on n ≥ 2k + 2 vertices has (k+1)(n−1) ')]
+MAP 5 40 2605.26916 2606.26776 2606.28198 2608.18015 2609.03566 2609.25128 2610.15762 2610.16724 2610.17988 2610.19193 2611.11191 2611.33558 2611.35876 2611.39941 2612.10138 2612.12044 2612.21035 2612.23569 2612.24104 2612.32121 2612.35244 2612.35794 2612.37901 2612.38449 2612.42464
+Graph rows [('4', '| 4 | 2612.10138 | The Cayley graph of PSL_2(q)^2 on C_q is not diagonalizable for every odd prime power q ≡ 3'), ('5', '| 5 | 2612.35794, conjecture "change" | The staircase offset law for the graphs H(k^2 + h) and H(k(k+1) + h). '), ('18', '| 18 | 2612.12044, final conjecture | Every connected, locally finite, bridgeless graph with a 2-basis has a c'), ('19', '| 19 | 2609.03566, conjecture "Cn-full-CM" | The Cohen–Macaulay classification of the Inc-invariant chains of '), ('23', '| 23 | 2606.28198, conjecture "extremal size" | Every τ_k-maximal graph on n ≥ 2k + 2 vertices has (k+1)(n−1) '), ('40', '| 40 | 2611.33558, conjecture on nondegenerate graphs | For every finite connected graph Γ with a vertex of va')]
+MAP 6 38 2605.26916 2606.26776 2606.28198 2608.18015 2609.03566 2609.25128 2610.15762 2610.16724 2610.17988 2610.19193 2611.11191 2611.33558 2611.35876 2611.39941 2612.12044 2612.21035 2612.23569 2612.24104 2612.35244 2612.35794 2612.37901 2612.38449 2612.42464
+Graph rows [('26', '| 26 | 16 | 2609.03566, conjecture "Cn-full-CM" | The Cohen–Macaulay classification of the Inc-invariant chain'), ('29', '| 29 | 18 | 2611.33558, conjecture on nondegenerate graphs | For every finite connected graph Γ with a vertex '), ('32', '| 32 | 21 | 2606.28198, conjecture "extremal size" | Every τ_k-maximal graph on n ≥ 2k + 2 vertices has (k+1)('), ('33', '| 33 | 22 | 2612.12044, final conjecture | Every connected, locally finite, bridgeless graph with a 2-basis ha'), ('34', '| 34 | 23 | 2612.35794, conjecture "change" | The staircase offset law for the graphs H(k^2 + h) and H(k(k+1) ')]
+SEARCH code-id.json 11
+   rainwangphy/aftd lean/AFTD/Kb/Tcs/HasOddSpanningTree.lean https://github.com/rainwangphy/aftd/blob/6c8c181675e7841d897a1604affbea890425fafd/lean/AFTD/Kb/Tcs/HasOddSpanningTree.lean
+   rainwangphy/aftd-platform lean/AFTD/Kb/Tcs/HasEvenBridge.lean https://github.com/rainwangphy/aftd-platform/blob/8a38053f7f9ee1b12ba6527bc95718fb3f1aa0c5/lean/AFTD/Kb/Tcs/HasEvenBridge.lean
+   rainwangphy/aftd-platform lean/AFTD/Kb/Tcs/IsEvenBipartite.lean https://github.com/rainwangphy/aftd-platform/blob/8a38053f7f9ee1b12ba6527bc95718fb3f1aa0c5/lean/AFTD/Kb/Tcs/IsEvenBipartite.lean
+   rainwangphy/aftd-platform lean/AFTD/Kb/Tcs/HasOddSpanningTree.lean https://github.com/rainwangphy/aftd-platform/blob/8a38053f7f9ee1b12ba6527bc95718fb3f1aa0c5/lean/AFTD/Kb/Tcs/HasOddSpanningTree.lean
+   pragyaangaur/paperlane data/days/2026-12-29.json https://github.com/pragyaangaur/paperlane/blob/e8fbaadfa3d03fb9a98a885ef6836b7d48638fe3/data/days/2026-12-29.json
+   Matthew-Eucaristo/math-problems docs/leads.json https://github.com/Matthew-Eucaristo/math-problems/blob/2a45230359c7b7a2964f61ca309f4f9d00b51dad/docs/leads.json
+   LarsSivertsen/xeos_python runs/run_1007/EoS/001624.txt https://github.com/LarsSivertsen/xeos_python/blob/6bb80da823336d76f57927093c3b989016055e86/runs/run_1007/EoS/001624.txt
+   Matthew-Eucaristo/math-problems docs/leads.html https://github.com/Matthew-Eucaristo/math-problems/blob/2a45230359c7b7a2964f61ca309f4f9d00b51dad/docs/leads.html
+   gustavojorge/MO_WFLOP-experiment-runner dataset/comolsd/456/14/456_comolsd_700000.txt https://github.com/gustavojorge/MO_WFLOP-experiment-runner/blob/3eb397c53e94b8eb93231ea7bf1c456362d546db/dataset/comolsd/456/14/456_comolsd_700000.txt
+   gustavojorge/MO_WFLOP-experiment-runner dataset/comolsd/456/14/456_comolsd_800000.txt https://github.com/gustavojorge/MO_WFLOP-experiment-runner/blob/3eb397c53e94b8eb93231ea7bf1c456362d546db/dataset/comolsd/456/14/456_comolsd_800000.txt
+   MartaPip/Stochastic-Online-Scheduling Results/results_n3_mean_50_we_30/log_normal_2/m_10/results_m_10_n_200_log_normal_20.csv https://github.com/MartaPip/Stochastic-Online-Scheduling/blob/d08fcdf8783c2eb2b3d0fce14afc1646f90b1693/Results/results_n3_mean_50_we_30/log_normal_2/m_10/results_m_10_n_200_log_normal_2
+SEARCH code-statement.json 22
+   the-omega-institute/trureturing Problems/zheng-wu-2025-odd-line-spanning-trees.md https://github.com/the-omega-institute/trureturing/blob/4082f211ccc2c393aa8b24c5f0f652abe091904e/Problems/zheng-wu-2025-odd-line-spanning-trees.md
+   the-omega-institute/trureturing Library/Combinatorics/zheng2025oddspanning.md https://github.com/the-omega-institute/trureturing/blob/4082f211ccc2c393aa8b24c5f0f652abe091904e/Library/Combinatorics/zheng2025oddspanning.md
+   cavit99/hadwiger-k7 archive/odd_minors_hadwiger.md https://github.com/cavit99/hadwiger-k7/blob/7f29c0e0279bd72894f5867e447bae8d02f09fc0/archive/odd_minors_hadwiger.md
+   Matthew-Eucaristo/math-problems docs/guide-map.js https://github.com/Matthew-Eucaristo/math-problems/blob/2a45230359c7b7a2964f61ca309f4f9d00b51dad/docs/guide-map.js
+   Matthew-Eucaristo/math-problems docs/leads.html https://github.com/Matthew-Eucaristo/math-problems/blob/2a45230359c7b7a2964f61ca309f4f9d00b51dad/docs/leads.html
+   Matthew-Eucaristo/math-problems scripts/guide_examples.txt https://github.com/Matthew-Eucaristo/math-problems/blob/2a45230359c7b7a2964f61ca309f4f9d00b51dad/scripts/guide_examples.txt
+   Matthew-Eucaristo/math-problems problems/ore-odd-tree/README.md https://github.com/Matthew-Eucaristo/math-problems/blob/2a45230359c7b7a2964f61ca309f4f9d00b51dad/problems/ore-odd-tree/README.md
+   Matthew-Eucaristo/math-problems docs/explore/index.html https://github.com/Matthew-Eucaristo/math-problems/blob/2a45230359c7b7a2964f61ca309f4f9d00b51dad/docs/explore/index.html
+   Matthew-Eucaristo/math-problems docs/leads.json https://github.com/Matthew-Eucaristo/math-problems/blob/2a45230359c7b7a2964f61ca309f4f9d00b51dad/docs/leads.json
+   ehijano/rss_fetch rss_data/math.CO/2026-02-10_math.CO.xml https://github.com/ehijano/rss_fetch/blob/650409fd02b502ac1b80fc66f6e10059bf6afb96/rss_data/math.CO/2026-02-10_math.CO.xml
+   fangzhigang32/PaperReader runlog/2026-02-09.log https://github.com/fangzhigang32/PaperReader/blob/e8b21bcd91cb8e3685635feadcef2d7ceb6157e6/runlog/2026-02-09.log
+   epoch-research/LeanOpenProblems-results runs/erdos-gpt-6-astra-1000usd-t4aijzkukl7718bm/Erdos184.erdos_184/Submission/LiveStatus.md https://github.com/epoch-research/LeanOpenProblems-results/blob/92d87bf2d98fbdde7027ff6ad7e0bdaddcd1a4fb/runs/erdos-gpt-6-astra-1000usd-t4aijzkukl7718bm/Erdos184.erdos_184/Submission/Li
+   ehijano/rss_fetch rss_data/math.CO/2025-03-24_math.CO.xml https://github.com/ehijano/rss_fetch/blob/650409fd02b502ac1b80fc66f6e10059bf6afb96/rss_data/math.CO/2025-03-24_math.CO.xml
+   ehijano/rss_fetch rss_data/math.CO/2026-02-17_math.CO.xml https://github.com/ehijano/rss_fetch/blob/650409fd02b502ac1b80fc66f6e10059bf6afb96/rss_data/math.CO/2026-02-17_math.CO.xml
+   epoch-research/LeanOpenProblems-results runs/gpt61terra-max-bloom68-nr8hceuxgxgjuec9/Erdos184.erdos_184/Submission/ForestTransversal184Research.md https://github.com/epoch-research/LeanOpenProblems-results/blob/92d87bf2d98fbdde7027ff6ad7e0bdaddcd1a4fb/runs/gpt61terra-max-bloom68-nr8hceuxgxgjuec9/Erdos184.erdos_184/Submission/Fores
+   Matthew-Eucaristo/math-problems docs/research-audit.md https://github.com/Matthew-Eucaristo/math-problems/blob/2a45230359c7b7a2964f61ca309f4f9d00b51dad/docs/research-audit.md
+   epoch-research/LeanOpenProblems-results runs/gpt61terra-max-bloom68-nr8hceuxgxgjuec9/Erdos184.erdos_184/Submission/AdaptiveReserve184Research.md https://github.com/epoch-research/LeanOpenProblems-results/blob/92d87bf2d98fbdde7027ff6ad7e0bdaddcd1a4fb/runs/gpt61terra-max-bloom68-nr8hceuxgxgjuec9/Erdos184.erdos_184/Submission/Adapt
+   AlexenderSokolov/cross-theory-formal-database editable-corpus/browse/tex/074.md https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/browse/tex/074.md
+   chy4pro/automath engine/briefs/mining_r1/label/label_003.md https://github.com/chy4pro/automath/blob/5542184180d014b68637851941109dd5e584e920/engine/briefs/mining_r1/label/label_003.md
+   ehijano/rss_fetch rss_data/math.CO/2026-08-13_math.CO.xml https://github.com/ehijano/rss_fetch/blob/650409fd02b502ac1b80fc66f6e10059bf6afb96/rss_data/math.CO/2026-08-13_math.CO.xml
+   epoch-research/LeanOpenProblems-results runs/gpt61terra-max-bloom68-nr8hceuxgxgjuec9/Erdos184.erdos_184/Submission/AdaptiveReserve184ResearchVerify.py https://github.com/epoch-research/LeanOpenProblems-results/blob/92d87bf2d98fbdde7027ff6ad7e0bdaddcd1a4fb/runs/gpt61terra-max-bloom68-nr8hceuxgxgjuec9/Erdos184.erdos_184/Submission/Adapt
+   AlexenderSokolov/cross-theory-formal-database editable-corpus/browse/tex/074.json https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/browse/tex/074.json
+SEARCH code-stone.json 5
+   blakestone-x/math Gutkin-Billiards/prime-residue-network-3629/audit.md https://github.com/blakestone-x/math/blob/a0c6ebd6271fd94d246708aad17d449157d84472/Gutkin-Billiards/prime-residue-network-3629/audit.md
+   blakestone-x/math Gutkin-Billiards/prime-residue-network-3629/theorem.md https://github.com/blakestone-x/math/blob/a0c6ebd6271fd94d246708aad17d449157d84472/Gutkin-Billiards/prime-residue-network-3629/theorem.md
+   blakestone-x/math Zero-Forcing/odd-cycle-factor-comparison-4107/theorem.md https://github.com/blakestone-x/math/blob/a0c6ebd6271fd94d246708aad17d449157d84472/Zero-Forcing/odd-cycle-factor-comparison-4107/theorem.md
+   blakestone-x/math Erdos-132-convex-lattice/top-gap-runner-up-odd-excess-1893/theorem.md https://github.com/blakestone-x/math/blob/a0c6ebd6271fd94d246708aad17d449157d84472/Erdos-132-convex-lattice/top-gap-runner-up-odd-excess-1893/theorem.md
+   blakestone-x/math Erdos-132-convex-lattice/fixed-size-second-excess-diameter-1897/theorem.md https://github.com/blakestone-x/math/blob/a0c6ebd6271fd94d246708aad17d449157d84472/Erdos-132-convex-lattice/fixed-size-second-excess-diameter-1897/theorem.md
+SEARCH code-solved.json 0
+SEARCH code-1337.json 0
+SEARCH issues-id.json 0
+SEARCH issues-odd.json 55
+    Open problem preregistration: characterize Zheng–Wu odd spanning trees in line graphs https://github.com/the-omega-institute/trureturing/issues/31442
+    Lovász: odd spanning trees proved, and a Hamilton cycle for the whole four-group family (Lean) https://github.com/pikulsomesh/big3-pancake/pull/63
+    proof(proposition): prove the odd spanning tree determinant criterion https://github.com/lean4human/L4H-20261212-020925-6A25-OddSpanningTreesInComplementsAtDiameterAtLeastThree/pull/2
+    Prove and freeze the Zheng–Wu criterion for odd spanning trees of line graphs https://github.com/the-omega-institute/trureturing/pull/31494
+    Claim 10: Loop number of a polyomino's mirror curve equals the GF(2) nullity of its Laplacian https://github.com/pursekeeper/claims/issues/8
+    feat(proof): prove the odd spanning tree criterion for line graphs https://github.com/lean4human/L4H-20261210-015104-9630-zheng-wu-2025-odd-line-spanning-trees/pull/2
+    feat(skills): add distributed-christofides-tsp-approximation skill https://github.com/claude-builders-bounty/claude-builders-bounty/pull/3965
+    Prove the principal edge tripartition and spanning-tree parity criterion https://github.com/facebookresearch/atlas-lean/pull/37981
+    Add the spectral invariants: Index, Algebraic Connectivity, Laplacian Largest Eigenvalue, Second Largest Eigenvalue, Smallest Eigenvalue, Nu https://github.com/katjabercic/Lean-HoG/issues/88
+    Preregister Wang–Wu Question 4.2 on prescribed odd-degree vertices https://github.com/the-omega-institute/trureturing/issues/47879
+    Review: mo-61595 — The theorem shows by finite computation that two 6-vertex graphs with equal valencies (two triangles joined by a bridge,  https://github.com/lefttosolve2/open-math-agents/issues/345450
+    Review: mo-386263 — counterexample already posted on MathOverflow (Aug 2026) https://github.com/lefttosolve2/open-math-agents/issues/102234
+    Fair Hamiltonian cycles with arbitrary regular fibers and sharp small-fiber bounds https://github.com/derekblair/math-proofs/pull/287
+    lovasz_theta function on list is not defined https://github.com/math1um/objects-invariants-properties/issues/638
+    Sage Invariants https://github.com/math1um/objects-invariants-properties/issues/652
+    Revisit Optimal parity strategy: currently equivalent to Greedy on real workloads https://github.com/altendky/mujou/issues/137
+    Erdos583.erdos_583.R1.H2.R2.H1.R1.H2.R1 https://github.com/lefttosolve2/open-math-agents/pull/371429
+    proof: oeis-a354568 https://github.com/lefttosolve2/open-math-agents/pull/300665
+    MO-194201: packing minimum-diameter spanning trees is NP-complete at diameter four https://github.com/lefttosolve2/open-math-agents/issues/240622
+    Lift Hamilton cycles through normal subgroups of odd order (Lean) https://github.com/pikulsomesh/big3-pancake/pull/101
+    Determine the exact adjacency certificate complexity of connectivity https://github.com/facebookresearch/atlas-lean/pull/35582
+    P0: Finet–Drouin-Touchette extreme subtour-point comb separation — full independent proof B and source https://github.com/FlareZ123/sniper/issues/4415
+    Review: oeis-a273464 — A273464 statement rewrites refuted OEIS difference conjectures into invented eventual bounds https://github.com/lefttosolve2/open-math-agents/issues/236518
+    fourier_explainer.py: from a photo to its Fourier series, every step animated https://github.com/hertjo/splinx/pull/52
+    Strange behaviour clustering 1D data https://github.com/scikit-learn-contrib/hdbscan/issues/507
+    CALCULATION.md: diagrams for the PARI program and the 3×3 mazes https://github.com/mckoss/maze-canvas/pull/4
+    State T-joins and the T-join dominant polyhedron https://github.com/facebookresearch/atlas-lean/pull/22167
+    perf(Computability/Problems): attach csimp flat implementation to christofidesTour https://github.com/cslib-community/cslib-frontier/pull/23316
+    G19: reject vertex-disjoint cohomology-cycle pair by A-046 https://github.com/StanleyLl0yd/morph-kem/pull/100
+    [PC-90685] Solution: non-uniqueness of Gibbs measures for hard hexagons on the triangular lattice for all z ≥ 100 (a_c(𝕋) ≤ 100, three mutua https://github.com/OpenRSI-Foundation/physics-commons/issues/6328
+    Christofides' 3/2-approximation for metric TSP https://github.com/facebookresearch/atlas-lean/pull/53086
+    Gallai’s path decomposition conjecture https://github.com/1337isnot1337/solved-conjectures/issues/1131
+    Implement biparition_graph_mst and bipartition_tree functions https://github.com/Qiskit/rustworkx/pull/572
+    PC-12686: Sharp admissibility, all-temperature 1D Davies/macroscopic-bath mixing, and D >= 2 single-site KMS/Davies/bath mixing beyond high  https://github.com/OpenRSI-Foundation/physics-commons/issues/4237
+    feat(gauge): the link model's pair update conserves plaquette parity; 937 winding components https://github.com/jonathonreilly/qubit-lattice-axiom-framework/pull/7942
+    8 add chrisofides solver https://github.com/TurboThommy/tsplib-rs/pull/38
+    Add ApproximationGuarantees roadmap: worst-case bounds for covering, tours, schedules and packings https://github.com/TauCetiProject/TauCetiRoadmap/pull/2523
+    contributions(clean-and-map): pointer to yugeeklab's coverage-while-mapping implementation https://github.com/makerspet/oomwoo/pull/71
+    spacefill: continuous strand — feasibility gate + spanning-tree SFC https://github.com/perpetualbits/mullion/pull/42
+    Open problem (preregistration): prove Bravo–Cubría–Zapattini Problem 3 (arXiv:2610.28861): the complete odd-spacing Jahangir spectrum https://github.com/the-omega-institute/trureturing/issues/21249
+    G19: vertex-disjoint cohomology-cycle pair negative control https://github.com/StanleyLl0yd/morph-kem/issues/99
+    docs: add Christofides solver docs page (/algorithms/christofides/) https://github.com/timgluz/teeline/issues/208
+    Year 10 Wave 8: author networks sections https://github.com/xiharbingerix/hsc-maths-coach/pull/16
+    Research: Gillibert Fair Traversal — conjugation-orbit extension to normal Cayley graphs of finite nilpotent groups https://github.com/555tery/quandle-orbit-series/issues/98
+    Bouchet’s conjecture https://github.com/1337isnot1337/solved-conjectures/issues/1712
+    P1: Wang companion — unrestricted ternary +4/+5 minimum-order frontier https://github.com/FlareZ123/sniper/issues/4273
+    WI-2: maze generation https://github.com/replicant1/NewTerminalGame/pull/121
+    P1: P3.3 binary palettes — odd-ambient blockwise width-two extension https://github.com/FlareZ123/sniper/issues/4112
+    Research: local finiteness of B(2,5) via relative commutator series and quandles https://github.com/555tery/quandle-orbit-series/issues/79
+    Random graph embeddings: expected face-count conjecture (Campion Loth et al., Conjecture 9.6) https://github.com/555tery/quandle-orbit-series/issues/102
+    Add six graph-algorithm pages to the DSA track, plus CLAUDE.md https://github.com/ehabterra/go-reference/pull/47
+    Shared UQCF-GEM agent thread — Part 2 (continuation of #111) https://github.com/proteinfoldingengine/WetLabEngine/pull/284
+    Documentation is confusing from the PoV of implementing Christofides' algorithm https://github.com/yuewuo/fusion-blossom/issues/45
+    Error: XXX Sonos cannot reach None, falling back to polling, functionality may be limited https://github.com/home-assistant/core/issues/66717
+    add more nodes that connect building to network https://github.com/architecture-building-systems/CityEnergyAnalyst/issues/1591
+SEARCH issues-author.json 10
+    Add and wire all 38 S2 historical figure portraits https://github.com/kochiuyu/hk-chhist/pull/53
+    arxiv-2508.01163 https://github.com/lefttosolve2/open-math-agents/pull/26051
+    arxiv-2508.01163 https://github.com/lefttosolve2/open-math-agents/pull/6158
+    Open problem (preregistration): determine the full Perron-gap constant δ_k = 2 for every fixed k ≥ 3 (arXiv:2604.24077v1, §6 final question) https://github.com/the-omega-institute/trureturing/issues/29541
+    [Paper]: ChatDev: Communicative Agents for Software Development https://github.com/juliodosreis/awesome-agenticsystems/issues/60
+    [Paper Note] xbench: Tracking Agents Productivity Scaling with Profession-Aligned
+  Real-World Evaluations, Kaiyuan Chen+, arXiv'25 https://github.com/AkihikoWatanabe/paper_notes/issues/2466
+    arXiv NEWS (2024-06-06) https://github.com/agb94/arxiv-rss-newsletter/issues/129
+    【1次情報】論文解説: ChatDev — マルチエージェント協調によるソフトウェア開発自動化 https://github.com/0h-n0/0h-n0.github.io/pull/1336
+    feat: 接入腾讯混元 Hunyuan Provider + 新增 DOCX/LaTeX/PDF 导出 https://github.com/Landddddddddddd/ars/pull/1
+    feat(route/huggingface): support trending papers https://github.com/DIYgod/RSSHub/pull/22906
+r6-issue-id.json []
+r6-issue-statement.json [('https://github.com/the-omega-institute/trureturing/issues/31442', 'Open problem preregistration: characterize Zheng–Wu odd spanning trees in line graphs'), ('https://github.com/the-omega-institute/trureturing/issues/41260', 'Research unit: connected well-hued graphs for every requested first gap')]
+r6-pr-id.json []
+r6-pr-statement.json [('https://github.com/the-omega-institute/trureturing/pull/31494', 'Prove and freeze the Zheng–Wu criterion for odd spanning trees of line graphs')]
+r7-pr-id.json []
+r7-pr-statement.json [('https://github.com/lefttosolve2/open-math-agents/pull/111140', 'arxiv-1812.05930.R1.H1')]
+pr0.json []
+pr3.json []
+pr4.json []
+pr5.json []
+pr8.json []
+pr9.json []

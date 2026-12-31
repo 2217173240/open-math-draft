@@ -1,0 +1,27 @@
+Supplied graph6 and rows agree.
+Graph6 OFCNGcGA?OA_A_x??Nwdo 
+Masks [8264, 8264, 8264, 34967, 5928, 10320, 37031, 16456, 49168, 49168, 49168, 16424, 16464, 16423, 16256, 1864]
+Lean masks agree.
+Triangle-free, complement has diameter two, vertices 16 edges 34
+Degrees [3, 3, 3, 7, 6, 4, 7, 3, 3, 3, 3, 3, 3, 5, 7, 5]
+3-colorings modulo color names 2 example (2, 2, 2, 0, 1, 2, 0, 1, 2, 2, 2, 1, 2, 1, 0, 1)
+Missing edges 86 common-neighbor blocks 76 color blocks 10
+pair 0 8 other far [9, 10] only slots [4, 14, 15]
+pair 0 9 other far [8, 10] only slots [4, 14, 15]
+pair 0 10 other far [8, 9] only slots [4, 14, 15]
+pair 1 8 other far [9, 10] only slots [4, 14, 15]
+pair 1 9 other far [8, 10] only slots [4, 14, 15]
+pair 1 10 other far [8, 9] only slots [4, 14, 15]
+pair 2 8 other far [9, 10] only slots [4, 14, 15]
+pair 2 9 other far [8, 10] only slots [4, 14, 15]
+pair 2 10 other far [8, 9] only slots [4, 14, 15]
+pair 8 0 other far [1, 2] only slots [3, 6, 13]
+pair 8 1 other far [0, 2] only slots [3, 6, 13]
+pair 8 2 other far [0, 1] only slots [3, 6, 13]
+pair 9 0 other far [1, 2] only slots [3, 6, 13]
+pair 9 1 other far [0, 2] only slots [3, 6, 13]
+pair 9 2 other far [0, 1] only slots [3, 6, 13]
+pair 10 0 other far [1, 2] only slots [3, 6, 13]
+pair 10 1 other far [0, 2] only slots [3, 6, 13]
+pair 10 2 other far [0, 1] only slots [3, 6, 13]
+All checks passed.

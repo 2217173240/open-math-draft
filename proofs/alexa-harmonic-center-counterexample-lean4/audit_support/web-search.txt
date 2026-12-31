@@ -1,0 +1,159 @@
+[
+  {
+    "batch": 1,
+    "window_utc": "2026-12-30 09:49–09:51",
+    "queries": [
+      "\"2609.00917\" \"Alexa\" harmonic insertion higher dimension bipyramid counterexample center",
+      "\"discrete harmonic center\" \"polytope\" Alexa minimizing Dirichlet insertion triangulation d+2",
+      "\"Marc Alexa\" quadrilateral \"Dirichlet\" insertion point higher dimensions arXiv GitHub PDF",
+      "\"bipyramid\" \"Dirichlet energy\" optimal insertion point triangulation polytope nonattainment counterexample"
+    ],
+    "indexed_results": [
+      "The Discrete Harmonic Center of a Quadrilateral (https://borowiecki.dev/pdf/2609.00917#page=1)",
+      "au:Alexa_M in:math - SciRate Search (https://scirate.com/search?q=au%3AAlexa_M+in%3Amath)",
+      "The Discrete Harmonic Center of a Quadrilateral (https://arxiv.cnoctave.top/pdf/2609.00917#page=15)",
+      "Harmonic Triangulations (https://cybertron.cg.tu-berlin.de/~alexa/hts.pdf#page=1)",
+      "Discrete Laplacians for General Polygonal and Polyhedral Meshes (https://zelos.cs.tu-dortmund.de/publications/2023-laplace-course.pdf#page=18)",
+      "Harmonic Triangulations (https://cybertron.cg.tu-berlin.de/~alexa/hts.pdf#page=6)",
+      "Harmonic Triangulations (https://cybertron.cg.tu-berlin.de/~alexa/hts.pdf#page=2)",
+      "Harmonic Triangulations (https://cfcs.pku.edu.cn/english/events/cfcs_invited_talks/40qyjsyjzxyw237095.htm)",
+      "Proceedings of the 2012 Annual ACM-SIAM Symposium on Discrete Algorithms (SODA) | SIAM Publications Library (https://epubs.siam.org/doi/book/10.1137/1.9781611973099)",
+      "Lemma 33.3 and Polyhedral Geometry | PDF | Classical Geometry | Geometry (https://id.scribd.com/document/240053986/Polyhedral-Geometry)"
+    ]
+  },
+  {
+    "batch": 2,
+    "window_utc": "2026-12-30 09:52–09:54",
+    "queries": [
+      "\"The Discrete Harmonic Center of a Quadrilateral\" higher dimensional polytope Alexa preprint citations existence",
+      "\"optimal insertion point\" \"polytopes\" Dirichlet \"Alexa\" geometry harmonic center",
+      "Marc Alexa TU Berlin 2026 quadrilateral site:github.com OR site:tu-berlin.de OR site:arxiv.org",
+      "\"2609.00917\" \"polytope\" site:github.com OR site:arxiv.org OR site:alphaxiv.org"
+    ],
+    "indexed_results": [
+      "The Discrete Harmonic Center of a Quadrilateral (https://arxiv.org/abs/2609.00917)",
+      "The Discrete Harmonic Center of a Quadrilateral (https://www.alphaxiv.org/abs/2609.00917)",
+      "TU Berlin | CG | Marc Alexa (https://users.cg.tu-berlin.de/people/marc-alexa)",
+      "The Discrete Harmonic Center of a Quadrilateral (https://borowiecki.dev/pdf/2609.00917#page=1)",
+      "CURRICULUM VITAE (https://cybertron.cg.tu-berlin.de/lessig/cv/cv_August_2014.pdf#page=1)",
+      "Marc Alexa – Curriculum vitae (https://cybertron.cg.tu-berlin.de/~alexa/cvema.pdf#page=4)",
+      "Marc Alexa – Curriculum vitae (https://cybertron.cg.tu-berlin.de/~alexa/cvema.pdf#page=15)",
+      "Siggraph 2019 Reviews · Issue #75 · GraphicsReplicability/replicability.graphics (https://github.com/GraphicsReplicability/replicability.graphics/issues/75)",
+      "Marc Alexa – Curriculum vitae (https://cybertron.cg.tu-berlin.de/~alexa/cvema.pdf#page=10)",
+      "MABDIwriting/literature_review_notes/Mesh.txt at master · lucasplus/MABDIwriting · GitHub (https://github.com/lucasplus/MABDIwriting/blob/master/literature_review_notes/Mesh.txt)",
+      "MarcToussaint (Marc Toussaint) · GitHub (https://github.com/MarcToussaint)"
+    ]
+  },
+  {
+    "batch": 3,
+    "window_utc": "2026-12-30 09:52–09:54",
+    "queries": [
+      "\"discrete harmonic centre\" quadrilateral insertion energy counterexample \"polytope\" finite element point placement",
+      "\"harmonic center\" \"bipyramid\" insertion  \"Dirichlet\" nonexistence triangular fan mesh",
+      "\"Dirichlet energy\" optimal free vertex location tetrahedral mesh \"boundary\" star triangulation piecewise linear data 3D",
+      "\"optimal insertion point\" triangulation Dirichlet harmonic center Rippa generalization"
+    ],
+    "indexed_results": [
+      "R. Schmidt & K. Singh / Approximate Conformal Parameterization of Point-Sampled Surfaces (https://ftp.cs.toronto.edu/csrg-technical-reports/605/PointSetParam09.pdf#page=3)",
+      "Convex Quadratic Programming for Computing Geodesic Distances on Triangle Meshes (https://www.mdpi.com/2227-7390/12/7/993)",
+      "floater.dvi (https://www.mn.uio.no/math/english/people/aca/michaelf/papers/surfparam.pdf#page=11)",
+      "MULTIPLE APPROACHES TO FRAME FIELD (https://mxncr.github.io/pdf/ff_correction_imr2019.pdf#page=3)",
+      "Mesh Parameterization Meets Intrinsic Triangulations (https://www.research-collection.ethz.ch/server/api/core/bitstreams/b1da887a-10e5-4b4c-9149-0f774a5d3bc6/content#page=4)",
+      "Properties of Laplace Operators for Tetrahedral Meshes (https://onlinelibrary.wiley.com/doi/full/10.1111/cgf.14068)",
+      "Properties of Laplace Operators for Tetrahedral Meshes (https://igl.ethz.ch/projects/LB3D/LB3D.pdf#page=7)",
+      "Properties of Laplace Operators for Tetrahedral Meshes (https://onlinelibrary.wiley.com/doi/10.1111/cgf.14068)",
+      "Properties of Laplace Operators for Tetrahedral Meshes (https://igl.ethz.ch/projects/LB3D/LB3D.pdf#page=6)",
+      "Mesh Parameterization Meets Intrinsic Triangulations (https://onlinelibrary.wiley.com/doi/10.1111/cgf.15134)",
+      "geometry-processing-parameterization/README.md at master · alecjacobson/geometry-processing-parameterization · GitHub (https://github.com/alecjacobson/geometry-processing-parameterization/blob/master/README.md)",
+      "As-Rigid-As-Possible Spherical Parametrization (https://www.researchgate.net/publication/261673922_As-Rigid-As-Possible_Spherical_Parametrization)",
+      "(https://www.scitepress.org/PublishedPapers/2008/10616/pdf/index.html)",
+      "Parameterization Transfer for a Planar Computational Domain in Isogeometric Analysis (https://www.techscience.com/CMES/v137n2/53357/html)",
+      "Bounded distortion tetrahedral metric interpolation (https://www.researchgate.net/publication/337130023_Bounded_distortion_tetrahedral_metric_interpolation)",
+      "Flattening 3D Triangulations for Quality Surface Mesh Generation (https://www.researchgate.net/publication/227208417_Flattening_3D_Triangulations_for_Quality_Surface_Mesh_Generation)",
+      "STAR - Laplacian Spectral Kernels and Distances for Geometry Processing and Shape Analysis (https://www.researchgate.net/publication/303597785_STAR_-_Laplacian_Spectral_Kernels_and_Distances_for_Geometry_Processing_and_Shape_Analysis)"
+    ]
+  },
+  {
+    "batch": 4,
+    "window_utc": "2026-12-30 09:52–09:54",
+    "queries": [
+      "site:worldresearchstate.com \"Alexa\" \"quadrilateral\" harmonic center Zixuan He",
+      "site:github.com \"HigherDimPolytopes\" OR \"optStarPolytopeEnergy\" OR \"2609.00917\" Alexa bipyramid",
+      "\"triangular bipyramid\" \"2534/195\" OR \"2609.00917\" Dirichlet energy non-attainment",
+      "\"Harmonic Center\" Alexa site:hexagonmath.org OR site:research.luminaryoddities.org OR site:mathoverflow.net"
+    ],
+    "indexed_results": [
+      "Quartz: Mineral information, data and localities. (https://www.mindat.org/min-3337.html/min-46063.html)",
+      "NOMENCLATURE OF INORGANIC CHEMISTRY IUPAC Recommendations 2005 (https://www.academia.edu/32224142/NOMENCLATURE_OF_INORGANIC_CHEMISTRY_IUPAC_Recommendations_2005)",
+      "Nomenclature of Inorganic Chemistry (IUPAC Recommendations (https://studyres.com/doc/12997186/nomenclature-of-inorganic-chemistry--iupac-recommendations?page=324)",
+      "THE CHEMISTRY OF THE ACTINIDE AND TRANSACTINIDE ELEMENTS (https://www.academia.edu/40188800/THE_CHEMISTRY_OF_THE_ACTINIDE_AND_TRANSACTINIDE_ELEMENTS)",
+      "Geometric Quantization of Thermal Krylov Dynamics (https://hexagonmath.org/pdf/2612.11390v1#page=3)",
+      "Proceedings of the Sixth Congress of the European Society for Research in Mathematics Education (https://www.academia.edu/66520299/Proceedings_of_the_Sixth_Congress_of_the_European_Society_for_Research_in_Mathematics_Education)",
+      "Geometric Quantization of Thermal Krylov Dynamics (https://hexagonmath.org/pdf/2612.11390v1#page=25)",
+      "Geometric Quantization of Thermal Krylov Dynamics (https://hexagonmath.org/pdf/2612.11390v1#page=31)",
+      "Geometric Quantization of Thermal Krylov Dynamics (https://hexagonmath.org/pdf/2612.11390v1#page=18)",
+      "# The ordering transition of the \\(q\\)-state cosine clock model on \\(\\mathbb{Z}^2\\) lies at temperatures of order \\(q^{-2}\\): explicit two-sided bounds (https://hexagonmath.org/pdf/2612.11930v1#page=1)"
+    ]
+  },
+  {
+    "batch": 5,
+    "window_utc": "2026-12-30 09:52–09:54",
+    "queries": [
+      "\"Discrete Harmonic Center\" quadrilateral \"higher\" \"energy\" counterexample proof geometry 2026",
+      "\"discrete harmonic center of a quadrilateral\" Marc Alexa PDF 2026 github center cited Rippa",
+      "\"polytopes\" \"the optimal insertion point\" center geometry vertex piecewise linear function Dirichlet d+2 vertices independent values",
+      "\"harmonic center\" \"quadrilateral\" Alexa \"solution\" triangular bipyramid higher dimension preprint 2026"
+    ],
+    "indexed_results": [
+      "The Discrete Harmonic Center of a Quadrilateral (https://arxiv.org/abs/2609.00917)",
+      "The Discrete Harmonic Center of a Quadrilateral (https://arxiv.cnoctave.top/pdf/2609.00917#page=15)",
+      "The Discrete Harmonic Center of a Quadrilateral (https://borowiecki.dev/pdf/2609.00917#page=1)",
+      "The Discrete Harmonic Center of a Quadrilateral (https://arxiv.cnoctave.top/pdf/2609.00917#page=6)",
+      "The Discrete Harmonic Center of a Quadrilateral (https://www.researchgate.net/publication/413882129_The_Discrete_Harmonic_Center_of_a_Quadrilateral)",
+      "The Discrete Harmonic Center of a Quadrilateral (https://arxiv.cnoctave.top/pdf/2609.00917#page=2)",
+      "The Discrete Harmonic Center of a Quadrilateral (https://borowiecki.dev/pdf/2609.00917#page=3)",
+      "The Discrete Harmonic Center of a Quadrilateral (https://arxiv.cnoctave.top/pdf/2609.00917#page=5)"
+    ]
+  },
+  {
+    "batch": 6,
+    "window_utc": "2026-12-30 10:02–10:03",
+    "queries": [
+      "\"The Discrete Harmonic Center\" quadrilateral proof OR formal OR solved OR counterexample -site:arxiv.org -site:borowiecki.dev",
+      "\"Marc Alexa\" \"discrete harmonic center\" \"bipyramid\" \"star\" vertex 2026 paper",
+      "\"higher-dimensional\" \"discrete harmonic center\" Dirichlet polytope fan geometric characterization optimal placement",
+      "\"d+2 vertices\" \"Dirichlet energy\" simplicial convex polytope Rippa insertion minimizer mesh"
+    ],
+    "indexed_results": [
+      "The Discrete Harmonic Center of a Quadrilateral (https://www.researchgate.net/publication/413882129_The_Discrete_Harmonic_Center_of_a_Quadrilateral)",
+      "The Discrete Harmonic Center of a Quadrilateral (https://arxiv.cnoctave.top/pdf/2609.00917#page=14)",
+      "The Discrete Harmonic Center of a Quadrilateral (https://arxiv.cnoctave.top/pdf/2609.00917#page=5)",
+      "The Discrete Harmonic Center of a Quadrilateral (https://arxiv.cnoctave.top/pdf/2609.00917#page=1)",
+      "The Discrete Harmonic Center of a Quadrilateral (https://arxiv.cnoctave.top/pdf/2609.00917#page=9)",
+      "The Discrete Harmonic Center of a Quadrilateral (https://arxiv.cnoctave.top/pdf/2609.00917#page=10)",
+      "The Discrete Harmonic Center of a Quadrilateral (https://arxiv.cnoctave.top/pdf/2609.00917#page=2)",
+      "A Survey of Indicators for Mesh Quality Assessment (https://onlinelibrary.wiley.com/doi/full/10.1111/cgf.14779)"
+    ]
+  },
+  {
+    "batch": 7,
+    "window_utc": "2026-12-30 10:02–10:03",
+    "queries": [
+      "\"Dirichlet energy\" \"insertion point\" optimal triangulation free vertex finite elements cone geometry location",
+      "\"bipyramid\" \"harmonic center\" triangulation nonexistence counterexample 3D interpolation vertices boundary",
+      "\"optStarPolytopeEnergy\" OR \"HigherDimPolytopeUniqueness\" Alexa github harmonic center",
+      "\"counterexample\" \"harmonic center\" Alexa triangu* proof higher d mesh vertices 2026"
+    ],
+    "indexed_results": [
+      "The Discrete Harmonic Center of a Quadrilateral (https://borowiecki.dev/pdf/2609.00917#page=1)",
+      "The Discrete Harmonic Center of a Quadrilateral (https://www.researchgate.net/publication/413882129_The_Discrete_Harmonic_Center_of_a_Quadrilateral)",
+      "Agent trace | aiXiv (https://aixiv.online/trace/66/view?page=2)",
+      "David Eppstein – Publications (https://ics.uci.edu/~eppstein/pubs/geom-all.html)",
+      "composition — Hexagonmath math.CO — arXiv++ Combinatorics (https://www.arxiv.symmetricfunctions.com/hexagon?keyword=composition)",
+      "Denis Zorin | Geometric Computing Lab @ NYU (https://courant.nyu.edu/gcl/denis.html)",
+      "Research Papers by Alper Ferudun | EulerSolve (https://eulersolve.org/papers/)",
+      "Discrete Geometry and Symmetry (https://www.academia.edu/117111914/Discrete_Geometry_and_Symmetry)",
+      "Artificial Intelligence for Games (https://www.academia.edu/25341678/Artificial_Intelligence_for_Games)"
+    ]
+  }
+]

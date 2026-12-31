@@ -1,0 +1,374 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[left=1.05in,right=1.05in,top=.94in,bottom=.95in,headheight=14pt,headsep=19pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,xcolor}
+\definecolor{ink}{RGB}{19,61,79}
+\definecolor{muted}{RGB}{73,92,100}
+\newcommand{\sect}[2]{\par\medskip\noindent{\large\bfseries\color{ink}#1\quad #2}\par\smallskip}
+\newcommand{\lead}[1]{\par\smallskip\noindent\textbf{#1}\enspace}
+\newcommand{\ket}[1]{\{#1\}}
+\newcommand{\N}{N}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\newcommand{\Hh}{\ensuremath{\mathrm{(H)}}}
+\newcommand{\tw}{\mathrm{core}}
+\newcommand{\head}[1]{\noindent{\small\sffamily\color{muted}KELLER'S QUESTION 8.4\hfill #1}\par\vspace{.3em}{\color{ink}\hrule}\medskip}
+\setlength{\parindent}{1.12em}
+\setlength{\parskip}{2.4pt}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\renewcommand{\arraystretch}{1.1}
+\raggedbottom
+\pagestyle{plain}
+\begin{document}
+
+\head{GRAPH THEORY}
+\begin{center}
+{\LARGE\bfseries\color{ink}Critical certificates in minimal prime\\[3pt] graph complements\par}
+\vspace{7pt}
+{\large A finite occurrence test and unbounded twin-free cores}
+\end{center}
+\smallskip
+
+\noindent
+For a triangle-free $4$-critical graph $K$ of order $n$, we characterize which
+oriented edges $xz$ can witness occurrence as a certificate in the sense of
+Keller~[1, Proposition 4.2]. The test uses at most $n+1$ vertices. A positive
+result gives a host on at most $n+8$ vertices. We also construct, for each
+odd $m\ge 3$, a certificate of order $3m+21$ satisfying \Hh\ whose canonical
+seed has a saturation with at least $m$ twin classes. These results answer the
+two parts of [1, Question 8.4].
+
+\sect{1}{Terminology and a saturation lemma}
+Graphs are finite and simple. A coloring uses three available colors and
+gives different colors to adjacent vertices. Write $N(x)$ for the open
+neighborhood and $N[x]=N(x)\cup\{x\}$. A vertex $z$ is \emph{far} from $x$
+if $z\notin N[x]$ and $N(z)\cap N(x)=\varnothing$. Call a graph \emph{good}
+if it is triangle-free and has a coloring. A \emph{saturation} is a good,
+edge-maximal extension on the same vertex set. It exists for every good
+graph by finiteness. An \emph{MPGC} is an edge-maximal good graph on at
+least two vertices with connected complement.
+
+A graph $K$ is \emph{$4$-critical} if $\chi(K)=4$ and $K-e$ has a coloring
+for every edge $e$. For an MPGC $G$ with $d_G(x)=3$ and $z$ far from $x$,
+a \emph{certificate} is a triangle-free $4$-critical subgraph $K$ of $G+xz$
+containing $xz$. We identify vertices with their images under an injective
+edge-preserving map. The host can have extra edges between vertices of $K$.
+
+\lead{Seed lemma.}
+A good graph $S$ with $d_S(x)=3$ and $z$ far from $x$ is a seed when
+\begin{enumerate}
+\setlength{\itemsep}{0pt}\setlength{\parskip}{1pt}
+\item[(S1)] $S+xz$ has no coloring.
+\item[(S2)] For $w\notin N_S[x]\cup\{z\}$, either $w$ has a neighbor in
+$N_S(x)$ or $S+xw$ has no coloring.
+\item[(S3)] Each $y\in N_S(x)$ has a common neighbor with $z$.
+\end{enumerate}
+Every saturation $G$ of $S$ is an MPGC with the same neighbors at $x$ and
+with $z$ still far. Indeed, (S1) and (S2) forbid new edges at $x$, and
+(S3) forbids edges from $z$ to the leaves at $x$. These obstructions persist under
+extension. In the complement $x,z$ are adjacent, and every other vertex
+is adjacent to at least one of them since they have no common neighbor in
+$G$. This proves connectedness.
+
+\newpage
+\head{OCCURRENCE}
+\sect{2}{Which certificates occur?}
+
+\lead{Theorem 1.}
+Let $K$ be triangle-free and $4$-critical. An oriented edge $xz$ occurs as
+the marked edge of a certificate if and only if the following test succeeds.
+In that case a host of order at most $\abs{V(K)}+8$ exists. For the
+unmarked question, try all orientations of all edges.
+
+\lead{The test.}
+Begin with $K-xz$. If $d_K(x)=4$, use this graph as $Y$. If $d_K(x)=3$,
+form $Y$ by adding one edge at $x$ to a third leaf. Try each possible old
+vertex other than $x,z$ and the existing neighbors, and also one fresh
+vertex. Reject other degrees. Require $Y$ to be triangle-free with $z$
+far from $x$. Put $B=N_Y(x)$. Look for a coloring $d$ of $Y$ such that
+\begin{enumerate}
+\setlength{\itemsep}{2pt}
+\item $d(x)=d(z)$ and, in some ordering $a,b,c$ of $B$,
+      $d(a)=d(b)\ne d(c)$.
+\item For each $w\notin N_Y[x]$ with $d(w)\ne d(x)$ there exists $y\in B$
+such that
+\[
+ d(y)\ne d(w)\qquad\text{and}\qquad N_Y(y)\cap N_Y(w)=\varnothing .
+\]
+The edge $yw$ may already be present.
+\end{enumerate}
+Acceptance requires just one successful choice. The equality at $x,z$
+also follows from the impossibility of coloring $K$.
+
+\lead{Necessity.}
+Suppose $K$ occurs in $G+xz$. Then $d_K(x)\le4$. Also, in a coloring of
+$K-xz$, all neighbors of $x$ in $K$ must together use three colors.
+Otherwise we could recolor $x$ and color $K$. Thus $d_K(x)\ge3$.
+This argument concerns the endpoint of the given edge and allows
+isolated vertices elsewhere in the edge-critical convention.
+
+Retain $K-xz$ and just the edges of $G$ incident with $x$. Discard the
+vertices outside $V(K)\cup N_G(x)$. This gives one of the trial graphs
+$Y$. Fix a coloring of $G$. Every vertex far from $x$ in $G$ has
+the color of $x$, since otherwise the corresponding edge could be added while
+preserving goodness. The leaves cannot all have the same color, since
+we could then change the color of $x$ alone, contradicting this fact at
+$z$. They therefore use exactly two colors.
+
+Any $w$ from the second test condition must have a neighbor $y$ in $B$
+in $G$. As $G$ is triangle-free, $y,w$ have no common neighbor there,
+hence none in $Y$. Their colors differ, as required.
+
+\lead{Sufficiency, first step.}
+For each far $w$ in $Y$ with $d(w)\ne d(x)$, add links to all eligible
+leaves from condition 2. The coloring remains proper. A triangle with
+just one new edge violates the common-neighbor check. A triangle with
+two new edges sharing a far endpoint would join two leaves, which is
+impossible. If they share a leaf $y$, the other endpoints must both
+use the unique color outside $\{d(x),d(y)\}$. Three new edges cannot
+form a triangle because all new edges go between two disjoint sets.
+
+\newpage
+\head{A SHARED EXTENSION}
+\sect{3}{Seven new vertices suffice}
+
+Write $R$ for the graph after adding the links. The star at $x$ is
+unchanged and $z$ is still far, since its color excludes it from the
+new links. Let $F$ be the set of vertices still far from $x$. Every
+member of $F$ has color $d(x)$, so $F$ is independent. No member touches
+a leaf, and the leaves are independent. Relabel colors so that $x$ and
+$F$ have color $0$, $a,b$ have color $1$, and $c$ has color $2$.
+
+Add the following seven vertices once for the entire set $F$.
+In the table an entry $F$ means every member of $F$. The third
+column lists all neighbors among the seven new vertices.
+\begin{center}
+\begin{tabular}{@{}cccc@{}}
+\toprule
+Vertex & Old neighbors & New neighbors & Color\\
+\midrule
+$U$ & $a,F$ & $V,L$ & 2\\
+$V$ & $b,c$ & $U,Q$ & 0\\
+$W$ & $a,b$ & $D$ & 2\\
+$Q$ & $a$ & $V,D$ & 2\\
+$L$ & $b$ & $U,D$ & 0\\
+$D$ & $c,F$ & $W,Q,L$ & 1\\
+$T$ & $a,b,F$ & $\varnothing$ & 2\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The rows give a proper extension. The new vertices span a $5$-cycle
+$UVQDLU$ with a pendant edge $DW$ and an isolated vertex $T$.
+The two ends of each new internal edge have disjoint old neighborhoods.
+Every new vertex sees only the independent set $B\cup F$ among the old
+vertices. These checks exclude every possible triangle.
+
+\lead{Why the color is forced.}
+For each $w\in F$, the graph on the star, $w$, and the seven new
+vertices is Keller's $G_{12}$ [1, Table 2] in different notation.
+Here is a direct verification of the property we need. Adding $xw$
+gives a graph containing the cycle and its five companions
+\[
+ (u_0,u_1,u_2,u_3,u_4)=(x,a,U,V,b),\qquad
+ (w_0,w_1,w_2,w_3,w_4)=(W,w,Q,L,c).
+\]
+Every $w_i$ sees $u_{i-1},u_{i+1}$ (indices modulo five) and $D$.
+In any coloring of this augmented graph, replace the color of each $u_i$
+having the color of
+$D$ by the color of $w_i$. The replaced vertices are independent,
+and their new colors avoid those of their two cycle neighbors. This
+would two-color the odd cycle, a contradiction.
+
+\lead{Completion of Theorem 1.}
+The enlarged graph is a seed. The argument just given proves (S1)
+for $z$ and protects every other member of $F$. Every remaining
+vertex outside the closed star touches a leaf, proving (S2). For
+(S3), the common neighbors of $z$ with $a,b,c$ can be taken to be
+$U,T,D$, respectively. The seed lemma gives the required MPGC.
+Adding $xz$ then restores a copy of $K$. At most one new leaf and
+seven further vertices have been used.\hfill$\square$
+
+\newpage
+\head{THE INFINITE FAMILY}
+\sect{4}{A critical graph with an odd ring}
+
+For a triangle-free graph $K$ with $xz\in E(K)$ and $d_K(x)=4$, write
+$B=N_K(x)\setminus\{z\}$. Keller's hypothesis \Hh\ requires that every
+$w\notin N_K[x]$ have a neighbor in $B$ or have the color of $x$ in
+every coloring of $K-xz$. In the canonical construction one adjoins to
+$K-xz$ a new vertex with neighbors $y,z$ for every
+\[
+ y\in Y_*=\{y\in B:N_K(y)\cap N_K(z)=\{x\}\}.
+\]
+Twins have equal open neighborhoods. A \emph{core} is the subgraph
+induced by one representative of each such class. Between classes all
+edges or no edges are present, by symmetry and equality of the
+neighborhoods. Hence distinct classes are still distinguished by the
+representatives, and the core is twin-free.
+
+\lead{Theorem 2.}
+For every odd $m\ge3$ there is a triangle-free $4$-critical graph $K_m$
+of order $3m+21$ with $d_{K_m}(x)=4$ satisfying \Hh\ at $xz$, with
+$Y_*=\varnothing$. Its canonical seed has a saturation that witnesses
+$K_m$ as a certificate and has core order at least $m$.
+
+\lead{Construction.}
+Start with a center $x$ and four independent neighbors $a,b,c,z$.
+Add a cycle of length $3m$ with cyclic order
+\[
+ A_0,B_0,C_0,A_1,B_1,C_1,\ldots,A_{m-1},B_{m-1},C_{m-1}.
+\]
+Join $A_i,B_i,C_i$ to $a,b,c$, respectively. Add five disjoint paths,
+also disjoint from the existing vertices. The entries in each row below
+are the sets of leaves adjacent to successive path vertices. For example
+$cz$ means $\{c,z\}$. There are no further edges.
+\begin{center}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Path & First & Second & Third & Fourth\\
+\midrule
+$P_1$ & $cz$ & $a$ & $b$ & $ca$\\
+$P_2$ & $az$ & $b$ & $c$ & $ab$\\
+$P_3$ & $bz$ & $c$ & $a$ & $bc$\\
+$E_1$ & $ca$ & $bz$ & &\\
+$E_2$ & $ab$ & $cz$ & &\\
+\bottomrule
+\end{tabular}
+\end{center}
+There are $5+16+3m$ vertices and $41+6m$ edges. On every path and
+on the ring, consecutive vertices see disjoint sets of leaves. There
+are no other ways to form triangles. Every path or ring vertex has
+degree three and sees a member of $\{a,b,c\}$.
+
+\lead{No coloring exists.}
+The four leaves can use at most two colors. If $a,b,c$ are monochromatic,
+the odd ring has only two colors available. Otherwise, cyclically rotate
+$a,b,c$ so that the first two agree and the third differs. If $z$ has
+the majority color, the corresponding $P$ has both ends forced to the
+color of $x$. Its adjacent internal vertices must both take the minority
+color. If $z$ has the minority color, the leaves split into two pairs
+of equal colors. At most one of the two distinct pairings defining
+$E_1,E_2$ can be this split. In the other pairing both pairs are mixed,
+forcing the two ends of that edge to have the color of $x$.
+
+\newpage
+\head{EDGE CRITICALITY}
+\sect{5}{A coloring after every edge deletion}
+
+The following table specifies colors in vertex order. The last column
+is a period repeated on the ring in the order $A_i,B_i,C_i$. In each of
+the first four rows delete the indicated edge. In the remaining rows
+temporarily omit one vertex of the indicated path. A dash marks just the
+path to be repaired.
+
+\begin{center}
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{@{}lcccccccc@{}}
+\toprule
+Break & $x$ & $abcz$ & $P_1$ & $P_2$ & $P_3$ & $E_1$ & $E_2$ & Ring\\
+\midrule
+$xz$ & 0 & 1120 & 1020 & 2010 & 2020 & 02 & 01 & 021\\
+$xa$ & 0 & 0112 & 0102 & 1202 & 0210 & 20 & 20 & 102\\
+$xb$ & 0 & 1012 & 0210 & 0102 & 1202 & 01 & 20 & 012\\
+$xc$ & 0 & 1102 & 1202 & 0210 & 0102 & 20 & 01 & 021\\
+\midrule
+$P_1$ & 2 & 0010 & ---  & 1201 & 1012 & 21 & 12 & 120\\
+$P_2$ & 2 & 1000 & 1012 & ---  & 1201 & 21 & 21 & 012\\
+$P_3$ & 2 & 0100 & 1201 & 1012 & ---  & 12 & 21 & 102\\
+$E_1$ & 2 & 0011 & 0212 & 2101 & 2012 & --- & 10 & 120\\
+$E_2$ & 2 & 0101 & 2101 & 2012 & 0212 & 10 & --- & 102\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Each nonblank path word has distinct consecutive entries and avoids
+the specified leaf colors at each position. The ring periods use all
+three colors and avoid the first three entries of the leaf word
+position by position. In particular the last and first ring vertices
+have different colors. On a star-edge row precisely the deleted edge
+has endpoints of equal color. This checks all four star deletions.
+
+\lead{Edges at a path vertex.}
+Let $e$ have a path endpoint $v$. Temporarily remove $v$. Use the row
+for its path, with the other four paths intact. Each surviving segment
+of the broken path contains an original endpoint. Color this endpoint
+first. Its two attached leaves exclude at most two colors. Proceed
+toward the gap, where each successive internal vertex has only one
+attached leaf and one previously colored path neighbor. This also
+works for a single surviving vertex of $E_1$ or $E_2$.
+
+Now restore $v$ while leaving $e$ deleted. Since $v$ originally had
+degree three, it has only two neighbors left. At least one color
+remains available. This covers both edges along paths and edges
+from paths to leaves.
+
+\lead{Edges at a ring vertex.}
+For any remaining edge $e$, remove an incident ring vertex $v$.
+Give all four leaves color $0$ and $x$ color $2$. Alternate colors
+$1,2$ along the broken ring and on each of the five paths. Restore
+$v$ without $e$ and use a color missed by its two neighbors.
+This handles the ring edges and the spokes.
+
+Consequently every edge deletion has a coloring. Giving one endpoint
+of any deleted edge a fourth color yields a proper four-coloring of
+$K_m$. Together with the obstruction in Section 4 this proves
+$4$-criticality, including its chromatic upper bound.
+
+\newpage
+\head{SATURATION AND CORES}
+\sect{6}{Keeping the twin classes distinct}
+
+\lead{The canonical seed.}
+The neighbor alternative of \Hh\ holds at every vertex outside
+$N_{K_m}[x]$ by the construction. The first vertices of $P_2,P_3,P_1$
+are common neighbors of $z$ with $a,b,c$, respectively, distinct from
+$x$. Thus $Y_*=\varnothing$ and the canonical seed is
+$S_m=K_m-xz$. Directly, $S_m$ is good by the first deletion row, $x$
+has degree three and $z$ is far. Criticality gives (S1), the neighbor
+alternative gives (S2), and the three path witnesses give (S3).
+
+\lead{A choice before saturation.}
+In $S_m$ insert all edges
+\[
+                     A_j C_i\qquad (i\ne j).
+\]
+This includes every edge of this type already on the ring, since
+$C_i$ is followed by $A_{i+1}$ with indices modulo $m$. The resulting
+subgraph on the ring together with $x,a,b,c$ is Keller's $H_m$
+[1, Definition 3.3]. The graph stays good. Indeed, the only possible
+triangle on the ring would use $A_i,B_i,C_i$ for a single $i$, and
+$A_i C_i$ is absent. The ends of any new edge see different leaves
+and have no neighbors on the five paths. The first row of the table
+still colors the enlarged graph, because all $A_j$ have color $0$
+and all $C_i$ have color $1$.
+
+Take any saturation $G_m$ of this enlarged graph. It is also a
+saturation of $S_m$ on the very same vertex set. The seed lemma
+makes $G_m$ an MPGC with $x$ of degree three and $z$ far. Restoring
+$xz$ gives a graph containing $K_m$. For each $i$, the vertex $B_i$
+is adjacent to $A_i$ but cannot become adjacent to any $A_j$ with
+$j\ne i$, since $C_i$ is a common neighbor of $B_i$ and $A_j$.
+Thus the $m$ vertices $A_i$ are pairwise distinguished by their open
+neighborhoods in $G_m$. The core has at least $m$ vertices. As $m$
+runs through the odd integers from three onwards, the orders of the
+certificates are strictly increasing. This proves Theorem 2.\hfill$\square$
+
+\sect{7}{Scope and verification}
+The choice of edges before saturation proves the requested existence.
+A different saturation of the same seed could have a smaller core.
+Theorem 1 tests a proposed certificate over all possible hosts.
+The quantifier over hosts is existential. Neither a generation rule
+for every host nor a bound on the far set is needed.
+
+The accompanying Lean proof uses $m=2t+3$ for $t\ge0$. Its finite
+coloring witnesses give one row per fixed edge directly. Its proof
+for the ring uses alternating colors with one break. All finite
+checks reduce in the kernel. The arguments above are independent of
+those checks.
+
+\lead{Reference.}
+[1] Thomas Michael Keller, \emph{Vertices of degree three in minimal
+prime graph complements}, arXiv:2612.46338v1, 29 December 2026.
+See especially Sections 4 and 5 and Question 8.4 on page 14.
+
+\end{document}

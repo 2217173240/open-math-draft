@@ -1,0 +1,138 @@
+{
+  "blake-analysis": {
+    "count": 3320,
+    "truncated": false,
+    "sha": "b58781653e382583f9d7f751ac934647fb109e74",
+    "hits": [
+      "Ferreira-Parabolic-Toeplitz-All-Finite-Fourier-Exact-Block-Unitary-Tests-20261229",
+      "Ferreira-Parabolic-Toeplitz-All-Finite-Fourier-Exact-Block-Unitary-Tests-20261229/Lean",
+      "Ferreira-Parabolic-Toeplitz-All-Finite-Fourier-Exact-Block-Unitary-Tests-20261229/Lean/UnipotentTransport",
+      "Ferreira-Parabolic-Toeplitz-All-Finite-Fourier-Exact-Block-Unitary-Tests-20261229/Lean/UnipotentTransport/Check.lean",
+      "Ferreira-Parabolic-Toeplitz-All-Finite-Fourier-Exact-Block-Unitary-Tests-20261229/Lean/UnipotentTransport/Full.lean",
+      "Ferreira-Parabolic-Toeplitz-All-Finite-Fourier-Exact-Block-Unitary-Tests-20261229/Lean/UnipotentTransport/README.md",
+      "Ferreira-Parabolic-Toeplitz-All-Finite-Fourier-Exact-Block-Unitary-Tests-20261229/Lean/UnipotentTransport/build.sh",
+      "Ferreira-Parabolic-Toeplitz-All-Finite-Fourier-Exact-Block-Unitary-Tests-20261229/Lean/UnipotentTransport/replay.log",
+      "Ferreira-Parabolic-Toeplitz-All-Finite-Fourier-Exact-Block-Unitary-Tests-20261229/README.md",
+      "Ferreira-Parabolic-Toeplitz-All-Finite-Fourier-Exact-Block-Unitary-Tests-20261229/manuscript.pdf",
+      "Ferreira-Parabolic-Toeplitz-All-Finite-Fourier-Exact-Block-Unitary-Tests-20261229/manuscript.tex",
+      "Hartmann-Orsoni-Entire-Potential-Heat-Exact-Bergman-Reachable-Space-20261226",
+      "Hartmann-Orsoni-Entire-Potential-Heat-Exact-Bergman-Reachable-Space-20261226/README.md",
+      "Hartmann-Orsoni-Entire-Potential-Heat-Exact-Bergman-Reachable-Space-20261226/SHA256SUMS",
+      "Hartmann-Orsoni-Entire-Potential-Heat-Exact-Bergman-Reachable-Space-20261226/independent-audit.md",
+      "Hartmann-Orsoni-Entire-Potential-Heat-Exact-Bergman-Reachable-Space-20261226/manuscript.md",
+      "Hartmann-Orsoni-Entire-Potential-Heat-Exact-Bergman-Reachable-Space-20261226/paper.pdf",
+      "Hartmann-Orsoni-Entire-Potential-Heat-Exact-Bergman-Reachable-Space-20261226/render_pdf.py",
+      "Hartmann-Orsoni-Entire-Potential-Heat-Exact-Bergman-Reachable-Space-20261226/second-independent-audit.md",
+      "Kelvin-Toeplitz-Variable-Symbol-Multiwell-Crossover-20261229",
+      "Kelvin-Toeplitz-Variable-Symbol-Multiwell-Crossover-20261229/README.md",
+      "Kelvin-Toeplitz-Variable-Symbol-Multiwell-Crossover-20261229/VERIFICATION.md",
+      "Kelvin-Toeplitz-Variable-Symbol-Multiwell-Crossover-20261229/check-output.txt",
+      "Kelvin-Toeplitz-Variable-Symbol-Multiwell-Crossover-20261229/checker.js",
+      "Kelvin-Toeplitz-Variable-Symbol-Multiwell-Crossover-20261229/manuscript.pdf",
+      "Kelvin-Toeplitz-Variable-Symbol-Multiwell-Crossover-20261229/manuscript.tex"
+    ]
+  },
+  "blake-root": {
+    "count": 494,
+    "truncated": false,
+    "sha": "ac0f61085731a928dcfd86e909c47bf0159a8b12",
+    "hits": []
+  },
+  "closure-tree": {
+    "count": 213,
+    "truncated": false,
+    "sha": "035c0c31db8fa32090d58bd621c48d5a9385ce66",
+    "hits": []
+  },
+  "journal-tree": {
+    "count": 12784,
+    "truncated": false,
+    "sha": "344ffb66e19a27eca5ea1bb35bc1cc1ab9ee75b1",
+    "hits": []
+  },
+  "pr1-tree": {
+    "count": 211,
+    "truncated": false,
+    "sha": "0ee13056299d293b367f3b17265116606f972e66",
+    "hits": []
+  },
+  "pr2-tree": {
+    "count": 211,
+    "truncated": false,
+    "sha": "25e47a9c882e18a40601f1412a55f3b8bd5a8a1d",
+    "hits": []
+  },
+  "pr3-tree": {
+    "count": 213,
+    "truncated": false,
+    "sha": "ebc5d0c667df063cff8aa76ddeaf54e9ddf9696f",
+    "hits": []
+  },
+  "pr4-tree": {
+    "count": 213,
+    "truncated": false,
+    "sha": "a3d9bac3af2534f67de19792c213267d749f8d3b",
+    "hits": []
+  },
+  "receipts-tree": {
+    "count": 26979,
+    "truncated": false,
+    "sha": "6923c6a007ced06c223a46aab54a821712c59ce8",
+    "hits": [
+      "receipts/006779b63637-truth-mines-toeplitz-spectral-value-jumps-toeplitzop",
+      "receipts/006779b63637-truth-mines-toeplitz-spectral-value-jumps-toeplitzop/README.md",
+      "receipts/006779b63637-truth-mines-toeplitz-spectral-value-jumps-toeplitzop/palomar",
+      "receipts/006779b63637-truth-mines-toeplitz-spectral-value-jumps-toeplitzop/palomar/Challenge.lean",
+      "receipts/006779b63637-truth-mines-toeplitz-spectral-value-jumps-toeplitzop/palomar/comparator.json",
+      "receipts/006779b63637-truth-mines-toeplitz-spectral-value-jumps-toeplitzop/palomar/formalization.yaml",
+      "receipts/006779b63637-truth-mines-toeplitz-spectral-value-jumps-toeplitzop/receipt.json"
+    ]
+  },
+  "solved-tree": {
+    "count": 26044,
+    "truncated": false,
+    "sha": "939828692d35d0538dc78bd6064c1963b8cb08ac",
+    "hits": [
+      "lean/Conjectures/VishnyakovaTotalPositivityToeplitz.lean"
+    ]
+  },
+  "new-blake-analysis": {
+    "count": 3332,
+    "truncated": false,
+    "sha": "cfc50c39d616d0dec1291f68e7d82c9a1cc2b8ae",
+    "hits": [
+      "Ferreira-Parabolic-Toeplitz-All-Finite-Fourier-Exact-Block-Unitary-Tests-20261229",
+      "Ferreira-Parabolic-Toeplitz-All-Finite-Fourier-Exact-Block-Unitary-Tests-20261229/Lean",
+      "Ferreira-Parabolic-Toeplitz-All-Finite-Fourier-Exact-Block-Unitary-Tests-20261229/Lean/UnipotentTransport",
+      "Ferreira-Parabolic-Toeplitz-All-Finite-Fourier-Exact-Block-Unitary-Tests-20261229/Lean/UnipotentTransport/Check.lean",
+      "Ferreira-Parabolic-Toeplitz-All-Finite-Fourier-Exact-Block-Unitary-Tests-20261229/Lean/UnipotentTransport/Full.lean",
+      "Ferreira-Parabolic-Toeplitz-All-Finite-Fourier-Exact-Block-Unitary-Tests-20261229/Lean/UnipotentTransport/README.md",
+      "Ferreira-Parabolic-Toeplitz-All-Finite-Fourier-Exact-Block-Unitary-Tests-20261229/Lean/UnipotentTransport/build.sh",
+      "Ferreira-Parabolic-Toeplitz-All-Finite-Fourier-Exact-Block-Unitary-Tests-20261229/Lean/UnipotentTransport/replay.log",
+      "Ferreira-Parabolic-Toeplitz-All-Finite-Fourier-Exact-Block-Unitary-Tests-20261229/README.md",
+      "Ferreira-Parabolic-Toeplitz-All-Finite-Fourier-Exact-Block-Unitary-Tests-20261229/manuscript.pdf",
+      "Ferreira-Parabolic-Toeplitz-All-Finite-Fourier-Exact-Block-Unitary-Tests-20261229/manuscript.tex",
+      "Hartmann-Orsoni-Entire-Potential-Heat-Exact-Bergman-Reachable-Space-20261226",
+      "Hartmann-Orsoni-Entire-Potential-Heat-Exact-Bergman-Reachable-Space-20261226/README.md",
+      "Hartmann-Orsoni-Entire-Potential-Heat-Exact-Bergman-Reachable-Space-20261226/SHA256SUMS",
+      "Hartmann-Orsoni-Entire-Potential-Heat-Exact-Bergman-Reachable-Space-20261226/independent-audit.md",
+      "Hartmann-Orsoni-Entire-Potential-Heat-Exact-Bergman-Reachable-Space-20261226/manuscript.md",
+      "Hartmann-Orsoni-Entire-Potential-Heat-Exact-Bergman-Reachable-Space-20261226/paper.pdf",
+      "Hartmann-Orsoni-Entire-Potential-Heat-Exact-Bergman-Reachable-Space-20261226/render_pdf.py",
+      "Hartmann-Orsoni-Entire-Potential-Heat-Exact-Bergman-Reachable-Space-20261226/second-independent-audit.md",
+      "Kelvin-Toeplitz-Variable-Symbol-Multiwell-Crossover-20261229",
+      "Kelvin-Toeplitz-Variable-Symbol-Multiwell-Crossover-20261229/README.md",
+      "Kelvin-Toeplitz-Variable-Symbol-Multiwell-Crossover-20261229/VERIFICATION.md",
+      "Kelvin-Toeplitz-Variable-Symbol-Multiwell-Crossover-20261229/check-output.txt",
+      "Kelvin-Toeplitz-Variable-Symbol-Multiwell-Crossover-20261229/checker.js",
+      "Kelvin-Toeplitz-Variable-Symbol-Multiwell-Crossover-20261229/manuscript.pdf",
+      "Kelvin-Toeplitz-Variable-Symbol-Multiwell-Crossover-20261229/manuscript.tex"
+    ]
+  },
+  "current-map-tree": {
+    "count": 213,
+    "truncated": false,
+    "sha": "09ef548b00863f9a714d99cd4a54a1349fb84476",
+    "hits": []
+  }
+}

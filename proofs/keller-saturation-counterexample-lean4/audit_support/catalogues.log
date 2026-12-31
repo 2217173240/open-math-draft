@@ -1,0 +1,27 @@
+2026-12-30T06:26:56+00:00 House of Graphs 11 1 all checked for size, triangles, degree
+2026-12-30T06:26:56+00:00 House of Graphs 12 2 all checked for size, triangles, degree
+2026-12-30T06:26:56+00:00 House of Graphs 13 13 all checked for size, triangles, degree
+2026-12-30T06:26:56+00:00 House of Graphs 14 208 all checked for size, triangles, degree
+2026-12-30T06:26:56+00:00 House of Graphs 15 5039 all checked for size, triangles, degree
+2026-12-30T06:26:56+00:00 cross edge 0 8 support multiplicities by (order,1-based HOG row) {(13, 12): 4, (12, 2): 3, (14, 190): 4, (11, 1): 1, (14, 193): 4}
+2026-12-30T06:26:56+00:00 cross edge 0 9 support multiplicities by (order,1-based HOG row) {(13, 12): 4, (12, 2): 3, (14, 190): 4, (11, 1): 1, (14, 193): 4}
+2026-12-30T06:26:57+00:00 cross edge 0 10 support multiplicities by (order,1-based HOG row) {(12, 2): 3, (14, 190): 4, (11, 1): 1, (13, 12): 4, (14, 193): 4}
+2026-12-30T06:26:57+00:00 cross edge 1 8 support multiplicities by (order,1-based HOG row) {(13, 12): 4, (12, 2): 3, (14, 190): 4, (11, 1): 1, (14, 193): 4}
+2026-12-30T06:26:57+00:00 cross edge 1 9 support multiplicities by (order,1-based HOG row) {(13, 12): 4, (12, 2): 3, (14, 190): 4, (11, 1): 1, (14, 193): 4}
+2026-12-30T06:26:57+00:00 cross edge 1 10 support multiplicities by (order,1-based HOG row) {(12, 2): 3, (14, 190): 4, (11, 1): 1, (13, 12): 4, (14, 193): 4}
+2026-12-30T06:26:57+00:00 cross edge 2 8 support multiplicities by (order,1-based HOG row) {(13, 12): 4, (12, 2): 3, (14, 190): 4, (11, 1): 1, (14, 193): 4}
+2026-12-30T06:26:57+00:00 cross edge 2 9 support multiplicities by (order,1-based HOG row) {(13, 12): 4, (12, 2): 3, (14, 190): 4, (11, 1): 1, (14, 193): 4}
+2026-12-30T06:26:57+00:00 cross edge 2 10 support multiplicities by (order,1-based HOG row) {(12, 2): 3, (14, 190): 4, (11, 1): 1, (13, 12): 4, (14, 193): 4}
+2026-12-30T06:26:57+00:00 Chvatal, deletions still uncolourable [(0, 9), (1, 4), (7, 10), (8, 11)]
+2026-12-30T06:26:58+00:00 Chvatal minus one edge, MPGC cases (edge, colourings, positive certificate) [((0, 7), 6, (0, 7, 4, 22, 12, [])), ((1, 11), 6, (1, 11, 4, 22, 12, [])), ((4, 8), 6, (4, 8, 4, 22, 12, [])), ((9, 10), 6, (9, 10, 4, 22, 12, []))]
+2026-12-30T06:26:58+00:00 MathOverflow edges, labelled colours, admissible, far, positive K 23 6 [(5, 10), (7, 11)] [(5, 10), (7, 11), (10, 5), (11, 7)] (5, 10, 3, 20, 11, [])
+2026-12-30T06:26:59+00:00 rc 0 curl -q -fsSL --max-time 85 --max-filesize 46000000 https://users.cecs.anu.edu.au/~bdm/data/crit/crit_11_4.g6 bytes 14652 sha256 7cb4cfa692994986438ce55d3a75ce821d715953de3d93932943be79395b7025
+2026-12-30T06:26:59+00:00 McKay/Lalonde 11 1221 triangle-free 1
+2026-12-30T06:26:59+00:00 McKay triangle-free subset agrees bijectively with House of Graphs at 11
+2026-12-30T06:27:00+00:00 rc 0 curl -q -fsSL --max-time 85 --max-filesize 46000000 https://users.cecs.anu.edu.au/~bdm/data/crit/crit_12_4.g6 bytes 189553 sha256 a23e960528ea64065b1321b6dbb7c3615917a4800f7e46ad0ec93323b4dbbcac
+2026-12-30T06:27:00+00:00 McKay/Lalonde 12 14581 triangle-free 2
+2026-12-30T06:27:00+00:00 McKay triangle-free subset agrees bijectively with House of Graphs at 12
+2026-12-30T06:28:25+00:00 rc 28 curl -q -fsSL --max-time 85 --max-filesize 46000000 https://users.cecs.anu.edu.au/~bdm/data/crit/crit_13_4.g6.gz bytes 0 sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 curl: (28) Connection timed out after 85010 milliseconds
+
+2026-12-30T06:28:28+00:00 rc 35 curl -q -fsSL --max-time 85 --max-filesize 46000000 https://users.cecs.anu.edu.au/~bdm/data/crit/crit_14_4.g6.gz bytes 0 sha256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 curl: (35) LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to users.cecs.anu.edu.au:443
+

@@ -1,0 +1,13 @@
+Z/1 n=1, cycle starts at 1, period 1, R/1/2/3/all/element/triple=YYYYYYY, failing representatives {}
+Z/4 n=4, cycle starts at 2, period 2, R/1/2/3/all/element/triple=YYYYYYY, failing representatives {}
+M2(F2) n=16, cycle starts at 2, period 6, R/1/2/3/all/element/triple=NNNNNNN, failing representatives {1: (1, 10, 2), 2: (1, 10, 2), 3: (1, 10, 2), 4: (1, 10, 2), 5: (1, 10, 2), 6: (1, 10, 2), 7: (1, 10, 2)}
+F2[Q8] n=256, cycle starts at 4, period 4, R/1/2/3/all/element/triple=YNYYYYY, failing representatives {1: (3, 250, 225)}
+top 4 monoid n=42, cycle starts at 5, period 1, R/1/2/3/all/element/triple=YNNYNYY, failing representatives {1: (2, 3, 11), 2: (2, 3, 4)}
+top 5 monoid n=123, cycle starts at 6, period 1, R/1/2/3/all/element/triple=YNYNNYY, failing representatives {1: (2, 3, 16), 3: (2, 3, 4)}
+Nonunital control: all length-three products vanish, but E23 E12=0 and E12 E23=E13.
+Fixed-triple control in M5(F2): (a^kbc,a^kcb) for k=1..5 in row-major bits: [(8192, 524288), (256, 16384), (8, 512), (0, 16), (0, 0)]
+n=2: 1 operation tables, 1 associative, 1 power-symmetric
+n=3: 3 operation tables, 3 associative, 3 power-symmetric
+n=4: 256 operation tables, 25 associative, 21 power-symmetric
+n=5: 1953125 operation tables, 533 associative, 353 power-symmetric
+All exact checks passed.

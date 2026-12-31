@@ -1,0 +1,295 @@
+wrs-index byte identical True
+wrs-index WRS-P012731 -> {"id": "WRS-P012731", "title": "Prescribing all minimum dominating cliques on a fixed vertex set", "author": "He, Zixuan", "first": "2026-12-27", "date": "2026-12-27", "path
+SUMMARY wrs-index 14045 1
+wrs-docs byte identical True
+wrs-answers byte identical True
+wrs-answers WRS-P012731-v1 -> edges is two.", "where": "Sections 1–2", "paper": "Prescribing all minimum dominating cliques on a fixed vertex set", "vid": "WRS-P012731-v1", "path": "/research/papers/WRS-P012731/v/1/#answer
+wrs-answers WRS-P008628-v1 -> ged–Wiener equality graphs", "text": "Exactly the four-cycles with private clique attachments on two adjacent edges (either attachment may be empty), plus ten specified two-clique path cones a
+SUMMARY wrs-answers 20513 2
+editions 14237
+42630 0
+42630v1 0
+42630v2 0
+42630v3 0
+42630v4 0
+attachment 1215
+attachments 480
+chen 1173
+clique 1997
+cliques 808
+dominating 1334
+edges 12684
+hongzhang 0
+isolated 3240
+jianxi 0
+leaves 14485
+li 3173
+odd 9107
+ost 6
+osts 0
+parity 4999
+prescribed 11601
+spanning 1999
+tree 7472
+trees 3387
+zhang 1445
+WRS 42630/42630v1/42630v2/42630v3/42630v4 page 0 edition 0
+WRS hongzhang page 0 edition 0
+WRS jianxi chen/zhang page 0 edition 0
+WRS ost/osts clique/cliques page 0 edition 0
+WRS odd spanning tree/trees page 78 edition 197
+WRS odd spanning clique/cliques page 12 edition 58
+WRS dominating clique/cliques spanning page 12 edition 32
+WRS prescribed spanning clique/cliques page 19 edition 88
+WRS parity clique/cliques attachment/attachments page 6 edition 21
+WRS odd spanning tree/trees clique/cliques dominating page 1 edition 8
+WRS odd tree/trees prescribed clique/cliques page 7 edition 58
+WRS odd spanning tree/trees chen zhang li page 0 edition 0
+WRS selected 134
+WRS-P000055-v1 Volume-uniform high-frequency absorption in the Bose-Hubbard model
+2026-12-30T08:04:13+00:00 WRS-P000055-v1.txt 0 37537
+WRS-P000424-v1 Parity obstructions for matching necklaces and bracelets
+2026-12-30T08:04:14+00:00 WRS-P000424-v1.txt 0 30344
+WRS-P000494-v1 The sharp binomial bound for treedepth without long induced paths
+2026-12-30T08:04:15+00:00 WRS-P000494-v1.txt 0 20473
+WRS-P000566-v1 Hamilton compression of the associahedron
+2026-12-30T08:04:16+00:00 WRS-P000566-v1.txt 0 151697
+WRS-P000642-v1 Peripheral averages can miss most of a tree
+2026-12-30T08:04:17+00:00 WRS-P000642-v1.txt 0 12484
+WRS-P000757-v2 Native fault distance beyond static code distance
+2026-12-30T08:04:19+00:00 WRS-P000757-v2.txt 0 86536
+WRS-P001396-v1 Odd transport from site-stored rotors and the centered Langton highway
+2026-12-30T08:04:21+00:00 WRS-P001396-v1.txt 0 27508
+WRS-P001891-v1 Cubic melting entropy of the single-Fermi Q1,1,1 triality cascade
+2026-12-30T08:04:21+00:00 WRS-P001891-v1.txt 0 23705
+WRS-P002555-v1 Exact Hamiltonicity and vertex-connectivity probabilities under pairwise independence of disjoint edges
+2026-12-30T08:04:22+00:00 WRS-P002555-v1.txt 0 35779
+WRS-P002798-v1 A nonzero restricted-noise threshold for the period-six XYZ ruby memory
+2026-12-30T08:04:23+00:00 WRS-P002798-v1.txt 0 80301
+WRS-P002800-v1 Unified block and multiplicity thresholds for temporal motifs
+2026-12-30T08:04:25+00:00 WRS-P002800-v1.txt 0 24823
+WRS-P002805-v1 A two-state domination formula for a clique with a pendant path
+2026-12-30T08:04:27+00:00 WRS-P002805-v1.txt 0 6071
+WRS-P002851-v1 Effective degree forcing and sharp finite abelian Cayley host bounds
+2026-12-30T08:04:30+00:00 WRS-P002851-v1.txt 0 27628
+WRS-P002899-v2 Exact finite uniform shifts for the Fishburn–Reeds family
+2026-12-30T08:04:31+00:00 WRS-P002899-v2.txt 0 37960
+WRS-P003025-v1 Majority edge-list colouring at minimum degree k²
+2026-12-30T08:04:32+00:00 WRS-P003025-v1.txt 0 15729
+WRS-P003032-v1 Hamiltonicity under logarithmic-radius geometric perturbations
+2026-12-30T08:04:33+00:00 WRS-P003032-v1.txt 0 16434
+WRS-P003167-v1 Boundary formulas and hole surgery for diagonal grid billiards
+2026-12-30T08:04:36+00:00 WRS-P003167-v1.txt 0 14514
+MATCH WRS-P003167-v1 BT|N, and nondegeneracy of K on W, counting the empty form as nondegenerate. This recovers the odd spanning-tree criterion. For multiple components add the counts. [#p3-b2] The integral reduced dual Laplacian has finite cokerne
+WRS-P003491-v1 Counting all TF-cousins of Mizzi's claw graphs for odd parameters
+2026-12-30T08:04:37+00:00 WRS-P003491-v1.txt 0 19321
+WRS-P003493-v1 A compatibility language for all labelled exact-five leaf roots of theta graphs
+2026-12-30T08:04:39+00:00 WRS-P003493-v1.txt 0 19841
+WRS-P003698-v1 Integral homotopy and the critical obstruction for equal-norm Parseval fields
+2026-12-30T08:04:40+00:00 WRS-P003698-v1.txt 0 28091
+WRS-P003722-v1 Exact weak-port placement and failure of port-count convexity on a path
+2026-12-30T08:04:41+00:00 WRS-P003722-v1.txt 0 27155
+WRS-P003883-v1 Minimum length of extendable 𝔽₄-linear codes with no additive extension
+2026-12-30T08:04:43+00:00 WRS-P003883-v1.txt 0 59495
+WRS-P003914-v1 Consensus under one-sided noise at all admissible thresholds on regular hyperbolic tilings
+2026-12-30T08:04:44+00:00 WRS-P003914-v1.txt 0 38440
+WRS-P004088-v1 Effective construction and structure of negative reliability gadgets
+2026-12-30T08:04:45+00:00 WRS-P004088-v1.txt 0 18299
+WRS-P004212-v1 Constant-error sampling hardness with classically accessible selected moments
+2026-12-30T08:04:47+00:00 WRS-P004212-v1.txt 0 20382
+WRS-P004621-v1 A nonsedentary positive weighting for every connected nonbipartite graph with a perfect matching
+2026-12-30T08:04:48+00:00 WRS-P004621-v1.txt 0 16364
+WRS-P005057-v1 A six-vertex obstruction to every peak-unimodal negative-energy completion
+2026-12-30T08:04:49+00:00 WRS-P005057-v1.txt 0 12863
+WRS-P005200-v1 Strict radial records, microscopic overshoots and angular clocks
+2026-12-30T08:04:50+00:00 WRS-P005200-v1.txt 0 30870
+WRS-P005294-v1 Tractable base optimization can become hard on full path strong products
+2026-12-30T08:04:52+00:00 WRS-P005294-v1.txt 0 24011
+WRS-P005332-v1 A balanced-group formula for the two-coordinate queen metric
+2026-12-30T08:04:52+00:00 WRS-P005332-v1.txt 0 16229
+WRS-P005529-v1 Fixed concavity constraints preserve polycube exponential growth
+2026-12-30T08:04:53+00:00 WRS-P005529-v1.txt 0 15121
+WRS-P005551-v1 A bowtie counterexample and growth bounds for a least-signless connectivity ratio
+2026-12-30T08:04:55+00:00 WRS-P005551-v1.txt 0 16887
+WRS-P005593-v1 Which simple graphs realise a critical group of the form C8 plus elementary 2-torsion?
+2026-12-30T08:04:56+00:00 WRS-P005593-v1.txt 0 13263
+WRS-P005815-v1 Global spectra and boundary laws of Haar fermionic particle reductions
+2026-12-30T08:04:57+00:00 WRS-P005815-v1.txt 0 50680
+WRS-P005927-v1 Counting minimum-sum and minimum-product words with distinct digrams
+2026-12-30T08:04:59+00:00 WRS-P005927-v1.txt 0 26917
+WRS-P006028-v1 Rectangle parity on grids: optimal masks, budgets and shortest realizations
+2026-12-30T08:05:00+00:00 WRS-P006028-v1.txt 0 37325
+WRS-P006057-v1 Endpoint costs in three-neighbour percolation on strong rectangular grids
+2026-12-30T08:05:01+00:00 WRS-P006057-v1.txt 0 10581
+WRS-P006228-v1 Exact list colouring of fixed powers of sparse random graphs
+2026-12-30T08:05:02+00:00 WRS-P006228-v1.txt 0 16155
+WRS-P006237-v1 Subsystem shape changes the leading eigenstate entropy of a quadratic lattice model
+2026-12-30T08:05:06+00:00 WRS-P006237-v1.txt 0 16155
+WRS-P006324-v1 Optimal triple projections and explicit universal multiset directions
+2026-12-30T08:05:07+00:00 WRS-P006324-v1.txt 0 23422
+WRS-P006522-v1 A direct length–diameter inequality for Eulerian metric graphs
+2026-12-30T08:05:07+00:00 WRS-P006522-v1.txt 0 24454
+WRS-P006563-v1 When are the diagonals of two Hermitian matrix powers positively correlated?
+2026-12-30T08:05:08+00:00 WRS-P006563-v1.txt 0 19646
+WRS-P006577-v1 Separation thresholds and nonmonotonicity in iterated BFS windows
+2026-12-30T08:05:10+00:00 WRS-P006577-v1.txt 0 34219
+WRS-P006578-v1 Junction, length and complementary regions of a triangular-board spanning tree
+2026-12-30T08:05:11+00:00 WRS-P006578-v1.txt 0 37668
+WRS-P006665-v1 Certified exponential growth of free hyperbolic polyforms
+2026-12-30T08:05:12+00:00 WRS-P006665-v1.txt 0 26174
+WRS-P006743-v1 Counting minimizers of complete colour contact on polyominoes
+2026-12-30T08:05:14+00:00 WRS-P006743-v1.txt 0 18687
+WRS-P006870-v1 Integer radius and rational forest tests for equimodular directed Laplacians
+2026-12-30T08:05:15+00:00 WRS-P006870-v1.txt 0 10710
+WRS-P006901-v1 A signed-coordinate construction of a hyperbolic orbifold with torus underlying space
+2026-12-30T08:05:16+00:00 WRS-P006901-v1.txt 0 20972
+WRS-P007166-v1 Least signless eigenvalues and girth: exact difference minima and large-order ratio minima
+2026-12-30T08:05:17+00:00 WRS-P007166-v1.txt 0 23902
+WRS-P007214-v1 A distance-uniform risk bound for locally postselected surface-code memory
+2026-12-30T08:05:18+00:00 WRS-P007214-v1.txt 0 42048
+WRS-P007516-v1 Odd covers preserving two or three total vertex weights
+2026-12-30T08:05:20+00:00 WRS-P007516-v1.txt 0 17580
+WRS-P007684-v1 Changing the Randić exponent in the matching gap: When the complete bipartite extremum survives
+2026-12-30T08:05:21+00:00 WRS-P007684-v1.txt 0 16434
+WRS-P007923-v1 Extremal Kemeny Times on Simple Graphs for Ordinary and Nonbacktracking Walks
+2026-12-30T08:05:22+00:00 WRS-P007923-v1.txt 0 39650
+WRS-P007999-v1 Boundary determinant entropy of simplicial spheres: facet subdivision and degree profiles
+2026-12-30T08:05:23+00:00 WRS-P007999-v1.txt 0 30585
+WRS-P008047-v1 Integral homotopy types of four-deletion cut complexes of circular and Möbius ladders
+2026-12-30T08:05:24+00:00 WRS-P008047-v1.txt 0 25720
+WRS-P008086-v1 Finite signed dimer-tree models for all nesting constants
+2026-12-30T08:05:25+00:00 WRS-P008086-v1.txt 0 14354
+WRS-P008103-v1 Parity constraints on hitting times of regular graphs: Directed maxima and an odd-order random-target gap
+2026-12-30T08:05:26+00:00 WRS-P008103-v1.txt 0 31311
+WRS-P008130-v1 Strongly balanced spanning tree existence is NP-complete on planar cubic graphs
+2026-12-30T08:05:28+00:00 WRS-P008130-v1.txt 0 25698
+WRS-P008171-v1 Cyclotomic direction flows for closed robot words: Lengths and exact counts
+2026-12-30T08:05:29+00:00 WRS-P008171-v1.txt 0 27120
+WRS-P008179-v1 Octahedron-count intervals and a symmetric side-five packing obstruction in the tetrahedral–octahedral honeycomb
+2026-12-30T08:05:30+00:00 WRS-P008179-v1.txt 0 20869
+WRS-P008218-v1 The exact crossing barrier for shortest exchanges between the GAPCOMB convex double stars
+2026-12-30T08:05:32+00:00 WRS-P008218-v1.txt 0 13248
+WRS-P008255-v1 Cycles uniquely minimise spanning-tree total correlation in simple connected bridgeless graphs
+2026-12-30T08:05:33+00:00 WRS-P008255-v1.txt 0 18947
+WRS-P008428-v1 Positive affine neighbour sums on planar labelled graphs
+2026-12-30T08:05:34+00:00 WRS-P008428-v1.txt 0 23537
+WRS-P008533-v1 Transient majority dynamics under deterministic and random initialisation
+2026-12-30T08:05:35+00:00 WRS-P008533-v1.txt 0 21381
+WRS-P008685-v1 A deadline-order obstruction to cap-only Frontier decoding
+2026-12-30T08:05:36+00:00 WRS-P008685-v1.txt 0 24043
+WRS-P008739-v1 Labelled matching connectivity on a one-chord odd cycle
+2026-12-30T08:05:37+00:00 WRS-P008739-v1.txt 0 14126
+WRS-P008835-v1 Invariant spanning trees with finite half-space sections
+2026-12-30T08:05:39+00:00 WRS-P008835-v1.txt 0 14192
+WRS-P008947-v1 Complete non-ambiguous tree multiplicities: finite spectra, exact columns and parity
+2026-12-30T08:05:40+00:00 WRS-P008947-v1.txt 0 36450
+WRS-P009097-v1 Rare cuts and geodesic geometry on a fixed-range line
+2026-12-30T08:05:41+00:00 WRS-P009097-v1.txt 0 39220
+WRS-P009109-v1 The dyadic homology law of determinantal hypertrees
+2026-12-30T08:05:41+00:00 WRS-P009109-v1.txt 0 76384
+WRS-P009304-v1 Nonmonotone self-avoiding-walk intersection probabilities on regular graphs
+2026-12-30T08:05:42+00:00 WRS-P009304-v1.txt 0 20286
+WRS-P009403-v1 Recognising integral equivalence of flow polytopes from graph data
+2026-12-30T08:05:44+00:00 WRS-P009403-v1.txt 0 23503
+WRS-P009521-v1 Critical hat graphs of every palette above two and unbounded diameter
+2026-12-30T08:05:45+00:00 WRS-P009521-v1.txt 0 14811
+WRS-P009824-v1 An even-order obstruction to circular generalized Temperley seeds
+2026-12-30T08:05:46+00:00 WRS-P009824-v1.txt 0 15115
+WRS-P010086-v1 Better orientations on surfaces of fixed and variable genus
+2026-12-30T08:05:47+00:00 WRS-P010086-v1.txt 0 25544
+WRS-P010104-v1 Boundary classes and forbidden induced subgraphs for upper irredundance
+2026-12-30T08:05:48+00:00 WRS-P010104-v1.txt 0 28218
+WRS-P010205-v1 Why uniform reliability under adjacent edge failures forces almost regularity
+2026-12-30T08:05:49+00:00 WRS-P010205-v1.txt 0 23511
+WRS-P010333-v1 Counting degree-constrained spanning trees after pseudoforest deletions
+2026-12-30T08:05:50+00:00 WRS-P010333-v1.txt 0 22800
+MATCH WRS-P010333-v1 ingleton lists impose an exact degree vector. [#p2-b2] Xu and Xu give enumeration formulas for odd spanning trees, in which every degree must be odd [1]. That restriction omits the even degrees of four and above that are legal
+WRS-P010337-v1 Exact degree growth under iterated line graphs
+2026-12-30T08:05:51+00:00 WRS-P010337-v1.txt 0 23580
+WRS-P010358-v1 Power savings for graph cover times under infrequent steering
+2026-12-30T08:05:52+00:00 WRS-P010358-v1.txt 0 15765
+MATCH WRS-P010358-v1  coefficient is at most 1/(pα) = 1 −ϵ. When the right-hand sums are added over all vertices, a prescribed edge contributes at most twice. An edge outside F can contribute only at its endpoint with the smaller vertex value, and its contribution i
+WRS-P010412-v1 Cartesian products and tensorisation of resistance curvature
+2026-12-30T08:05:53+00:00 WRS-P010412-v1.txt 0 15064
+WRS-P010423-v1 Finite matching weights for spanning tree marginals
+2026-12-30T08:05:55+00:00 WRS-P010423-v1.txt 0 18264
+WRS-P010496-v1 Cycle restrictions and exact multiplicity for longest caged subsequences
+2026-12-30T08:05:55+00:00 WRS-P010496-v1.txt 0 14636
+WRS-P010601-v1 Eulerian cutoffs for dominating-set reconfiguration
+2026-12-30T08:05:57+00:00 WRS-P010601-v1.txt 0 11370
+WRS-P010622-v1 Domination and metric resolution by sets in general position
+2026-12-30T08:05:58+00:00 WRS-P010622-v1.txt 0 32121
+WRS-P010651-v1 Redundant bars and maximal redundantly rigid components of graph squares
+2026-12-30T08:05:59+00:00 WRS-P010651-v1.txt 0 32264
+WRS-P010988-v1 Sharp clique-width and infinite forbidden families for graphs represented by local words
+2026-12-30T08:06:01+00:00 WRS-P010988-v1.txt 0 18621
+WRS-P011015-v1 Spanning even trees in chordal, comparability and subcubic graphs
+2026-12-30T08:06:02+00:00 WRS-P011015-v1.txt 0 19344
+WRS-P011108-v1 Complementary bounds for mobile general position
+2026-12-30T08:06:03+00:00 WRS-P011108-v1.txt 0 21854
+WRS-P011117-v1 Dominating-set exchanges and mobile general position on line graphs
+2026-12-30T08:06:04+00:00 WRS-P011117-v1.txt 0 18694
+WRS-P011378-v1 Robust edge colouring and line graphs of regular graphs
+2026-12-30T08:06:04+00:00 WRS-P011378-v1.txt 0 13150
+WRS-P011490-v1 When stalled sets are kernel zero sets in graphs and hypergraphs
+2026-12-30T08:06:06+00:00 WRS-P011490-v1.txt 0 24171
+WRS-P011552-v1 Extremal orders for neighbour-locating colourings under planarity and degree bounds
+2026-12-30T08:06:07+00:00 WRS-P011552-v1.txt 0 20126
+WRS-P011754-v1 Temporal connectivity and diameter-constrained spanning subgraphs with one extra round
+2026-12-30T08:06:08+00:00 WRS-P011754-v1.txt 0 29745
+WRS-P011768-v1 Wired local laws for minimum arborescences and the limits of expansion
+2026-12-30T08:06:09+00:00 WRS-P011768-v1.txt 0 35932
+WRS-P011827-v1 Counting super dominating sets and reducing bipartite incidence regions
+2026-12-30T08:06:10+00:00 WRS-P011827-v1.txt 0 15029
+WRS-P011831-v1 The geometric majority window on resampled spheres
+2026-12-30T08:06:11+00:00 WRS-P011831-v1.txt 0 27207
+WRS-P011837-v1 Mixed metric dimension under subdivision by blocks
+2026-12-30T08:06:14+00:00 WRS-P011837-v1.txt 0 14702
+WRS-P011885-v1 Product form under changing swaps and routing constraints
+2026-12-30T08:06:15+00:00 WRS-P011885-v1.txt 0 41401
+WRS-P011904-v1 Equality and load residues in strong Roman domination
+2026-12-30T08:06:16+00:00 WRS-P011904-v1.txt 0 16789
+WRS-P011925-v1 Adaptive placements and spanning tree schedules in the burning game
+2026-12-30T08:06:17+00:00 WRS-P011925-v1.txt 0 12770
+WRS-P011932-v2 Coefficient shapes and simultaneous rankings of connected forcing polynomials
+2026-12-30T08:06:18+00:00 WRS-P011932-v2.txt 0 17271
+WRS-P012101-v1 Odd-component tests for the gap between equimatchability and well-edge-domination
+2026-12-30T08:06:19+00:00 WRS-P012101-v1.txt 0 7026
+WRS-P012138-v1 Parity strategies for domination play on caterpillars and graph powers
+2026-12-30T08:06:20+00:00 WRS-P012138-v1.txt 0 7053
+WRS-P012230-v1 Modes and exponential gains in the independence sequence of a random labelled tree
+2026-12-30T08:06:21+00:00 WRS-P012230-v1.txt 0 20447
+WRS-P012254-v1 Tree slide graphs and Hamilton cycles of independent dominating sets
+2026-12-30T08:06:22+00:00 WRS-P012254-v1.txt 0 10174
+WRS-P012305-v1 Convex and gated embeddings from graph edge types
+2026-12-30T08:06:24+00:00 WRS-P012305-v1.txt 0 26109
+WRS-P012421-v1 A degree threshold for minimizing skew energy on bipartite graphs
+2026-12-30T08:06:25+00:00 WRS-P012421-v1.txt 0 12759
+WRS-P012459-v1 Equality in the sum of distance domination and truncated metric dimension
+2026-12-30T08:06:28+00:00 WRS-P012459-v1.txt 0 9039
+WRS-P012471-v1 When are induced copies in a Cartesian product confined to layers?
+2026-12-30T08:06:28+00:00 WRS-P012471-v1.txt 0 9191
+WRS-P012724-v1 Induced antiregular graphs and sharp spectral radii of cographs
+WRS-P012733-v1 Cycle circulations, excedance variance and good graph labellings
+WRS-P012752-v1 Extremal scores and smallest realizations in general position games
+WRS-P012843-v1 Connectivity of all mutual-visibility layers in a graph
+WRS-P012938-v1 Generating and recognizing connected paired coalition partitions
+WRS-P012957-v1 Two-vertex deletion and domination in cubic graphs and graphs of domination number three
+WRS-P013001-v1 Efficient and unique domination under vertex deletion, complementation and edge addition
+WRS-P013005-v1 Preserving spanning trees and edge deletion in multiple Roman domination
+WRS-P013006-v1 A midpoint criterion for local multiset dimension two
+WRS-P013047-v1 Coalition numbers of powers and subdivisions of graphs
+WRS-P013260-v1 Super coalition numbers from minimal obstructions and perfect matching cuts
+WRS-P013316-v1 Optimal list size for covers of polygon visibility graphs
+WRS-P013436-v1 Approximation thresholds for weighted and rainbow domination
+WRS-P013451-v1 Growth thresholds and spectra for sum-indecomposable permutations
+WRS-P013840-v1 Partner distance in domination on dually chordal graphs
+WRS-P013992-v1 Bounded outside domination on dually chordal, strongly chordal and chordal bipartite graphs
+WRS-P013994-v1 When stacking helps in eternal domination. Replacement paths, forced stacks and recognition
+WRS-P014001-v1 Linear mim-width and polynomial covering algorithms for directed path graphs
+WRS-P014005-v1 Computing the all-guards eternal domination number of dually chordal graphs
+WRS-P014009-v1 Paired transversals of subtrees and semipaired domination
+WRS-P014032-v1 When inclusion-minimal and inclusion-maximal matching cuts have optimal size
+WRS-P014034-v1 Online eternal distance domination of trees in linear time for each fixed radius
+WRS-P014036-v1 Catalan squares and semi-Baxter numbers for two classes of chord diagrams
+WRS-P014039-v1 Oriented all-guards eternal domination at the domination bound and on cographs

@@ -1,0 +1,51 @@
+atom-recent 30 entries, target present
+atom-topic 16 entries, target present
+author-ra 3 entries, target present
+search 23 requests checked
+code 10 requests checked
+scope 6 requests checked
+author 7 requests checked
+sites 26 requests checked
+left 27 requests checked
+roots 20 requests checked
+anaxia 21 requests checked
+reads 112 requests checked
+end 13 requests checked
+last 4 requests checked
+lastread 1 requests checked
+refresh 7 requests checked
+hit_review 5 requests checked
+REST code 0 0
+REST code 1 0
+REST code 2 2
+REST code 3 2
+REST code 4 0
+REST code 5 2
+Left to Solve 4707 records including overlap
+lum 1732 sitemap URLs
+hex 13784 sitemap URLs
+first 4c25638970b9bc401963fecc2fdb7dc1e0d1161c 78050 total 2bd2eb2c56e424da24c66364a66a289a178bb3cf 1101 Algebra
+last c9555c6ab5d3178c3961ef2da2d5b0d643fa812b 78134 total b33fe12ce33b8b05d189901e33f30df5d939ae97 1107 Algebra
+close 83425aea199c3f54413abf7c065677ffa1d588c8 78196 total 4bd9f7c3bf03c7a44b7cd7267653b09bb79182e9 1117 Algebra
+115 Algebra descriptions against final tree
+tt bf83baedc5f4 to 17ac19750704
+oma 850a5a3cece8 to 6d1d9b54a201
+solved af5136aa4db7 to f696f2571625
+journal 344ffb66e19a to 344ffb66e19a
+receipts 6923c6a007ce to 6923c6a007ce
+math 4c25638970b9 to c9555c6ab5d3
+anaxia 4489536cfd2b to 4489536cfd2b
+TT D5/S0/Certificates/Algebra 27
+TT D5/S3/Algebra 153
+TT Blueprint/D5/S0/Certificates/Algebra 54
+TT Blueprint/D5/S3/Algebra 182
+TT Library/Algebra 96
+TT Reg/D5/S0/Certificates/Algebra 8
+TT Reg/D5/S3/Algebra 70
+anaxia 09ef548b0086 213 [('Forty_Conjectures/README.md', 40)]
+anaxia 0ee13056299d 211 []
+anaxia 25e47a9c882e 211 []
+anaxia 4489536cfd2b 213 [('Forty_Conjectures/README.md', 32)]
+anaxia a3d9bac3af25 213 [('Forty_Conjectures/README.md', 32)]
+anaxia ebc5d0c667df 213 [('Fifty_Conjectures/README.md', 27)]
+Saved snapshot checks passed.

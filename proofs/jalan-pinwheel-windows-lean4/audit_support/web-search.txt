@@ -1,0 +1,115 @@
+{
+  "utc_window": "2026-12-30T06:39:30Z to 2026-12-30T06:50:26Z",
+  "method": "web search, groups of four with distinct independent queries. Only result links recorded. The first group was reissued after a response parsing error.",
+  "batches": [
+    {
+      "batch": 1,
+      "queries": [
+        "\"2612.45509\" pinwheel Jalan solved \"Problem 1\" window",
+        "\"Finite Horizons in Pinwheel Covering\" windows \"powers of two\" density",
+        "\"pinwheel covering\" \"failing team\" \"Jalan\" sharp compression Ma",
+        "\"World Research State\" Zixuan He pinwheel covering horizon"
+      ],
+      "urls": [
+        "https://worldresearchstate.com/research/",
+        "https://borowiecki.dev/pdf/2612.45509#page=1",
+        "https://worldresearchstate.com/solve/",
+        "https://worldresearchstate.com/solve/contributors/",
+        "https://worldresearchstate.com/research/browse/",
+        "https://worldresearchstate.com/solve/papers/page/8/",
+        "https://worldresearchstate.com/solve/papers/",
+        "https://worldresearchstate.com/solve/papers/page/3/",
+        "https://worldresearchstate.com/solve/papers/page/7/",
+        "https://mathpreprints.org/",
+        "https://worldresearchstate.com/solve/papers/page/9/",
+        "https://worldresearchstate.com/solve/papers/page/4/",
+        "https://worldresearchstate.com/solve/papers/page/11/"
+      ]
+    },
+    {
+      "batch": 2,
+      "queries": [
+        "\"Aarav Jalan\" \"pinwheel\" GitHub PDF personal site Ahmedabad",
+        "\"pinwheel covering\" \"Finite Horizons\" \"density\" ruler proof arxiv 2612.45509 followup",
+        "\"Jalan\" \"window\" \"pinwheel covering\" threshold equality dyadic",
+        "\"pinwheel covering\" \"89/84\" density window"
+      ],
+      "urls": [
+        "https://borowiecki.dev/pdf/2612.45509#page=4",
+        "https://borowiecki.dev/pdf/2612.45509#page=5",
+        "https://borowiecki.dev/pdf/2612.45509#page=3",
+        "https://borowiecki.dev/pdf/2612.45509#page=2",
+        "https://borowiecki.dev/pdf/2612.45509#page=9",
+        "https://borowiecki.dev/pdf/2612.45509#page=7",
+        "https://the-omega-institute.github.io/trureturing-mdbook/Library/WordFactorizations/jalan2026pinwheelcovering.html",
+        "https://arxiv.symmetricfunctions.com/paper/2612.00099v1",
+        "https://borowiecki.dev/list/cs.DS/2026-12",
+        "https://the-omega-institute.github.io/trureturing-mdbook/Blueprint/D5/S3/Combinatorics/PinwheelCovering/FourPeriodLowerBound.html",
+        "https://scixplorer.org/abs/2026arXiv261200099J/abstract?ads_compat=1&fromADS=true",
+        "https://arxiv.itsnick.co/abs/2612.00099",
+        "https://borowiecki.dev/abs/2612.00099",
+        "https://arxiv.symmetricfunctions.com/author/aarav-jalan",
+        "https://scirate.com/?date=2026-12-04&page=147&range=31",
+        "https://scirate.com/?date=2026-12-03&page=109&range=31"
+      ]
+    },
+    {
+      "batch": 3,
+      "queries": [
+        "\"2612.45509\" -site:arxiv.org -site:borowiecki.dev",
+        "\"pinwheel covering\" \"powers of two\" \"windows\" problem 1 critical horizon",
+        "\"failing team\" density pinwheel problem discussion proof site:github.com",
+        "\"pinwheel covering\" \"minimum\" 14/15 Ma Zhang 3 5 5 5"
+      ],
+      "urls": [
+        "https://rainwangphy.github.io/aftd-platform/blog/2026-12-03-arxiv-2612-00099/",
+        "https://rainwangphy.github.io/aftd-platform/blog/2026-12-04-op-2742/",
+        "https://borowiecki.dev/pdf/2612.45509#page=5",
+        "https://drops.dagstuhl.de/storage/00lipics/lipics-vol359-isaac2025/LIPIcs.ISAAC.2025.47/LIPIcs.ISAAC.2025.47.pdf#page=11",
+        "https://rainwangphy.github.io/aftd-platform/weekly/2026-W49/",
+        "https://rainwangphy.github.io/aftd-platform/d/pinwheel_six_and_higher_period_upper_bounds_from_two_and_three/",
+        "https://drops.dagstuhl.de/storage/00lipics/lipics-vol359-isaac2025/html/LIPIcs.ISAAC.2025.47/LIPIcs.ISAAC.2025.47.html",
+        "https://aiproofwatch.com/problems/pinwheel-covering-threshold-distinct-periods",
+        "https://rainwangphy.github.io/aftd-platform/d/pinwheel_seven_calendars_for_six_period_reduction/",
+        "https://www.sciencedirect.com/science/article/abs/pii/S0304397526002483"
+      ]
+    },
+    {
+      "batch": 4,
+      "queries": [
+        "\"pinwheel covering\" \"cutoff\" \"Ma\" Zhang AFTD distinct periods failure",
+        "\"Delta(N)\" \"pinwheel covering\" finite threshold ruler optimal density windows",
+        "\"sharp density thresholds\" pinwheel covering fixed horizon proof December 2026",
+        "site:github.com \"pinwheel\" \"Jalan\" windows horizon Dyadic quantitive"
+      ],
+      "urls": [
+        "https://rainwangphy.github.io/aftd-platform/weekly/2026-W49/",
+        "https://borowiecki.dev/pdf/2612.45509#page=2",
+        "https://borowiecki.dev/pdf/2612.45509#page=4",
+        "https://borowiecki.dev/pdf/2612.45509#page=7",
+        "https://borowiecki.dev/pdf/2612.45509#page=9",
+        "https://rainwangphy.github.io/aftd-platform/blog/2026-12-03-pinwheel-four-team-fold-exception-has-three-five-core/",
+        "https://borowiecki.dev/pdf/2612.45509#page=5",
+        "https://aixiv.online/pdf/2612.12270v1#page=49",
+        "https://grandchallenge.ai/MATH-PROGRAMME/erdos/problems/1022/",
+        "https://worldresearchstate.com/research/browse/2026-12/172/"
+      ]
+    },
+    {
+      "batch": 5,
+      "queries": [
+        "\"Aarav Jalan\" \"Ahmedabad\" pinwheel author publication website \"chess\" github AaravJalan",
+        "\"2612.45509\" \"horizon\" exact \"Jalan\" proof 2026 blakestone-x pinwheel",
+        "\"pinwheel\" \"horizon\" density \"Infinilux\" Github threshold failure \"covering\"",
+        "\"pinwheel covering\" \"finite window\" density \"threshold\" pinwheel ruler Jalan site:github.com OR site:zenodo.org OR site:worldresearchstate.com"
+      ],
+      "urls": [
+        "https://in.linkedin.com/in/aarav-jalan-9927a5342",
+        "https://scirate.com/?date=2027-01-19&page=55&range=56",
+        "https://arxiv-troller.com/?q=paper%3A+2611.01243",
+        "https://s2.chess-results.com/tnr507655.aspx?SNode=S0&lan=1",
+        "https://s2.chess-results.com/tnr1492673.aspx?SNode=S0&lan=10"
+      ]
+    }
+  ]
+}

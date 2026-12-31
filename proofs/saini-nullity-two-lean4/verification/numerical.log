@@ -1,0 +1,2 @@
+Exact transpose order check passed, reversed order rejected
+{'positive': 3290, 'negative': 1457, 'boundary': 31, 'hard': 9111, 'shifts': 2622}

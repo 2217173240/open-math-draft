@@ -1,0 +1,18 @@
+Abstract budget check 19060
+All labelled pairs through order 2 {'abstract budgets': 19060, 'directed marking checks': 1, 'one-neighbour graphs': 1, 'internal marks': 0, 'crossing marks': 0, 'clique marks': 1, 'general graphs': 1, 'directed sumset orbits': 1, 'universal orbit tests': 1, 'even-order shortcut checks': 1, 'labelled pairs': 1}
+All labelled pairs through order 3 {'abstract budgets': 19060, 'directed marking checks': 8, 'one-neighbour graphs': 4, 'internal marks': 0, 'crossing marks': 2, 'clique marks': 6, 'general graphs': 5, 'directed sumset orbits': 4, 'universal orbit tests': 4, 'even-order shortcut checks': 1, 'labelled pairs': 3, 'sumset prefixes': 6}
+All labelled pairs through order 4 {'abstract budgets': 19060, 'directed marking checks': 54, 'one-neighbour graphs': 16, 'internal marks': 4, 'crossing marks': 21, 'clique marks': 29, 'general graphs': 31, 'directed sumset orbits': 14, 'universal orbit tests': 14, 'even-order shortcut checks': 5, 'labelled pairs': 7, 'sumset prefixes': 40, 'portless forest rejected': 1}
+All labelled pairs through order 5 {'abstract budgets': 19060, 'directed marking checks': 543, 'one-neighbour graphs': 103, 'internal marks': 109, 'crossing marks': 253, 'clique marks': 181, 'general graphs': 361, 'directed sumset orbits': 68, 'universal orbit tests': 68, 'even-order shortcut checks': 5, 'labelled pairs': 19, 'sumset prefixes': 148, 'portless forest rejected': 14}
+All labelled pairs through order 6 {'abstract budgets': 19060, 'directed marking checks': 10697, 'one-neighbour graphs': 1381, 'internal marks': 3521, 'crossing marks': 5066, 'clique marks': 2110, 'general graphs': 8771, 'directed sumset orbits': 634, 'universal orbit tests': 634, 'even-order shortcut checks': 81, 'labelled pairs': 95, 'sumset prefixes': 19281, 'portless forest rejected': 299, 'incidence cycle rejected': 192}
+order 8 4 4 () bad labelled edges ((0, 4), (0, 5), (0, 6), (0, 7), (1, 4), (1, 5), (1, 6), (1, 7), (2, 4), (2, 5), (2, 6), (2, 7), (3, 4), (3, 5), (3, 6), (3, 7), (4, 5), (4, 6), (4, 7), (5, 6), (5, 7), (6, 7))
+order 8 4 4 ((0, 1), (1, 2), (2, 3)) bad labelled edges ()
+order 8 4 4 ((0, 1), (0, 2), (0, 3), (1, 2)) bad labelled edges ()
+order 8 4 4 ((0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 3)) bad labelled edges ()
+order 8 6 2 ((0, 1), (1, 2), (2, 3), (3, 4), (4, 5)) bad labelled edges ((0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (0, 6), (0, 7), (1, 6), (1, 7), (2, 6), (2, 7), (3, 6), (3, 7), (4, 6), (4, 7), (5, 6), (5, 7), (6, 7))
+order 8 6 2 ((0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (4, 5)) bad labelled edges ((0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (4, 5), (0, 6), (0, 7), (1, 6), (1, 7), (2, 6), (2, 7), (3, 6), (3, 7), (4, 6), (4, 7), (5, 6), (5, 7), (6, 7))
+order 8 6 2 ((0, 1), (0, 2), (1, 2), (2, 3), (3, 4), (3, 5), (4, 5)) bad labelled edges ((0, 1), (4, 5))
+Diamond 0011, P4 parallel incidences, P4 bridge versus clique mark, and K2 obstruction checked.
+Totals {'abstract budgets': 19060, 'directed marking checks': 10697, 'one-neighbour graphs': 2597, 'internal marks': 8001, 'crossing marks': 10314, 'clique marks': 8446, 'general graphs': 8771, 'directed sumset orbits': 634, 'universal orbit tests': 634, 'even-order shortcut checks': 88, 'labelled pairs': 102, 'sumset prefixes': 19281, 'portless forest rejected': 425, 'incidence cycle rejected': 416}
+Four-vertex sample ((0, 1), (1, 2), (2, 3)) bad marks (clique, crossing representatives, internal) (0, 4, 3)
+Four-vertex sample ((0, 1), (0, 2), (0, 3), (1, 2), (1, 3)) bad marks (clique, crossing representatives, internal) (0, 0, 1)
+Four-vertex sample ((0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 3)) bad marks (clique, crossing representatives, internal) (0, 0, 0)

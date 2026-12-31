@@ -1,0 +1,339 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\reg}{\text{regular at zero}}
+\newcommand{\dimn}[1]{\dim(#1)}
+\title{Surjectivity of two matrix powers\\with a coefficient of nullity two}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\vspace{-2.5em}
+\begin{abstract}
+For each allowed size and exponent in Saini's Question 6.1, all coefficients of
+nullity two have the same answer. The sharp boundary is \(3k=2n+2\).
+The obstruction is a rank inequality for perturbations of a map with zero
+chains. For the converse we use subspace avoidance, first on graphs of maps
+and then on a splitting of the image of a low-rank target.
+\end{abstract}
+
+\begin{theorem}\label{main}
+Let \(F\) be algebraically closed of characteristic zero. Let \(n\ge 7\),
+\(2\le k\le n-2\), and \(B\in M_n(F)\) with \(\dim\ker B=2\).
+The map
+\[
+ M_n(F)^2\longrightarrow M_n(F),\qquad (X,Y)\longmapsto X^k+BY^k
+\]
+is surjective if and only if \(3k\le 2n+2\).
+\end{theorem}
+
+This answers Question 6.1 of Saini \cite{S}. Her earlier paper with Singh
+\cite{SS} posed a different Question 6.1 concerning a necessary inequality.
+Zweiman \cite{Z} gave counterexamples to that inequality's sufficiency for
+\(n=k+1\) and a particular idempotent coefficient. This is outside the
+exponent range of Theorem~\ref{main}.
+
+Put \(V=F^n\), \(b=B^{\mathsf T}\), \(L=\ker b\), \(D=bV\),
+\(p=n-2\), and \(d=n-k\). Transposition preserves rank, so
+\(\dim L=2\) and \(\dim D=p\). Since
+\[
+ (X^k+BY^k)^{\mathsf T}=(X^{\mathsf T})^k+(Y^{\mathsf T})^k b
+\]
+and transposition is an involution, the task is to represent every
+\(C\in\End(V)\) as
+\begin{equation}\label{target}
+ C=M+Nb,\qquad M,N\text{ both }k\text{-th powers}.
+\end{equation}
+In particular, \(M|_L=C|_L\). The proposed bound is \(p\le 3d\).
+
+\section{Power roots and subspace choices}
+
+Call \(A\) \emph{regular at zero} if \(\im A\cap\ker A=0\), equivalently
+\(A^2x=0\) implies \(Ax=0\). All dimensions below are over \(F\).
+
+\begin{lemma}\label{roots}
+Every operator regular at zero has a \(k\)-th root. More generally, an
+operator \(A\) has such a root if
+\[
+ \ker A^3=\ker A^2,\qquad
+ \dimn{\im A\cap\ker A}\le k,\qquad k\le \dim\ker A.
+\]
+Conversely, any \(k\)-th power failing regularity at zero has rank at most \(d\).
+\end{lemma}
+\begin{proof}
+An invertible operator has a root. On a Jordan block \(\lambda I+Q\)
+with \(Q^m=0\) and \(\lambda\ne0\), choose \(a^k=\lambda\). Use
+\(a\sum_{j=0}^{m-1}\binom{1/k}{j}(Q/\lambda)^j\).
+Indeed the constant term of the unscaled series is \(1\), and its coefficients
+satisfy \((1+z)f'=f/k\). Thus \(f^k/(1+z)\) has derivative zero and constant
+term \(1\), proving the identity modulo \(z^m\) in characteristic zero.
+If \(A\) is regular at zero, use this on its image and zero on its kernel.
+
+Under the displayed kernel equality, all kernels from the second onward
+agree, by taking inverse images. Consequently
+\(V=\ker A^2\oplus\im A^2\) by rank-nullity, and \(A\) is invertible on
+the second summand. On the first it is square-zero with image
+\(\im A\cap\ker A\) of dimension \(s\), and kernel of dimension \(m=\dim\ker A\).
+Choose a basis of this kernel with positions \(k-s,\ldots,k-1\)
+(numbered from zero) a basis of the image. Prepend lifts of those \(s\)
+vectors in order. The resulting list is a basis, as is seen by applying
+\(A\) modulo its kernel. Shift each of the first \(s+k\) vectors to the
+next, killing the last of these and every unused vector. Its \(k\)-th
+power takes precisely the lifts to their prescribed images and kills the
+kernel, including when \(s=0\).
+
+Finally, if \(A=X^k\) fails regularity at zero then
+\(\ker X^k\ne\ker X^{2k}\). Equality at any consecutive steps of the kernel
+sequence would persist thereafter. Hence the first \(k\) steps from
+\(\ker I=0\) strictly increase dimension, giving \(\dim\ker A\ge k\).
+\end{proof}
+
+\begin{lemma}\label{choice}
+Given \(J\subset H\subset V\), \(\dim J\le m\le\dim H\), and a finite
+family of subspaces \(P_i\) of \(V\), one can choose \(J\subset U\subset H\)
+of dimension \(m\) so that for every \(i\)
+\[
+ H\subset U+P_i\quad\text{or}\quad U\cap P_i\subset J.
+\]
+In particular, with \(J=0\), one can avoid all \(P_i\) satisfying
+\(m+\dim P_i\le\dim H\), meaning that \(U\cap P_i=0\).
+\end{lemma}
+\begin{proof}
+Start with \(U=J\). At each step choose \(x\in H\) outside \(U\) and all
+\(U+P_i\) that do not contain \(H\). Each forbidden intersection with \(H\)
+is a proper subspace. Choose one nonzero linear form on \(H\) vanishing
+on each. Their product is a nonzero polynomial, so over an infinite field
+it cannot vanish everywhere, by induction on the number of variables.
+Adjoining \(x\) preserves each intersection still subject to avoidance,
+since a relation \(u+cx\in P_i\) with \(c\ne0\) would put \(x\in U+P_i\).
+A covering condition persists. The last assertion follows from the dimension
+formula for a sum even when covering occurs.
+\end{proof}
+
+We also use the following extension fact. If \(f:D\to V\) satisfies
+\(f(D)\cap\ker f=0\), take a complement \(R\) of \(\ker f\) in \(V\)
+containing \(f(D)\). Then \(D=\ker f\oplus(D\cap R)\). The injection
+\(f|_{D\cap R}\) into \(R\) extends to an automorphism of \(R\) by completing
+bases. Together with zero on \(\ker f\) this gives an extension regular at zero.
+
+\section{The obstruction}
+
+For any \(f:D\to V\), let \(T\subset f(D)\cap\ker f\).
+If \(N\in\End(V)\) is regular at zero, then
+\begin{equation}\label{pert}
+ \rk(f-N|_D)\ \ge\ \dim T .
+\end{equation}
+To see this, set \(R=\ker(f-N|_D)\) and \(K=\ker f\) in \(D\).
+Both \(f(R)\cap T\) and \(R\cap K\) are in \(K\), and they are disjoint.
+Indeed the former lies in \(\im N\) and the latter in \(\ker N\).
+As \(f(R)+T\subset f(D)\), we obtain
+\[
+ \dim R+\dim T
+ =\dimn{R\cap K}+\dimn{f(R)\cap T}+\dimn{f(R)+T}
+ \le\dim K+\dim f(D)=p .
+\]
+This proves \eqref{pert}.
+
+Suppose \(p\ge3d+1\). Choose a line \(J\subset L\), a \(2d\)-space
+\(W\subset D\) disjoint from \(J\), and a \((d+1)\)-space \(T\subset W\).
+These choices are possible since \(d\ge2\) and \(p\ge2d+1\).
+There exists an onto map \(f:D\to W\) killing \(T\), because
+\(\dim(D/T)\ge2d\). Take \(A:V\to J\) with \(A(L)=J\) and \(A(J)=0\)
+and set \(C=A+fb\). Then \(C(V)=J\oplus W\), since \(C(L)=J\).
+
+If \eqref{target} holds, \(M(L)=J\) and \(M(J)=0\), forcing
+\(\rk M\le d\) by Lemma~\ref{roots}. Since \(\rk C=2d+1\), we have
+\(\rk N\ge d+1\), so \(N\) is regular at zero. But
+\((f-N|_D)b=M-A\) has image in \(\im M\) because \(J\subset\im M\).
+As \(b\) maps onto \(D\), this contradicts \eqref{pert}.
+
+\section{A simultaneous extension for the converse}
+
+Suppose \(p\le3d\) and fix an arbitrary \(C\). Write \(J=C(L)\),
+\(W=C(V)\). Choose a complement of \(J\) in \(W\) and project \(C\)
+to it. This projected map kills \(L\), so factors through \(b\), and we
+can extend the factor from \(D\) to \(V\) with values in \(W\). Thus
+there is \(g:V\to W\) with
+\begin{equation}\label{factor}
+ Cx-g(bx)\in J\quad(x\in V),\qquad W=J\oplus g(D).
+\end{equation}
+
+Let \(U\supset J\) and \(S\subset V\). Assume
+\begin{align}
+ \dim b(S)+\dim J&\le\dim U,\label{cap}\\
+ \dim K&\le\dim U,\qquad K=D\cap g^{-1}U\cap(W+U).\label{cap2}
+\end{align}
+We claim there exists a decomposition \(C=M+Nb\) with \(N\) regular at
+zero, \(M(V)\subset U\), and
+\begin{equation}\label{test}
+ x\in S,\quad Mx\in J\quad\Longrightarrow\quad x\in L .
+\end{equation}
+In \(D\times U\), choose a \(p\)-space avoiding simultaneously
+\[
+ 0\times U,\qquad b(S)\times J,\qquad \{(x,gx):x\in K\}.
+\]
+Their dimensions are at most \(\dim U\), so Lemma~\ref{choice} applies.
+The first avoidance makes the chosen space the graph of a linear
+\(P:D\to U\). The map \(f=g|_D-P\) has image in \(W+U\), and a vector in
+its kernel and image must be in \(K\) with \(Px=gx\). The third avoidance
+makes that vector zero. Extend \(f\) to \(N\) regular at zero.
+Then \(Mx=Cx-g(bx)+P(bx)\) belongs to \(U\), and the second avoidance
+proves \eqref{test}. This single graph enforces both requirements.
+
+First let \(J\cap(L\cap\ker C)=0\). Choose \(U\) complementary to
+\(L\cap\ker C\) and containing \(J\), and \(S=V\). Rank-nullity on
+\(C|_L\) gives \(\dim U=p+\dim J\), so both bounds hold since \(K\subset D\).
+By \eqref{test}, \(\ker M\subset L\), and \(M|_L=C|_L\) gives equality
+\(\ker M=L\cap\ker C\). Thus both summands are regular at zero and have roots.
+
+In the remaining case the nonzero intersection and
+\(\dim J+\dimn{L\cap\ker C}=2\) force \(J=L\cap\ker C\) to be a line.
+Write \(K_0=D\cap\ker g\) and \(t=\dimn{W\cap K_0}\).
+
+\subsection*{When \(t\le d\)}
+Take a \(d\)-space \(U\supset J\) as in Lemma~\ref{choice} in \(V\)
+for the two spaces \(L\) and \(H=W+K_0\). Then \(U\cap L=J\)
+since \(d+2\le n\) and the intersection already contains \(J\).
+By \eqref{factor}, \(\dim H=p+1-t\). Hence \(\dimn{U+H}\ge p\),
+whether the sum fills \(V\) or the intersection has dimension one.
+
+Put \(R=D\cap g^{-1}U\). Since \(g(R)=g(D)\cap U\) and
+\(g(D)+U=W+U\), rank-nullity gives
+\[
+ \dim R+\dimn{W+U}=p+\dim U .
+\]
+The sum \(R+(W+U)\) contains \(U+H\), so \eqref{cap2} follows.
+With \(S=U\), \eqref{cap} holds by \(U\cap L=J\). Use the graph construction.
+For \(x\in U\), \(Mx\in J\) now implies \(x\in J\), and \(M(J)=0\).
+If \(M^3v=0\), applying this implication first to \(M^2v\) and then to
+\(Mv\) gives \(Mv\in J\), whence \(M^2v=0\). Also
+\(\im M\cap\ker M\subset J\), and \(\dim\ker M\ge n-d=k\).
+Lemma~\ref{roots} therefore gives both roots.
+
+\section{Splitting the image when \(t>d\)}
+
+Let \(w=\dim W\), \(u=\lceil w/2\rceil\), \(h=w-u\),
+\(a=\dim g(W)\), \(K_1=W\cap\ker g\), and \(T=J+g(W)\subset W\).
+By \eqref{factor}, \(\dim K_0=p-w+1\). Since \(t\ge d+1\),
+\[
+ d+1\le w\le p-d\le 2d,\qquad
+ w\le k-2,\qquad a\le w-t\le w-d-1 .
+\]
+In particular \(u,h\le d\), \(a<h\le u\), and \(\dim T\le a+1\).
+We will choose \(W=U\oplus E\), with \(J\subset U\), \(\dim U=u\),
+\(\dim E=h\). The choice has to control two compressed maps at once.
+
+\subsection*{Choosing the first subspace}
+
+We require
+\begin{equation}\label{first}
+ C(U)\cap(U\cap\ker C)=0,\qquad
+ \dimn{(U+T)\cap g^{-1}U}\le u .
+\end{equation}
+The following observation will handle the second condition.
+Write \(Z=K_1+T\). Suppose \(J\subset H\subset W\), \(\dim H\ge u\),
+and \(H+Z=W\). Given \(P\supset J\) with
+\(\dim P+u\le\dim H+1\), apply Lemma~\ref{choice} inside \(H\)
+to \(P,Z\) with fixed line \(J\). The resulting \(u\)-space \(U\)
+has \(U\cap P=J\), by the dimension bound even in the covering case.
+Also \(U+Z=W\). In fact, if \(H\) is not covered then
+\(\dimn{U\cap Z}\le1\) and
+\(\dimn{U+Z}\ge u+w-a-1\ge w\).
+Consequently \(g(U+T)=g(W)\). Since \(U+T=U+g(W)\),
+\[
+ \dimn{(U+T)\cap g^{-1}U}
+ =\dimn{U+T}-a+\dimn{g(W)\cap U}=u .
+\]
+In particular this calculation allows \(g(W)\cap U\ne0\).
+
+Let \(P_0=W\cap C^{-1}J\). If \(\dim P_0+u\le w+1\), apply
+the observation with \(H=W\), \(P=P_0\). Then \(U\cap\ker C=J\),
+and \(C(U)\cap J=0\) because \(C(J)=0\). This proves \eqref{first}.
+
+Otherwise \(\dim C(W)<u\). Indeed,
+\(\dim C(W)=w-\dim P_0+\dimn{C(W)\cap J}\le w-\dim P_0+1\).
+If \(C(Z)=0\), choose \(T\subset U\subset W\cap\ker C\)
+of dimension \(u\), possible since \(\dim T\le a+1\le u\)
+and \(\dim K_1=w-a>u\). Both bounds in \eqref{first} are immediate.
+
+It remains to treat \(C(Z)\ne0\). Take a line \(I\subset C(Z)\)
+and choose a hyperplane \(R\) in \(V\) disjoint from both \(I\) and
+\(J\) by Lemma~\ref{choice}. The subspace \(H=W\cap C^{-1}R\)
+is a hyperplane of \(W\) containing \(J\). It misses some vector of \(Z\),
+so \(H+Z=W\). Moreover \(C(H)=C(W)\cap R\) is disjoint from \(J\)
+and has dimension at most \(u-2\). With \(P=C(H)+J\),
+\[
+ \dim P+u\le 2u-1\le w=\dim H+1 .
+\]
+The observation gives \(U\cap P=J\), hence \(C(U)\cap U=0\),
+as well as the second bound in \eqref{first}. This completes the choice of \(U\).
+
+\subsection*{One complement for both maps}
+
+In \(W\), use Lemma~\ref{choice} to choose an \(h\)-space \(E\)
+avoiding all three subspaces
+\[
+ U,\qquad C(U)+(U\cap\ker C),\qquad (U+T)\cap g^{-1}U .
+\]
+The middle space has dimension \(u\) by rank-nullity and the first
+condition in \eqref{first}. The last has dimension at most \(u\)
+by the second. Thus \(W=U\oplus E\). Let \(q:W\to E\) be projection
+along \(U\), and put
+\[
+ N=qg,\qquad M=C-Nb=(1-q)C .
+\]
+The last equality follows from \eqref{factor} and \(qJ=0\).
+Both ranks are at most \(d\) and less than \(k\).
+
+To check \(M\), suppose \(z=M^2x\) and \(Mz=0\). Then \(z\in U\)
+and \(Cz\in E\cap C(U)=0\). Hence \(C(Mx)-z\) belongs to both \(E\)
+and the middle space in the display. It vanishes, giving
+\(z\in C(U)\cap(U\cap\ker C)=0\).
+For \(N\), suppose \(z=N^2x\) and \(Nz=0\). Then \(z\in E\)
+and \(gz\in U\). Also \(g(Nx)\in g(W)\) and \(g(Nx)-z\in U\).
+Thus \(z\) is in the last forbidden subspace and must be zero.
+Both third kernels have stabilized. Lemma~\ref{roots} gives the required
+powers, since each nullity is at least \(k\) and each intersection of
+kernel and image has dimension at most the rank. This proves
+\eqref{target} for every target and completes Theorem~\ref{main}.
+\hfill\(\square\)
+
+\paragraph{Verification.}
+The accompanying Lean file \texttt{Solution\_Full.lean} proves
+\texttt{Saini.classification}. Its invertible-root proof uses a finite
+commutative algebra in place of Jordan form. In \(F[A]\) an invertible
+operator is a unit by injectivity of left multiplication and finite
+dimension. Modulo the nilradical this algebra is a finite product of
+copies of \(F\), so a unit has a componentwise root. For any lift \(b\)
+of this root, \(b^k-A\) is nilpotent and \(kb^{k-1}\) is a unit.
+Polynomial Newton lifting gives an exact root, as each step squares the
+error ideal. The shift proof for the square-zero part is the same as above.
+
+\paragraph{Provenance.}
+The starting dichotomy and the division into cases by \(t\) were supplied
+in an internal preliminary note, \texttt{wave9e/SAINI.md}. The proof above
+uses dimension inequalities and finite subspace avoidance for all simultaneous
+choices.
+
+\begin{thebibliography}{9}
+\bibitem{S}
+P. Saini, \emph{Sum of Powers with Matrix Coefficients},
+arXiv:2611.19228v1 (2026), Question 6.1.
+\bibitem{SS}
+P. Saini and A. Singh, \emph{Polynomial Maps with Constants on Matrix Algebra},
+arXiv:2604.27592v1 (2026).
+\bibitem{Z}
+H. Zweiman, \emph{Counterexamples to a nullity criterion for matrix power
+maps}, public draft P39, 15 September 2026, Theorem 1.1,
+\texttt{Hwzw/algebra-number-theory-drafts} on GitHub.
+\end{thebibliography}
+\end{document}

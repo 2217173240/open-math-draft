@@ -1,0 +1,42 @@
+(T^8 - T(z^2)^4)/8 [(17, 1), (18, 3), (19, 7), (20, 8), (21, 7), (22, 3), (23, 1)]
+state 0 least n 0 children 0 1 all 16 output digits PASS
+state 1 least n 1 children 2 3 all 16 output digits PASS
+state 2 least n 2 children 2 4 all 16 output digits PASS
+state 3 least n 3 children 5 6 all 16 output digits PASS
+state 4 least n 5 children 5 7 all 16 output digits PASS
+state 5 least n 6 children 5 8 all 16 output digits PASS
+state 6 least n 7 children 8 6 all 16 output digits PASS
+state 7 least n 11 children 8 7 all 16 output digits PASS
+state 8 least n 13 children 8 8 all 16 output digits PASS
+18 edges, 288 transition coordinates, 144 outputs, 9 markers. Largest dual index 14
+Corner inverse [[4, 5], [5, 2]] C lifts 128 3x3 matrices and their prefixes 512 PASS
+Base H1..H12 [-2, -17, -140, 4100, 89760, -2572352, 72615040, 7822465600, 58147575040, -7692330848512, 1015992915159040, 82011570154803200]
+Base valuations n=1..12 [1, 0, 2, 2, 5, 6, 7, 6, 8, 8, 11, 12]
+H0=1. Unshifted, shifted once, shifted twice at n=1: [1, -2, -3]
+base degree 2 orders 1..300 PASS
+large-low degree 3 orders 1..54 PASS
+sparse degree 131075 orders 1..84 PASS
+late degree 191 orders 1..96 PASS
+dense-2 degree 2 orders 1..72 PASS
+dense-3 degree 3 orders 1..72 PASS
+dense-7 degree 7 orders 1..72 PASS
+dense-8 degree 8 orders 1..72 PASS
+dense-9 degree 9 orders 1..72 PASS
+dense-15 degree 15 orders 1..72 PASS
+dense-16 degree 16 orders 1..72 PASS
+dense-31 degree 31 orders 1..72 PASS
+dense-32 degree 32 orders 1..72 PASS
+dense-63 degree 63 orders 1..72 PASS
+dense-64 degree 64 orders 1..72 PASS
+dense-127 degree 127 orders 1..72 PASS
+dense-143 degree 143 orders 1..72 PASS
+Nonzero and correct, by n mod 6: [245, 245, 245, 245, 245, 245] total 1470
+scale 16 width 11 valuation frequencies by order [{1: 2048}, {0: 2048}, {2: 2048}, {2: 2048}, {5: 2048}, {6: 2048}]
+scale 8 width 9 valuation frequencies by order [{1: 512}, {0: 512}, {2: 512}, {2: 512}, {5: 256, 6: 128, 8: 36, 7: 64, 10: 11, 11: 4, 9: 9, 13: 3, 12: 1}]
+rho_base + (-16)x^9 H5 24160 v2 5
+rho_base + (-8)x^9 H5 56960 v2 7
+rho_base + (0)x^9 H5 89760 v2 5
+rho_base + (8)x^9 H5 122560 v2 6
+rho_base + (16)x^9 H5 155360 v2 5
+Pointwise-only perturbation 8*x^8*(x-1) fails at n 5 H 152640
+PASS

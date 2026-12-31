@@ -1,0 +1,176 @@
+UTC start and end 2026-12-30T06:38:17+00:00 2026-12-30T06:53:45+00:00
+Request failure sem-cites.json 56 curl: (56) The requested URL returned error: 429
+Request failure openalex.json 56 curl: (56) The requested URL returned error: 404
+Request failure global-issues.json 1 unknown flag: --include-pr
+Request failure ox-cites.json 56 curl: (56) The requested URL returned error: 429
+Request failure index-guides.txt 56 curl: (56) The requested URL returned error: 404
+Request failure priority-extra.json 1 gh: API rate limit exceeded (account and diagnostic request identifiers omitte
+Request failure scope-extras.json 1 gh: API rate limit exceeded (account and diagnostic request identifiers omitte
+Request failure citations.html 22 curl: (22) The requested URL returned error: 404
+Request failure openalex-title.json 56 curl: (56) The requested URL returned error: 429
+Logged successes with validated digest 222
+id 1 [('2612.44549v1', 'A dense Hall--Paige conjecture')]
+byid 1 [('2612.44549v1', 'A dense Hall--Paige conjecture')]
+related 30 [('2612.44549v1', 'A dense Hall--Paige conjecture'), ('2612.26628v1', "A proof of Snevily's rearrangement conjecture"), ('2612.18393v1', 'A Proof of the Kézdy--Snevily Conjecture')]
+sums 14 [('2612.26628v1', "A proof of Snevily's rearrangement conjecture"), ('2612.18393v1', 'A Proof of the Kézdy--Snevily Conjecture'), ('2612.02209v1', "Graham's rearrangement conjecture in finite groups")]
+authors 30 [('2612.44549v1', 'A dense Hall--Paige conjecture'), ('2612.35147v1', 'The inducibility of long paths and cycles'), ('2612.15150v1', "A proof of Wegner's conjecture for sufficiently large maximum degree")]
+row-author 2 [('2612.44549v1', 'A dense Hall--Paige conjecture'), ('2603.21971v1', 'Turán-type and tiling problems in oriented graphs')]
+sim-id 5 [('2612.26628v1', "A proof of Snevily's rearrangement conjecture"), ('2612.06531v1', 'Analytically Dense Entire Curves on Classically $\\mathbb{A}^1$-connected Varieties'), ('2612.18393v1', 'A Proof of the Kézdy--Snevily Conjecture')]
+Crossref title search [['A random Hall-Paige conjecture'], ['LATIN SQUARES AND THE HALL–PAIGE CONJECTURE'], ['A Proof of the Hall-Paige Conjecture'], ['An asymptotic for the Hall–Paige conjecture'], ['Minimal Counterexamples to the Hall-Paige Conjecture']]
+zhang 7238a230ea652cb1674145d0c6d281ced412d283
+author-lean c816d933b83738cdbcab2d8e839af820a2cfa0ab
+journal 9e5edb81b7e4ffb5382e26c7323ea947caa4c9d4
+receipts 6923c6a007ced06c223a46aab54a821712c59ce8
+black 22222d5f6e77314cf32563ef11194cdb57cc4cb6
+anaxia 4489536cfd2b861c784489a49f5b81e938f0051b
+infini 5e9f8387ec75356fc35264d6eb865d4dade5be20
+spark 35f5611121d81fca7a1a5d15939bd70eacdbb424
+solved 1fc998e5e07756836da964278843076947079d52
+core f4dac06fe6fb407347de750fdc71c73ec16ef787
+matt 2a45230359c7b7a2964f61ca309f4f9d00b51dad
+Zhang, no PDF in either complete tree. Deployed web page equals checked GitHub file.
+OEIS A003002 33 r3(n): Size of the largest subset of the numbers [1...n] whi target number False
+OEIS A006877 17 In the '3x+1' problem, these starting values set new records target number False
+OEIS A062993 17 A triangle (lower triangular matrix) composed of Pfaff-Fuss  target number False
+OEIS A065825 21 Smallest k such that n numbers may be picked in {1,...,k} wi target number False
+OEIS A007783 19 Mixed Van der Waerden numbers w(n, 3; 2). target number False
+OEIS A225231 4 Schur numbers S(3,n). target number False
+OEIS A198684 3 Mixed palindromic van der Waerden numbers pdw(n,3;2)_1 ("sat target number False
+OEIS A198685 4 Mixed palindromic van der Waerden numbers pdw(n,3;2)_2 ("uns target number False
+OEIS A331272 6 Irregular triangle in which row n lists numbers m such that  target number False
+OEIS A227399 7 Number of permutations i_1, ..., i_n of 1, ..., n with i_1 = target number False
+OEIS A232996 1 a(n) = the constant f(2n+1) appearing in Conjecture 2 of Ahm target number False
+OEIS A331460 6 Irregular triangle read by rows in which row n is the result target number False
+black-pr.json 0 []
+code0.json 0 []
+code1.json 0 []
+code2.json 0 []
+code3.json 0 []
+code4.json 0 []
+extra-global.json 0 []
+extra-oma-shifts.json 0 []
+extra-oma.json 37 [331847, 331889, 343726, 169366, 7042, 334287, 166850, 348690, 349159, 148486, 298552, 373584, 373500, 373404, 373667, 218451, 114465, 114605, 113668, 114135, 114300, 113398, 114821, 112855, 40132, 25785, 39836, 39834, 39833, 17667, 352868, 3245, 21444, 9049, 6864, 162900, 94818]
+extra-rainbow.json 0 []
+global-commits.json 0 []
+oma-pr0.json 0 []
+oma-pr1.json 0 []
+oma-pr2.json 5 [134258, 234441, 405758, 58046, 145199]
+oma-pr3.json 60 [408482, 343726, 48457, 48484, 48426, 169366, 1347, 331889, 331847, 17453, 17461, 7042, 5642, 392251, 148486, 166850, 5267, 334287, 348690, 349159, 13684, 3035, 8032, 373584, 373500, 373404, 373667, 351740, 326089, 326088, 298552, 326103, 326105, 326095, 326086, 345534, 259798, 218451, 246068, 245652, 114465, 114605, 113668, 45249, 44402, 48354, 114135, 114300, 113398, 114821, 112855, 34453, 40132, 25785, 39836, 39834, 39833, 1419, 1192, 12598]
+repos0.json 0 []
+repos1.json 1 ['https://github.com/staccDOTsol/dense-hall-paige-core-lean']
+repos2.json 0 []
+repos3.json 0 []
+scope0.json 1 ['https://github.com/blakestone-x/math/blob/9482de9d35a675be64dd86c13caa47827ef89d10/Planar-Distance-Sets/eight-distances-at-most-twenty-2649/theorem.md']
+scope1.json 0 []
+scope2.json 0 []
+scope3.json 0 []
+scope4.json 0 []
+solved-pr.json 0 []
+trure-issue0.json 0 []
+trure-issue1.json 0 []
+trure-issue2.json 4 [22373, 22635, 8450, 22868]
+trure-issue3.json 1 [29890]
+trure-pr0.json 0 []
+trure-pr1.json 0 []
+trure-pr2.json 3 [23029, 16085, 27668]
+trure-pr3.json 0 []
+code-rest 9
+extra-code-paige 2
+another-story 9
+global-issues-rest 0
+Is It Solved [(7298, 'Conjecture 8.13', 'open', 0, 0), (7297, 'Problem 8.6', 'open', 0, 0), (7296, 'Problem 1.2', 'open', 0, 0), (7295, 'Problem 1.1', 'open', 0, 0)]
+LTS 2612.44549 154 154 direct matches 0
+topical ids []
+LTS Hall-Paige 142 142 direct matches 0
+topical ids []
+LTS distinct-sums 298 298 direct matches 0
+topical ids ['mse2060312-binary-transversal-sums', 'arxiv-2203.16658', 'arxiv-2205.12017', 'arxiv-2602.19989']
+LTS Snevily 1 1 direct matches 0
+topical ids ['opg-snevilys-conjecture']
+Luminary 855 identifiers. Sitemap 1732
+Luminary id ['0']
+Luminary snevily ['0']
+Luminary distinct ['18']
+Luminary paige ['0']
+Luminary pairwise ['0']
+Hexagon [('hex0.xml', 4), ('hex1.xml', 38), ('hex2.xml', 569), ('hex3.xml', 1432), ('hex4.xml', 4926), ('hex5.xml', 4887), ('hex6.xml', 1963)]
+hex-exact.html ['0'] []
+hex-id.html [] []
+hex-kezdy.html ['0'] []
+hex-label.html ['0'] []
+hex-paige.html ['0'] []
+hex-pairwise.html ['0'] []
+hex-snevily.html ['2'] [('2612.07819', 'v 1 math.CO — Combinatorics The Palindromic van der Waerden Thresholds for (3, 28) Are (728, 743)'), ('2612.07922', 'v 2 math.CO — Combinatorics The Palindromic van der Waerden Thresholds for (3, 29) Are (810, 821)')]
+hex-sums.html ['6'] [('2612.10135', 'v 1 math.NT — Number Theory Small values and exact lattice intervals for distinct reciprocal sums'), ('2612.08521', "v 1 math.CA — Classical Analysis and ODEs A quantitative converse to Bourgain's sign-sequence theorem"), ('2612.08197', 'v 1 cs.DS — Data Structures and Algorithms Beyond Meet-in-the-Middle — Deterministic Counting and Indexing for SUM and XOR'), ('2612.06677', 'v 1 math.NT — Number Theory Lost diagonal sums and reflections in prime fields'), ('2612.05346', 'v 1 quant-ph — Quantum Physics Quantum Reconstruction from Energy Conservation and Physical Replacement'), ('2612.00755', 'v 1 math.PR — Probability If two unfair dice give equally likely sums, one die must assign at least three different probabilities to its numbers')]
+hex-target.html ['0'] []
+hex-terms.html ['0'] []
+pr1.md 0 numbered rows. Direct hits 0
+pr2.md 0 numbered rows. Direct hits 0
+pr3.md 27 numbered rows. Direct hits 0
+pr4.md 32 numbered rows. Direct hits 0
+pr5.md 40 numbered rows. Direct hits 0
+PR 5 2026-12-30T06:14:34Z 09ef548b00863f9a714d99cd4a54a1349fb84476 Closure map: Forty Conjectures, rows 33 to 40
+PR 4 2026-12-30T01:24:46Z a3d9bac3af2534f67de19792c213267d749f8d3b Closure map: Forty Conjectures, rows 28 to 32
+PR 3 2026-12-29T21:38:46Z ebc5d0c667df063cff8aa76ddeaf54e9ddf9696f Add the closure map for Proof of Fifty Conjectures
+PR 2 2026-12-26T18:25:18Z 25e47a9c882e18a40601f1412a55f3b8bd5a8a1d Add the article DOI to the README
+PR 1 2026-12-26T17:17:58Z 0ee13056299d293b367f3b17265116606f972e66 Supplementary files for Proof of Ten Conjectures in Algebraic and Extremal Combinatorics
+Reused pinned tree priority_delta/sparklesviii23 58ed372617b60e9312e047f01ee9eeb534c42434b1556eb20b0ee9d825656bb2
+Reused pinned tree priority32/lean-receipts dcaece79d8cbb8f066b74a4d45db94f0356ba40a78e6dcd775f45f2369fdb34b
+Reused pinned tree priority32/anaxia c54e4dce713afee6d27630ad1d738fd24d06a040045fb5686a68f6be549e7afd
+black final head 4c2e3100e24a4523a6a7be01837563b12ae6f3a2 changed files 79
+infini final head e1e6254aa269890b9ba3250fd0634e31168b43d4 changed files 93
+solved final head ad93849ae5ba6bda09657581e50d619c3ae6547b changed files 28
+priority anaxia-pr5-tree.json 213 truncated False target 0 related 0
+priority author-lean-tree.json 571 truncated False target 0 related 0
+priority black-Additive-Combinatorics-tree.json 53 truncated False target 0 related 0
+priority black-Additive-Sumsets-tree.json 597 truncated False target 0 related 0
+priority black-Algebra-tree.json 1183 truncated False target 0 related 26
+priority black-Combinatorics-tree.json 1863 truncated False target 0 related 0
+priority black-Graph-Theory-tree.json 3259 truncated False target 0 related 0
+priority black-Group-Theory-tree.json 34 truncated False target 0 related 0
+priority black-Number-Theory-tree.json 907 truncated False target 0 related 0
+priority core-tree.json 7 truncated False target 0 related 1
+priority infini-tree.json 4041 truncated False target 0 related 16
+priority journal-tree.json 12823 truncated False target 0 related 4
+priority matt-tree.json 2460 truncated False target 0 related 0
+priority solved-tree.json 26164 truncated False target 0 related 0
+priority zhang-tree.json 31 truncated False target 0 related 0
+priority32 035c0c31db8fa32090d58bd621c48d5a9385ce66-tree.json 2 truncated False target 0 related 0
+priority32 09ef548b00863f9a714d99cd4a54a1349fb84476-tree.json 2 truncated False target 0 related 0
+priority32 46165cf3fe615707a8eafba66b97fafb7b8f9c55-tree.json 2 truncated False target 0 related 0
+priority32 anaxia-tree.json 213 truncated False target 0 related 0
+priority32 c3575db7-tree.json 2 truncated False target 0 related 0
+priority32 journal-tree.json 12784 truncated False target 0 related 4
+priority32 lean-receipts-tree.json 26979 truncated False target 0 related 0
+priority32 math-tree.json 50725 truncated True target 0 related 29
+priority32 number-tree.json 866 truncated False target 0 related 0
+priority32 solved-conjectures-tree.json 26044 truncated False target 0 related 0
+priority_delta Infinilux-tree.json 4038 truncated False target 0 related 16
+priority_delta sparklesviii23-tree.json 29413 truncated False target 0 related 0
+solved-README.md target 0 related 0
+solved-CONTENTS.md target 0 related 2
+spark-README.md target 0 related 0
+spark-LEDGER.md target 0 related 0
+infini-README.md target 0 related 0
+infini-ResearchBacklog.zh.md target 0 related 4
+anaxia-README.md target 0 related 0
+lumi-papers.html target 0 related 0
+lumi-map.xml target 0 related 0
+Additional archived texts infini.jsonl 2924 6df40fe70c6129072c25ab3a51c9ac06ef52574eda867e34faeee5b541a89759 primary matches []
+Additional archived texts spark-more.jsonl 2171 0b2b477abd108324c093057a13823234d061217f998bdd9ea2d4e3d790d5fb9b primary matches []
+Additional archived texts spark.jsonl 4650 192427c309f5f16ae176af08431d0fc9cc458a2473ae9c9dbe6aa2cd575e911b primary matches []
+wrs 14045 direct 0
+Check IDs [('WRS-P006704', 'Minimum CNOT depth for ideal syndrome extraction in two-block CSS codes ')]
+wrs-answers 20513 direct 0
+Check IDs [('WRS-P006704-v1', 'For every j≥10 and every b∈Z_q with q=2^j, does the explicit key κ_q(1,b'), ('WRS-P006704-v1', 'For finite abelian two-block CSS codes with both |A|,|B| odd and Δ=|A|+|'), ('WRS-P006704-v1', 'Does there exist a finite abelian group G and supports A,B with |A|=3, |')]
+wrs-44549-hits.json 0 []
+wrs-44549v1-hits.json 0 []
+wrs-44549v2-hits.json 0 []
+wrs-guanghui-hits.json 0 []
+wrs-kezdy-hits.json 1 [['WRS-P004656-v1', 'A simple planar host whose connected spanning-subgraph poset is not Sperner']]
+wrs-paige-hits.json 1 [['WRS-P002323-v1', 'A state with raw fully entangled fraction below one half wins the Bell-distinguishing game']]
+wrs-snevily-hits.json 1 [['WRS-P007721-v1', 'Renewal, connectivity and reflection in fully supported brick stacks']]
+wrs-wang-hits.json 650 surname only
+wrs-wenxu-hits.json 0 []
+wrs-zhiwei-hits.json 0 []
+Snapshot reconciliation complete

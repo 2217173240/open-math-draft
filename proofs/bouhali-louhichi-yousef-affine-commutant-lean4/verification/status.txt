@@ -1,0 +1,10 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Bouhali.Disk.affine_equality
+Public theorem audits: 208
+Axioms: propext, Classical.choice, Quot.sound
+Lean diagnostics: 0
+Independent rational interval certificate: passed
+TeX diagnostics: 0
+SHA256 6079e9d09dd5bc9a84de0187219b678d1a71c023861a5fbbd7aa395fb2b8a936  Solution_Full.lean
+SHA256 79df7d017fba03515f66a270cc29911fd29354d15840507176ddbdd6180b8b48  paper/proof_bouhali_toeplitz.tex
+SHA256 f10e1262d1a2ae28ad585ae757b7a23fd26571204b92229c6e499f225dad252c  paper/proof_bouhali_toeplitz.pdf

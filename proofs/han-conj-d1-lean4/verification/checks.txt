@@ -1,0 +1,4 @@
+Seed 261242464 | 32 signed lifts | degrees 4 through 25
+Product truncation through x^511 agrees with the recurrence and base modulo 64.
+1120 exact integer determinants passed for orders 2 through 36
+32 complete blocks checked, including the correction 0 -> 8 for every odd block.

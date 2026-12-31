@@ -1,0 +1,50 @@
+Wed Dec 30 06:14:35 UTC 2026
+leanprover/lean4:v4.33.1
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+[toolchain-or-package]/lib/lean/Init.olean
+[toolchain-or-package]/lib/lean/Init.olean
+[toolchain-or-package]/lib/lean/Mathlib/Analysis/SpecialFunctions/Complex/Analytic.olean
+[toolchain-or-package]/lib/lean/Mathlib/Analysis/Complex/AbsMax.olean
+[toolchain-or-package]/lib/lean/Mathlib/Analysis/Meromorphic/IsolatedZeros.olean
+[toolchain-or-package]/lib/lean/Mathlib/Analysis/Normed/Module/Connected.olean
+[toolchain-or-package]/lib/lean/Mathlib/Analysis/SpecialFunctions/Pow/Real.olean
+[toolchain-or-package]/lib/lean/Mathlib/Analysis/Complex/Polynomial/Basic.olean
+[toolchain-or-package]/lib/lean/Mathlib/Tactic.olean
+structure MedianPowers.CentralConic : Type
+number of parameters: 0
+fields:
+  MedianPowers.CentralConic.m : ℂ
+  MedianPowers.CentralConic.A : ℝ
+  MedianPowers.CentralConic.B : ℝ
+  MedianPowers.CentralConic.major : 0 < self.A
+  MedianPowers.CentralConic.minor : self.B ≠ 0
+  MedianPowers.CentralConic.axes : self.B ≤ self.A
+constructor:
+  MedianPowers.CentralConic.mk (m : ℂ) (A B : ℝ) (major : 0 < A) (minor : B ≠ 0) (axes : B ≤ A) : CentralConic
+'MedianPowers.CentralConic' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MedianPowers.Tangent : CentralConic → ℂ → ℂ → Prop :=
+fun C u v =>
+  ∃ X Y,
+    X ^ 2 / C.A + Y ^ 2 / C.B = 1 ∧
+      (u.re - C.m.re) * X / C.A + (u.im - C.m.im) * Y / C.B = 1 ∧
+        (v.re - C.m.re) * X / C.A + (v.im - C.m.im) * Y / C.B = 1
+'MedianPowers.Tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MedianPowers.median : ℂ → ℂ → ℂ → ℝ :=
+fun z u v => ‖z - (u + v) / 2‖
+'MedianPowers.median' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MedianPowers.J : ℝ → ℂ → ℂ → ℂ → ℝ :=
+fun p z u v => median z u v ^ p + median u v z ^ p + median v z u ^ p
+'MedianPowers.J' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MedianPowers.vertices : ℂ → ℂ → ℝ → ℂ → ℂ → ℂ → Set ℂ :=
+fun O e R z u v => {O + ↑R * e * z, O + ↑R * e * u, O + ↑R * e * v}
+'MedianPowers.vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MedianPowers.Member : CentralConic → ℂ → ℂ → ℂ → Prop :=
+fun C z u v => ‖z‖ = 1 ∧ ‖u‖ = 1 ∧ ‖v‖ = 1 ∧ z ≠ u ∧ u ≠ v ∧ v ≠ z ∧ Tangent C u v ∧ Tangent C v z ∧ Tangent C z u
+'MedianPowers.Member' depends on axioms: [propext, Classical.choice, Quot.sound]
+def MedianPowers.Invariant : CentralConic → ℂ → ℂ → ℝ → ℝ → ℝ → Prop :=
+fun C O e R p L =>
+  {T |
+      ∃ z u v,
+        Member C z u v ∧ vertices O e R z u v = T ∧ J p (O + ↑R * e * z) (O + ↑R * e * u) (O + ↑R * e * v) = L}.Infinite
+'MedianPowers.Invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+Wed Dec 30 06:14:49 UTC 2026

@@ -1,0 +1,254 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=25mm,right=25mm,top=24mm,bottom=25mm,headheight=15pt,headsep=12pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,xcolor}
+\definecolor{ink}{RGB}{21,55,83}
+\definecolor{accent}{RGB}{0,103,101}
+\definecolor{muted}{RGB}{75,91,102}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\F}{\mathbb F_2}
+\newcommand{\vp}{\nu_2}
+\newcommand{\dist}[1]{\lVert #1\rVert_m}
+\newcommand{\heading}[2]{\par\medskip\noindent{\large\sffamily\bfseries\color{ink}%
+\textcolor{accent}{#1}\hspace{.7em}#2}\par\smallskip}
+\newcommand{\key}[1]{\textcolor{ink}{\textbf{#1}}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.3pt plus .4pt minus .3pt}
+\setlength{\abovedisplayskip}{7pt plus 1pt minus 1pt}
+\setlength{\belowdisplayskip}{7pt plus 1pt minus 1pt}
+\setlength{\abovedisplayshortskip}{4pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\setlength{\emergencystretch}{1.5em}
+\linespread{1.08}
+\raggedbottom
+\makeatletter
+\def\ps@note{%
+\def\@oddhead{\small\sffamily\color{muted}MAHLER PRODUCTS\hfil HANKEL DETERMINANTS}%
+\def\@evenhead{\@oddhead}%
+\def\@oddfoot{\small\sffamily\color{muted}Han's Conjecture 2.5\hfil\thepage}%
+\def\@evenfoot{\@oddfoot}}
+\makeatother
+\pagestyle{note}
+\begin{document}
+{\color{accent}\hrule height 1.2pt}
+\vspace{9pt}
+{\LARGE\bfseries\color{ink} Exact 2-adic valuations for the shifted\\[3pt]
+Hankel determinants of Mahler products\par}
+\vspace{3pt}
+{\large\sffamily\color{accent} A proof of Han's Conjecture 2.5}
+
+\smallskip
+For a series $h=\sum_{j\ge0}h_jx^j$, write $H_n(h)=\det(h_{i+j})_{0\le i,j<n}$.
+We prove the formula proposed in Part C of the conjecture list in~[1].
+The key is to pair complementary residue classes of indices. Each pair of
+unequal sizes leaves one coordinate to determine. The matrix on these
+coordinates is itself a Hankel matrix of a particularly simple sequence.
+
+\heading{1}{Statement and coefficient structure}
+\key{Theorem.}
+Let $m=3$ or $m=2^k$ for an integer $k\ge0$. Let $t,u\ge1$ be integers,
+let $a,c$ be odd integers, and suppose $\rho\in\Z[x]$ has constant term $1$ and
+\[
+ \rho(x)\equiv 1+2^{t+u}a x+2^t c x^m \pmod{2^{t+u+1}}.
+\]
+Put $G(x)=\prod_{k\ge0}\rho(x^{2^k})$ and $f(x)=(G(x)-1)/x$.
+For every $n\ge1$, the determinant $H_n(f)$ is nonzero and
+\[
+ \boxed{\quad \vp(H_n(f))=tn+u\dist n,\qquad
+ \dist n=\min\bigl(n\bmod m,\,(-n)\bmod m\bigr).\quad}
+\]
+All residues here are least nonnegative residues. In particular,
+$\dist n=\min(r,m-r)$ for $r=n\bmod m$, also when $r=0$.
+
+\key{Proof.} Put $T=2^t$, $U=2^u$ and
+$P(j)=[\,j=2^\ell\text{ for some }\ell\ge0\,]\in\F$.
+In particular $P(0)=0$. Write
+$\rho=1+Tc x^m+TU(a x+2R)$ with $R\in x\Z[x]$. There are integer series
+$B,L$ with
+\begin{equation}
+ G(x)=1+T\bigl(B(x^m)+U L(x)\bigr),\qquad
+ [x^j]B\equiv [x^j]L\equiv P(j)\pmod 2.                  \tag{1}
+\end{equation}
+Indeed, put $1+TB(x)=\prod_{k\ge0}(1+Tc x^{2^k})$.
+After division by $T$, selections of at least two nonconstant terms
+contribute even coefficients to $B$. The remaining terms give $P$.
+
+Subtracting $1+TB(x^m)$ from $G$ leaves precisely the selections that
+include a term from $TU(a x+2R)$ at some scale. Each is divisible by $TU$.
+After this division, any selection involving another nonconstant term
+is even, as is every contribution from $2R$. This proves (1).
+Every coefficient stabilizes in finite products since the $k$th factor
+is $1$ modulo $x^{2^k}$. In particular (1) retains all products of pure
+$m$-terms, even when $t<u$.
+
+\newpage
+\heading{2}{Two invertible binary Hankel matrices}
+For $h=1,2$ write $D_h(N)=(P(i+j+h))_{0\le i,j<N}$ over $\F$.
+We treat a matrix of size zero as invertible.
+
+\key{Lemma.} Both $D_1(N)$ and $D_2(N)$ are invertible for every $N\ge0$.
+Moreover, a vector $w=(w_0,\dots,w_q)^{\mathsf T}$ satisfying
+\begin{equation}
+ \sum_{s=0}^{q}P(p+s+1)w_s=0 \qquad (0\le p<q)               \tag{2}
+\end{equation}
+is uniquely determined by $w_0$, and every $w_0\in\F$ occurs.
+
+\key{Proof of the lemma.}
+Induct on $N$ for the two assertions of invertibility, starting at $0$.
+If $N>0$ and $D_1(N)x=0$, symmetry and characteristic two give
+\[
+ 0=x^{\mathsf T}D_1(N)x=\sum_{i=0}^{N-1} P(2i+1)x_i^2=x_0^2.
+\]
+Among powers of two, only $1$ is odd. With $x_0=0$, the first $N-1$ equations give
+\[
+ D_2(N-1)(x_1,\ldots,x_{N-1})^{\mathsf T}=0.
+\]
+Thus $x=0$ by induction.
+
+Ordering the rows and columns of $D_2(N)$ by parity yields the direct sum
+\[
+ D_1(\lceil N/2\rceil)\ \oplus\ D_2(\lfloor N/2\rfloor).
+\]
+Indeed $P(2j)=P(j)$, and the mixed entries have odd argument at least $3$.
+Both blocks are invertible, using the just-proved case of $D_1$ if $N=1$.
+Finally, the last $q$ columns in (2) form $D_2(q)$, which proves the
+assertion about $w$.\hfill$\square$
+
+\heading{3}{Rescaling the imbalanced residue classes}
+Write $n=mq+r$ with $0\le r<m$, and put $d=\min(r,m-r)$. Each class
+$\alpha$ modulo $m$ occurs $\ell_\alpha=q+[\alpha<r]$ times among
+$0,\ldots,n-1$. The basic pairing is $\alpha\leftrightarrow
+\alpha^*=m-1-\alpha$, since the moment at $(i,j)$ has index $i+j+1$.
+The three groups of residues have the following sizes.
+\[
+\begin{array}{c|c|c|c}
+ \text{group} & \text{residues }\alpha & \ell_\alpha
+          & \text{group of }\alpha^*\\ \hline
+ A & 0\le\alpha<d & q+1 & C\\
+ M & d\le\alpha<m-d & \ell_\alpha=\ell_{\alpha^*} & M\\
+ C & m-d\le\alpha<m & q & A
+\end{array}
+\]
+For the middle group the asserted equality holds because $r$ is either
+$d$ or $m-d$. Empty groups are allowed.
+
+Divide each row of the Hankel matrix by $T$, using (1). Multiply the
+columns of group $C$ by $U$, then divide the rows of group $A$ by $U$.
+The resulting matrix $Y$ is integral. In fact, in a row of $A$ the pure
+$B$ term can appear only in a column of $C$, where the multiplication has
+already supplied the divisor. Counting the $d(q+1)$ divided rows and
+$dq$ multiplied columns gives
+\begin{equation}
+ H_n(f)=T^n U^d\det Y.                                      \tag{3}
+\end{equation}
+
+\newpage
+\heading{4}{The kernel after reduction modulo two}
+Write the residues of the row and column indices as $\alpha=i\bmod m$ and
+$\beta=j\bmod m$. For $k=i+j+1$, put
+$B_m(k)=P(k/m)$ when $m\mid k$ and $B_m(k)=0$ otherwise.
+By (1) we have
+\begin{equation}
+ \overline Y_{ij}= B_m(k)
+ +[\,\alpha\in A,\ \beta\notin C\,]\,P(k).                    \tag{4}
+\end{equation}
+In fact the paired entries retain their pure term, since row and column
+changes there cancel. No perturbation survives in those entries.
+An unpaired entry starts with a factor $U$ after the common division by
+$T$. It survives modulo two only under the condition in the second term.
+
+Within class $\alpha$ index rows by $i=mp+\alpha$, and within class
+$\beta$ index columns by $j=ms+\beta$. The first term of (4) is supported
+at $\beta=\alpha^*$, where it is $P(p+s+1)$. Write a vector in the kernel
+of $\overline Y$ as a collection of vectors $z_\beta$ of lengths
+$\ell_\beta$, indexed from zero.
+
+\key{Middle classes.}
+Rows of $M$ have just the paired term. For $\beta\in M$ the equations
+of class $\beta^*$ say $D_1(\ell_\beta)z_\beta=0$.
+Thus $z_\beta=0$ by the lemma.
+
+\key{First classes.}
+For $\beta\in A$, the $q$ equations of class $\beta^*\in C$ impose
+exactly (2) on $z_\beta$. Choose the solution $w$ of (2) with $w_0=1$.
+The lemma gives
+\[
+ z_\beta=w v_\beta,\qquad v_\beta=z_\beta(0),\qquad \beta\in A.
+\]
+This also applies when $q=0$, with $w=(1)$. If $d=0$, the middle
+classes already exhaust all indices and the argument is complete.
+
+\key{Eliminating the last classes.}
+Let $D=(P(p+s+1))_{0\le p<q,\ 0\le s\le q}$. Then $Dw=0$.
+For each $\alpha\in A$, its paired block is $D^{\mathsf T}$.
+After removing the zero middle vectors, the equations in these rows read
+\[
+ D^{\mathsf T} z_{\alpha^*}
+   +\sum_{\beta=0}^{d-1} S_{\alpha\beta} w v_\beta=0,\qquad
+ (S_{\alpha\beta})_{ps}=P\bigl(m(p+s)+\alpha+\beta+1\bigr)
+ \quad(0\le p,s\le q).
+\]
+Left multiplication by $w^{\mathsf T}$ removes $z_{\alpha^*}$. For
+$h=\alpha+\beta+1$, symmetry of each $S_{\alpha\beta}$ gives
+\begin{equation}
+ w^{\mathsf T}S_{\alpha\beta}w=
+       \sum_{p=0}^q w_p^2\,P(2mp+h).                         \tag{5}
+\end{equation}
+Every off-diagonal pair occurs twice and hence vanishes in $\F$.
+This observation permits one calculation for both the dyadic family
+and the exceptional modulus $3$.
+
+\newpage
+\heading{5}{The surviving diagonal and the valuation}
+For residues in the first group we have $1\le h\le 2d-1<m$.
+We claim that every summand with $p>0$ in (5) vanishes.
+
+\key{Powers of two.} If $m=2^k$, a power of two larger than $m$ is
+divisible by $m$. But $2mp+h$ is larger than $m$ and has nonzero
+residue $h$ modulo $m$. It cannot be a power of two.
+
+\key{The modulus three.} If $m=3$ and $d>0$, necessarily $d=1$ and
+$h=1$. Then $2mp+h=6p+1$ is odd and greater than one for $p>0$.
+This proves the claim also in this case.
+
+Since $w_0=1$, equation (5) now gives
+\[
+ w^{\mathsf T}S_{\alpha\beta}w=P(\alpha+\beta+1).
+\]
+Thus the remaining equations for $v$ are exactly $D_1(d)v=0$. By the
+lemma $v=0$, and hence every vector in the first group vanishes.
+For $\alpha\in A$ the equations reduce to
+$D^{\mathsf T} z_{\alpha^*}=0$. The first $q$ rows of $D^{\mathsf T}$
+form $D_1(q)$, so every vector in the last group vanishes as well.
+
+The kernel of $\overline Y$ is therefore zero. Its determinant is nonzero
+over $\F$, which says precisely that the integer $\det Y$ is odd.
+Equation (3) proves nonvanishing and yields
+\[
+ \vp(H_n(f))=tn+ud=tn+u\dist n.
+\]
+This proves the theorem.\hfill$\square$
+
+\heading{6}{Scope and formal verification}
+Han's Theorem C3 identifies the multiples of $m$ and, under an additional
+condition, the two endpoints of each intervening gap at $u=1$. The
+compression in (5) handles every position in a gap. For example, when
+$m=8$ and $n=8q+3$, there are three free coordinates. Their matrix is
+\[
+ D_1(3)=
+ \begin{pmatrix}1&1&0\\1&0&1\\0&1&0\end{pmatrix}.
+\]
+Its determinant is one in $\F$, giving the excess $3u$ for every $q$.
+The case $m=1$ is included, with $d=0$ and no exceptional classes.
+
+The accompanying Lean file \texttt{Solution\_Full.lean} defines the
+coefficientwise product, proves convergence and the shift identity, and
+establishes the theorem as \texttt{HanC1.conj\_C1}. Its only import is
+\texttt{Mathlib}.
+
+\medskip
+{\color{accent}\hrule height .6pt}
+\smallskip
+{\small [1] Guo-Niu Han, \emph{Nonvanishing of the Hankel determinants of
+Mahler products}, arXiv:2612.42464v1 (2026). See Theorem C3 and
+Conjecture 2.5, labelled \texttt{conj:C1} in the source.\par}
+\end{document}

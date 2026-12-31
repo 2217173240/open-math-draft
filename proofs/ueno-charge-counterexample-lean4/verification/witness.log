@@ -1,0 +1,11 @@
+Vertices, edges, internal triangles 68 196 129
+Shell from [32, 3, 4] new and cap counts {'new': 65, 'cap': 63} last rotation 0 boundary [0, 67, 2, 3, 4]
+Seed 01023310121232302321031032031221001302030233213012310103320312023123 boundary (0, 3, 0, 2, 3)
+Labelled vertices, non-full, full 768 192 576
+Directed moves, degrees 6720 [(8, 288), (9, 384), (10, 96)]
+F0 F2 F4 384 192 0 slack -576
+Distinct pair masks 108
+Exit moves 384 projected old states 480
+Counts by old endpoint equality, new apex color unchanged, exit (-1 if non-full)
+[((False, True, 0), 384), ((True, False, -1), 192), ((True, True, 2), 192)]
+Old labelled class, repeat frequencies, all proper extensions 480 [96, 96, 96, 96, 96] 768

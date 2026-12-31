@@ -1,0 +1,29 @@
+excluded regular zeros 448
+finite 5872
+infinite 176
+inputs concave 192
+inputs convex 560
+inputs proper 1120
+inputs straight 384
+inputs touch 768
+opposite signs to area False 1840
+opposite signs to area True 224
+orientation -1 1048
+orientation 1 1048
+simple concave regular 384
+simple convex pole 32
+simple convex regular 912
+simple finite 2096
+simple roots with irrational discriminant modulus 1408
+simple straight regular 768
+exterior convex fans 4/25 -2/85 -8/289 -2/85 L 4/25 4/85 4/289 4/85 turns 28/425 28/1445 28/1445 28/425 N 448/52200625 ell -7/4 totalized -7/4 unsigned 11/4
+other root (0, Fraction(-1, 3)) ell 28/5
+pole1 convex fans 1/2 -1/10 -1/10 0 L 1/2 1/10 1/20 1/4 turns 1/5 1/20 1/10 1/4 N 1/800 ell None totalized -1/4 unsigned 5/4
+pole2 convex fans 1/5 -1/50 -1/20 0 L 2/5 1/50 1/20 1/4 turns 2/25 3/100 1/20 1/10 N 1/20000 ell None totalized 0 unsigned 2
+cross proper fans 2/5 -1/50 -1/5 -1/2 L 8/5 1/50 2/5 1/2 turns 2/25 2/25 -2/5 -2/5 N 0 ell 0 totalized 0 unsigned 4
+cross-line proper fans 1/2 1/10 -1/50 -2/5 L 1/2 1/5 1/50 4/5 turns 3/10 -1/50 -3/25 1/5 N 0 ell 0 totalized 0 unsigned 3
+flat parallel contact fans 0 0 0 0 L 1/4 1/16 1/144 4/9 turns 0 0 0 0 N 0 ell None totalized 0 unsigned 0
+straight straight fans 1/20 1/15 -1/30 -1/20 L 1/40 2/45 1/90 1/40 turns 1/30 1/75 0 1/50 N 1/540000 ell 1/6 totalized 1/6 unsigned 1
+sigma denominator zero at origin, valid fan [9, -3, -5, 6] top (-12, 6)
+undefined, nonfixed, touch, duplicate and collinear controls passed
+PASS

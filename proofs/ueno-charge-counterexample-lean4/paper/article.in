@@ -1,0 +1,254 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm,top=23mm,bottom=24mm,footskip=13mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,tikz}
+\usepackage[colorlinks=true,urlcolor=accent,linkcolor=accent]{hyperref}
+\definecolor{ink}{HTML}{142C3D}
+\definecolor{accent}{HTML}{006864}
+\definecolor{muted}{HTML}{466270}
+\definecolor{faint}{HTML}{E4F1EF}
+\definecolor{cloud}{HTML}{ECF0F4}
+\hypersetup{pdftitle={A counterexample to CHARGE in pentagonal Kempe dynamics}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{2em}
+\setlength{\abovedisplayskip}{8pt}
+\setlength{\belowdisplayskip}{8pt}
+\setlength{\abovedisplayshortskip}{4pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\raggedbottom
+\pagestyle{empty}
+\newcommand{\pagehead}[2]{%
+  {\small\sffamily\bfseries\color{muted} PENTAGONAL KEMPE DYNAMICS\hfill #1\enspace / \enspace 04}\par
+  \vspace{-6pt}{\color{accent}\rule{\linewidth}{1.1pt}}\par
+  \vspace{4pt}{\sffamily\bfseries\LARGE\color{ink}#2\par}\vspace{3pt}}
+\newcommand{\sub}[1]{\par\vspace{4pt}{\sffamily\bfseries\large\color{accent}#1}\par\nobreak}
+\newcommand{\key}[1]{\textbf{\color{ink}#1}}
+\newcommand{\nf}{\mathrm{nf}}
+\newcommand{\col}{\mathcal{C}}
+\newcommand{\old}{\mathcal{P}}
+\begin{document}
+\color{ink}
+\pagehead{01}{A counterexample to CHARGE}
+{\large\itshape Two new vertices turn a persistent pentagonal class into a non-persistent one.}\par
+
+\sub{The inequality}
+A near-triangulation is a finite simple plane graph with a pentagonal outer
+cycle and all other faces triangular. Boundary chords are allowed. Use proper
+vertex colorings with the four labelled colors $0,1,2,3$. A Kempe exchange
+interchanges two distinct colors on one connected component of the subgraph
+induced by those colors. Isolated vertices count, and components may be disjoint
+from the boundary. A Kempe class is a connected component under these moves.
+
+A coloring is \emph{full} if all four colors occur on the boundary. A class is
+\emph{persistent} if every member is full. For a full coloring $f$, its exit
+degree $e(f)$ counts the single exchanges to non-full colorings. Write $F_j$
+for the number of full members of exit degree $j$. Ueno's Conjecture 7.4
+in~[1] asks whether $F_2+4F_4\geq 2F_0$ for every non-persistent class.
+
+\sub{Result}
+\key{Theorem.} There is a near-triangulation on 68 vertices with an entire
+Kempe class $\col$ of 768 labelled colorings. Exactly 192 are non-full, and
+\[
+ (F_0,F_2,F_4)=(384,192,0),\qquad
+ \boxed{F_2+4F_4-2F_0=-576.}
+\]
+In particular the conjecture is false. The fraction of full colorings here
+is exactly $3/4$, so this example leaves Ueno's separate gap bound intact.
+
+\sub{Construction}
+\begin{minipage}[c]{.39\linewidth}
+\centering
+\begin{tikzpicture}[scale=1.0, line join=round,every node/.style={font=\small}]
+\coordinate (u) at (-2.15,0);
+\coordinate (v) at (0,0.48);
+\coordinate (w) at (2.15,0);
+\coordinate (p) at (1.45,1.53);
+\coordinate (q) at (-1.45,1.53);
+\coordinate (x) at (0,-0.46);
+\coordinate (y) at (0,-1.47);
+\fill[cloud] (u)--(v)--(w)--(p)--(q)--cycle;
+\fill[faint] (u)--(v)--(w)--(y)--cycle;
+\draw[ink,line width=.8pt] (u)--(v)--(w)--(p)--(q)--cycle;
+\draw[accent,line width=.9pt] (v)--(x)--(y) (u)--(x)--(w);
+\draw[accent,line width=1.5pt] (u)--(y)--(w);
+\foreach \pt in {u,v,w,p,q,x,y}{\fill[ink] (\pt) circle (2pt);}
+\node[left] at (u) {$u$};
+\node[right] at (w) {$w$};
+\node[above] at (v) {$v$};
+\node[above] at (p) {$p$};
+\node[above] at (q) {$q$};
+\node[below right] at (x) {$x$};
+\node[below] at (y) {$y$};
+\node[font=\small\sffamily,text=muted] at (0,1.14) {old disk};
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[c]{.58\linewidth}
+Start with the 66-vertex disk obtained by deleting the distinguished vertex
+of Righi's $G_{67}$ [2]. Write the old boundary as $(u,v,w,p,q)$ in
+counterclockwise order. First place $x$ outside the disk and join it to
+$u,v,w$. Then place $y$ outside the enlarged disk and join it to $u,x,w$.
+The new boundary is $(u,y,w,p,q)$. The four new triangles are $uvx$, $vwx$,
+$uxy$ and $xwy$. All old edges remain.
+\end{minipage}
+
+In Righi's persistent class of 480 labelled colorings, $u$ and $w$ have
+different colors in 384 members. Each of those members has just one
+extension, which has no exits. For the remaining 96 members, the colors
+agree and four extensions are possible, two of which are non-full. This
+accounts for the entire class in the theorem.
+
+The next page proves the extension formula. Pages 3 and 4 give a separate,
+self-contained finite proof for this graph. They specify the embedding and
+certify the class without assuming any computational result from [1] or [2].
+
+\vfill
+{\small\color{muted}
+[1] S. Ueno, \emph{Boundary Coverings, Fiber Relations, and a Gap Conjecture in
+Pentagonal Kempe Dynamics}, \href{https://arxiv.org/abs/2612.46238v1}{arXiv 2612.46238v1},
+Conjecture 7.4. See also \href{https://doi.org/10.5281/zenodo.25311367}{Zenodo 25311367, v1.2.0}.\par
+[2] M. A. Righi, \emph{A planar triangulation in which Kempe changes cannot always
+free a vertex of degree five}, \href{https://doi.org/10.5281/zenodo.25365237}{Zenodo 25365237, v3},
+data file \texttt{witness67.txt}.\par}
+
+\newpage
+\pagehead{02}{Why the construction works}
+\key{Extension lemma.} Suppose the old pentagonal disk has a persistent
+class $\old$ of size $5h$. All proper extensions of members of $\old$ together
+form one Kempe class of the enlarged disk. Its numbers are
+\[
+ |\col|=8h,\qquad N_{\nf}=2h,\qquad (F_0,F_2,F_4)=(4h,2h,0).
+\]
+The size of any such $\old$ is automatically divisible by five.
+
+\sub{Each repeated pair occurs equally often}
+Every full boundary word has a unique repeated color on a pair of positions
+$i,i+2$ modulo five. Read from $i$ and call the colors $(r,a,r,b,d)$.
+The $a,b$ vertices must be joined in their induced subgraph, since otherwise
+an exchange at $a$ erases $a$ from the boundary. Likewise $a,d$ are joined.
+
+The $\{r,d\}$-component at position $i+2$ misses positions $i$ and $i+4$.
+Indeed those two are adjacent, and a path to them would cross the disjoint
+$a,b$ path by alternation on the boundary of a disk. Switching this component
+changes the word to $(r,a,d,b,d)$. Conversely, in any word of this latter
+form the $a,b$ vertices are still joined by persistence. The same separation
+argument allows the $\{r,d\}$ switch at $i+2$ and gives $(r,a,r,b,d)$.
+These operations undo one another since their two-color subgraph is unchanged.
+Thus types $i$ and $i+2$ are in bijection. Repeatedly adding two visits all
+five types, so $u,w$ agree in $h$ members.
+
+\sub{Closure and connectivity of all extensions}
+An exchange restricts on the old graph to a union of whole components for
+the chosen pair. Switching those components one at a time gives exactly the
+restriction after the move. The set of extensions is therefore closed.
+
+When $u,w$ differ, $x$ is forced to the fourth color of $u,v,w$ and $y$
+has the color of $v$. When $u,w$ agree, write the old word as $(r,a,r,b,d)$.
+Then the four possibilities for $(x,y)$ are
+\[
+ (b,d)\longleftrightarrow(b,a)\longleftrightarrow(d,a)
+     \longleftrightarrow(d,b).
+\]
+Each arrow is an exchange at a single isolated vertex of the indicated
+two-color subgraph. Hence the extensions of any one old coloring are connected.
+
+Every old move lifts from some extension. New vertices could merge distinct
+old components only through $u,v,w$. The middle vertex is adjacent to both
+others. If $u,w$ have different colors, neither new vertex has either of those
+colors. If they agree in $r$, the only pairs at risk are $\{r,b\}$ and
+$\{r,d\}$. Set $y$ to $a$, and $x$ to $d$ for the first pair or $b$ for the
+second. This prevents the merger. Thus an old path lifts with adjustments
+inside the connected sets of extensions, proving connectivity.
+
+\sub{Counting exits}
+If $u,w$ differ, $y$ and $v$ are connected for any pair containing their
+common color, via one of $u,w,x$. Every new exchange has the same boundary
+effect as a sequence of old ones, so the coloring is sealed. If $u,w$ agree,
+two extensions are non-full. In a full extension say $(x,y)=(b,a)$.
+The vertices $y,v$ are joined through $x$ in colors $a,b$, while $y$ is
+isolated in colors $a,d$. Switching the $a,d$ component at either $y$ or $q$
+gives the two exits. The case $(d,a)$ interchanges $b,d$. All other pairs
+either include the repeated color with a boundary edge to the singleton,
+or are adjacent singletons. This proves the lemma. \hfill$\square$
+
+\newpage
+\pagehead{03}{A reproducible embedding and class check}
+\sub{Constructing the disk}
+Subtract one from Righi's surviving labels $1,\ldots,66$. Then
+$(u,v,w,p,q)=(0,1,2,3,4)$ and $(x,y)=(66,67)$. Start with the counterclockwise
+triangle $[32,3,4]$. Read the tokens in row order. At each token rotate
+the ring left by its first integer $k$.
+
+\key{Token $k/z$.} If the rotated ring begins $a,c$, glue a triangle along
+$ac$ with a fresh vertex $z$. Insert $z$ between $a,c$ and add $az,zc$.
+
+\key{Token $k$.} If the rotated ring begins $a,z,c$ and has at least four
+vertices, glue a triangle along $az,zc$. Add the previously absent edge
+$ac$ and delete $z$ from the ring alone. It remains a graph vertex.
+
+\begingroup\small\color{accent}
+\begin{verbatim}
+%SHELL%
+\end{verbatim}
+\endgroup
+Every insertion uses a new label and every closing edge is absent when added.
+These tests are made on the accumulated graph. Each step attaches a triangle
+along a proper boundary arc and preserves a simple triangulated disk.
+The 65 insertions and 63 closings give 68 vertices, $3+2(65)+63=196$ edges
+and 129 triangular faces inside the final ring $[0,67,2,3,4]$.
+
+\sub{Checking the move table}
+The next page lists representatives up to global color permutations. Normalize
+a word by assigning $0,1,2,3$ in order of first appearance. Each hexadecimal
+digit $t$ in the code records two successive colors $\lfloor t/4\rfloor,t\bmod4$,
+starting at vertex zero. Row zero is the seed, with boundary $(0,3,0,2,3)$.
+
+Check that the 32 words are distinct, normalized and proper on every edge.
+Recompute the six pair columns as follows.
+\begingroup\small
+\begin{verbatim}
+for each decoded word f and each pair a < b:
+    L = all vertices whose color is a or b
+    targets = empty list
+    while L is nonempty:
+        S = {least vertex in L}
+        repeat S = S union (neighbors of S intersect L) until stable
+        L = L minus S
+        g = copy of f with a and b interchanged on S
+        append the index of normalize(g) to targets
+    compare targets with the column for a,b in this row
+\end{verbatim}
+\endgroup
+Path induction identifies each stable set with one entire component. Removing
+it preserves the others. This includes isolated vertices and interior exchanges.
+
+\newpage
+\pagehead{04}{The complete move table}
+For each pair a dot denotes a single switch to the same row up to color names.
+An index $k$ denotes exactly two switches, both to row $k$ after normalization.
+Column $d$ gives the number of labelled neighbors. A dash in column $e$
+marks a non-full word. Otherwise $e$ counts switches to dashed rows, including
+multiplicity.
+\begin{center}
+\small\setlength{\tabcolsep}{5.2pt}
+\begin{tabular}{@{}r l r r *{6}{r}@{}}
+\toprule
+$i$ & Code of representative & $e$ & $d$ & $01$ & $02$ & $03$ & $12$ & $13$ & $23$ \\
+\midrule
+%ROWS%
+\bottomrule
+\end{tabular}
+\end{center}
+\sub{From rows to a whole labelled class}
+A global transposition is a sequence of switches on all components for
+that pair. Thus each orbit lies in a single class. Color permutations
+transport all switches bijectively. Every row after zero has a smaller
+neighbor, and no switch leaves the table. Reversibility now gives exactly
+one whole class. The four colors occur in every representative, so each
+orbit has 24 members. Distinct switches give distinct labelled neighbors
+because the changed vertices and the two colors recover the switch.
+
+The table has eight non-full rows, sixteen rows of exit degree zero, eight
+of degree two and none of degree four. Multiplying by 24 gives the claimed
+numbers. As a further check, the sum of the degrees over the 32 rows is 280,
+yielding 6720 directed labelled moves. \hfill$\square$
+\end{document}

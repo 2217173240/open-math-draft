@@ -1,0 +1,492 @@
+{
+  "branches": [
+    [
+      "claude/project-thread-k078s5",
+      "25e47a9c882e18a40601f1412a55f3b8bd5a8a1d"
+    ],
+    [
+      "fifty-conjectures-closure-map",
+      "035c0c31db8fa32090d58bd621c48d5a9385ce66"
+    ],
+    [
+      "main",
+      "4489536cfd2b861c784489a49f5b81e938f0051b"
+    ]
+  ],
+  "refreshed": [
+    [
+      "claude/project-thread-k078s5",
+      "25e47a9c882e18a40601f1412a55f3b8bd5a8a1d"
+    ],
+    [
+      "fifty-conjectures-closure-map",
+      "09ef548b00863f9a714d99cd4a54a1349fb84476"
+    ],
+    [
+      "main",
+      "4489536cfd2b861c784489a49f5b81e938f0051b"
+    ]
+  ],
+  "closure_diff": {
+    "ahead_by": 1,
+    "commits": [
+      [
+        "09ef548b00863f9a714d99cd4a54a1349fb84476",
+        "2026-12-30T05:03:56Z",
+        "Closure map: add the deleted square of a cone over a nondegenerate graph as a wedge of 2- and 3-spheres"
+      ]
+    ],
+    "paths": [
+      "Forty_Conjectures/README.md"
+    ],
+    "status": "ahead",
+    "total_commits": 1
+  },
+  "prs": [
+    {
+      "createdAt": "2026-12-30T01:24:46Z",
+      "headRefOid": "a3d9bac3af2534f67de19792c213267d749f8d3b",
+      "mergedAt": "2026-12-30T01:48:02Z",
+      "number": 4,
+      "state": "MERGED",
+      "title": "Closure map: Forty Conjectures, rows 28 to 32",
+      "updatedAt": "2026-12-30T01:48:02Z",
+      "url": "https://github.com/anaxia-research/ten-conjectures-combinatorics/pull/4",
+      "changed_files": 2,
+      "comments": 0,
+      "merged_at": "2026-12-30T01:48:02Z",
+      "review_comments": 0
+    },
+    {
+      "createdAt": "2026-12-29T21:38:46Z",
+      "headRefOid": "ebc5d0c667df063cff8aa76ddeaf54e9ddf9696f",
+      "mergedAt": "2026-12-29T21:42:20Z",
+      "number": 3,
+      "state": "MERGED",
+      "title": "Add the closure map for Proof of Fifty Conjectures",
+      "updatedAt": "2026-12-29T21:42:20Z",
+      "url": "https://github.com/anaxia-research/ten-conjectures-combinatorics/pull/3",
+      "changed_files": 2,
+      "comments": 0,
+      "merged_at": "2026-12-29T21:42:20Z",
+      "review_comments": 0
+    },
+    {
+      "createdAt": "2026-12-26T18:25:18Z",
+      "headRefOid": "25e47a9c882e18a40601f1412a55f3b8bd5a8a1d",
+      "mergedAt": "2026-12-26T18:27:16Z",
+      "number": 2,
+      "state": "MERGED",
+      "title": "Add the article DOI to the README",
+      "updatedAt": "2026-12-26T18:27:16Z",
+      "url": "https://github.com/anaxia-research/ten-conjectures-combinatorics/pull/2",
+      "changed_files": 1,
+      "comments": 0,
+      "merged_at": "2026-12-26T18:27:16Z",
+      "review_comments": 0
+    },
+    {
+      "createdAt": "2026-12-26T17:17:58Z",
+      "headRefOid": "0ee13056299d293b367f3b17265116606f972e66",
+      "mergedAt": "2026-12-26T17:22:01Z",
+      "number": 1,
+      "state": "MERGED",
+      "title": "Supplementary files for Proof of Ten Conjectures in Algebraic and Extremal Combinatorics",
+      "updatedAt": "2026-12-26T17:22:01Z",
+      "url": "https://github.com/anaxia-research/ten-conjectures-combinatorics/pull/1",
+      "changed_files": 186,
+      "comments": 0,
+      "merged_at": "2026-12-26T17:22:01Z",
+      "review_comments": 0
+    }
+  ],
+  "history": [
+    [
+      "035c0c31db8fa32090d58bd621c48d5a9385ce66",
+      "2026-12-30T04:47:34Z",
+      "Closure map: add the bounded defect eight for the rectangular Mondrian problem"
+    ],
+    [
+      "46165cf3fe615707a8eafba66b97fafb7b8f9c55",
+      "2026-12-30T04:41:00Z",
+      "Closure map: add detection of non-orientable representation spheres on solvable subgroups"
+    ],
+    [
+      "c3575db7f5e2d7bb2fdb190eab8aee929c2b1a50",
+      "2026-12-30T04:35:58Z",
+      "Closure map: add the regular constituent and the irreducibility criterion for principal series of GL_n over truncated local rings"
+    ],
+    [
+      "155e01048a1d777b02847e12afe605bd978525db",
+      "2026-12-30T03:36:24Z",
+      "Closure map: add the period-27 law at p = 3 for xG"
+    ],
+    [
+      "dd937b2283fb33ef4ac6739c1c44a63911795653",
+      "2026-12-30T02:46:26Z",
+      "Closure map: add the period-eight law for xG and the base-three law with excess two"
+    ],
+    [
+      "a3d9bac3af2534f67de19792c213267d749f8d3b",
+      "2026-12-30T01:24:23Z",
+      "Closure map: retitle to Forty Conjectures and add four Hankel-determinant laws"
+    ],
+    [
+      "cf5e1df9533188ac1e62e2b1b1467d9d7dbb6f3d",
+      "2026-12-29T21:58:03Z",
+      "Closure map: add the type D families"
+    ],
+    [
+      "ebc5d0c667df063cff8aa76ddeaf54e9ddf9696f",
+      "2026-12-29T21:38:36Z",
+      "Add the closure map for Proof of Fifty Conjectures"
+    ],
+    [
+      "ea1c4f430c89a22171067e0bcad2b70973c7425d",
+      "2026-12-26T18:27:15Z",
+      "Merge pull request #2 from anaxia-research/claude/project-thread-k078s5"
+    ],
+    [
+      "25e47a9c882e18a40601f1412a55f3b8bd5a8a1d",
+      "2026-12-26T18:25:09Z",
+      "Add the DOI of the article to the README"
+    ],
+    [
+      "7878539266d80b5ab085f0902fbff4103e0ccef8",
+      "2026-12-26T17:22:00Z",
+      "Merge pull request #1 from anaxia-research/claude/project-thread-k078s5"
+    ],
+    [
+      "0ee13056299d293b367f3b17265116606f972e66",
+      "2026-12-26T17:16:42Z",
+      "Supplementary files for Proof of Ten Conjectures in Algebraic and Extremal Combinatorics"
+    ],
+    [
+      "2f452ac335845ce199ee4ad883f452d345d7c0d4",
+      "2026-12-26T17:16:39Z",
+      "Initial commit"
+    ]
+  ],
+  "maps": {
+    "035c0c31db8f": {
+      "rows": 39,
+      "source_ids": [
+        "2605.26916",
+        "2606.26776",
+        "2606.28198",
+        "2608.18015",
+        "2609.03566",
+        "2609.25128",
+        "2610.15762",
+        "2610.16724",
+        "2610.17988",
+        "2610.19193",
+        "2611.11191",
+        "2611.35876",
+        "2611.39941",
+        "2612.10138",
+        "2612.12044",
+        "2612.21035",
+        "2612.23569",
+        "2612.24104",
+        "2612.32121",
+        "2612.35244",
+        "2612.35794",
+        "2612.37901",
+        "2612.38449",
+        "2612.42464"
+      ],
+      "hits": []
+    },
+    "155e01048a1d": {
+      "rows": 35,
+      "source_ids": [
+        "2605.26916",
+        "2606.26776",
+        "2606.28198",
+        "2609.03566",
+        "2609.25128",
+        "2610.16724",
+        "2610.17988",
+        "2611.11191",
+        "2611.39941",
+        "2612.10138",
+        "2612.12044",
+        "2612.21035",
+        "2612.23569",
+        "2612.24104",
+        "2612.32121",
+        "2612.35244",
+        "2612.35794",
+        "2612.37901",
+        "2612.38449",
+        "2612.42464"
+      ],
+      "hits": []
+    },
+    "46165cf3fe61": {
+      "rows": 38,
+      "source_ids": [
+        "2605.26916",
+        "2606.26776",
+        "2606.28198",
+        "2608.18015",
+        "2609.03566",
+        "2609.25128",
+        "2610.15762",
+        "2610.16724",
+        "2610.17988",
+        "2611.11191",
+        "2611.35876",
+        "2611.39941",
+        "2612.10138",
+        "2612.12044",
+        "2612.21035",
+        "2612.23569",
+        "2612.24104",
+        "2612.32121",
+        "2612.35244",
+        "2612.35794",
+        "2612.37901",
+        "2612.38449",
+        "2612.42464"
+      ],
+      "hits": []
+    },
+    "a3d9bac3af25": {
+      "rows": 32,
+      "source_ids": [
+        "2605.26916",
+        "2606.26776",
+        "2606.28198",
+        "2609.03566",
+        "2609.25128",
+        "2610.16724",
+        "2610.17988",
+        "2611.11191",
+        "2611.39941",
+        "2612.10138",
+        "2612.12044",
+        "2612.21035",
+        "2612.23569",
+        "2612.24104",
+        "2612.32121",
+        "2612.35244",
+        "2612.35794",
+        "2612.37901",
+        "2612.38449",
+        "2612.42464"
+      ],
+      "hits": []
+    },
+    "c3575db7f5e2": {
+      "rows": 37,
+      "source_ids": [
+        "2605.26916",
+        "2606.26776",
+        "2606.28198",
+        "2609.03566",
+        "2609.25128",
+        "2610.15762",
+        "2610.16724",
+        "2610.17988",
+        "2611.11191",
+        "2611.35876",
+        "2611.39941",
+        "2612.10138",
+        "2612.12044",
+        "2612.21035",
+        "2612.23569",
+        "2612.24104",
+        "2612.32121",
+        "2612.35244",
+        "2612.35794",
+        "2612.37901",
+        "2612.38449",
+        "2612.42464"
+      ],
+      "hits": []
+    },
+    "cf5e1df95331": {
+      "rows": 28,
+      "source_ids": [
+        "2605.26916",
+        "2606.26776",
+        "2606.28198",
+        "2609.03566",
+        "2609.25128",
+        "2610.16724",
+        "2610.17988",
+        "2611.11191",
+        "2611.39941",
+        "2612.10138",
+        "2612.12044",
+        "2612.21035",
+        "2612.23569",
+        "2612.24104",
+        "2612.32121",
+        "2612.35244",
+        "2612.35794",
+        "2612.37901",
+        "2612.38449",
+        "2612.42464"
+      ],
+      "hits": []
+    },
+    "dd937b2283fb": {
+      "rows": 34,
+      "source_ids": [
+        "2605.26916",
+        "2606.26776",
+        "2606.28198",
+        "2609.03566",
+        "2609.25128",
+        "2610.16724",
+        "2610.17988",
+        "2611.11191",
+        "2611.39941",
+        "2612.10138",
+        "2612.12044",
+        "2612.21035",
+        "2612.23569",
+        "2612.24104",
+        "2612.32121",
+        "2612.35244",
+        "2612.35794",
+        "2612.37901",
+        "2612.38449",
+        "2612.42464"
+      ],
+      "hits": []
+    },
+    "ebc5d0c667df": {
+      "rows": 27,
+      "source_ids": [
+        "2605.26916",
+        "2606.26776",
+        "2606.28198",
+        "2609.03566",
+        "2609.25128",
+        "2610.16724",
+        "2610.17988",
+        "2611.11191",
+        "2611.39941",
+        "2612.10138",
+        "2612.12044",
+        "2612.21035",
+        "2612.23569",
+        "2612.24104",
+        "2612.32121",
+        "2612.35244",
+        "2612.35794",
+        "2612.37901",
+        "2612.38449",
+        "2612.42464"
+      ],
+      "hits": []
+    },
+    "main-map": {
+      "rows": 32,
+      "source_ids": [
+        "2605.26916",
+        "2606.26776",
+        "2606.28198",
+        "2609.03566",
+        "2609.25128",
+        "2610.16724",
+        "2610.17988",
+        "2611.11191",
+        "2611.39941",
+        "2612.10138",
+        "2612.12044",
+        "2612.21035",
+        "2612.23569",
+        "2612.24104",
+        "2612.32121",
+        "2612.35244",
+        "2612.35794",
+        "2612.37901",
+        "2612.38449",
+        "2612.42464"
+      ],
+      "hits": []
+    },
+    "pr1": {
+      "rows": 0,
+      "source_ids": [],
+      "hits": []
+    },
+    "pr2": {
+      "rows": 0,
+      "source_ids": [],
+      "hits": []
+    },
+    "pr3": {
+      "rows": 0,
+      "source_ids": [],
+      "hits": []
+    },
+    "pr4": {
+      "rows": 0,
+      "source_ids": [],
+      "hits": []
+    },
+    "map-09ef548b0086": {
+      "rows": 40,
+      "source_ids": [
+        "2605.26916",
+        "2606.26776",
+        "2606.28198",
+        "2608.18015",
+        "2609.03566",
+        "2609.25128",
+        "2610.15762",
+        "2610.16724",
+        "2610.17988",
+        "2610.19193",
+        "2611.11191",
+        "2611.33558",
+        "2611.35876",
+        "2611.39941",
+        "2612.10138",
+        "2612.12044",
+        "2612.21035",
+        "2612.23569",
+        "2612.24104",
+        "2612.32121",
+        "2612.35244",
+        "2612.35794",
+        "2612.37901",
+        "2612.38449",
+        "2612.42464"
+      ],
+      "hits": []
+    },
+    "map-4489536cfd2b": {
+      "rows": 32,
+      "source_ids": [
+        "2605.26916",
+        "2606.26776",
+        "2606.28198",
+        "2609.03566",
+        "2609.25128",
+        "2610.16724",
+        "2610.17988",
+        "2611.11191",
+        "2611.39941",
+        "2612.10138",
+        "2612.12044",
+        "2612.21035",
+        "2612.23569",
+        "2612.24104",
+        "2612.32121",
+        "2612.35244",
+        "2612.35794",
+        "2612.37901",
+        "2612.38449",
+        "2612.42464"
+      ],
+      "hits": []
+    }
+  }
+}

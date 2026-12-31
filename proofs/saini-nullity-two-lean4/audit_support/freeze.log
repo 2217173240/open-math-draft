@@ -1,0 +1,62 @@
+blake dc93ab67099a098c2cbf819eed3df778ac497fc5 f525870d328970ec6512453758421c08e2cf241f
+blake ahead 7 60 []
+journal 9e5edb81b7e4ffb5382e26c7323ea947caa4c9d4 9e5edb81b7e4ffb5382e26c7323ea947caa4c9d4
+receipts 6923c6a007ced06c223a46aab54a821712c59ce8 6923c6a007ced06c223a46aab54a821712c59ce8
+1337 ad93849ae5ba6bda09657581e50d619c3ae6547b ad93849ae5ba6bda09657581e50d619c3ae6547b
+spark 35f5611121d81fca7a1a5d15939bd70eacdbb424 35f5611121d81fca7a1a5d15939bd70eacdbb424
+inf 1e8744fb3d11dec491b493b584b9f891d824105e 10f5bbb8ef2d7f3a357bff32fa20b7b6d748b881
+inf ahead 8 94 []
+tt b89ddf1d5bdcfbe053caf23507e8e0632ba600ac 7d71e96611e45333bcbca3e78eaf95d678cc1f00
+tt ahead 6 12 []
+anaxia 4489536cfd2b861c784489a49f5b81e938f0051b 4489536cfd2b861c784489a49f5b81e938f0051b
+p39 b84060823a0765d09085c810b809d4e8fbfab21e b84060823a0765d09085c810b809d4e8fbfab21e
+2026-12-30T07:00:30+00:00 anaxia-all-commits.json 0 2635
+5 None [('dd937b228', 'Closure map: add the period-eight law for xG and the base-three law w…'), ('155e01048', 'Closure map: add the period-27 law at p = 3 for xG'), ('c3575db7f', 'Closure map: add the regular constituent and the irreducibility crite…'), ('46165cf3f', 'Closure map: add detection of non-orientable representation spheres o…'), ('035c0c31d', 'Closure map: add the bounded defect eight for the rectangular Mondria…'), ('09ef548b0', 'Closure map: add the deleted square of a cone over a nondegenerate gr…')]
+2026-12-30T07:00:31+00:00 anaxia-map-dd937b22.md 0 8787
+2026-12-30T07:00:31+00:00 anaxia-map-c3575db7.md 0 10463
+4 2026-12-30T01:48:02Z [('cf5e1df95', 'Closure map: add the type D families'), ('a3d9bac3a', 'Closure map: retitle to Forty Conjectures and add four Hankel-determi…')]
+2026-12-30T07:00:32+00:00 anaxia-map-cf5e1df9.md 56 0 curl: (56) The requested URL returned error: 404
+
+3 2026-12-29T21:42:20Z [('ebc5d0c66', 'Add the closure map for Proof of Fifty Conjectures')]
+2 2026-12-26T18:27:16Z [('25e47a9c8', 'Add the DOI of the article to the README')]
+1 2026-12-26T17:22:01Z [('0ee130562', 'Supplementary files for Proof of Ten Conjectures in Algebraic and Ext…')]
+anaxia-map-035c0c31.md 39 []
+anaxia-map-09ef548b.md 40 []
+anaxia-map-155e0104.md 35 []
+anaxia-map-46165cf3.md 38 []
+anaxia-map-c3575db7.md 37 []
+anaxia-map-dd937b22.md 34 []
+anaxia-map-main.md 32 []
+anaxia-map-pr3.md 27 []
+anaxia-map-pr4.md 32 []
+anaxia-map-pr5.md 40 []
+2026-12-30T07:00:34+00:00 wrs-final.json 0 5922201
+WRS final same: True
+2026-12-30T07:00:35+00:00 KELVIN-RESEARCH-INDEX.md 0 168530
+KELVIN-RESEARCH-INDEX.md ['105. [Sharp all-index eigenvalue bounds for sums of symmetric matrix moduli](Analysis/Kelvin-Symmetric-Modulus-All-Index-Sharp-20261229/READ', '204. [Commutativity preservers over finite fields of arbitrary size](Linear-Algebra/Kelvin-DolinarGutermanKuzmaOblak-Finite-Field-Commutativ', '239. [Modular nonsingularity and exact harmonic kernel of the odd tetravalent candidate](Graph-Theory/Kelvin-RozmanSparl-Odd-Tetravalent-Cay']
+2026-12-30T07:00:36+00:00 KELVIN-LANE-COORDINATION.md 0 32397
+KELVIN-LANE-COORDINATION.md []
+2026-12-30T07:00:37+00:00 REVIEW-FIRST-20261229.md 0 320189
+REVIEW-FIRST-20261229.md []
+2026-12-30T07:00:38+00:00 tree-blake-final-root.json 0 44364
+2026-12-30T07:00:39+00:00 tree-blake-Algebra-final.json 0 113736
+blake-Algebra-final d0d1516b62845fb58c1f06aaeac8297bfec2192b 1192 truncated False hits 0
+
+additions ['Yankovskiy-PowerProbabilityGaps-AllNonsquarefree-ExactMinimumDerivedLengthThree-20261230', 'Yankovskiy-PowerProbabilityGaps-AllNonsquarefree-ExactMinimumDerivedLengthThree-20261230/README.md', 'Yankovskiy-PowerProbabilityGaps-AllNonsquarefree-ExactMinimumDerivedLengthThree-20261230/paper.pdf', 'Yankovskiy-PowerProbabilityGaps-AllNonsquarefree-ExactMinimumDerivedLengthThree-20261230/paper.tex', 'Yankovskiy-PowerProbabilityGaps-AllNonsquarefree-ExactMinimumDerivedLengthThree-20261230/verify_norm.py']
+blake-Formal-Lean pinned a68cf82a24d25d78277e57f2019e8eb9ade22cb5
+blake-Linear-Algebra pinned 9cfacc7c1fab5e361155988d084ab1d87371e608
+2026-12-30T07:00:40+00:00 tree-inf-final.json 0 271222
+inf-final 10f5bbb8ef2d7f3a357bff32fa20b7b6d748b881 4143 truncated False hits 7
+adjacent-math/simons-matrix-questions
+adjacent-math/simons-matrix-questions/lean
+adjacent-math/simons-matrix-questions/lean/LeastSquaresEquioscillation.lean
+adjacent-math/simons-matrix-questions/paper
+adjacent-math/simons-matrix-questions/paper/CompositionSeparation.md
+adjacent-math/simons-matrix-questions/paper/LeastSquaresEquioscillation.md
+adjacent-math/simons-matrix-questions/paper/VolumeSamplingTightnessBounds.md
+2026-12-30T07:00:55+00:00 anaxia-map-cf5e1df9.md 0 6735
+former name count 28 matches []
+new algebra count 1192
+105. [Sharp all-index eigenvalue bounds for sums of symmetric matrix moduli](Analysis/Kelvin-Symmetric-Modulus-All-Index-Sharp-20261229/README.md). Under |ΣX_i|≥I, exact inf λ_j(S)=cos(π/ceil(d/(j−1))) for every decreasing j≥2, strict/nonattained, λ1 inf1 attained; real rational two-matrix witnesses. Completes dimensio
+204. [Commutativity preservers over finite fields of arbitrary size](Linear-Algebra/Kelvin-DolinarGutermanKuzmaOblak-Finite-Field-Commutativity-Preservers-20261230/README.md). Removes original 2014 field-size restriction for the rank-one and diagonalizable structure-theorem scope.
+239. [Modular nonsingularity and exact harmonic kernel of the odd tetravalent candidate](Graph-Theory/Kelvin-RozmanSparl-Odd-Tetravalent-Cayley-Harmonic-Kernel-20261230/README.md). p-by-abelian exclusion, exact nullity 24 and distinct integer harmonic labels of 10125-vertex candidate, not consecutive distance magic.

@@ -1,0 +1,39 @@
+stable 7749da2622dbf329986f24e4a11f2b9c405fbcd81076bb4a6de8d73f100dea66 Solution_Full.lean
+stable 545da782cc0fdd5728a595eb2b99b190c6f686752cf820974ca561656bb588c6 verify.sh
+stable 12387ab390bad6ccf562f624f63d20455e946d58dc2caa1fe165348ba4357bd9 lean.log
+stable 4ff65b8fec1aaad89c893644153682c676356da6c2a846fdf52602f7aefb01f0 verification.log
+stable 62d0ba8b07817da8831dcc6b513852fe8d05b07e7be5477985fc3b1f253d3d22 paper/lawless.log
+stable eaef42b12ad600125f6673503a7ae6f121d01b94e1cbda6bd2858a457a9aebb7 paper/lawless.pdf
+stable 50c8327cba22ca2353873e44dac012471c354feb72476d61f5490e5beb90ef5a paper/lawless.tex
+stable 27e0726e5873d663c0ca5e38a077b9a9d83c2a3eed71b6d91729ab789a31851b paper/tectonic.log
+stable c3b4ff27421d2d4dc240ef9ddc07ec7c647ed97145a9d71cbe27a43407616385 checks.py
+stable 18ecbea7d72e427d178533e1d24223214b99d8a9d04a3fb2b8429c2ac9b3830d checks.log
+stable 231b5076ff64cf36de58d9768046b4cf32ff6912cef8e02eddf6b45a421b296b gates/source.tgz
+stable 0e96dc265578b335b78905c47bf786e1308e69818d64c2a4032e11fd615749ae ../../ref/audits/wave9e/src/2612.43618/Mean_Value_Problems_Two_Critical_Points.tex
+stable 231b5076ff64cf36de58d9768046b4cf32ff6912cef8e02eddf6b45a421b296b ../../ref/audits/wave9e/src/2612.43618/source.tgz
+stable f4fc53ebef46ff7bff0cc9b4953e83f2f1b94d88ddba077a51384ad1322cdcd7 ../../ref/audits/wave9e/src/2612.43618/paper.pdf
+replay identical Solution_Full.lean
+replay identical verify.sh
+replay identical verification.log
+replay identical lean.log
+archive-only ancillary verified anc/review4_astra/logs/status.tsv 1437
+archive-only ancillary verified anc/review4_astra/logs/s3.csv 3834
+archive-only ancillary verified anc/review4_astra/logs/smale.csv 2196121
+archive-only ancillary verified anc/review4_astra/logs/cells.csv 180417
+archive-only ancillary verified anc/review4_astra/suggested.patch 14815
+archive-only ancillary verified anc/review4_astra/charts.sh 315
+archive-only ancillary verified anc/part2_smale/fig_constants.pdf 25433
+Live TeX and ancillary files byte-equal to local primary files 220
+command counts Counter({'theorem': 100, '#print': 100, 'def': 33, 'open': 29, 'end': 24, 'import': 17, 'noncomputable': 12, 'namespace': 12, 'set_option': 12, 'variable': 9, 'abbrev': 1})
+axiom reports 100 Counter({'propext, Classical.choice, Quot.sound': 100})
+forbidden declarations or nonstandard imports/commands: zero
+clean paper lawless.log
+clean rebuild lawless.log
+clean paper tectonic.log
+clean rebuild tectonic.log
+reproduced page 1 f16b286735d2331c15f853472f0e904741d48f91c42a337d7082b0319fbcdb5a
+reproduced page 2 e31c73a4a7c3737ef5aa62315ef42470b8b8d7945de945cc091a7425ca00b25a
+reproduced page 3 ba681feef3c0a4581b05ca168c23b8bfb5f6e39bc3a807798a4f37c6e34e890f
+reproduced page 4 c32bd0d3af1fdc42ab57f1df495f64d3d00b6a08cfb37505e94dd6fb782ba6b4
+reproduced page 5 f0a0da981bc4bf1714be22e5af890c0deddb21bf893628ee49444ca1dabd4651
+PASS

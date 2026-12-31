@@ -1,0 +1,103 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=28mm,top=25mm,bottom=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{lmodern}
+\usepackage[hidelinks,pdftitle={Squares and cubes suffice for power symmetry}]{hyperref}
+\pagestyle{empty}
+\newcommand{\sclass}{\mathcal S}
+\newtheorem*{theorem}{Theorem}
+\newtheorem*{lemma}{Lemma}
+\setlength{\parindent}{1.25em}
+\setlength{\emergencystretch}{1em}
+\begin{document}
+
+\begin{center}
+  {\LARGE\bfseries Squares and cubes suffice for power symmetry\par}
+  \vspace{5pt}
+  {\itshape On the finite intersection questions in Grau Ribas, Section 11(1)}
+\end{center}
+\vspace{5pt}
+
+\noindent
+Let \(R\) be any associative ring with identity, allowing \(1=0\).
+For a positive integer \(k\), write \(R\in\sclass_k\) if
+\[
+    a^kbc=0\quad\Longrightarrow\quad a^kcb=0
+    \qquad\text{for all }a,b,c\in R.
+\]
+Following Grau Ribas [1, Definitions 3.1 and 9.1], call \(R\) \emph{power-symmetric}
+if it belongs to \(\sclass_\infty=\bigcap_{k\ge 2}\sclass_k\).
+Grau Ribas shows that the intersection can be taken over the primes
+[1, Proposition 9.2] and asks whether finitely many suffice.
+
+\begin{theorem}
+For associative rings with identity,
+\[
+  \sclass_2\cap\sclass_3
+  =\sclass_\infty
+  =\bigcap_{p\ \mathrm{prime}}\sclass_p .
+\]
+In particular the two implications for squares and cubes form a finite basis
+for power symmetry, uniformly over all such rings.
+\end{theorem}
+
+\noindent
+The key is that, in a fixed ring, the exponents for which the implication
+holds are closed under addition.
+
+\begin{lemma}
+For all positive integers \(k,m\), one has
+\(\sclass_k\cap\sclass_m\subseteq\sclass_{k+m}\).
+\end{lemma}
+
+\begin{proof}
+Suppose \(R\in\sclass_k\cap\sclass_m\). Taking \(a=1\) in the defining
+implication for \(k\) shows that \(xy=0\) implies \(yx=0\) for all
+\(x,y\in R\). We will use this reversibility once, with two products as
+the factors.
+
+Fix \(a,b,c\in R\) with \(a^{k+m}bc=0\), and set \(A=a^k\), \(B=a^m\).
+Since \(AB=a^{k+m}\), associativity gives \(A(Bb)c=0\). Now
+\[
+\begin{aligned}
+ A(Bb)c=0
+  &\ \Longrightarrow\ (Ac)(Bb)=0
+  &&\text{by the \(k\)-condition on }(a,Bb,c),\\
+  &\ \Longrightarrow\ (Bb)(Ac)=0
+  &&\text{by reversibility},\\
+  &\ \Longrightarrow\ B(Ac)b=0
+  &&\text{by the \(m\)-condition on }(a,b,Ac).
+\end{aligned}
+\]
+Indeed \(Bb\) and \(Ac\) are valid entries since both implications
+hold for every triple in \(R\). The last product is \((BA)cb\).
+The two powers have the same base, so \(BA=a^{m+k}=a^{k+m}\).
+Thus \(a^{k+m}cb=0\), as required.
+\end{proof}
+
+\begin{proof}[Proof of the theorem]
+Let \(R\in\sclass_2\cap\sclass_3\). We prove by induction on \(i\ge0\)
+that \(R\) belongs to both \(\sclass_{i+2}\) and \(\sclass_{i+3}\).
+The case \(i=0\) is the hypothesis. The lemma applied to \(i+2\) and
+\(2\) gives \(R\in\sclass_{i+4}\), completing the next pair.
+Hence \(R\in\sclass_\infty\). This class lies in every prime-indexed
+class since each prime is at least two. Conversely the prime intersection
+lies in \(\sclass_2\cap\sclass_3\) since \(2\) and \(3\) are prime.
+\end{proof}
+
+\noindent
+\textbf{Scope.}
+This settles the two finite intersection questions in [1, Section 11(1)].
+The general lattice question remains separate, as do the questions about
+minimal orders, rotation of relations, polynomial extensions and rings
+without identity in the rest of Section 11.
+
+\bigskip
+\noindent
+\small
+[1]\enspace Jos\'e Mar\'ia Grau Ribas,
+\emph{A family of ring classes between symmetric and reversible rings},
+\href{https://arxiv.org/abs/2612.46269v1}{arXiv:2612.46269v1}
+(29 December 2026), Section 11(1), p.~12.
+
+\end{document}

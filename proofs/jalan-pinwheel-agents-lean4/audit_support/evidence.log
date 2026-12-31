@@ -1,0 +1,136 @@
+Live arXiv result counts and titles
+ax0.xml 2 Finite Horizons in Pinwheel Covering: How Long Can a Failing Team Keep Going? | A Sharp Density Threshold for Pinwheel Covering with Three Distinct Periods
+ax1.xml 2 Finite Horizons in Pinwheel Covering: How Long Can a Failing Team Keep Going? | A Sharp Density Threshold for Pinwheel Covering with Three Distinct Periods
+ax2.xml 5 Finite Horizons in Pinwheel Covering: How Long Can a Failing Team Keep Going? | A Sharp Density Threshold for Pinwheel Covering with Three Distinct Periods | Finite Pinwheel Covering | NP-Hardness and a PTAS for the Pinwheel Problem | A Computer-Assisted Proof of the Optimal Density Bound for Pinwheel Covering
+ax3.xml 1 An Optimal Density Bound for Discretized Point Patrolling
+ax4.xml 0
+cite0 0
+cite5 2 Finite Horizons in Pinwheel Covering: How Long Can a Failing Team Keep Going? | Robustness of pinwheel stabilization by long-range interactions
+dc0.json 0 []
+dc1.json 19 ['10.48550/arxiv.2612.45509', '10.5281/zenodo.25610207', '10.5281/zenodo.25610209', '10.5281/zenodo.25515690', '10.5281/zenodo.25515688', '10.5281/zenodo.25404396', '10.5281/zenodo.25471237', '10.5281/zenodo.25404397', '10.5281/zenodo.25315527', '10.5281/zenodo.25315526', '10.5281/zenodo.24809160', '10.5281/zenodo.24913865', '10.5281/zenodo.24913866', '10.48550/arxiv.2607.28574', '10.4230/lipics.isaac.2026.45', '10.48550/arxiv.2612.00099', '10.4230/lipics.esa.2026.83', '10.48550/arxiv.2510.06533', '10.48550/arxiv.2604.13974']
+dc2.json 0 []
+dc3.json 0 []
+zen0.json 0 []
+zen1.json 6 [25610209, 25471237, 23222125, 25515690, 24913866, 25315527]
+cite8 0 []
+zen3.json 0 []
+OpenCitations [] DataCite cited-by count 0
+LTS query, upstream solved-as-of, total, distinct IDs, filtered hits
+2612.45509 2026-12-30T05:35:17.166Z 153 153 []
+pinwheel 2026-12-30T05:35:17.166Z 2 2 [('pinwheel-squares-binary', 'Is there a perfect square whose binary digits fill a square grid with quarter-turn symmetry?')]
+pinwheel covering 2026-12-30T05:35:17.166Z 1 1 []
+Aarav Jalan 2026-12-30T05:35:17.166Z 0 0 []
+densest unschedulable 2026-12-30T05:35:17.166Z 32 32 []
+discretized point patrolling 2026-12-30T05:35:17.166Z 2137 2137 []
+ruler instance 2026-12-30T05:35:17.166Z 1108 1108 []
+Sitemaps, location count, matching URL count
+lumi.xml 1732 0
+hex-index.xml 7 0
+hex0.xml 4 0
+hex1.xml 38 0
+hex2.xml 569 0
+hex3.xml 1432 0
+hex4.xml 4926 0
+hex5.xml 4887 0
+hex6.xml 1961 0
+wrs-sitemap 15210 0
+lumi.html A to Z Index of all papers Every paper in the Luminary Research Archive, in title order, linked to its latest edition. papers 855 A B C D E F G H I J K L M N
+lumi0.html Catalogue All Research Results for “2612.45509”. Search terms Search entries 0 Subjects All subjects Mathematics Computer Science Statistics Physics All subf
+lumi1.html Catalogue All Research Results for “pinwheel”. Search terms Search entries 0 Subjects All subjects Mathematics Computer Science Statistics Physics All subfie
+lumi2.html Catalogue All Research Results for “pinwheel covering”. Search terms Search entries 0 Subjects All subjects Mathematics Computer Science Statistics Physics A
+lumi3.html Catalogue All Research Results for “Aarav Jalan”. Search terms Search entries 0 Subjects All subjects Mathematics Computer Science Statistics Physics All sub
+lumi4.html Catalogue All Research Results for “densest unschedulable”. Search terms Search entries 0 Subjects All subjects Mathematics Computer Science Statistics Physi
+lumi5.html Catalogue All Research Results for “discretized point patrolling”. Search terms Search entries 0 Subjects All subjects Mathematics Computer Science Statistic
+lumi6.html Catalogue All Research Results for “ruler instance”. Search terms Search entries 0 Subjects All subjects Mathematics Computer Science Statistics Physics All
+hex0.html Browse Search results Browse the Hexagon catalog. Search Hexagon ⌕ Search Advanced search Matching works 0 works Show 10 50 100 No works match those fields.
+hex1.html Browse Search results Browse the Hexagon catalog. Search Hexagon ⌕ Search Advanced search Matching works 3 works Show 10 50 100 hexagon: 2612.05472 v 1 math.
+hex2.html Browse Search results Browse the Hexagon catalog. Search Hexagon ⌕ Search Advanced search Matching works 0 works Show 10 50 100 No works match those fields.
+hex3.html Browse Search results Browse the Hexagon catalog. Search Hexagon ⌕ Search Advanced search Matching works 0 works Show 10 50 100 No works match those fields.
+hex4.html Browse Search results Browse the Hexagon catalog. Search Hexagon ⌕ Search Advanced search Matching works 0 works Show 10 50 100 No works match those fields.
+hex5.html Browse Search results Browse the Hexagon catalog. Search Hexagon ⌕ Search Advanced search Matching works 0 works Show 10 50 100 No works match those fields.
+hex6.html Browse Search results Browse the Hexagon catalog. Search Hexagon ⌕ Search Advanced search Matching works 0 works Show 10 50 100 No works match those fields.
+WRS catalog vs. full text
+works 14045 versions 14239 text records 14237
+extra metadata WRS-P002664 Linear cube stability from one-dimensional projection extensions
+extra metadata WRS-P002045 Polynomial recurrences for two balanced prefix-excursion families
+2612 45509 0 []
+45509 0 []
+jalan 1 [('WRS-P003452-v1', 'Sharp density thresholds for covering pinwheel schedules')]
+pinwheel 5 [('WRS-P003450-v1', 'Entropy of L-tromino tilings with boundaries, symmetry and defects'), ('WRS-P003452-v1', 'Sharp density thresholds for covering pinwheel schedules'), ('WRS-P006628-v1', 'Uniform additive graph models for round spheres of every radius'), ('WRS-P006693-v1', 'No stretched-exponential quantum memory for two pinwheel cored-product families under a fixed-temperature X/Z Davies bath'), ('WRS-P007583-v1', 'Defect one and Pell residual bounds for four-piece hexagon dissections')]
+pinwheel ruler 0 []
+ruler unschedulable 0 []
+densest unschedulable 0 []
+pinwheel failing 0 []
+patrolling 1 [('WRS-P012959-v1', 'Three robbers, path extensions and the threshold for all but two damaged vertices')]
+GH query counts
+repos0.json 0
+repos1.json 4
+repos2.json 0
+repos3.json 1
+repos4.json 0
+repos5.json 0
+code0.json 0
+code1.json 0
+code2.json 75
+code3.json 4
+code4.json 0
+code5.json 9
+code6.json 3
+code7.json 0
+code8.json 0
+code9.json 0
+keyword0.json 0
+keyword1.json 0
+keyword2.json 0
+keyword3.json 6
+aft-prs-extra.json 0
+ana-prs-extra.json 0
+bk-prs-extra.json 0
+inf-prs-extra.json 0
+s13-prs-extra.json 0
+spark-prs-extra.json 0
+lefttosolve2-pr0.json 0
+lefttosolve2-pr1.json 3
+lefttosolve2-pr2.json 79
+lefttosolve2-pr3.json 0
+the-omega-institute-issue0.json 0
+the-omega-institute-issue1.json 5
+the-omega-institute-issue2.json 82
+the-omega-institute-issue3.json 1
+the-omega-institute-pr0.json 0
+the-omega-institute-pr1.json 3
+the-omega-institute-pr2.json 100
+the-omega-institute-pr3.json 0
+tt-broad.json 153
+global-issues.json 0
+repo-id-readmes.json 0
+repo-readmes.json 8
+Fresh snapshots and changed-tree counts
+bk c5c2fdf27e76aa1844207aceb5db3a2803595c25 78579 120 changed
+inf d7e92439b6fb8c9481bccb9bfbcd2bc757edcf7d 4042 3 changed
+s13 1fc998e5e07756836da964278843076947079d52 26164 33 changed
+ana 4489536cfd2b861c784489a49f5b81e938f0051b 213 0 unchanged
+spark 35f5611121d81fca7a1a5d15939bd70eacdbb424 29413 0 unchanged
+aft 8a38053f7f9ee1b12ba6527bc95718fb3f1aa0c5 45758 115 unchanged
+oma 6033ae6a187ed782217bde2043619c60083a1b9b 269043 2 changed
+tt 9099defb5fe45f4ada7e203a02972f39c2424beb 136141 38 changed
+isj 9e5edb81b7e4ffb5382e26c7323ea947caa4c9d4 12823 9 unchanged
+isl 6923c6a007ced06c223a46aab54a821712c59ce8 26979 0 unchanged
+mz 8070e50d2671485bd1d7537eb3295ee7abfeba16 66 0 unchanged
+aftmain 6c8c181675e7841d897a1604affbea890425fafd 30745 64 unchanged
+ana-09ef548b0-Forty_Conjectures-README.md 40 rows
+ana-4489536cf-Forty_Conjectures-README.md 32 rows
+ana-Forty_Conjectures-README.md 32 rows
+ana-a3d9bac3a-Forty_Conjectures-README.md 32 rows
+ana-ebc5d0c66-Fifty_Conjectures-README.md 27 rows
+Anaxia bodies, path patches and main/branch maps clear
+GH/Zenodo identity 24b1818da2cce647cc80584cca28d4b655abe36e387701e017edcadbaffe000e
+aftmain-platform_web_blog_2026-12-04-op-2742.json matches pinned True
+early-2026-12-04-op-2742.json matches pinned True
+No OEIS identifier in either primary TeX
+c75_jalan_pinwheel_agents ruler.log 387 no diagnostics
+c75_jalan_pinwheel_agents tectonic.log 6 no diagnostics
+replay ruler.log 387 no diagnostics
+replay tectonic.log 6 no diagnostics
+six page images match
+bookkeeping PASS

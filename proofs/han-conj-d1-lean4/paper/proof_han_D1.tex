@@ -1,0 +1,361 @@
+\documentclass[a4paper,12pt]{article}
+\usepackage[margin=25mm,top=24mm,bottom=24mm,headheight=15pt,headsep=14pt,footskip=27pt]{geometry}
+\usepackage{amsmath,amssymb,booktabs,xcolor,fancyhdr}
+\definecolor{navy}{HTML}{182E45}
+\definecolor{accent}{HTML}{006459}
+\definecolor{tint}{HTML}{EAF5F2}
+\definecolor{muted}{HTML}{486173}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\F}{\mathbb F_2}
+\newcommand{\R}{\Z/16\Z}
+\newcommand{\tr}{\mathsf T}
+\newcommand{\lead}[1]{\textbf{\color{navy}#1.}\enspace}
+\newcommand{\topic}[2]{\noindent{\sffamily\color{accent}\bfseries #1}\quad
+ {\sffamily\color{navy}\Large\bfseries #2}\par\vspace{3pt}}
+\newcommand{\key}[1]{\par\smallskip\noindent\colorbox{tint}{%
+ \parbox{\dimexpr\linewidth-2\fboxsep\relax}{\centering\color{navy}#1}}\par\smallskip}
+\newcommand{\ind}[1]{[\,#1\,]}
+\newcommand{\bmodfour}{\pmod 4}
+\newcommand{\bs}{\mathcal B}
+\newcommand{\as}{\mathcal A}
+\newcommand{\form}{\mathcal M}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\fboxsep}{7pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\color{accent}\footnotesize\bfseries BINARY MAHLER PRODUCTS}
+\fancyhead[R]{\sffamily\color{muted}\footnotesize The shifted Hankel form}
+\fancyfoot[L]{\sffamily\color{muted}\footnotesize Han's Conjecture 2.8\enspace / \enspace Family I}
+\fancyfoot[R]{\sffamily\color{accent}\small\bfseries\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\raggedbottom
+\begin{document}
+{\sffamily\bfseries\color{navy}\LARGE The period-eight valuation of shifted\\[3pt]
+Hankel determinants in Han's family I\par}
+\vspace{4pt}
+For $\rho\in\Z[x]$ with $\rho(0)=1$, define
+\[
+ G(x)=\prod_{k\ge0}\rho(x^{2^k})=\sum_{i\ge0}g_i x^i,\qquad
+ f(x)=\frac{G(x)-1}{x},\qquad H_n=\det(g_{i+j+1})_{0\le i,j<n}.
+\]
+We prove Conjecture 2.8 of Han [1]. The argument uses a basis of monic
+polynomials in groups of four. One entry of the Schur complement changes
+from $0$ to $8$ modulo $16$ in every other group. This change accounts
+for the two occurrences of $E(n)=3$ in each period.
+
+\key{\textbf{Theorem.}\enspace Suppose $[x]\rho=0$ and
+$\rho\equiv 1-3x^2+4x^3\pmod {64}$ coefficientwise.\\[4pt]
+Then $H_n=0$ exactly when $n=1$. For $n\ge2$ we have
+$\nu_2(H_n)=2n-4+E(n)$, where\\[3pt]
+$\displaystyle
+\begin{array}{c|cccccccc}
+n\bmod8&0&1&2&3&4&5&6&7\\ \hline
+E(n)&2&3&0&1&2&1&0&3
+\end{array}$}
+
+\topic{1}{Coefficients and first differences}
+The factors of the product tend to $1$ in the coefficientwise topology, since
+the nonconstant part of factor $k$ has order at least $2^k$. In each degree the finite products stabilize,
+including along the directed set of finite subsets of $\mathbb N$. Thus
+$G$ exists coefficientwise, $g_0=1$, and splitting off the first factor gives
+$G(x)=\rho(x)G(x^2)$. In particular $g_1=0$ exactly.
+
+Put $g_{-1}=0$. For $i\ge0$, reduction of this equation gives
+\begin{equation}
+ g_{2i+1}\equiv4g_{i-1},\qquad
+ g_{2i+2}\equiv g_{i+1}-3g_i\pmod {64}.
+ \tag{1}
+\end{equation}
+Odd coefficients vanish modulo $4$, and every even coefficient is $1$
+modulo $4$ by induction in (1). We can therefore define integer sequences by
+\[
+ \ell_i=\frac{g_{i+1}-g_{i-1}}4,\qquad
+ a_i=\ell_{i+2},\qquad b_i=a_{i+2}-a_i.
+\]
+Write $u_i=g_i-g_{i-1}$, so $u_i\equiv(-1)^i\bmod 4$. Equation (1) gives
+\begin{equation}
+ a_{2i}\equiv u_i,\qquad
+ \ell_{2i+1}\equiv \ell_i-u_i\pmod {16}.
+ \tag{2}
+\end{equation}
+For the first identity subtract the two odd coefficients $g_{2i+3}$ and
+$g_{2i+1}$ and divide by $4$. For the second, use the difference of the
+two even coefficients, with $g_0=1$ when $i=0$. All higher coefficients
+of $\rho$ have now been accounted for by the congruence in (1).
+
+\newpage
+\topic{2}{Extracting the power of four}
+For a sequence $c$, let its moment functional on $\Z[t]$ send $t^i$ to
+$c_i$. Use $\mathcal H,\as,\bs$ for the moments of $g_{i+1},a_i,b_i$,
+respectively. With $W=t^2-1$ we have the exact relations
+\[
+ \mathcal H(Wp)=4\as(p),\qquad \as(Wp)=\bs(p).
+\]
+Set $N=n-2$. Take any monic polynomials $p_i(t)$ of successive degrees
+$i=0,\ldots,N-1$. Passing to $1,t,Wp_0,\ldots,Wp_{N-1}$ in both
+variables preserves the determinant, since the change of basis is unit
+triangular. Define
+\[
+ P=\begin{pmatrix}0&g_2\\ g_2&g_3\end{pmatrix},\qquad
+ U_{ik}=\as(t^kp_i)\quad (k=0,1),\qquad V_{ij}=\bs(p_i p_j).
+\]
+Extracting $4$ from each of the last $N$ columns gives
+\[
+ H_n=4^N D_N,\qquad
+ D_N=\det\begin{pmatrix}P&U^{\tr}\\4U&V\end{pmatrix}\in\Z.
+\]
+In $R=\R$ the entries $g_2,g_3$ are $-3,4$. Therefore
+$\det P=7$ and $P^{-1}=\left(\begin{smallmatrix}12&5\\5&0\end{smallmatrix}\right)$
+in $R$. Taking the Schur complement of $P$ gives
+\begin{equation}
+ \begin{aligned}
+ D_N&\equiv 7\det(\form(p_i,p_j))_{i,j<N}\pmod {16},\\
+ \form(p,q)&=\bs(pq)-4\bigl(\as(p)\as(tq)+\as(tp)\as(q)\bigr).
+ \end{aligned}
+ \tag{3}
+\end{equation}
+Here and below, we evaluate $\form$ in $R$.
+
+\lead{Even and odd moments}
+Introduce a second indeterminate $y$, the polynomial $T=y^2-y$, and
+functionals on $\Z[y]$ given by
+\[
+ L(y^i)=\ell_i,\qquad m(y^i)=b_{2i},\qquad d(y^i)=b_{2i+1}.
+\]
+Thus $m(p)=\bs(p(t^2))$ and $d(p)=\bs(t p(t^2))$.
+We will use the following congruences in (3).
+\begin{align}
+ \as(p(t^2))&\equiv p(-1),&
+ m(p)&\equiv 2p(-1)\bmod 4, \notag\\
+ d(p)&\equiv L(Tp)+2p(-1)\bmod 4, \notag\\
+ m(Tp)&\equiv 4\bigl(L(Tp)-2L(yp)-p(-1)\bigr)\bmod 16. \tag{4}
+\end{align}
+The first formula is taken modulo $4$. To verify them, take $p=y^i$.
+By (2), $b_{2i}\equiv u_{i+1}-u_i\bmod 16$, and $b_{2i+1}$ is congruent
+to $\ell_{i+2}-\ell_{i+1}-u_{i+2}+u_{i+1}$. Finally,
+\[
+ u_{i+3}-2u_{i+2}+u_{i+1}
+ =4(\ell_{i+2}-3\ell_{i+1}+u_{i+1}).
+\]
+Reducing $u_{i+1}$ modulo $4$ proves the last formula.
+
+\newpage
+\topic{3}{A moment recurrence modulo four}
+In this section all identities are in $\Z/4\Z$. Write $Fp=p(y^2)$.
+Equation (2) and $\ell_0=0$ give
+\[
+ L(Fp)=p(0)-p(-1),\qquad L(yFp)=L(p)-p(-1).
+\]
+For $A_k=L(T^k)$, $B_k=L(yT^k)$ and $\delta_k=\ind{k=0}$ we claim
+\begin{equation}
+ \begin{aligned}
+ A_{2k}&=0,& B_{2k}&=A_k-\delta_k,\\
+ A_{2k+1}&=A_k+2\delta_k,& 2B_k&=A_k+2\delta_k.
+ \end{aligned}\tag{5}
+\end{equation}
+
+\lead{Derivation}
+Since $F T=T^2+2yT$, binomial expansion gives
+$F(T^k)=T^{2k}+2k y T^{2k-1}$, with the second term omitted at $k=0$.
+Multiplying this formula successively by $1,y-1,T,yT$ and applying $L$ yields
+\begin{align*}
+ A_{2k}+2kB_{2k-1}&=\delta_k-2^k,\\
+ B_{2k}-A_{2k}+2kA_{2k}&=A_k-\delta_k,\\
+ A_{2k+1}+2kB_{2k}&=2\cdot 2^k-A_k,\\
+ 2B_{2k+1}&=2B_k .
+\end{align*}
+In the last line we have doubled the identity. For instance,
+$L(yT Fp)=L(y F(yp))-L(F(yp))=L(yp)$, and the factor $2$
+removes the correction in the expansion.
+
+\lead{Parity and cancellation}
+The first and third lines show inductively that every $A_k$ is even.
+The second line then gives $2B_{2k}=2\delta_k$. We now evaluate
+$2kB_{2k-1}$ in the first line. For $k=1$ it equals $2B_0=2$.
+For positive even $k$ it vanishes. For odd $k>1$ we have
+$2B_{2k-1}=2B_{k-1}=0$, since $k-1$ is positive and even.
+These facts give $A_{2k}=0$ in all cases, including $k=0$.
+
+The second line now gives $B_{2k}=A_k-\delta_k$. Because
+$2kB_{2k}=2k\delta_k=0$ and $-A_k=A_k$, the third line gives
+$A_{2k+1}=A_k+2\delta_k$. Finally $2B_k=A_k+2\delta_k$ follows
+by induction from $2B_{2k}=2\delta_k$ and $2B_{2k+1}=2B_k$.
+
+\lead{The binary functional}
+Define $J(p)=L(yTp)\bmod 2$. Since $J(T^k)$ is the parity of $B_{k+1}$,
+the formulas above imply
+\key{$\displaystyle J(1)=1,\qquad J(T^{2k+1})=0,\qquad J(T^{2k+2})=J(T^k).$}
+In particular $J(T^2 p^2)=J(p)$ for $p\in\Z[T]$, by squaring in
+characteristic two.
+
+\newpage
+\topic{4}{Orthogonality and the diagonal}
+Define polynomials in $T$ by $Q_{-1}=0$, $Q_0=1$ and
+$Q_{j+1}=TQ_j+Q_{j-1}$ for $j\ge0$. Each $Q_j$ is monic in $y$ of
+degree $2j$ and has only powers $T^k$ with $k\equiv j\bmod 2$. Thus
+$Q_j(-1)\equiv\ind{j\text{ even}}\bmod 2$ since $T(-1)=2$.
+
+\lead{Orthogonality}
+The recurrence gives the doubling identities
+\[
+ Q_{2i}=Q_i^2+Q_{i-1}^2,\qquad
+ Q_{2i+1}=TQ_i^2+2Q_iQ_{i-1}.
+\]
+Both follow together by induction, starting at $i=0$. Hence
+$J(Q_{2i+1})=0$ and
+\[
+ J(Q_{2i+2})=J(TQ_{2i+1})+J(Q_{2i})=J(Q_i)+J(Q_{2i}).
+\]
+With $J(1)=1$, strong induction gives $J(Q_i)=\ind{i=0}$. It follows that
+\begin{equation}
+ J(Q_iQ_j)=\ind{i=j},\qquad
+ J(TQ_iQ_j)=\ind{i+1=j}\quad(i<j).
+ \tag{6}
+\end{equation}
+Indeed, for $1\le i\le j$, move the factor $T$ from
+$Q_i=TQ_{i-1}+Q_{i-2}$ to $Q_j$ and use $TQ_j=Q_{j+1}-Q_{j-1}$.
+Induction on $i$ proves the first equality, with $Q_{-1}=0$. Moving $T$
+onto $Q_i$ then proves the second.
+
+\lead{Two consequences of the moment recurrence}
+For $p\in\Z[T]$, equations (4) and (5) give
+\begin{align}
+ d(p)&\equiv2J(p)+2p(-1)\pmod4,&
+ d(yp)&\equiv J(p)\pmod2. \tag{7}
+\end{align}
+Here $2J$ takes values in $\{0,2\}\bmod4$. On a power $T^k$ the
+first identity uses $A_{k+1}=2B_{k+1}$. If $p$ contains only odd powers
+of $T$, the second congruence strengthens to
+\[
+ d(yp)\equiv 2J(Tp)\pmod 4.
+\]
+For $p=T^{2k+1}$ its left side reduces to $B_{2k+2}=A_{k+1}$,
+and $J(T^{2k+2})=J(T^k)$ proves the assertion.
+
+\lead{The diagonal modulo sixteen}
+By (4),
+\[
+ m(T^{k+1})\equiv4(A_{k+1}-2B_k-2^k)\pmod {16}.
+\]
+This is divisible by $8$ for $k\ge1$. For $k=4h+1$ it vanishes modulo
+$16$, since $A_{4h+2}=0$ and $2B_{4h+1}=2B_{2h}=2\delta_h$.
+Thus $m(Q_j^2)=0$ in $R$ for odd $j$. Indeed, squares of odd powers
+of $T$ have exponent $4h+2$, and their cross terms have a factor $2$
+and exponent at least $2$.
+
+\newpage
+\topic{5}{The Schur correction in odd blocks}
+Choose $p_{4i+k}=t^k Q_i(t^2)$ for $0\le k<4$, where $Q_i(t^2)$
+means substitution $y=t^2$. These are monic of the required degrees.
+Write $M_{ik,jl}=\form(p_{4i+k},p_{4j+l})$. By (3), modulo $4$ this
+entry equals $m(y^a Q_i Q_j)$ if $k+l=2a$ and $d(y^a Q_i Q_j)$ if
+$k+l=2a+1$. It follows from (4), (6) and (7) that
+\begin{align}
+ M_{ik,jl}&\equiv\ind{i=j}\ind{k+l\in\{3,5\}}\pmod2,\tag{8}\\
+ M_{ik,jl}&\equiv 2\ind{i,j\text{ both even}}\pmod4
+       &&(k+l\text{ even}),\notag\\
+ M_{i1,j0}&\equiv 2\ind{i=j}+2\ind{i,j\text{ both even}}\pmod4,\notag\\
+ M_{i3,j0}&\equiv 2\ind{i+1=j}\pmod4
+       &&(i<j,\ i\text{ even},\ j\text{ odd}).\tag{9}
+\end{align}
+The case $k+l=5$ uses $y^2=T+y$ and $d(TQ_iQ_j)\equiv0\bmod2$.
+For odd $j$, the preceding diagonal calculation also gives
+$M_{j0,j0}=0$ in $R$, because the correction in (3) is a multiple of
+$8\as(Q_j(t^2))$ and this last moment is even.
+
+\lead{Elimination}
+Let $A$ be the matrix of the first $j$ complete blocks. By (8), modulo $2$ the
+matrix $A$ is block diagonal with identical blocks $K$, where
+\[
+ K=\begin{pmatrix}
+ 0&0&0&1\\
+ 0&0&1&0\\
+ 0&1&0&1\\
+ 1&0&1&0
+ \end{pmatrix},\qquad
+ K\begin{pmatrix}z\\0\\0\\0\end{pmatrix}
+ =\begin{pmatrix}0\\0\\0\\z\end{pmatrix}.
+\]
+Reversing the columns makes $K$ unit triangular. Hence $A$ has odd
+determinant and is invertible in $R$. Write $C$ for the four cross columns
+and $D$ for the diagonal block at index $j$. The Schur complement is
+$S=D-C^{\tr}A^{-1}C$. Its correction term is divisible by $4$ since
+every entry of $C$ is even. Thus
+$S_{kl}\equiv M_{jk,jl}\bmod 4$. We need $S_{00}$ more precisely for odd $j$.
+
+Write $c_{ik}=M_{ik,j0}$ for $i<j$ and define the even vector $w$ by
+$w_{i0}=c_{i3}$ and $w_{ik}=0$ for $k>0$. Equations (8) and (9) give
+$Aw\equiv c\bmod 4$. Indeed, $c_{ik}$ vanishes modulo $4$ for $k<3$. The displayed action of $K$ then gives
+the desired congruence, since $w$ is even.
+For $u=c-Aw$, symmetry gives
+\[
+ c^{\tr}A^{-1}c=w^{\tr}Aw+2w^{\tr}u+u^{\tr}A^{-1}u=w^{\tr}Aw
+ \quad\text{in }R,
+\]
+because $u$ is divisible by $4$. In $w^{\tr}Aw$ we need only the residues
+of $A_{i0,h0}$ modulo $4$. They are $2$ for even $i,h$ and $0$ otherwise.
+Among even $i<j$ only $w_{j-1,0}$ is nonzero modulo $4$, by (9), and it
+is $2$ modulo $4$. Consequently
+\key{$\displaystyle c^{\tr}A^{-1}c=2\cdot 2^2=8,\qquad S_{00}=0-8=8\quad
+  \text{in }R\text{ for every odd }j.$}
+
+\newpage
+\topic{6}{The four leading corners}
+Write $N=4j+a$ with $0\le a<4$. The determinant in (3) equals
+$\det A$ times the leading determinant of size $a$ of $S$. This follows
+by restricting the cross columns to the first $a$ coordinates of the new
+block. Both $7$ and $\det A$ are odd, so they preserve the exact
+valuation whenever the residue has valuation below $4$.
+
+Write the leading three rows and columns of $S$ as
+\[
+ \begin{pmatrix}
+ b&c&d\\ c&e&u\\ d&u&v
+ \end{pmatrix}.
+\]
+The entry $u$ is odd by (8). By (9) and the Schur correction, the
+remaining entries have the residues shown below.
+\[
+ \begin{array}{c|ccc}
+ & b & c & d,e,v\\ \hline
+ j\text{ even}& 2\bmod4 & 0\bmod4 & 2\bmod4\\
+ j\text{ odd}& 8\bmod16 & 2\bmod4 & 0\bmod4
+ \end{array}
+\]
+The corner of size zero has determinant $1$, and the first entry gives
+the result for size one. For size two, $be-c^2$ is $4$ modulo $8$ in
+both cases. For size three the determinant is
+\[
+ bev-bu^2-c^2v+2cdu-d^2e .
+\]
+For even $j$ only $-bu^2$ survives modulo $4$, giving $2$. For odd $j$
+only $-bu^2$ survives modulo $16$, giving $8$. In particular the two
+mixed terms together vanish modulo $16$ because $2cdu$ has factors
+$2$, $2$ and $4$.
+
+\key{$\displaystyle
+ \begin{array}{c|cccc}
+ \nu_2(D_{4j+a}) & a=0 & a=1 & a=2 & a=3\\ \hline
+ j\text{ even}&0&1&2&1\\
+ j\text{ odd}&0&3&2&3
+ \end{array}$}
+
+Since $n=2+4j+a$, reading this table in order of $n\bmod 8$ gives
+$2,3,0,1,2,1,0,3$. Multiplication by $4^N$ supplies the term $2n-4$.
+All of the normalized residues are nonzero modulo $16$, so $H_n\ne0$
+for every $n\ge2$. Finally $H_0=1$ and $H_1=g_1=0$.
+\hfill$\square$
+
+\medskip
+\lead{Formal verification}
+The accompanying file \texttt{Solution\_Full.lean} proves coefficientwise
+convergence, the shift identity and the theorem in Lean 4.33.1 with
+Mathlib. The public theorem is \texttt{HanD1.han\_D1}.
+
+\smallskip
+{\raggedright\small\color{muted}
+[1] Guo-Niu Han, \emph{Nonvanishing of the Hankel determinants of Mahler products},
+arXiv:2612.42464v1 (2026), Part D and Conjecture 2.8. See also the author's
+29 December 2026 version, p.~274.\par}
+\end{document}

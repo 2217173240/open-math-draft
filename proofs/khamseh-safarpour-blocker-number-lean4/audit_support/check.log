@@ -1,0 +1,21 @@
+paper-only rho=3, X=Y={0,1,2}, Z=J={3,4,5}: d=3 w=2 for every representative, M=18
+irrational feasible primal and rational dual agree at 27 support 108 of 220 blockers
+balanced k=3 b 6 extra-list multisets 5005 uncolourable 0
+balanced k=3 b 7 extra-list multisets 11440 uncolourable 1
+proper subset vs reversed/intersection, redundant blockers, repeats, external colour and relabelling checked
+k=2 boundary (outside target), then k=3..10, each terminal as common clique list
+2 optimum 3
+3 optimum 7
+4 optimum 9
+5 optimum 16
+6 optimum 19
+7 optimum 29
+8 optimum 33
+9 optimum 46
+10 optimum 51
+k=4 different rows equal to different terminal lists give strict inequality
+k 3 tested 349 weighted 862 palette sizes 3 to 12 with exterior clique colours 489 {'infeasible': 311, 'sharp': 9, 'strict-forced': 461, 'strict-greedy': 72, 'strict-rational': 9}
+sharp (vertex masks, terminal orbit multiplier) [((7, 26, 28, 28), 3), ((7, 28, 26, 28), 3), ((28, 11, 19, 28), 3)]
+k 4 tested 186667 weighted 507549 palette sizes 4 to 20 with exterior clique colours 446634 {'infeasible': 209594, 'sharp': 3, 'strict-forced': 294174, 'strict-greedy': 3778}
+sharp (vertex masks, terminal orbit multiplier) [((15, 51, 60, 60, 60), 1), ((15, 60, 51, 60, 60), 1), ((60, 15, 51, 60, 60), 1)]
+PASS

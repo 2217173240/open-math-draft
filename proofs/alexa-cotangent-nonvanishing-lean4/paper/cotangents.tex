@@ -1,0 +1,296 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[top=24mm,bottom=24mm,left=24mm,right=24mm,headheight=15pt,headsep=8mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,xcolor}
+\definecolor{ink}{HTML}{183750}
+\definecolor{teal}{HTML}{006961}
+\definecolor{rust}{HTML}{99401C}
+\definecolor{pale}{HTML}{E9F5F1}
+\definecolor{guide}{HTML}{7995A5}
+\pagestyle{myheadings}
+\markright{\small\textcolor{ink}{SIGNED COTANGENTS}\qquad\textcolor{teal}{\textit{The two fixed points of a quadrilateral}}}
+\setlength\parindent{0pt}
+\setlength\parskip{5pt plus 1pt minus 1pt}
+\setlength\emergencystretch{1em}
+\linespread{1.04}
+\raggedbottom
+\newcommand{\heading}[2]{\par{\Large\bfseries\color{ink}#1\quad #2\par}
+  \vspace{2pt}{\color{teal}\hrule height .7pt}\vspace{5pt}}
+\newcommand{\lead}[1]{\textcolor{ink}{\textbf{#1}}\enspace}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\tri}[3]{\Delta(#1,#2,#3)}
+\newcommand{\ip}[2]{#1\mathbin{\cdot}#2}
+\newcommand{\linepiece}[6]{\qbezier(#1,#2)(#3,#4)(#5,#6)}
+\begin{document}
+\thispagestyle{plain}
+{\small\bfseries\color{teal} PLANE GEOMETRY\qquad REMARK 1 OF MARC ALEXA}\par
+\vspace{4pt}
+{\color{ink}\LARGE\bfseries Signed cotangents at the two fixed points\\[3pt]
+of a quadrilateral\par}
+\vspace{4pt}{\color{teal}\hrule height 1pt}\vspace{5pt}
+
+At either finite fixed point of the M\"obius map exchanging opposite vertices, the
+signed cotangent sum of a simple quadrilateral cannot vanish wherever it is defined.
+We prove a sign formula that also detects what happens on an edge line. The proof
+uses two triangles on one diagonal and a planar Gram identity.
+
+\lead{The fan.}
+Take four distinct finite complex numbers $z_0,z_1,z_2,z_3$ in boundary order.
+Simplicity means that each pair of opposite closed sides is disjoint. This also
+excludes overlap between adjacent sides, since then one outer endpoint would lie
+on the other side. A straight angle is allowed. Use either orientation, with
+indices modulo four. Set
+\[
+ [u,w]=\operatorname{Im}(\bar u w),\quad
+ \ip{u}{w}=\operatorname{Re}(\bar u w),\quad
+ \tri{a}{b}{c}=[b-a,c-a].
+\]
+For a finite point $v$, let $s_i=z_i-v$, $e_i=z_{i+1}-z_i$,
+$t_i=[s_i,s_{i+1}]$ and $L_i=|e_i|^2$. The signed area of fan triangle $i$
+is $A_i=t_i/2$. The double area $S=\sum_i t_i=\sum_i[z_i,z_{i+1}]$ is
+independent of $v$. The two signed half-cotangents contributed to the spokes
+by triangle $i$ add to
+\[
+ \frac{\ip{e_i}{s_{i+1}}-\ip{e_i}{s_i}}{2t_i}=\frac{L_i}{2t_i}.
+\]
+Indeed, the two angle numerators are dot products of the sides at the two base
+vertices, with the same oriented double area in the denominators. Thus Alexa's
+sum is $\ell(v)=\sum_i L_i/(4A_i)$. Define, even at a collapsed triangle,
+\[
+ P=\prod_i t_i,\qquad N=\sum_i L_i\prod_{j\ne i} t_j .
+\]
+\begingroup\setlength\fboxsep{9pt}%
+\noindent\colorbox{pale}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep-4pt\relax}
+\textbf{\color{teal}Theorem.}
+For a simple quadrilateral and any finite fixed point $v$ of the opposite-corner
+involution, $SN>0$. If $P\ne0$, then
+\[
+    2P\,\ell(v)=N,\qquad \sgn\ell(v)=\sgn(SP).
+\]
+If $P=0$, exactly one fan area vanishes and the sum has a genuine pole.
+\end{minipage}}\endgroup
+
+\lead{Interpretation.}
+For counterclockwise input the sign is the sign of the product of the four signed
+areas. Reversing the order negates $S,N,\ell$ and preserves $P$. The kernel in Alexa's convention is
+the set where all $A_i>0$. There $\ell>0$ term by term. Outside it the sign can
+change, even for a strictly convex quadrilateral.
+
+To see the role of $\ell$, fix the four vertex values and vary the value $u$ at
+$v$. The affine basis function on triangle $i$ that is one at $v$ and zero at
+both base vertices has gradient of length $|e_i|/|t_i|$, the reciprocal altitude.
+Its contribution to the coefficient of $u^2$ in the signed Dirichlet energy is
+$A_i L_i/t_i^2=L_i/(2t_i)$. Hence this coefficient is $\ell$. The theorem
+ensures a unique stationary value in $u$ on every regular fan at a fixed point.
+When $\ell<0$ it is a maximum.
+
+\newpage
+\heading{1}{The fixed point and a usable diagonal}
+
+\lead{The map.}
+Write $(a,b,c,d)=(z_0,z_1,z_2,z_3)$ in this section and define
+\[
+ K=b+d-a-c,\qquad L=bd-ac,\qquad M=bd(a+c)-ac(b+d).
+\]
+The opposite-corner map in Alexa's paper is
+\[
+ \sigma(z)=\frac{Lz-M}{Kz-L},\qquad
+ L^2-KM=(a-b)(b-c)(c-d)(d-a)\ne0.                    \tag{1}
+\]
+The fraction is Alexa's formula with the products collected. The second identity follows by expansion. For instance, $Ka-L=-(a-b)(a-d)$
+and $La-M=c(Ka-L)$. Exchanging $a,c$ preserves the coefficients, and cycling
+the vertices negates all three. This verifies all four images. The representing
+matrix squares to $(L^2-KM)I$, so the map is an involution. Any two such maps agree at four points, so composing one with the inverse
+of the other fixes four points. A nonidentity fractional linear map has at most
+two fixed points, by clearing the equation in homogeneous coordinates.
+This proves uniqueness.
+
+For $K\ne0$ there are two distinct finite roots of $K v^2-2Lv+M=0$ by (1).
+The pole $L/K$ is not a root. If $K=0$, the polygon is a parallelogram,
+$\sigma(z)=a+c-z$, and the two fixed points on the sphere are $(a+c)/2$ and
+infinity. The finite signed fan formula has no value at infinity.
+
+No fixed point is a vertex. In particular we may set $w_i=1/(z_i-v)$. Direct
+expansion gives
+\[
+  K v^2-2Lv+M
+    =s_1s_2s_3-s_0s_2s_3+s_0s_1s_3-s_0s_1s_2 .
+\]
+Dividing by $\prod_i s_i$ proves, in both directions, that for finite nonvertices
+\[
+       \sigma(v)=v\quad\Longleftrightarrow\quad w_0+w_2=w_1+w_3 .       \tag{2}
+\]
+No assumption of noncollinearity enters this step. In the reciprocal coordinate,
+the affine map $w\mapsto w_0+w_2-w$ swaps the opposite pairs. Conjugating back
+gives $\sigma$ by uniqueness. This also identifies the second fixed point from
+the first without choosing a branch of a square root.
+
+\lead{The two triangles.}
+Let $T_i=\tri{z_i}{z_{i+1}}{z_{i+2}}$. Cancellation gives
+$T_0+T_2=T_1+T_3=S$. We claim
+\[
+               T_0T_2>0\quad\text{or}\quad T_1T_3>0.                 \tag{3}
+\]
+In fact disjointness of $ab$ and $cd$ gives $T_0T_3>0$ or $T_2T_1>0$.
+Otherwise let $h=T_0-T_3=T_1-T_2$. When $h\ne0$ the identity
+\[
+   \frac{T_1a-T_2b}{h}=\frac{T_0d-T_3c}{h}
+\]
+follows by expanding the determinants. The coefficients on each side sum to one
+and are nonnegative by the two failed strict inequalities. This gives an intersection.
+When $h=0$, both products are squares, so all turns vanish. Four collinear points
+cannot form a simple polygon. At an extreme point the incident sides would overlap.
+
+Applying the same test to $bc$ and $da$ gives $T_1T_0>0$ or $T_3T_2>0$.
+Any choice of one conclusion from each test gives two same-sign pairs sharing a
+turn. The other two turns have the same strict sign, proving (3). This works even
+if the unused fourth turn is zero. Cycle the indices once if needed so $T_0T_2>0$.
+Both turns now have the sign of $S$.
+
+\newpage
+\heading{2}{A signed numerator from two opposite turns}
+
+\lead{Inversion.}
+Use (2) to write the four inverted points as
+\[
+   (p,q,r,s)=(p,p+a,p+a+b,p+b).
+\]
+Here $a,b$ now denote the two edge vectors. Put $R_z=|z|^2$ for a vector $z$,
+$H=R_pR_qR_rR_s>0$, and set
+\[
+\begin{gathered}
+ D=[a,b],\quad A=R_a,\quad B=R_b,\quad C=\ip{a}{b},\\
+ x=[p,b],\quad y=[a,p],\quad X=[r,b]=x+D,\quad Y=[a,r]=y+D,\\
+ G=A xX+B yY .
+\end{gathered}
+\]
+Since $s_i=\bar w_i/R_{w_i}$, multiplying $t_i$ and $L_i$ by
+$R_{w_i}R_{w_{i+1}}$ gives $-[w_i,w_{i+1}]$ and $|w_{i+1}-w_i|^2$,
+respectively. These two lists are $(y,-X,-Y,x)$ and $(A,B,A,B)$.
+Each term of $N$ uses all four scaling factors, whence
+\[
+ H^2 N=A xX(Y-y)+B yY(X-x)=D G.                            \tag{4}
+\]
+
+\lead{Turns.}
+Set $U=R_pR_qR_r T_0$ and $V=R_rR_sR_p T_2$. Then
+\[
+  U=X(\ip{p}{a})+y(\ip{r}{b}),\qquad
+  V=x(\ip{r}{a})+Y(\ip{p}{b}).                            \tag{5}
+\]
+Indeed, expanding the oriented triangle gives
+$U=yR_r-XR_p+[p,r]R_q$. Here $[p,r]=X-y-D$. Consequently
+\[
+ U=y(R_r-R_q)+X(R_q-R_p)-D R_q .
+\]
+Use $R_r-R_q=(r+q)\cdot b$ and $R_q-R_p=(q+p)\cdot a$.
+The extra terms cancel by $X a+y b=Dq$. This is an instance of
+\[
+                 Dz=[z,b]a+[a,z]b,                         \tag{6}
+\]
+which follows in Cartesian coordinates, even for $D=0$. Starting the same
+calculation at $r$ with edges $-a,-b$ proves the second formula in (5).
+
+For example, (6) yields $D(\ip{p}{a})=Ax+Cy$ and
+$D(\ip{r}{b})=CX+BY$. Substituting in (5) and grouping the terms of the sum
+by the vector in the dot product gives
+\[
+ U+V=2D(\ip{p}{r}),\qquad DU=G+2C Xy,\qquad DV=G+2C xY .
+\]
+In fact, the sum is $(Xa+Yb)\cdot p+(xa+yb)\cdot r$.
+By (3), $UV>0$, so $U+V\ne0$ and therefore $D\ne0$. This also excludes
+collinear inverted vertices without a separate circle argument. Multiplying the
+last two identities after subtracting $G$ yields
+\[
+       D G(U+V)=D^2UV+\bigl(G^2-4C^2 xXyY\bigr).            \tag{7}
+\]
+The bracket is nonnegative if $xXyY\le0$. Otherwise $AB=C^2+D^2$ by expansion,
+so the bracket is $(A xX-B yY)^2+4D^2 xXyY\ge0$. The first term on the right
+of (7) is strictly positive. Since $U+V$ and $S$ have the same sign, (4) gives
+$SN>0$. This proves the numerator claim without dividing by any fan area.
+
+\newpage
+\heading{3}{Poles and exact boundary checks}
+
+\lead{Domain.}
+If all $t_i\ne0$, clearing the four fractions gives $2P\ell=N$, proving
+the stated sign. Two vanishing $t_i$ would kill every term of $N$. Thus if
+$t_j=0$ it is the only zero, and the other three terms of $\ell$ are bounded
+near $v$. Since $t_j=[z_j-v,e_j]$ is affine with nonzero linear part and
+$L_j>0$, the term $L_j/(2t_j)$ has a simple pole transverse to that edge line.
+This completes the proof. \hfill$\square$
+
+\lead{One quadrilateral, two signs.}
+In the following examples take $v=0$ and $z_i=1/w_i$. Every listed quadruple
+of $w_i$ satisfies (2). For $w=(-1+2i,1+2i,1+4i,-1+4i)$ one obtains
+\[
+ (t_i)=\left(\frac4{25},-\frac2{85},-\frac8{289},-\frac2{85}\right),\qquad
+ (L_i)=\left(\frac4{25},\frac4{85},\frac4{289},\frac4{85}\right).
+\]
+\begin{minipage}[c]{.335\linewidth}
+\centering
+\setlength{\unitlength}{1pt}
+\begin{picture}(134,125)
+\color{guide}\linethickness{.6pt}
+\linepiece{14}{10}{39.5}{61}{65}{112}
+\linepiece{116}{10}{90.5}{61}{65}{112}
+\linepiece{80}{52}{72.5}{82}{65}{112}
+\linepiece{50}{52}{57.5}{82}{65}{112}
+\color{ink}\linethickness{1.2pt}
+\put(14,10){\line(1,0){102}}\put(50,52){\line(1,0){30}}
+\linepiece{14}{10}{32}{31}{50}{52}
+\linepiece{116}{10}{98}{31}{80}{52}
+\put(14,10){\circle*{3}}\put(116,10){\circle*{3}}
+\put(50,52){\circle*{3}}\put(80,52){\circle*{3}}
+\put(0,4){\small$z_0$}\put(120,4){\small$z_1$}
+\put(99,52){\small$z_2$}\put(22,52){\small$z_3$}
+\color{rust}\put(65,112){\circle*{5}}\put(71,110){\small$0$}
+\color{teal}\put(65,27){\circle*{5}}\put(71,24){\small$-i/3$}
+\end{picture}
+\end{minipage}\hfill
+\begin{minipage}[c]{.625\linewidth}
+The turns are $28/425,28/1445,28/1445,28/425$.
+The vertices lie on two horizontal bases with the same midpoint abscissa, so
+the polygon is strictly convex and counterclockwise. The exterior fixed point gives
+\[
+       2\ell(0)=1-2-\tfrac12-2=-\tfrac72 .
+\]
+In the reciprocal coordinate the involution is $w\mapsto p+r-w$. Its other
+fixed point in the original plane is $2/(p+r)=-i/3$. Direct substitution gives
+$\ell(-i/3)=28/5$. Reversal negates both sums.
+\end{minipage}
+
+\lead{What can fail.}
+The table gives double fan areas and the numerator from the defining formulas.
+The first two rows are strictly convex, with positive turns.
+\begin{center}\small
+\begin{tabular}{@{}llll@{}}
+\toprule
+Inverted corners $w$ & $(t_0,t_1,t_2,t_3)$ & $N$ & $\ell(0)$\\
+\midrule
+$i,1+i,1+2i,2i$ & $(1/2,-1/10,-1/10,0)$ & $1/800$ & pole\\
+$i,1+2i,1+3i,2i$ & $(1/5,-1/50,-1/20,0)$ & $1/20000$ & pole\\
+$i,2-i,3-i,1+i$ & $(2/5,-1/50,-1/5,-1/2)$ & $0$ & $0$\\
+$i,1+i,3+i,2+i$ & $(1/2,1/10,-1/50,-2/5)$ & $0$ & $0$\\
+\bottomrule
+\end{tabular}
+\end{center}
+In row two, assigning zero to division by zero gives the spurious value
+$(2-1-1+0)/2=0$. Rows three and four are crossed, with turn signs
+$(+,+,-,-)$ and $(+,-,-,+)$ respectively. Row three has $D=2$ and row four
+has collinear inverses. In general $D=0$ forces $N=0$ by (4). If the line of
+inverses passes through zero, every fan area vanishes.
+
+For a straight angle take $w=(-2-2i,-2-i,-3,-3-i)$. The turns are
+$(1/30,1/75,0,1/50)$ and $\ell(0)=1/6$. The positive products $T_0T_3$
+and $T_1T_0$ separate the opposite sides.
+
+Finally, without fixedness the strictly convex vertices
+$-3-3i,-1-3i,-2-2i,-3-2i$ give $(t_i)=(6,-4,-2,3)$ and $(L_i)=(4,2,1,1)$.
+Thus $\ell(0)=0$, while $\sigma(0)=(-19-7i)/5$.
+
+\vfill
+{\footnotesize\color{ink}\textbf{Source.} Marc Alexa, \emph{The Discrete Harmonic Center of a Quadrilateral},
+\texttt{arXiv:2609.00917v1} (2026), equation (10), Lemma 5 and Remark 1.\par}
+\end{document}

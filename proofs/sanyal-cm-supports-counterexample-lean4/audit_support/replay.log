@@ -1,0 +1,18 @@
+Pinned inputs, theorem list, forbidden tokens, supplied axioms and both paper logs passed.
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474 direct Mathlib dependencies 20 core ['Init.olean', 'Init.olean']
+'Sanyal.boundary_squared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sanyal.links_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sanyal.ambient_CM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sanyal.missing_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sanyal.example_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sanyal.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sanyal.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+Raster 1 01d1a683ffe11de3e05cdd70245c9939410a520cb03e5f4de02f60c6c5ad25eb
+Raster 2 06ffa770a8cf20d1868d9e167cc7d734a2d2b9b80d587154bff9183a3e0c4cd1
+Raster 3 041e5daf58c91444cb9129197d80e5ffbb4717d98faa88433c80a11b3b6c8be1
+Raster 4 71faabccbc7ab731b5175e6f3122b89d9d3d09b501d7cda079315e100bb26ae3
+Cached paper rebuild passed, 4 matching pages, no warnings.
+check_counts.py output matched counts.log
+independent.py output matched independent.log
+All requested offline checks passed.

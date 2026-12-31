@@ -1,0 +1,5 @@
+'Qi.smooth_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qi.eventually_violate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qi.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qi.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qi.reciprocal_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

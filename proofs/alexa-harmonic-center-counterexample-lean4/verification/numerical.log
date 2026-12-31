@@ -1,0 +1,27 @@
+not supporting ABC 9/64 -9/64
+not supporting ABD -9/64 9/16
+not supporting ABE 9/64 -9/16
+omit BE face ACD 6V at O 3/64 at excluded 9/64 9/32
+omit BD face AEC 6V at O 3/64 at excluded 9/64 9/32
+omit BC face ADE 6V at O 3/16 at excluded 9/16 9/32
+omit AE face BDC 6V at O 3/32 at excluded 9/64 9/16
+omit AD face BCE 6V at O 3/32 at excluded 9/64 9/16
+omit AC face BED 6V at O 3/8 at excluded 9/16 9/16
+not supporting CDE -9/32 9/16
+volume 9/64
+support data from the actual triangles
+AC BED w 4/9 A 4 1 0 n 8 0 0 norm2 64 r 1/2 s* 0
+AD BCE w 1/9 A 4 1 0 n -4 3 2 norm2 29 r 0 s* 99/65
+AE BDC w 1/9 A 4 1 0 n -4 3 -2 norm2 29 r 0 s* 99/65
+BC ADE w 2/9 A -8 -2 0 n -4 -3 0 norm2 25 r 1 s* 96/65
+BD AEC w 1/18 A -8 -2 0 n -16 0 2 norm2 260 r 32/65 s* 3
+BE ACD w 1/18 A -8 -2 0 n -16 0 -2 norm2 260 r 32/65 s* 3
+origin energy 52/3 (Fraction(51, 104), Fraction(901, 52))
+t 1/2 harmonic 51412294/104169585 reduced gap 396160924/312508755 trial gap 26119361/20595120
+t 1/10 harmonic 45274388262/91840210475 reduced gap 42526538332/275520631425 trial gap 1247472021/8081928400
+t 1/100 harmonic 966419565025179/1962737389960750 reduced gap 39945819557887/2944106084941125 trial gap 2481162880797/182867819498000
+t 1/1000 harmonic 9725304559847297979/19754216663260982500 reduced gap 39668982695014687/29631324994891473750 trial gap 2477775557315847/1850810573682980000
+t 1/10000 harmonic 97314168423146160650979/197669095795154997325000 reduced gap 39641114529719707687/296503643692732495987500 trial gap 2477416164992416347/18530329647880629800000
+t 1/100000 harmonic 973202808409514230356680979/1976817895708390038723250000 reduced gap 39638325871570979137687/2965226843562585058084875000 trial gap 2477380018592418421347/185325529555288186298000000
+boundary with trace 2534/195
+checked 729 independent positive combinations and arbitrary or minimizing lifts

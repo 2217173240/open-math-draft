@@ -1,0 +1,19 @@
+All exact checks passed.
+char2_fallbacks = 60
+cumulative_cutoffs = 4096
+injective_shifts = 712
+inner = 2295
+marked_vectors = 41476
+missing_block_swap = 640
+missing_reblock = 2672
+nested = 1125
+nonzero_ordered_pairs = 49042
+ordered_criterion = 1193
+outer = 3595
+parallel = 1000
+separation_entries = 7832
+spikes = 9
+transport = 14880
+tree_sizes = 288
+wrong_inverse = 2660
+zero_shifts = 1128

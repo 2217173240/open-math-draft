@@ -1,0 +1,41 @@
+Read-only literal check: 21 masks, 41 distinct deleted edges, 41 periods, monoData OK
+Boolean ring transfer, parity included, (preperiod,period) frequencies [((0, 2), 214), ((1, 2), 54)]
+m=1 excluded, ring triangle
+m= 2 excluded, 3-colorable
+m 3 order 30 DSATUR deletes 59 core sizes two protected and one unrestricted [28, 24, 22]
+m= 4 excluded, 3-colorable
+m 5 order 36 DSATUR deletes 71 core sizes two protected and one unrestricted [33, 34, 32]
+m= 6 excluded, 3-colorable
+m 7 order 42 DSATUR deletes 83 core sizes two protected and one unrestricted [40, 39, 40]
+m 9 order 48 DSATUR deletes 95 core sizes two protected and one unrestricted [43, 45, 45]
+G12 exact source rows, twins, two unsaturated-by-triangles pairs, 3-color partitions 2
+MO example, core and unblocked-by-triangle count (12, 2) partitions 1
+M(C5) edge 0 6 Y 11 insertions 0 host order, |F|, extra edges, (core, far pairs) (18, 1, 29, (15, 2))
+M(C5) edge 5 1 Y 12 insertions 1 host order, |F|, extra edges, (core, far pairs) (19, 1, 35, (17, 3))
+M(C5) edge 5 10 Y 12 insertions 2 host order, |F|, extra edges, (core, far pairs) (19, 1, 32, (17, 4))
+M(C5) all oriented edges (degree, successful choices, success under new-only contacts) [((3, ('fresh',), False), 15), ((4, (), False), 10), ((4, ('plain',), False), 10), ((5, (), False), 5)]
+plus isolates 5 10 third 13 (21, 3, 46, (17, 6))
+plus isolates 5 10 third 11 (20, 2, 39, (17, 5))
+plus isolates 0 6 third None (20, 3, 40, (17, 4))
+plus isolates 0 6 third None (20, 1, 45, (18, 1))
+M(C7) edge 0 8 Y 15 insertions 3 host order, |F|, extra edges, (core, far pairs) (22, 2, 50, (13, 2))
+M(C7) edge 7 1 Y 15 insertions 0 host order, |F|, extra edges, (core, far pairs) (22, 1, 43, (17, 1))
+M(C7) edge 7 1 Y 15 insertions 1 host order, |F|, extra edges, (core, far pairs) (22, 1, 36, (18, 8))
+M(C7) edge 7 1 Y 16 insertions 3 host order, |F|, extra edges, (core, far pairs) (23, 2, 52, (20, 4))
+M(C7) edge 7 1 Y 16 insertions 3 host order, |F|, extra edges, (core, far pairs) (23, 1, 47, (21, 4))
+M(C7) edge 7 14 Y 16 insertions 8 host order, |F|, extra edges, (core, far pairs) (23, 1, 49, (17, 4))
+M(C7) edge 7 14 Y 16 insertions 6 host order, |F|, extra edges, (core, far pairs) (23, 2, 45, (20, 7))
+M(C7) all oriented edges (degree, successful choices, success under new-only contacts) [((3, ('fresh',), False), 7), ((3, ('fresh', 'old'), False), 14), ((4, (), False), 14), ((4, ('plain',), False), 14), ((7, (), False), 7)]
+M(C9) edge 0 10 Y 19 insertions 8 host order, |F|, extra edges, (core, far pairs) (26, 3, 66, (20, 3))
+M(C9) edge 9 1 Y 19 insertions 2 host order, |F|, extra edges, (core, far pairs) (26, 1, 65, (19, 1))
+M(C9) edge 9 1 Y 19 insertions 1 host order, |F|, extra edges, (core, far pairs) (26, 2, 62, (19, 2))
+M(C9) edge 9 1 Y 20 insertions 5 host order, |F|, extra edges, (core, far pairs) (27, 3, 75, (21, 5))
+M(C9) edge 9 1 Y 20 insertions 5 host order, |F|, extra edges, (core, far pairs) (27, 1, 70, (20, 5))
+M(C9) edge 9 18 Y 19 insertions 5 host order, |F|, extra edges, (core, far pairs) (26, 1, 72, (16, 1))
+M(C9) edge 9 18 Y 20 insertions 13 host order, |F|, extra edges, (core, far pairs) (27, 2, 69, (21, 5))
+M(C9) edge 9 18 Y 20 insertions 14 host order, |F|, extra edges, (core, far pairs) (27, 1, 73, (19, 3))
+M(C9) all oriented edges (degree, successful choices, success under new-only contacts) [((3, ('fresh', 'old'), False), 27), ((4, (), False), 18), ((4, ('plain',), False), 18), ((9, (), False), 9)]
+Hovey 10 columns, |F| 5 whole edges / extracted 41 34 degree at x 4 failed H vertices [4, 13]
+Hovey 12 columns, |F| 7 whole edges / extracted 56 40 degree at x 3 failed H vertices [0, 3, 4, 5, 7, 11, 15, 16, 17, 18]
+Hovey 14 columns, |F| 9 whole edges / extracted 73 49 degree at x 4 failed H vertices [4, 13]
+OK

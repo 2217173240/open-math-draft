@@ -1,0 +1,464 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=28mm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\definecolor{ink}{RGB}{23,59,82}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{ink}The exact blocker threshold}
+\fancyhead[R]{\small\color{ink}List colouring}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\indep}{\overline{K_3}}
+\newcommand{\Om}{\Omega}
+\newcommand{\wt}{\operatorname{wt}}
+\newcommand{\set}[1]{\{#1\}}
+\newcommand{\sm}{\setminus}
+\newcommand{\ceil}[1]{\lceil #1\rceil}
+\newcommand{\floor}[1]{\lfloor #1\rfloor}
+\title{\color{ink}\bfseries The exact blocker threshold for a clique\\
+joined to an independent triple}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\vspace{-3.2em}
+\begin{abstract}
+Give every vertex of $K_{k-2}\vee\indep$ a list of $k$ colours.
+A $k$-set covers a proper colouring if it is contained in the set of
+colours used. We prove that the least fractional covering weight over
+all list assignments equals the least integral cover size, namely
+$1+k\ceil{k/2}$ for every $k\ge3$. This settles the endpoint question
+of Khamseh and Salmani Safarpour. The proof uses a clique colouring and
+changes of one clique colour. The original and changed colourings
+supply a common fractional packing when at most one pair of independent
+lists intersects. With more intersections we count forced blockers
+directly. We also describe which assignments attain the minimum.
+\end{abstract}
+
+\section{Statement and conventions}
+
+Fix $t\ge1$ and put $k=t+2$, $m=\floor{k/2}$ and $h=\ceil{k/2}$.
+The clique lists are $C_1,\ldots,C_t$ and the three independent lists
+are $X,Y,Z$, all of size exactly $k$. The palette consists of their
+union. In particular the clique lists may use colours outside
+$\Om=X\cup Y\cup Z$. A \emph{range} is the set of colours used by a
+proper list colouring. For an assignment $L$, let $\kappa(L)$ denote
+the least size of a family of $k$-sets $H$ such that every range $R$
+contains some member of the family. The fractional version
+$\tau^*(L)$ minimizes $\sum_H w_H$ subject to
+\[
+ w_H\ge0,\qquad \sum_{H\subseteq R} w_H\ge1
+ \quad\text{for each range }R .
+\]
+Both values are infinite if no cover exists. We use the conventions
+of Khamseh and Salmani Safarpour \cite{KS}, who obtained the interval
+$[kh,kh+1]$ for $\kappa_t=\min_L\kappa(L)$.
+
+\begin{theorem}\label{main}
+For every $t\ge1$,
+\[
+ \boxed{\displaystyle \min_L\tau^*(L)=\kappa_t
+       =1+(t+2)\ceil{(t+2)/2}.}
+\]
+In particular no assignment attains the earlier fractional lower
+bound $kh$.
+\end{theorem}
+
+A \emph{basis} $S$ is the range of a system of distinct representatives
+for the clique lists. Thus $|S|=t$. We call $\{a,b\}$ a
+\emph{terminal pair} if it meets all three independent lists and
+$a\ne b$. If it avoids $S$, then $S\cup\{a,b\}$ is a range provided
+there is no colour common to all three lists. Indeed, both colours
+are then necessary. A range of size $k$ forces its own weight to be
+at least one, since its only $k$-subset is itself.
+
+Any prescribed two colours can be avoided by a basis, by greedy choice.
+If there is a colour common to $X,Y,Z$, avoiding it and using it
+on all three independent vertices yields a range of size $k-1$.
+We therefore assume throughout the lower bound that the triple
+intersection is empty.
+
+\paragraph{One-row changes.}
+Fix representatives with range $S$. For $s\in S$ the row represented
+by $s$ has at least two choices $q$ outside $S$. Changing to any such
+$q$ gives a basis $(S\sm\{s\})\cup\{q\}$. We use independent colours
+outside $S$ and different from $q$. The resulting range $R$ satisfies
+$S\sm R=\{s\}$. This distinguishes different changed rows and separates
+them from ranges containing $S$.
+
+\section{At most one intersecting pair}\label{sparse}
+
+Relabel so that $Z$ is disjoint from both other lists. Set
+\[
+ A=X\cap Y,\qquad U=X\sm Y,\qquad V=Y\sm X,\qquad W=Z .
+\]
+These four sets are disjoint. Initially avoid two distinct colours
+of $A$ if possible, its unique colour if $|A|=1$, and nothing if
+$A=\varnothing$. Choose the resulting basis $S$. If $A\ne\varnothing$,
+designate one avoided colour as protected. For each $s\in S$ choose
+one change $q_s$ as above which still avoids the protected colour.
+This is possible because there are at least two choices in the row.
+
+We have $k-1$ groups indexed by the original basis $S$ and the $k-2$
+chosen changed bases. For a group with basis $B$, put $K=S\cup B$,
+and denote the sizes of $A,U,V,W$ outside $K$ by $d,u,v,w$ respectively.
+Take the following ranges in this group, using the same letter for
+a block and specifying the exclusion of $K$ explicitly.
+\begin{align*}
+ B\cup\{a,z\},\quad &a\in A\sm K,\quad z\in W\sm K
+                                      &&\text{with weight }1,\\
+ B\cup\{x,y,z\},\quad &x\in U\sm K,\quad y\in V\sm K,\quad z\in W\sm K
+                                      &&\text{with weight }1/k .
+\end{align*}
+All ranges shown are proper. The first line uses $a$ twice.
+The four disjoint blocks and the missing representative identify
+the choices within and between groups. Thus the total weight of
+this group is $M/k$, where
+\begin{equation}\label{mass}
+ M=k d w+u v w .
+\end{equation}
+
+\begin{lemma}\label{capacity}
+For every $k$-set $H$, the total weight of displayed ranges
+containing $H$, over all groups together, is at most one.
+\end{lemma}
+\begin{proof}
+Count in units of $1/k$. Within one group, a first-line range
+containing $H$ equals $H$ and uses all $k$ units. Its $A$-colour
+outside $K$ prevents it from being contained in a second-line range
+of that group.
+
+If $B\not\subseteq H$, only the second line is possible. A fixed element
+of $B\sm H$ must be the unique element of $R\sm H$, so the group
+uses at most one unit. If $B\subseteq H$ and a second-line range
+contains $H$, the two elements of $H\sm B$ fix two of the private
+choices. The remaining block contributes at most $k$ possibilities.
+
+It remains to check interactions between groups. If every contributing
+group has $B\not\subseteq H$, the total is at most $k-1$ units.
+Otherwise pick a contributing group with $B\subseteq H$. Within it
+$S\sm H=S\sm B$, because $S\sm R=S\sm B$ and $B\subseteq H\subseteq R$.
+For any other contributing group with basis $B'$ one must have
+$S\sm B'\subseteq S\sm H$. Hence the only possible second group
+is the original one, and the chosen group is a change at some $s$.
+
+In this last case the original group contributes at most one unit.
+Its range is $H\cup\{s\}$, so $H\sm S$ consists of one colour from
+each of $U,V,W$. This excludes any first-line contribution from the
+changed group. Its new representative $q_s$ is one of these three
+colours. The other two fix two private choices, and the varying block
+already loses $q_s$ to $K$. There are at most $k-1$ choices left.
+\end{proof}
+
+\begin{lemma}\label{numeric}
+The sum of $M$ over the groups is at least $k(kh+1)$.
+\end{lemma}
+\begin{proof}
+Let $e=1$ in the original group and $e=0$ in each other group.
+Then $|K|=k-1-e$. Disjointness of $X,Z$ and of $Y,Z$ gives
+\[
+ w\ge 1+e,\qquad d+u+w\ge k+1+e,\qquad d+v+w\ge k+1+e.
+\]
+If $d=0$ the protected-colour rule implies $A=\varnothing$.
+Then $u+v+w\ge2k+1+e$, and $u,v,w\le k$. From
+$(k-u)(k-v)\ge0$ and $(k-w)(w-1-e)\ge0$ we obtain
+\[
+ uvw\ge k(u+v-k)w\ge k(k+1+e-w)w\ge k^2(1+e).
+\]
+If $d>0$, put $a=\min(u,v)$. Since $dw\ge d+w-1$, we have
+$dw+a\ge k+e$. Consequently
+\[
+ M\ge k(k+e-a)+a^2
+   =\tfrac34 k^2+ke+(a-k/2)^2 .
+\]
+In either case $M\ge 3k^2/4+ke$. Thus for $k\ge4$ the sum is at least
+$3(k-1)k^2/4+k\ge k(kh+1)$, since $3(k-1)\ge4h$.
+
+For $k=3$ the changed group has integer $M\ge7$. We show $M\ge14$
+in the original group. The case $d=0$ follows above. If $dw\ge5$
+we are done. If $d\ge2$ and $dw\le4$, then $d=w=2$ and $u,v\ge1$.
+If $d=1$ and $w=2$, both $u,v\ge2$. Finally, if $d=1$ and $w=3$,
+the choice of the original basis implies $|A|=1$. Of the four
+private colours in $U\cup V$ at most one is used by $S$, so
+$u,v\ge1$ and $u+v\ge3$. In each case \eqref{mass} gives the claim.
+The two groups therefore supply at least $21$ units.
+\end{proof}
+
+Let $y_R$ be the displayed range weights, extended by zero to the
+other ranges. For any fractional cover the two lemmas give
+\[
+ kh+1\le \sum_R y_R
+ \le \sum_H w_H \sum_{R\supseteq H} y_R \le \sum_H w_H .
+\]
+
+\section{Counting forced ranges with anchors}\label{anchor}
+
+We use two or three colours, called anchors, any two of which are a
+terminal pair. Write $T$ for their set, $r=|T|$, and assume we have
+a basis $S$ avoiding $T$. Let $W$ now denote any set disjoint from
+$S\cup T$ such that every $z\in W$ forms a terminal pair with some
+anchor.
+
+\begin{lemma}\label{changes}
+There are at least $\binom r2+|W|$ forced ranges containing $S$.
+For each $s\in S$ there are at least $|W|+r-2$ forced ranges $R$
+with $S\sm R=\{s\}$. If $r=3$ and this row has a choice outside
+$S\cup T$, the latter bound improves by one.
+\end{lemma}
+\begin{proof}
+For the first assertion use all pairs of anchors, and one pair for
+each $z\in W$. For the second assertion first suppose the row can
+change to $q\notin S\cup T$. Use the new basis and the same count
+with $W\sm\{q\}$. The count is at least
+$\binom r2+|W|-1$, as required.
+
+Otherwise all choices outside $S$ are anchors, and there are at least
+two. For each $z\in W$ choose a partner anchor $a$ and change the
+row to a different available anchor. The resulting ranges are
+distinguished by $z$. When $r=3$ we can also change to any available
+anchor and use the other two on the independent vertices. This gives
+one further range with no member of $W$.
+\end{proof}
+
+\paragraph{Exactly two intersections.}
+Relabel so that $X$ and $Z$ are disjoint and choose
+$d\in X\cap Y$, $e\in Y\cap Z$. Use $T=\{d,e\}$ and a basis
+avoiding $T$. Every member of $W=(X\cup Z)\sm(S\cup T)$ pairs with
+one of the anchors, and $|W|\ge k$. Lemma~\ref{changes} gives
+at least $1+(k-1)k\ge1+kh$ forced ranges.
+
+\paragraph{All three intersections.}
+Write $P$ for the union of the pairwise intersections and $N=|\Om|$.
+Counting incidences with the three lists gives
+\[
+ N+|P|=3k,\qquad N\ge k+h,\qquad |\Om\sm P|=2N-3k .
+\]
+Choose anchors $a\in Y\cap Z$, $b\in Z\cap X$, $c\in X\cap Y$.
+Every pair of anchors is terminal. Every other colour of $\Om$
+pairs with an anchor opposite a list it belongs to, hence with at
+least two anchors if it belongs to $P$.
+
+Suppose first that some such triple $T$ admits a basis $S$ avoiding
+it. Put $n=|\Om\sm S|\ge h+2$ and $W=\Om\sm(S\cup T)$, so that
+$|W|=n-3$. Lemma~\ref{changes} gives at least
+\begin{equation}\label{crude}
+ n+(k-2)(n-2)
+\end{equation}
+forced ranges. This exceeds $kh+1$ if $n\ge h+3$.
+
+If $n=h+2$, we have $N=k+h$ and there is at most one private
+colour in all of $\Om$. We claim that the number of forced ranges
+containing $S$ is at least $3+2|W|=2n-3$. Use all three anchor
+pairs and two partners for each $z\in W\cap P$.
+If $p\in W\sm P$, say $p$ belongs only to $X$, then $\{a,p\}$
+is available. As $p\notin Y\cup Z$,
+\[
+ |Y\cap Z|\ge 2k-(N-1)=m+1\ge2.
+\]
+Choose $s\in(Y\cap Z)\sm\{a\}$. If $s\notin S$ use $\{s,p\}$
+as a second pair. Otherwise change the row of $s$ to a colour
+$q\notin S$ different from $a$. If $q\ne p$, use the terminal
+pair $\{s,p\}$, obtaining $S\cup\{q,p\}$. If $q=p$, choose
+$y\in X\sm(S\cup\{p\})$ and use $\{s,y\}$, obtaining
+$S\cup\{p,y\}$. Here $y\ne a$ since $a\notin X$.
+In either case this supplies a second range containing $S$ and $p$.
+No earlier range except $S\cup\{a,p\}$ contains $p$.
+Together with the changed groups this yields
+\[
+ 2n-3+(k-2)(n-2)=1+kh.
+\]
+
+It remains to consider the case when no anchor triple can be avoided.
+For a fixed triple $T$, each reduced row $C_i\sm T$ has size at
+least $t-1$. Every proper subfamily satisfies Hall's condition.
+Failure of a full system of representatives forces the union of
+the reduced rows to have size $t-1$. Thus all clique rows are the
+same $k$-set $J$ containing $T$. As $t\ge1$, the set $J$ is fixed by
+the first row, so varying $T$ gives $P\subseteq J$ and $N\ge2k$.
+The range $J$ is forced. For each $z\in\Om\sm J$ choose a partner
+anchor $a_z\in J$. For each $\ell\in J\sm\{a_z\}$ we can use the
+clique basis $J\sm\{\ell,a_z\}$ with $\{a_z,z\}$ to force
+$(J\sm\{\ell\})\cup\{z\}$. There are at least
+$1+(k-1)(N-k)\ge1+kh$ distinct forced ranges. This completes the
+universal fractional lower bound.
+
+\section{Attainment}\label{attain}
+
+Use the balanced construction of Cano et al.~\cite{Cano}, as presented
+in \cite{KS}. Take disjoint sets $J,W$ of sizes $k,h$. Partition
+$J=J_1\mathbin{\dot\cup}J_2$ into parts of sizes $m,h$ and choose
+$W_0\subseteq W$ of size $m$. Give every clique vertex list $J$ and put
+\[
+ X=J,\qquad Y=J_1\cup W,\qquad Z=J_2\cup W_0.
+\]
+More generally, whenever one independent list equals the common
+clique list $J$, the triple intersection is empty and
+$|\Om\sm J|=h$, a cover is given by
+\[
+ \{J\}\ \cup\
+ \bigl\{(J\sm\{\ell\})\cup\{u\}:\ \ell\in J,\ u\in\Om\sm J\bigr\}.
+\]
+Indeed, the clique and the vertex with list $J$ use $k-1$ different
+colours in $J$. Any outside colour in the range completes one of
+the displayed blockers. If there is no outside colour, the independent
+vertices use at least two different colours and the range is $J$.
+This cover has size $1+kh$, proving Theorem~\ref{main}.
+
+\begin{corollary}
+For $t\ge1$ and integer $b\ge1$, the graph $K_t\vee K_{3,b}$ is
+$(t+2)$-choosable exactly when $b\le (t+2)\ceil{(t+2)/2}$.
+\end{corollary}
+\begin{proof}
+Each of the $b$ additional vertices is adjacent precisely to the core
+and fails to extend a given colouring exactly when its entire list
+is contained in the range. Thus an uncolourable assignment gives a
+cover with at most $b$ blockers after discarding lists that use colours
+outside the core palette. Conversely a cover of size at most $b$
+can be put on those vertices, repeating lists if necessary.
+\end{proof}
+
+\section{Equality at the sharp bound}\label{eqcase}
+
+The counts also determine the minimizing assignments. We include
+the argument separately from the proof of the endpoint.
+
+\begin{theorem}\label{class}
+For $k\ge3$, an assignment satisfies $\tau^*(L)=1+kh$ if and only if
+the triple intersection is empty, $N=k+h$, and all clique lists are
+equal to one of $X,Y,Z$. The same characterization holds for
+$\kappa(L)=1+kh$.
+\end{theorem}
+
+\begin{proof}
+Sufficiency follows from Section~\ref{attain}. Since
+$\tau^*(L)\le\kappa(L)$, we need only prove necessity for
+fractional equality. Assume such equality.
+
+\paragraph{Excluding fewer than three intersections.}
+For $k\ge4$ the two-intersection count is strict since $k-1>h$.
+The bound $3(k-1)k/4+1$ from Lemma~\ref{numeric} is also strict
+except possibly at $k=5$. At $k=5$, the group masses $M$ are
+integers whereas $3k^2/4+ke$ is not, giving strictness there too.
+
+For $k=3$ let $J$ be the unique clique list. First use the notation
+of Section~\ref{sparse}, and write $\rho=|A|$.
+If $\rho=0$, the two groups have combined weight at least $9$
+by the disjoint estimate. If $\rho=3$, then $A,W$ are disjoint triples.
+The one representative removes at most one colour from $A\cup W$,
+so $dw\ge6$ in the original group and $M=3dw\ge18$.
+For $\rho=1,2$, if $J$ contains a colour outside $A\cup W$, take
+it as the original representative. This gives $w=3$, $d=\rho$.
+When $\rho=1$ we have $uv\ge2$, and when $\rho=2$ the merged
+pairs alone give $M\ge18$. In each case $M\ge15$, and the changed
+group adds at least $7$, contradicting equality.
+
+We are left with $J\subseteq A\cup W$ and $\rho=1,2$.
+If $\rho=2$ and $J$ meets $A$, take a representative in $J\cap W$
+and change to one in $J\cap A$, protecting the other member of $A$.
+The original and changed masses in units of $1/3$ are $14$ and $8$.
+In the remaining cases $|J\cap W|\ge2$. Every pair of $W$ meets
+$J$, so adjoining a colour of $A$ to any such pair gives a forced
+range, for $3\rho$ in total. Adjoining one colour from each of
+$U,V$ to a pair of $W$ gives $3(3-\rho)^2$ further ranges, each
+without an $A$-colour. Any triple occurs in at most two of the
+latter ranges. Indeed, fixing both $W$-colours leaves at most two
+choices of the other private colour, while fixing only one leaves
+two choices of its partner. The total packing weight is at least
+$3\rho+3(3-\rho)^2/2>7$.
+
+Now suppose $k=3$ and exactly two pairs intersect, using the notation
+$d,e,X,Y,Z$ of Section~\ref{anchor}. A representative outside
+$X\cup Z$ would give $|W|=4$ in Lemma~\ref{changes}, so
+$J\subseteq X\cup Z$. If both overlaps are singletons, choose
+$s\in J\sm\{d,e\}$ for the clique. Each independent vertex can use
+a private colour avoiding $s$, since the middle private colour lies
+outside $X\cup Z$ and the two other private parts have size two.
+This range contains neither anchor, so it avoids all seven forced
+ranges counted in Lemma~\ref{changes}. It supplies an extra unit.
+
+In the remaining case let $|X\cap Y|=2$, $|Y\cap Z|=1$, by symmetry.
+If $J$ contains a colour outside the overlaps, choose it as $s$.
+The second member of $X\cap Y$ together with a member of
+$Z\sm\{e,s\}$ gives an additional terminal pair with neither anchor,
+beyond those used for the original basis in Lemma~\ref{changes}.
+Otherwise $J$ is the union of the two overlaps. The range $J$ is
+forced. Each colour in $Z\sm J$ has two partners in $J$, giving
+three one-colour replacements of $J$ for each of the two colours.
+The member of $X\sm J$ has partner $e$ and gives two more. This
+excludes equality in all two-intersection cases.
+
+\paragraph{Structure in the three-intersection case.}
+If no triple of anchors can be avoided, the count
+$1+k(k-1)$ suffices for strictness when $k\ge4$. When $k=3$ in
+this case, all three overlaps are singletons and together form $J$.
+Every counted forced range contains at least two members of $J$.
+Using one clique colour and the three private colours gives a range
+containing only one member of $J$, supplying an extra unit.
+
+Hence take an avoided triple $T$ and basis $S$. By \eqref{crude},
+$n=h+2$, $N=k+h$ and $S\subseteq\Om$. When $k\ge4$, the set
+$W=\Om\sm(S\cup T)$ contains an overlap colour $z$. Indeed it has
+size $h-1$, and there are no private colours for even $k$ and at
+most one for odd $k$. Let $F$ be the set of the two anchors that form terminal
+pairs with $z$. Every changed group must have exactly
+$|W|+1$ ranges, since the original group already has at least $2n-3$.
+Lemma~\ref{changes} excludes row choices outside $S\cup T$.
+If a row could change to the third anchor in $T\sm F$, both partners
+in $F$ would give distinct ranges for this same $z$, improving
+the count by one. Thus all choices outside $S$ lie in $F$. Each
+row has size $|S|+2$ and therefore equals $J=S\cup F$.
+
+For $k=3$ the single clique row is already a common list $J$.
+It lies in $\Om$, since otherwise choosing an exterior representative
+and any anchor triple would give $n=N\ge h+3$, a strict case.
+
+\paragraph{Identifying the common list.}
+In both cases $J\subseteq\Om$ and $|\Om\sm J|=h$. Any subset of
+$\Om$ containing no terminal pair has size at most $h$. In fact,
+if it contains an overlap colour, it avoids the entire opposite
+list, and otherwise it contains at most one private colour.
+Consequently $J$ contains a terminal pair and is forced.
+
+Each overlap colour outside $J$ has at least $k-(h-1)\ge2$
+partners in $J$, yielding all $k$ one-colour replacements of $J$
+by that colour. If a private colour exists, its opposite overlap
+has size at least $m+1=h$, so even that colour has a partner in $J$
+when it lies outside. This gives at least $1+kh-1$ forced ranges.
+Any terminal pair outside $J$ would give $\binom{k}{2}$ further
+forced ranges by omitting arbitrary pairs of $J$, a strict improvement.
+Hence the $h$ colours outside $J$ contain no terminal pair. They
+include an overlap colour because $h\ge2$. They must be the full
+complement in $\Om$ of its opposite list, so $J$ equals that list.
+
+In particular the cover in Section~\ref{attain} is unique at the
+optimum, even fractionally. Each outside colour has all its partners
+in $J$, including at least two distinct partners, so every displayed
+replacement is forced along with $J$. These constraints already
+use the entire optimal weight.
+\end{proof}
+
+\paragraph{Formal verification.}
+The accompanying Lean file proves Theorem~\ref{main} for the integral
+and real-weighted formulations, including attainment. The additional
+classification in Theorem~\ref{class} and the graph corollary are
+proved here on paper. No finite search is used in the proofs.
+
+\begin{thebibliography}{9}
+\bibitem{Cano}
+K.~Cano, E.~Gutknecht, G.~Kappaganthula, G.~Miller, J.~A.~Mudrock
+and E.~Thornburgh,
+On the Ohba number and generalized Ohba numbers of complete bipartite
+graphs, \emph{Graphs and Combinatorics} \textbf{42} (2026), article 44.
+\bibitem{KS}
+A.~Khamseh and S.~Salmani Safarpour,
+Fractional blocker bounds and the Ohba number of $K_{3,b}$,
+arXiv:2612.46422v1 (29 December 2026).
+\end{thebibliography}
+\end{document}

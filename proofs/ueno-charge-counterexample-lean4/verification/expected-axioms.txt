@@ -1,0 +1,7 @@
+'UenoCharge.move_symmetric' depends on axioms: [propext, Quot.sound]
+'UenoCharge.graph_triangulated' depends on axioms: [propext, Quot.sound]
+'UenoCharge.class_enumeration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UenoCharge.all_exchanges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UenoCharge.seed_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UenoCharge.exact_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UenoCharge.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

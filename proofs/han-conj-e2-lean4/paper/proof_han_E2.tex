@@ -1,0 +1,291 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=25mm,top=25mm,bottom=25mm,headheight=15pt,headsep=12pt,footskip=28pt]{geometry}
+\usepackage{amsmath,amssymb,booktabs,xcolor,fancyhdr}
+\definecolor{ink}{HTML}{162F44}
+\definecolor{teal}{HTML}{006D6B}
+\definecolor{muted}{HTML}{465C6D}
+\definecolor{wash}{HTML}{EAF5F3}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\FF}{\mathbb F_2}
+\newcommand{\nuu}{\nu_2}
+\newcommand{\lead}[1]{\textcolor{ink}{\textbf{#1.}}\enspace}
+\newcommand{\topic}[2]{\noindent{\color{teal}\sffamily\bfseries #1}\enspace
+  {\color{ink}\sffamily\Large\bfseries #2}\par\vspace{4pt}}
+\newcommand{\result}[1]{\par\smallskip\noindent\colorbox{wash}{%
+ \parbox{\dimexpr\linewidth-2\fboxsep\relax}{\centering\color{ink}\vspace{4pt}#1\vspace{4pt}}}\par\smallskip}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\fboxsep}{6pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\color{teal}\sffamily\footnotesize\bfseries MAHLER PRODUCTS}
+\fancyhead[R]{\color{muted}\sffamily\footnotesize Hankel determinants over the integers}
+\fancyfoot[L]{\color{muted}\sffamily\footnotesize Conjecture 2.11 of Han \enspace / \enspace arXiv:2612.42464v1}
+\fancyfoot[R]{\color{teal}\sffamily\small\bfseries\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\raggedbottom
+\begin{document}
+{\color{ink}\sffamily\LARGE\bfseries A quartic moment proof of Han's\\[3pt] slope-two conjecture\par}
+\vspace{4pt}
+Let $\rho\in\Z[x]$ have constant term $1$. Congruences of polynomials are
+coefficientwise. Define
+\[
+ G(x)=\prod_{k\ge0}\rho(x^{2^k}),\qquad f=xG,\qquad
+ H_n(f)=\det\bigl([x^{i+j}]f\bigr)_{0\le i,j<n}.
+\]
+The factors are $1$ modulo $x^{2^k}$, so each coefficient stabilizes even when the
+product is taken over arbitrary increasing finite sets exhausting the indices.
+Separating the first factor gives $G(x)=\rho(x)G(x^2)$.
+
+\result{\textbf{Theorem.} If $\rho\equiv 1+3x+9x^2\pmod {16}$, then for every $n\ge2$\\[5pt]
+$\displaystyle H_n(f)\ne0,\qquad \nuu(H_n(f))=2n-4+\mathbf 1_{\{n\equiv1\pmod4\}}.$}
+
+This is Conjecture 2.11 of Han [1]. As in his Theorem E5, a reciprocal series
+removes a factor of four for each index after the first two. The remaining
+problem is to detect one extra factor of two every fourth index. We do this
+with the quartic $T=t^2(t^2-t+1)$ and an identity for moments modulo four.
+
+\topic{1}{Removing the common power of four}
+Write $R=G^{-1}=\sum_{j\ge0}r_jx^j$. Then $r_0=1$ and $\rho(x)R(x)=R(x^2)$.
+Modulo $16$ this gives $r_1=-3$ and, for $k\ge0$,
+\begin{align*}
+ r_{2k+2}+3r_{2k+1}+9r_{2k}&=r_{k+1},\\
+ r_{2k+3}+3r_{2k+2}+9r_{2k+1}&=0.
+\end{align*}
+Thus $(r_2,r_3,r_4)\equiv(-3,4,12)\pmod {16}$. By induction $4\mid r_j$ for
+$j\ge3$. Indeed, from $j=5$ onward every earlier term in the relevant relation
+has index at least three. Set $b_k=r_{k+3}/4$ and $D_m=\det(b_{i+j})_{i,j<m}$,
+with indices starting at zero and $D_0=1$.
+
+\lead{Reciprocal congruence}For $n=m+2$ multiply the Hankel matrix on the left
+by the unit lower triangular Toeplitz matrix of $R$ and on the right by its
+transpose. The generating series of the transformed entries is
+\[
+ R(x)R(y)\frac{xf(x)-yf(y)}{x-y}
+ =\frac{x^2R(y)-y^2R(x)}{x-y}
+ =x+y+r_1xy-\sum_{i,j\ge0}r_{i+j+3}x^{i+2}y^{j+2}.
+\]
+This identity applies to every leading section since the multipliers are
+triangular. The first two coordinates have determinant $-1$. The other block
+gives the exact integer identity
+\begin{equation}
+ H_{m+2}(f)=-(-4)^mD_m. \tag{1}
+\end{equation}
+
+\newpage
+\topic{2}{The quartic and its binary recurrences}
+Dividing the reciprocal relations by four gives $b_0=1$, $b_1=3$ in
+$\Z/4\Z$, and for every $j\ge0$,
+\[
+ b_{2j+2}-b_{2j+1}+b_{2j}=0,\qquad
+ b_{2j+3}-b_{2j+2}+b_{2j+1}=b_j \quad\text{in }\Z/4\Z.
+\]
+Define the additive map $L:\Z[t]\to\Z/4\Z$ by $L(t^j)=b_j\bmod 4$, and
+let $M$ be its reduction to $\FF$. Write
+\[
+ q=t^2-t+1,\qquad T=t^2q,\qquad F(P)=P(t^2).
+\]
+The two recurrences, applied to monomials and extended by linearity, say
+\begin{equation}
+ L(qt^{2j}F(P))=0,\qquad L(qt^{2j+1}F(P))=L(t^jP).
+ \tag{2}
+\end{equation}
+For $M$ we can replace $F(P)$ by $P^2$ since these polynomials agree modulo
+two. In particular, $M(tTP^2)=M(tP)$ for every $P\in\Z[t]$.
+
+\lead{Vanishing moments}For $r,k\ge0$ put $A_r(k)=M(t^rT^k)$ and $C_k=A_1(k)$.
+For the odd and positive even powers of $T$ use the factorizations
+$T(T^j)^2$ and $T^2(T^j)^2$. In the latter, retain one factor $q$ and
+expand the other. Equation (2) gives the following table in $\FF$.
+\begin{center}
+\renewcommand{\arraystretch}{1.17}
+\begin{tabular}{@{}ccc@{}}
+\toprule
+$r$ & $A_r(2j+1)$ & $A_r(2j+2)$\\
+\midrule
+$1$ & $A_1(j)$ & $A_3(j)+A_2(j)$\\
+$2$ & $0$      & $A_3(j)$\\
+$3$ & $A_2(j)$ & $A_4(j)+A_3(j)$\\
+$4$ & $0$      & $A_4(j)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+For example, $t^3T^2=q(t^9-t^8+t^7)$, so only the powers $9$ and $7$
+contribute in (2), yielding $A_3(2j+2)=A_4(j)+A_3(j)$.
+
+The first five values of $b$ modulo four are $1,3,2,0,2$. The last three
+rows therefore give $A_2(k)=A_3(k)=A_4(k)=0$ by strong induction. Expanding
+$T$ now yields $M(T^{k+1})=0$. The first row reads
+\begin{equation}
+ C_0=1,\qquad C_{2j+1}=C_j,\qquad C_{2j+2}=0. \tag{3}
+\end{equation}
+
+\lead{Two cancellations}We also need $A_6(k)=A_5(k)$ and $A_8(k)=A_6(k)$.
+For fixed $k$, expanding a single factor $T$ gives
+\[
+ A_r(k+1)=A_{r+4}(k)+A_{r+3}(k)+A_{r+2}(k).
+\]
+Taking $r=2$ gives the first equality. The case $r=3$ then gives
+$A_7(k)=0$, and $r=4$ gives the second equality. These cancellations will
+remove the error from squaring modulo four.
+
+\newpage
+\topic{3}{A moment identity modulo four}
+The key point is that $L(t^4T^k)$ can be recovered from the simpler
+sequence $C_k$ even though (2) involves substitution in place of squaring.
+We claim that for every polynomial $P$ in $T$ with integer coefficients,
+\result{$\displaystyle L(t^4P)=2L(tTP)\qquad\text{in }\Z/4\Z.$ \hspace{9pt}(4)}
+It suffices to prove this for $P=T^k$. Put $B_k=L(t^4T^k)$.
+The discrepancy in the squaring operation is given exactly by
+\[
+ T^2=F(T)+2W,\qquad W=-t^7+2t^6-t^5.
+\]
+For $j\ge1$, the binomial theorem gives
+\[
+ (T^j)^2\equiv F(T^j)+2jW F(T^{j-1})\pmod4.
+\]
+We may drop the second term after multiplying by $t^4T$ or $t^4T^2$
+and applying $L$. To see this, modulo two the two multiplying polynomials
+times $W$ reduce to
+\[
+ t^4TW\equiv q(t^{13}+t^{11}),\qquad
+ t^4T^2W\equiv q(t^{17}+t^{16}+t^{14}+t^{13}).
+\]
+Multiplying by $F(T^\ell)$ and applying (2) modulo two gives, respectively,
+$A_6(\ell)+A_5(\ell)$ and $A_8(\ell)+A_6(\ell)$. Both vanish by the
+cancellations in Section 2. Thus the error multiplied by $2j$ contributes
+zero modulo four. For $j=0$ the substitution is exact.
+
+\lead{The recursion for $B$}Apply this observation first to $k=2j+1$, then
+to $k=2j+2$. Using $t^4T=qt^6$ and $t^4T^2=q(t^{10}-t^9+t^8)$ in (2) gives
+\begin{align*}
+ B_{2j+1}&=L(qt^6F(T^j))=0,\\
+ B_{2j+2}&=L\bigl(q(t^{10}-t^9+t^8)F(T^j)\bigr)=-B_j.
+\end{align*}
+Since $B_0=2$, all $B_k$ are either $0$ or $2$, so negation fixes them.
+By (3), the sequence $2C_{k+1}$ has the same initial value and recursion,
+where doubling sends $0,1\in\FF$ to $0,2\in\Z/4\Z$. This proves (4).
+
+\lead{A useful consequence}For every $P\in\Z[T]$, (4) applied to $P^2$,
+followed by the last observation after (2), gives
+\begin{equation}
+ L\bigl((t^2P)^2\bigr)=2L(tTP^2)=2M(tP). \tag{5}
+\end{equation}
+Here and below the last doubling has the meaning just specified. This
+identity determines the diagonal term at each index where the reduced
+Hankel matrix loses rank.
+
+\newpage
+\topic{4}{Polynomials with prescribed first moments}
+Define $S_0=0$, $S_1=1$ and $S_{i+2}=TS_{i+1}+S_i$. Then $S_{i+1}$ is
+monic of degree $4i$ in $t$. We first show that
+\begin{equation}
+ M(S_{i+1})+M(S_i)=1,\qquad M(tS_{i+1})=1 \quad(i\ge0).
+ \tag{6}
+\end{equation}
+The first identity follows from $M(TP)=0$ for $P\in\Z[T]$ and the two
+initial values. For the second, the recursion gives
+\[
+ S_{2j+1}=S_{j+1}^2+S_j^2,\qquad
+ S_{2j+2}=TS_{j+1}^2+2S_{j+1}S_j.
+\]
+Indeed the pair holds at $j=0$, and substituting the recursion twice
+gives the next pair. By (3), $M(tP^2)=M(P)$ for $P\in\Z[T]$, since
+the only even power of $T$ contributing on the left is $T^0$.
+Thus $M(tS_{2j+1})=1$ by the first identity in (6), and
+$M(tS_{2j+2})=M(tS_{j+1})$ by (2). Induction proves (6).
+
+For a polynomial $P$, say its first moment is at $d$ if $M(t^kP)=0$
+for $0\le k<d$ and $M(t^dP)=1$. The following four families control all
+leading sections of the Hankel matrix.
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Polynomial & Degree & First moment\\
+\midrule
+$R_i=S_{i+1}+(1+t)S_i$ & $4i$ & $4i$\\
+$P_i=(1+t)S_{i+1}+S_i$ & $4i+1$ & $4i+1$\\
+$U_i=t^2S_{i+1}$ & $4i+2$ & $4i+3$\\
+$V_i=t^3S_{i+1}$ & $4i+3$ & $4i+2$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each polynomial is monic. At $k=0$, (6) and Section 2 give value zero
+for every family except $M(R_0)=1$. For the induction step, multiplication
+by $t$ gives the identities modulo two
+\begin{align*}
+ tR_i&=P_i+R_i+U_{i-1} \quad(i\ge1), &
+ tP_i&=P_i+R_i+U_i,\\
+ tU_i&=V_i, &
+ tV_i&=R_{i+1}+P_i+V_i+U_i.
+\end{align*}
+These follow by substituting the definitions and $t^4=T+t^3-t^2$.
+For each row with proposed first moment $d>0$, exactly one term on the
+right has proposed first moment $d-1$ and all others have larger values.
+Inducting on $k$ proves the claimed values simultaneously for every family
+and every $k\le d$. Finally (5) and (6) give
+\begin{equation}
+ L(U_i^2)=2M(tS_{i+1})=2\quad\text{for every }i. \tag{7}
+\end{equation}
+
+\newpage
+\topic{5}{Evaluating every leading determinant}
+Modulo four, $D_m$ is the determinant of the Gram matrix of
+$L(ab)$ on $1,t,\ldots,t^{m-1}$. Replacing any one $t^d$ by a monic
+polynomial of degree $d$ preserves this determinant. The basis change is
+unit triangular and acts on both rows and columns.
+
+\lead{One additional coordinate}If a monic polynomial $P$ of degree $d$
+has first moment at $d$, replace the last monomial of the section of size
+$d+1$ by $P$. The last row modulo two vanishes off the diagonal, and
+$M(P^2)=M(t^dP)=1$. Hence $D_{d+1}\equiv D_d\pmod2$. Using $R_i$ and
+$P_i$ in turn gives
+\[
+ D_{4i+2}\equiv D_{4i+1}\equiv D_{4i}\pmod2.
+\]
+
+\lead{The exceptional coordinate}Take $d=4i+2$ and replace $t^d$ by $U_i$.
+Every off-diagonal entry of the last row and column of the section of size
+$d+1$ is even. Each determinant term missing the last diagonal entry uses
+one such entry from the row and one from the column, so vanishes modulo
+four. By (7),
+\[
+ D_{4i+3}\equiv 2D_{4i+2}\pmod4.
+\]
+Use the same replacement in size $d+2$ and keep $t^{d+1}$ as the last
+monomial. Modulo two, the row and column of $U_i$ have just one nonzero
+entry each, pairing $U_i$ with $t^{d+1}$. Expanding along them gives
+$D_{4i+4}\equiv D_{4i+2}\pmod2$.
+
+Starting with $D_0=1$, these three relations show that $D_m$ is odd unless
+$m\equiv3\pmod4$, in which case it is $2$ modulo four. In particular,
+no $D_m$ vanishes. Apply (1) with $m=n-2$ to obtain
+\[
+ \nuu(H_n(f))=2(n-2)+\mathbf 1_{\{n\equiv1\pmod4\}}.
+ \qquad\Box
+\]
+
+\lead{Why modulus eight is insufficient}For $\rho=1+3x+x^2$, the first
+nine coefficients of $xG$ give
+\[
+ H_5=\det\begin{pmatrix}
+ 0&1&3&4&9\\1&3&4&9&7\\3&4&9&7&12\\
+ 4&9&7&12&13\\9&7&12&13&27
+ \end{pmatrix}=6912=2^8\cdot27.
+\]
+The polynomial agrees with the specified one modulo eight, but the
+formula would give valuation seven here.
+
+\lead{Formal verification}In Lean 4.33.1, \texttt{HanE2.mahler\_convergence}
+establishes convergence of the infinite product. The theorem
+\texttt{HanE2.han\_E2} proves the valuation formula and nonvanishing for
+all integer polynomials under the two stated hypotheses.
+
+\vfill
+{\small\color{muted}
+[1] Guo-Niu Han, \emph{Nonvanishing of the Hankel determinants of Mahler
+products}.\\
+arXiv:2612.42464v1 (26 December 2026), Part E and Conjectures,
+Section 2, Conjecture 2.11.\par}
+\end{document}

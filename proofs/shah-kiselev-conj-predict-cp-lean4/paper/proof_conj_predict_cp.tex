@@ -1,0 +1,290 @@
+% Standalone AMS article. Build with tectonic --keep-logs proof_conj_predict_cp.tex
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[a4paper,hmargin=32mm,vmargin=30mm,headheight=14pt]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Pinning a height in the Shah--Kiselev permutation sum},
+  pdfsubject={Alternating differential operators and Wronskians},pdfauthor={}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\cc}{\mathbf c}
+\newcommand{\dd}{\partial}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\Wr}{\operatorname{Wr}}
+\newcommand{\Alt}{\operatorname{Alt}}
+\newcommand{\A}{\mathcal A}
+\newcommand{\fall}[2]{#1^{\underline{#2}}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\emp}{\varnothing}
+\linespread{1.055}
+\raggedbottom
+\pagestyle{plain}
+\title[Pinning a height in the Shah--Kiselev sum]{Pinning a height in the Shah--Kiselev\\ permutation sum}
+\date{}
+\keywords{Late-growing permutation, Wronskian, alternating differential operator}
+\begin{document}
+\begin{abstract}
+Shah and Kiselev conjectured that restricting a signed sum over late-growing
+permutations to walks at height zero at a prescribed step preserves its
+absolute value. We prove their sign formula for every order and every
+admissible step. Cutting a chain of derivatives at the prescribed step
+turns the restriction into a product. Its alternation has zero derivative,
+so one can transfer derivatives across the cut and then rotate one weight.
+We also derive the corresponding Vandermonde identity.
+\end{abstract}
+\maketitle
+
+\section{The pinned sum}
+
+Fix an integer $p\ge 2$ and put $n=2p$. Read a permutation $\sigma\in S_n$
+from right to left. Starting at $T_0=0$, define its heights and the set
+of late-growing permutations by
+\[
+ T_j(\sigma)=\sum_{i=0}^{j-1}\bigl(\sigma(n-i)-1-p\bigr),\qquad
+ \Phi_p=\{\sigma\in S_n:T_j(\sigma)\ge0\text{ for }1\le j<n\}.
+\]
+All $n$ increments sum to $-p$, so $T_{n-1}=1-\sigma(1)$. Thus membership
+in $\Phi_p$ forces $\sigma(1)=1$ and the final height is zero.
+
+Write $\fall{a}{p}=a(a-1)\cdots(a-p+1)$ and $E_j=p+T_j$. Use the
+unnormalized weight and the common normalizing factor
+\[
+ M_p(\sigma)=\prod_{j=1}^{n-1}\fall{E_j(\sigma)}{p},
+ \qquad W_p=\prod_{i=0}^{n-1}i!.
+\]
+The full sum and its restriction to a return at step $k$ are
+\begin{equation}\label{eq:sums}
+ \cc(p)=\frac{1}{W_p}\sum_{\sigma\in\Phi_p}\sgn(\sigma)M_p(\sigma),
+ \qquad
+ P(p,k)=\frac{1}{W_p}\sum_{\substack{\sigma\in\Phi_p\\ T_k(\sigma)=0}}
+                       \sgn(\sigma)M_p(\sigma).
+\end{equation}
+Shah and Kiselev verified a periodic sign pattern through $p=14$
+and conjectured its continuation~\cite[Discussion]{SK}. Their conjecture
+takes the following form with the normalization in~\eqref{eq:sums}.
+
+\begin{theorem}\label{th:pin}
+For all integers $p\ge2$ and $1\le k\le 2p-1$,
+\begin{equation}\label{eq:pin}
+ P(p,k)=\eps(p,k)\,\cc(p),\qquad
+ \eps(p,k)=
+ \begin{cases}
+ (-1)^{\lfloor(k+1)/2\rfloor},&p\ \text{even},\\
+ (-1)^{\lfloor k/2\rfloor},&p\ \text{odd}.
+ \end{cases}
+\end{equation}
+\end{theorem}
+
+For example, the five pinned sums at $p=3$ are $90,-90,-90,90,90$.
+The last pin always gives the full sum. We prove~\eqref{eq:pin} by moving
+from that endpoint one step at a time. Section~\ref{sec:operator} identifies
+$\cc(p)$ with the positive integer in the Wronskian identity.
+
+\newpage
+\section{Differentiation across a cut}\label{sec:cut}
+
+Work in $\Q[X]$ with $\dd=d/dX$. For a polynomial list $L$ and $d\ge0$
+define
+\[
+ C_d(\emp)=1,\qquad C_d(a,L)=\dd^d\bigl(a\, C_p(L)\bigr).
+\]
+Here $(a,L)$ means that $a$ is prepended to $L$. Set $w_i=X^{i-1}$ and
+cut the permuted list $(w_{\sigma(1)},\ldots,w_{\sigma(n)})$ into its first
+$r$ entries $A$ and its remaining entries $B$. With $\Alt$ denoting the
+signed sum over $S_n$ without a factor $1/n!$, put
+\[
+ F_r(u,v)=\Alt\bigl(C_u(A)C_v(B)\bigr),\qquad H_r=F_r(0,p).
+\]
+
+\begin{lemma}\label{lem:pin}
+For $1\le r<n$ one has $H_r=W_pP(p,n-r)$. In particular $H_1=W_p\cc(p)$.
+\end{lemma}
+\begin{proof}
+Give a weight $X^i$ increment $i-p$. In $C_p(L)$, if a suffix has increment
+sum $s$, the degree just before its outer derivative is $p+s$, provided
+the preceding operations survived. The derivative contributes
+$\fall{(p+s)}{p}$ and leaves degree $s$. The first negative height kills
+the term. This follows successively from the rightmost weight.
+
+Set $k=n-r$. The right block has output degree $T_k$ if nonzero.
+The left block has increment sum $-p-T_k$ and omits one derivative
+of order $p$, so its nonzero output would have degree $-T_k$.
+Both blocks can therefore survive only if $T_k=0$. In that case
+$C_p(B)$ is constant and can be pulled through every operation in $A$.
+Writing $(A,B)$ for concatenation, we obtain
+\[
+ C_0(A)C_p(B)=C_0(A,B)=
+ \begin{cases}M_p(\sigma),&\sigma\in\Phi_p,\\0,&\sigma\notin\Phi_p.\end{cases}
+\]
+Indeed the last expression involves precisely the $n-1$ derivatives
+of order $p$ on the successive suffixes, followed by multiplication by
+$w_{\sigma(1)}$. Summation gives the claim.
+\end{proof}
+
+\begin{lemma}\label{lem:move}
+For $1\le r<n$, one has $H_{r+1}=(-1)^{p+r}H_r$.
+\end{lemma}
+\begin{proof}
+By the product rule and commutation of $\dd$ with every $\dd^d$,
+$\dd F_r(u,v)$ is the sum of the alternations obtained by differentiating
+one input $w_i$ at a time. The term for $i=1$ vanishes. For $i>1$,
+multilinearity extracts $i-1$ from $\dd w_i=(i-1)w_{i-1}$. Two inputs
+now coincide, so their transposition cancels the alternation. Hence
+$\dd F_r(u,v)=0$. Since both blocks are nonempty, differentiation
+of the product raises one of the two outer orders. Thus
+\[
+ F_r(u+1,v)=-F_r(u,v+1).
+\]
+Iterating $p$ times gives $F_r(p,0)=(-1)^p H_r$.
+
+Write $B=(b,B')$. The product $C_p(A)bC_p(B')$ equals
+$C_0(b,A)C_p(B')$. Moving $b$ past the $r$ entries of $A$ multiplies
+the sign by $(-1)^r$, whence $H_{r+1}=(-1)^r F_r(p,0)$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{th:pin}]
+Iterating Lemma~\ref{lem:move} up to $r=n-k$ gives
+\begin{equation}\label{eq:sign}
+ H_{n-k}=(-1)^{p(n-k-1)+\binom{n-k}{2}}H_1.
+\end{equation}
+The sign is $+1$ at $k=n-1$. From $k+1$ to $k$ it gains the factor
+$(-1)^{p+n-k-1}$, negative exactly when $k$ and $p$ have the same
+parity. The two floor formulas in~\eqref{eq:pin} obey this rule with
+the same endpoint. Now apply Lemma~\ref{lem:pin} and divide by $W_p$.
+\end{proof}
+
+\newpage
+\section{The positive integer multiplier}\label{sec:operator}
+
+We include the polynomial form of the Wronskian identity of
+Dzhumadil'daev~\cite{Dzh} to identify the constant independently of the
+permutation formula. For arbitrary $w_1,\ldots,w_m,f\in\Q[X]$, let
+\[
+ \A_m(w;f)=\sum_{\sigma\in S_m}\sgn(\sigma)
+ \bigl(w_{\sigma(1)}\dd^p\circ\cdots\circ w_{\sigma(m)}\dd^p\bigr)(f),
+ \qquad (w_i\dd^p)(g)=w_i\dd^p g.
+\]
+
+\begin{proposition}\label{prop:operator}
+At $n=2p$ the unique rational multiplier in
+\begin{equation}\label{eq:operator}
+ \A_n(w;f)=\cc(p)\,\Wr(w)\,\dd^p f,\qquad
+ \Wr(w)=\det\bigl(\dd^{j-1}w_i\bigr)_{1\le i,j\le n}
+\end{equation}
+is the number in~\eqref{eq:sums}, and $\cc(p)$ is a positive integer.
+Consequently, for $1\le k<n$,
+\[
+ \sum_{\substack{\sigma\in\Phi_p\\T_k(\sigma)=0}}\sgn(\sigma)M_p(\sigma)
+   =\eps(p,k)\,\cc(p)\,W_p\in W_p\Z.
+\]
+\end{proposition}
+\begin{proof}
+For $\alpha=(\alpha_1<\cdots<\alpha_m)$ of nonnegative integers set
+\[
+ J_{\alpha,b}(w;f)=\det\bigl(\dd^{\alpha_j}w_i\bigr)_{i,j=1}^m\,\dd^b f.
+\]
+We expand $\A_m$ as a sum of such terms with nonnegative integer
+multiplicities, $b\ge p$ and $\sum_j\alpha_j+b=mp$. Indeed,
+$\A_1=J_{(0),p}$. Grouping permutations by the first weight gives
+\[
+ \A_{m+1}(w;f)=\sum_{i=1}^{m+1}(-1)^{i-1}w_i\,
+          \dd^p\A_m(w_{\widehat i};f),
+\]
+where $w_{\widehat i}$ omits $w_i$. Each differentiation raises one column
+order or $b$ by one. Laplace expansion then inserts a first column of
+order zero. Every collision of orders makes the determinant zero, and
+all surviving columns stay in increasing order. This proves the expansion.
+At $m=n$, the bounds $\sum\alpha_j\ge\binom n2$ and $b\ge p$ exhaust
+$np$. Thus only $\alpha=(0,1,\ldots,n-1)$ and $b=p$ survive.
+
+To see that this term occurs, we show more. In $\dd^s\A_m$ for
+$1\le m\le n$ and $s\ge0$, every $J_{\alpha,p}$ with
+\[
+ \sum_j\alpha_j=(m-1)p+s,\qquad \alpha_1\le s
+\]
+occurs. Induct lexicographically on $(m,s)$. For $m=1$, differentiate
+the weight $s$ times. If $s>0$, the sum exceeds $\binom m2$ since
+$m\le 2p$. Decrease the first $\alpha_j>j-1$ by one. If $j>1$, the preceding entry is $j-2$ and
+the first entry is zero. Thus in either case strict increase is preserved
+and the new first entry is at most $s-1$. Induction and one differentiation
+recover the desired term. If $s=0$ and $m>1$,
+delete the initial zero. The remaining entries average $p$, so their
+minimum is at most $p$. Apply induction at $(m-1,p)$ and insert the
+zero column. Taking $(m,s)=(n,0)$ proves positivity.
+
+Finally take $w_i=X^{i-1}$ and $f=X^p/p!$. The Wronskian is triangular
+with determinant $W_p\ne0$, and $\dd^p f=1$. The left side
+of~\eqref{eq:operator} is precisely $H_1$. Lemma~\ref{lem:pin} therefore
+identifies the multiplier uniquely. Theorem~\ref{th:pin} gives divisibility.
+\end{proof}
+
+\newpage
+\section{A Vandermonde identity for the symbols}
+
+Let $z_1,\ldots,z_n$ be indeterminates. In each summand write
+$S_j=\sum_{i=0}^{j-1}z_{\sigma(n-i)}$. Define the two alternating
+polynomials
+\begin{align*}
+ D_p(z)&=\sum_{\sigma\in S_n}\sgn(\sigma)\prod_{j=1}^{n-1} S_j^p,\\
+ Q_{p,k}(z)&=\sum_{\sigma\in S_n}\sgn(\sigma)
+       \prod_{j=1}^k S_j^p\prod_{j=k+1}^{n-1}(S_j-S_k)^p .
+\end{align*}
+In the second line each factor beyond the cut uses only the variables
+in the outer block. Write $\Delta(z)=\prod_{i<j}(z_j-z_i)$.
+
+\begin{proposition}
+For $1\le k<n$ one has
+\[
+ Q_{p,k}(z)=\eps(p,k)D_p(z)
+           =\eps(p,k)\,\cc(p)\,\Delta(z).
+\]
+\end{proposition}
+\begin{proof}
+First impose $\sum_i z_i=0$. In right-to-left order, each $S_j$ with
+$j>k$ is then minus the sum of the last $n-j$ variables in that order.
+Reverse the final $n-k$ positions. Those complementary sums become
+the successive relative sums $S_\ell-S_k$ for $k<\ell<n$, in reverse
+order. The minus signs contribute $(-1)^{p(n-1-k)}$ and the reversal
+contributes $(-1)^{\binom{n-k}{2}}$. Their product is precisely the
+sign in~\eqref{eq:sign}. Thus $Q_{p,k}=\eps(p,k)D_p$ on this hyperplane.
+
+Both polynomials are alternating and homogeneous of degree
+$p(n-1)=\binom n2$. Each difference $z_j-z_i$ divides them, so both
+are constant multiples of $\Delta$. At $z_i=2i-n-1$ the coordinates
+are distinct and sum to zero. Equality there determines the multiples
+relative to one another and proves the first identity everywhere.
+
+For the second identity, replace each $w_i$ in $C_0$ of the full list
+by the formal exponential $\exp(z_iX)$. Alternating and evaluating at
+$X=0$ gives $D_p$, since each derivative block supplies $S_j^p$.
+By multilinearity, the coefficient of $z_1^0z_2^1\cdots z_n^{n-1}$ is
+$H_1/W_p=\cc(p)$. The same coefficient of $\Delta$ is $1$ by the
+Vandermonde determinant formula. This identifies the scalar. Likewise,
+using $C_0(A)C_p(B)$ with $r=n-k$ gives the symbol $Q_{p,k}$ and
+coefficient $H_{n-k}/W_p=P(p,k)$.
+\end{proof}
+
+\section*{Formal verification}
+The accompanying \texttt{Solution\_Full.lean} proves Theorem~\ref{th:pin}
+and Proposition~\ref{prop:operator} over $\Q[X]$ in Lean~4 with Mathlib.
+The declarations \texttt{ConjPredictCp} and \texttt{EqPredictValue}
+give the normalized and expanded sums. The theorem
+\texttt{ConjPredictCp\_operator} combines positivity, uniqueness,
+divisibility and the integer formula. The symbol proof above is separate
+from the formalization.
+
+\begin{thebibliography}{9}
+\bibitem{Dzh}
+A.~S. Dzhumadil'daev, \emph{$2p$-commutator on differential operators of order $p$},
+Lett. Math. Phys. \textbf{104} (2014),
+\href{https://doi.org/10.1007/s11005-014-0695-0}{doi:10.1007/s11005-014-0695-0}.
+\bibitem{SK}
+K.~C. Shah and A.~V. Kiselev, \emph{The counts of parity-odd vs even late-growing
+permutations in the group $\mathbb S_{2p-1}$ differ by $(-1)^p$},
+\href{https://arxiv.org/abs/2610.35779v1}{arXiv:2610.35779v1} (2026).
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,39 @@
+summary 2 1 0 0 0
+summary 3 1 0 0 0
+summary 4 2 0 0 0
+summary 5 4 0 0 0
+candidate 6 3 3 4
+summary 6 12 2 74 1
+candidate 7 3 3 4
+candidate 7 3 5 5 5
+summary 7 20 3 164 2
+summary 8 16 0 0 0
+summary 9 31 0 0 0
+summary 10 49 0 0 0
+summary 11 85 0 0 0
+candidate 12 3 3 4 7
+summary 12 186 16 964 1
+candidate 13 3 3 4 7
+summary 13 235 17 1182 1
+candidate 14 3 3 4 7
+candidate 14 3 5 5 5 8
+summary 14 406 22 2393 2
+candidate 15 3 3 4 7
+candidate 15 3 5 5 5 8
+summary 15 884 88 6830 2
+summary 16 533 0 0 0
+summary 17 779 0 0 0
+summary 18 1399 0 0 0
+summary 19 2130 0 0 0
+summary 20 3515 7 474 0
+summary 21 5034 8 564 0
+summary 22 7581 9 653 0
+summary 23 13410 11 824 0
+summary 24 22796 275 14965 0
+summary 25 30854 288 16099 0
+summary 26 43129 293 16592 0
+summary 27 73464 320 20665 0
+summary 28 122131 1267 179524 0
+summary 29 182873 1309 187420 0
+summary 30 318299 4670 778079 0
+summary 31 452776 5004 841343 0

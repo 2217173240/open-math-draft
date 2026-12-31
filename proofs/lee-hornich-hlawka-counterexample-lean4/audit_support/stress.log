@@ -1,0 +1,30 @@
+closed interval 100000001/100000000 2000000020000000001/2000000000000000000 1000000010000000001/1000000000000000000 binary64 endpoints collide
+Lee-endpoint zero indices () HH sign -1 rounded midpoint -4.076408527535996E-01 width <1e-37
+Lee-narrow zero indices () HH sign 1 rounded midpoint 4.228104486067044E-08 width <1e-37
+Lee-swapped zero indices () HH sign 1 rounded midpoint 4.228104486607412E-08 width <1e-37
+Lee-middle zero indices () HH sign 1 rounded midpoint 4.228104486187441E-08 width <1e-37
+TT-endpoint zero indices () HH sign -1 rounded midpoint -1.715728752538099E-01 width <1e-37
+TT-narrow zero indices () HH sign 1 rounded midpoint 9.999999895350373E-01 width <1e-37
+TT-swapped zero indices () HH sign 1 rounded midpoint 9.999999895350373E-01 width <1e-37
+TT-middle zero indices () HH sign 1 rounded midpoint 9.999999895350373E-01 width <1e-37
+all vanish zero indices (0, 1, 2, 3, 4, 5, 6) HH sign 0 rounded midpoint 0.000000000000000E+00 width <1e-37
+null support and one input zero zero indices (0,) HH sign 0 rounded midpoint 0.000000000000000E+00 width <1e-37
+total-zero zero indices (3,) HH sign 0 rounded midpoint 0.000000000000000E+00 width <1e-37
+cancel two pairs zero indices (4, 5) HH sign 1 rounded midpoint 1.599999993971677E+01 width <1e-37
+varying-scale zero indices () HH sign 1 rounded midpoint 9.000000075458482E+00 width <1e-37
+seven-0 zero indices () HH sign 1 rounded midpoint 1.491125599794236E-07 width <1e-37
+seven-1 zero indices () HH sign 1 rounded midpoint 1.491125599779728E-07 width <1e-37
+seven-2 zero indices () HH sign 1 rounded midpoint 1.491125599726853E-07 width <1e-37
+seven-3 zero indices () HH sign 1 rounded midpoint 1.491125599696882E-07 width <1e-37
+seven-4 zero indices () HH sign 1 rounded midpoint 1.491125599667312E-07 width <1e-37
+seven-5 zero indices () HH sign 1 rounded midpoint 1.491125599657109E-07 width <1e-37
+seven-6 zero indices () HH sign 1 rounded midpoint 1.491125599645471E-07 width <1e-37
+seven-7 zero indices () HH sign 1 rounded midpoint 1.491125599645124E-07 width <1e-37
+cube-before zero indices () HH sign 1 rounded midpoint 3.450000006993521E+00 width <1e-37
+cube-after zero indices () HH sign 1 rounded midpoint 3.450000006993521E+00 width <1e-37
+11 to 7 exact simultaneous distributions, with the remaining 1/5 of I zero
+binary64 collapse loses a genuine gauge gap >1e-18
+alternative constants (coefficient, power) 37037/5400 88319/2592 7-factor direct complex disk margin >29e-9
+dilation and one-coordinate Gamma/reflection identities pass, including zero, crossover, 256, extreme tails
+analytic family c is below 2^-190000000 at Q; HH for the same triple throughout the band exceeds 19e-9
+strict failure of a single modular calibration, fixed Cauchy tail, and independent split bounds checked

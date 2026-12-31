@@ -1,0 +1,3 @@
+'Alexa.numerator_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Alexa.cotSum_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Alexa.cotSum_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

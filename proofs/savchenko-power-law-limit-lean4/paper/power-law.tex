@@ -1,0 +1,157 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,top=0.9in,bottom=0.88in,left=1in,right=1in,
+            headheight=14pt,headsep=14pt,footskip=27pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\definecolor{ink}{RGB}{18,62,86}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{ink}\textsc{Power series}}
+\fancyhead[R]{\small\color{ink}Finite sections at the boundary}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{2pt}
+\setlength{\abovedisplayskip}{8pt}
+\setlength{\belowdisplayskip}{8pt}
+\raggedbottom
+\newcommand{\heading}[1]{\par\addvspace{8pt}\noindent{\color{ink}\large\bfseries #1}\par\nobreak\smallskip}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\dd}{\,dx}
+\begin{document}
+
+\noindent{\color{ink}\LARGE\bfseries The positive root of a power-law section\par}
+\smallskip
+\noindent{\large A negative answer to the question before Corollary 3 of Savchenko [1]}
+
+\medskip
+\noindent
+Fix \(0<\delta<1\). Consider the power series with zero constant term
+\[
+ Z=\zeta(1+\delta)=\sum_{k=1}^{\infty} k^{-1-\delta},\qquad
+ f(z)=\sum_{k=1}^{\infty}f_kz^k,\qquad
+ f_k=\frac{k^{-1-\delta}}{Z}.
+\]
+Thus \(f(1)=1\). For \(n\ge1\), let \(a_n\) solve \(f_n(a_n)=1\) on the positive
+real axis, where \(f_n(z)=\sum_{k=1}^n f_k z^k\). This root exists, is unique
+and exceeds one, since \(f_n\) is strictly increasing on \([0,\infty)\),
+\(f_n(1)<1\) and \(f_n(z)\to\infty\) as \(z\to\infty\). Write
+\[
+ \theta_n=a_n-1,\qquad
+ R_n=\frac{1-\sum_{k=1}^n f_k}{\sum_{k=1}^n k f_k},
+ \qquad c=\frac{1-\delta}{\delta}.
+\]
+
+\noindent\textbf{Theorem.}
+\emph{The two proposed limits are different for every such \(\delta\). In fact}
+\[
+ \lim_{n\to\infty}n\theta_n=u_\delta
+ \quad < \quad c=\lim_{n\to\infty}nR_n,
+ \qquad
+ \int_0^1\frac{e^{u_\delta x}-1}{x^{1+\delta}}\dd=\frac1\delta ,
+\]
+\emph{where \(u_\delta\) is the unique positive solution of this integral equation.}
+
+\heading{The obstruction already appears at second order}
+\noindent
+Put \(w_k=k^{-1-\delta}\), \(T_n=\sum_{k>n}w_k\),
+\(S_n=\sum_{k=1}^n k^{-\delta}\) and
+\(U_n=\sum_{k=1}^n(k-1)k^{-\delta}\). Cancel \(Z\) in the definition of \(R_n\)
+and in the equation for the true root to obtain
+\[
+ R_n=\frac{T_n}{S_n},\qquad
+ T_n=\sum_{k=1}^n w_k\big((1+\theta_n)^k-1\big)
+       \ \ge\ S_n\theta_n+\tfrac12 U_n\theta_n^2 . \tag{1}
+\]
+All omitted binomial terms are nonnegative. In particular
+\(0<\theta_n\le R_n\). Integral comparison bounds \(T_n\) between
+\((n+1)^{-\delta}/\delta\) and \(n^{-\delta}/\delta\).
+For every real \(p>-1\), monotonicity on the unit intervals gives
+\[
+ 0\le \sum_{k=1}^n k^p-\int_1^n x^p\dd\le 1+n^p,\qquad
+ n^{-p-1}\sum_{k=1}^n k^p\longrightarrow\frac{1}{p+1}. \tag{2}
+\]
+The two endpoint sums exchange roles when \(p\) changes sign. Applying (2)
+with \(p=-\delta\) and \(1-\delta\) gives \(nR_n\to c\) and
+\(U_n/(n S_n)\to(1-\delta)/(2-\delta)\). Hence \(a_n\to1\), as required
+by the displacement convention of [1].
+
+The sequence \(n\theta_n\) is bounded. Along a subsequence tending to its
+limsup \(L\), multiply (1) by \(n/S_n\) and pass to the limit. This yields
+\[
+ L+\frac{1-\delta}{2(2-\delta)}L^2\le c .
+\]
+Since \(c>0\), this forces \(L<c\), disproving the proposed equality even
+before we establish convergence.
+
+\newpage
+\heading{Determining the exact constant}
+\noindent
+Use the exponential test point \(z=e^{v/n}\). For \(v\ge0\) set
+\[
+ G_n(v)=n^\delta\sum_{k=1}^{n}w_k(e^{vk/n}-1),\qquad
+ F_\delta(v)=\sum_{j=1}^\infty\frac{v^j}{j!\,(j-\delta)}.
+\]
+The exponential series gives the exact expansion
+\[
+ G_n(v)=\sum_{j=1}^{\infty}\frac{v^j}{j!}\,M_{n,j},\qquad
+ M_{n,j}=n^\delta\sum_{k=1}^n w_k\left(\frac{k}{n}\right)^j
+        =n^{\delta-j}\sum_{k=1}^n k^{j-1-\delta}.
+\]
+By (2), \(M_{n,j}\to1/(j-\delta)\) for each \(j\ge1\). Since \(k/n\le1\),
+we have \(0\le M_{n,j}\le M_{n,1}\). The latter sequence is bounded by
+some \(B<\infty\). Thus \(Bv^j/j!\) is a summable majorant for fixed \(v\),
+and dominated convergence gives \(G_n(v)\to F_\delta(v)\).
+
+The series for \(F_\delta\) converges uniformly on every bounded interval
+in \([0,\infty)\), by comparison with \((e^v-1)/(1-\delta)\).
+Termwise integration of the nonnegative exponential series gives
+\[
+ \int_0^1 (e^{vx}-1)x^{-1-\delta}\dd
+   =\sum_{j=1}^\infty \frac{v^j}{j!}\int_0^1 x^{j-1-\delta}\dd
+   =F_\delta(v).
+\]
+In particular the integral is finite. The function is continuous, strictly
+increasing, and zero at \(v=0\). At \(v=c\) the first term alone equals
+\(1/\delta\), and the second is strictly positive. Thus there is a unique
+\(u_\delta\in(0,c)\) satisfying the equation in the theorem.
+
+Now let \(v_n=n\log a_n\). The original section equation gives
+\(G_n(v_n)=n^\delta T_n\to 1/\delta\). For any \(0\le b<u_\delta<B'\),
+pointwise convergence at \(b\) and \(B'\) implies
+\[
+ G_n(b)<n^\delta T_n<G_n(B')
+\]
+for all sufficiently large \(n\). Strict monotonicity gives \(b<v_n<B'\),
+so \(v_n\to u_\delta\). Finally, \(1-a^{-1}\le\log a\le a-1\) for \(a>0\).
+Hence \(v_n\le n\theta_n\le a_n v_n\). Since \(a_n\to1\), the theorem
+follows.\hfill\(\square\)
+
+\heading{Related calculations}
+\noindent
+Munday and Knight [2] obtained the same equation for the constant in an
+escape-rate calculation with masses \(k^{-\delta}-(k+1)^{-\delta}\).
+Bacher and Sportiello [3] used truncated moments in the characteristic
+function of a threshold sum. Lew [4, Theorem 1.1] proved uniqueness and
+the strict upper bound for this constant. Bar et al.\ [5, (28)--(29)]
+studied the same polynomial at criticality. Here the exponential tests
+bracket the moving positive root for the specified zeta weights.
+
+\medskip
+{\footnotesize\setlength{\parskip}{1pt}
+\noindent [1] S.~V. Savchenko, \emph{On finite sections of power series and infinite
+non-negative matrices}, arXiv:2612.17583v1 (2026), \S\S3--4, especially p.~11.\par
+\noindent [2] S.~Munday and G.~Knight, \emph{Escape rate scaling in infinite measure
+preserving systems}, J. Phys. A \textbf{49} (2016), 085101, \S4.5.
+See also arXiv:1411.3515.\par
+\noindent [3] A.~Bacher and A.~Sportiello, \emph{Complexity of anticipated rejection
+algorithms and the Darling--Mandelbrot distribution}, Algorithmica
+\textbf{75} (2016), 812--831, \S2. See also arXiv:1508.05634.\par
+\noindent [4] J.~S. Lew, \emph{On the Darling--Mandelbrot probability density and
+the zeros of some incomplete gamma functions}, Constr. Approx. \textbf{10}
+(1994), 15--30.\par
+\noindent [5] A.~Bar, S.~N. Majumdar, G.~Schehr and D.~Mukamel,
+\emph{Exact extreme value statistics at mixed order transitions},
+arXiv:1601.05440 (2016).\par}
+\end{document}

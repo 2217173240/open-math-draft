@@ -1,0 +1,39 @@
+2026-12-30T05:43:11.243057+00:00 original checks
+Solution_Full.lean: OK
+paper/qi.tex: OK
+paper/qi.pdf: OK
+lean.log clean 34514421624c3842ba9c30c10dd7609683117619b850e4b5beca68a967f949b8
+paper/qi.log clean effe93c41367a0181ee837eb77ce58d917e8562db9d9af1dd4e5821e1254061a
+paper/tectonic.log clean 7c56842539dece88db726432284b7d426913a5ade549d52d83cd19cf02029e2d
+Checked public results and forbidden tokens ['smooth_at', 'eventually_violate', 'counterexample', 'disproof', 'reciprocal_counterexample']
+Only formal= changed in private verifier. Self-lock enabled.
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'Qi.smooth_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qi.eventually_violate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qi.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qi.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Qi.reciprocal_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+note: using only cached resource files
+note: Running TeX ...
+note: Rerunning TeX because "qi.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `qi.log` (6.7041015625 KiB)
+note: Writing `qi.pdf` (66.2978515625 KiB)
+note: Skipped writing 1 intermediate files (use --keep-intermediates to keep them)
+Pages:           4
+Verified all five Lean results and the warning-free paper.
+lean.log clean 34514421624c3842ba9c30c10dd7609683117619b850e4b5beca68a967f949b8
+paper/qi.log clean effe93c41367a0181ee837eb77ce58d917e8562db9d9af1dd4e5821e1254061a
+paper/tectonic.log clean 7c56842539dece88db726432284b7d426913a5ade549d52d83cd19cf02029e2d
+Private PDF SHA256 dbf7e7dae52e600250bb3eab80e2201a06bc1c8c0bf7bf7f5a0fa12005ad5e62
+Identical page at 103dpi 1 75f04df6eec8b02b48bc816cbabb8680f33561476f8d0a812f40d3560b62e940
+Identical page at 103dpi 2 ca19a0a924f96630e62868bbcac1307934a3d0a2c7006d875400d23007ce50cb
+Identical page at 103dpi 3 0e59d60eb61fee33489b5c90c38050f89fb913bf4bb6d56ed571d1882f39a3bd
+Identical page at 103dpi 4 cf2f4fe79a07b8753593cedfdae4c179169f4d663cd27255852beca5c7719a64
+Solution_Full.lean: OK
+paper/qi.tex: OK
+paper/qi.pdf: OK
+lean.log clean 34514421624c3842ba9c30c10dd7609683117619b850e4b5beca68a967f949b8
+paper/qi.log clean effe93c41367a0181ee837eb77ce58d917e8562db9d9af1dd4e5821e1254061a
+paper/tectonic.log clean 7c56842539dece88db726432284b7d426913a5ade549d52d83cd19cf02029e2d
+2026-12-30T05:45:20.770311+00:00 replay complete

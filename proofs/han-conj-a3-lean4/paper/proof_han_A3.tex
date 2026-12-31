@@ -1,0 +1,396 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,top=0.93in,bottom=0.96in,left=0.94in,right=0.94in,
+ headheight=15pt,headsep=16pt,footskip=29pt]{geometry}
+\usepackage{amsmath,amssymb,color}
+\definecolor{navy}{rgb}{0.08,0.16,0.27}
+\definecolor{teal}{rgb}{0.00,0.34,0.34}
+\definecolor{grayblue}{rgb}{0.28,0.35,0.43}
+\renewcommand{\baselinestretch}{1.065}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.8pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\setlength{\abovedisplayshortskip}{4pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\FF}{\mathbb F_2}
+\newcommand{\M}{\mathcal M}
+\newcommand{\N}{\mathcal N}
+\newcommand{\G}{\mathcal G}
+\newcommand{\D}{\mathcal D}
+\newcommand{\W}{\mathcal W}
+\newcommand{\Lx}{\mathcal L}
+\newcommand{\sg}[1]{[\,#1\,]}
+\newcommand{\lead}[1]{\textcolor{teal}{\bfseries #1}\enspace}
+\newcommand{\sect}[1]{\par\vspace{5pt}{\large\bfseries\color{navy}#1}\par\nobreak}
+\newcommand{\pagehead}[2]{\newpage{\Large\bfseries\color{navy}#1}\par\nobreak
+  \vspace{1pt}{\color{teal}\hrule height 0.8pt}\vspace{3pt}\noindent #2\par}
+\makeatletter
+\def\ps@paper{%
+  \def\@oddhead{\small\sffamily\color{grayblue}MAHLER PRODUCTS\hfil
+      HANKEL DETERMINANTS\quad\textcolor{teal}{\bfseries A3}}%
+  \let\@evenhead\@oddhead
+  \def\@oddfoot{\small\sffamily\color{grayblue}HAN'S CONJECTURE 2.2\hfil
+      30 DECEMBER 2026\quad\textcolor{navy}{\bfseries\thepage}}%
+  \let\@evenfoot\@oddfoot}
+\makeatother
+\pagestyle{paper}
+\raggedbottom
+\begin{document}
+{\LARGE\bfseries\color{navy}A period-twelve valuation formula\\[2pt]
+for the Hankel determinants of a Mahler product\par}
+\vspace{3pt}{\color{teal}\hrule height 1pt}\vspace{5pt}
+
+\lead{Abstract.} We prove Guo-Niu Han's Conjecture 2.2 by a monic change of
+basis. A cubic substitution reduces the two highest required binary digits to
+twelve moment congruences, all governed by one scalar. The scaled tail of the
+Gram matrix splits modulo two into blocks of order twelve. Only the last, possibly
+incomplete block contributes to the excess.
+
+\sect{1.\quad Statement and first reductions}
+Let $\rho\in\ZZ[x]$ have $\rho(0)=1$. Put
+\[
+ G(x)=\prod_{k\ge0}\rho(x^{2^k})=\sum_{i\ge0}g_i x^i,\qquad
+ H_n=\det(g_{i+j})_{0\le i,j<n}.
+\]
+Each factor differs from $1$ by a multiple of $x^{2^k}$, so the product
+converges coefficientwise and $G(x)=\rho(x)G(x^2)$. Let $g_i=0$ for $i<0$.
+
+\lead{Theorem.} Suppose $\rho\equiv1+8x+2x^2-x^4\pmod {16}$
+coefficientwise. For every $n\ge1$ we have $H_n\ne0$ and
+$\nu_2(H_n)=n-4+E(n)$, where
+\[
+\renewcommand{\arraystretch}{1.15}
+\begin{array}{c|rrrrrrrrrrrr}
+ n\bmod12&0&1&2&3&4&5&6&7&8&9&10&11\\ \hline
+ E(n)&3&3&3&2&0&0&1&1&0&0&2&3 .
+\end{array}
+\]
+This is Conjecture 2.2 in the final list of \textup{[1]}, with no bound on
+$\deg\rho$. We write $\sg{P}$ for the indicator of a proposition.
+
+\lead{Proof.} The functional equation gives, modulo $16$,
+\[
+ g_0=1,\qquad g_{2k+1}\equiv 8g_k,\qquad
+ g_{2k+2}\equiv g_{k+1}+2g_k-g_{k-1}\qquad(k\ge0).
+ \tag{1}
+\]
+Introduce $M_0=0$, $M_{k+1}=g_{2k}$. Applying (1) twice yields
+\[
+ M_{2k}\equiv 2M_k+8(g_{k-1}-g_{k-2}),\qquad
+ M_{2k+1}\equiv M_{k+1}-M_k\pmod{16}. \tag{2}
+\]
+Consequently $M_k\equiv k\pmod2$ by induction and $g_k\equiv\sg{4\mid k}
+\pmod2$. In particular, $G(x)\equiv (1+x^4)^{-1}\pmod2$.
+The first four monomials give a nonsingular Gram matrix over $\FF$,
+although its leading minor of order two is singular. We retain all four
+monomials and use the integral second differences
+\[
+ N_k=\frac{M_{k+2}-2M_{k+1}+M_k}{2}.
+\]
+Substitution from (2) gives
+\[
+ N_{2k}\equiv2M_k,\qquad
+ N_{2k+1}\equiv N_k-M_{k+1}-M_k\pmod4. \tag{3}
+\]
+The term with coefficient $8$ in (2) will reappear in a single diagonal entry.
+
+\pagehead{2.\quad A cubic substitution and its two binary steps}
+{For any integer sequence $f$, write $\mathcal F_i(p)=\sum_k p_k f_{k+i}$
+for $p(Y)=\sum_k p_kY^k$. We use $\M_i$ and $\N_i$ for the functionals of
+$M$ and $N$. Set $Z=Y^3+Y^2$.}
+
+\lead{Moment congruences.} For every $m\ge0$, evaluation on $Z^{2m}$
+satisfies the following identities modulo~$4$,
+\[
+\begin{aligned}
+ (\M_i(Z^{2m}))_{i=0}^6&\equiv c_m(0,1,2,1,0,-1,2),\\
+ (\N_i(Z^{2m}))_{i=0}^4&\equiv c_m(0,-1,2,0,0),\\
+ c_0&=1,\quad c_{2m}=c_m,\quad c_{2m+1}=2c_m.
+\end{aligned}\tag{4}
+\]
+To check (4), use (2)--(3) for the initial column $m=0$. For $p=Z^{2m}$,
+let $B_i=\M_i(p)$ and $D_i=\N_i(p)$. Evaluation of the same functionals
+on $p(Y^2)$ gives rows $B_i',D_i'$ with
+\[
+\begin{array}{ll}
+ B'_{2i}=2B_i,& B'_{2i+1}=B_{i+1}-B_i,\\
+ D'_{2i}=2B_i,& D'_{2i+1}=D_i-B_{i+1}-B_i
+\end{array}\quad\pmod4 .
+\]
+Now $Z^4=Z(Y^2)^2+4(Y^{11}+Y^{10}+Y^9)$. Thus the next rows at
+$2m$ are the primed rows. At $2m+1$ each entry $B'_i$ is replaced by
+$B'_{i+4}+2B'_{i+5}+B'_{i+6}$, and likewise for $D'$, by multiplication
+by $Z^2$. Substituting the two vectors in (4) gives respectively the same
+vectors and their doubles. The largest unprimed subscripts used are $6$
+and $4$, so this proves the induction. In particular,
+\[
+ \N_3(Z^{2m})\equiv\N_4(Z^{2m})\equiv0\pmod4. \tag{5}
+\]
+
+\sect{The binary moment sequence}
+For the remainder of this page work in $\FF$. Write $T_i(m)=\N_i(Z^m)$
+and $\epsilon_m=\sg{m=0}$. Since $c_m\equiv\epsilon_m\pmod2$, (4)
+gives $(T_i(2m))_{i=0}^4=(0,\epsilon_m,0,0,0)$. By (3) and
+$Z(1)=0$ in $\FF$,
+\[
+ T_{2i}(2m)=0,\quad T_{2i+1}(2m)=T_i(m)+\epsilon_m,\quad
+ T_i(m+1)=T_{i+3}(m)+T_{i+2}(m).
+\]
+The last identity yields $T_0(2m+1)=T_1(2m+1)=0$. Both $T_2(2m+1)$
+and $T_3(2m+1)$ equal $T_2(m)+\epsilon_m$, while $T_4(2m+1)$ equals
+$T_3(m)+\epsilon_m$. Induction gives
+\[
+ T_0=0,\quad T_1=\epsilon,\quad T_2=T_3=T_4,\qquad
+ w:=T_1+T_2,\quad w_{2m}=\epsilon_m,\quad w_{2m+1}=w_m. \tag{6}
+\]
+Let $\W(t^m)=w_m$ and $\Lx_i=\N_{i+1}-\N_i$. For any $p\in\ZZ[t]$,
+\[
+ \big(\Lx_i(p(Z))\big)_{i=0}^5
+  =\big(p(0),\W(p),0,0,\W(tp),\W(tp)\big). \tag{7}
+\]
+For the last two entries, multiply $p$ by $t$ in the identities for
+$\Lx_1$ and $\Lx_2$. Since
+$\Lx_i(Zp(Z))=\Lx_{i+3}(p(Z))+\Lx_{i+2}(p(Z))$, the two unknown
+entries follow successively.
+
+\pagehead{3.\quad Orthogonal polynomials in triples}
+{Let $u_0=0$, $u_1=1$ and $u_{j+2}=t u_{j+1}-u_j$ in $\ZZ[t]$. Set
+$v_j=u_{j+1}+u_j$. All displayed pairings on this page through (10) are
+taken modulo two.}
+
+By (6), $\W(p^2)=p(0)$ and $\W(tp^2)=\W(p)$. The recurrence gives
+\[
+ u_{i+j+1}=u_{i+1}u_{j+1}-u_i u_j,\qquad
+ u_{2i}=2u_{i+1}u_i-tu_i^2. \tag{8}
+\]
+The first identity follows by induction on $j$ and the second follows by
+taking successive indices in the first. As $u_i(0)\equiv i\pmod2$, (8)
+gives $\W(u_{2i+1})=1$ and $\W(u_{2i})=\W(u_i)$. Thus $\W(u_i)=1$
+for every positive $i$. Again by (8), decreasing both indices by one,
+\[
+ \W(u_i u_j)=\min(i,j),\qquad
+ \W(v_i u_j)=\sg{i<j},\qquad \W(v_i v_j)=\sg{i=j}.
+\]
+Also $\W(tu_{i+1}u_{j+1})=\sg{i=j}$ since $tu_{i+1}=u_{i+2}+u_i$.
+
+The cubic can also be recognized in the recurrence matrix
+$\left(\begin{smallmatrix}t&-1\\1&0\end{smallmatrix}\right)$.
+Its third power has trace $t^3-3t$, which at $t=Y+1$ reduces to
+$Y^3+Y^2$ modulo two. This explains the use of triples.
+
+\sect{Two bases for the variable $Y$}
+Put $U_i=u_i(Z)$, $V_i=v_i(Z)$, $Q_i=YU_{i+1}$, $R_i=Y^2U_{i+1}$.
+For each $i\ge0$ the two triples
+\[
+ \mathcal B_i=(V_i+YU_i,\ V_i+YU_{i+1},\ R_i),\qquad
+ \mathcal C_i=(V_i,\ Q_i,\ R_i)
+\]
+are monic of consecutive degrees $3i,3i+1,3i+2$. Number their components
+by $a=0,1,2$. We claim
+\[
+ \big(\Lx_0(\mathcal B_{i,a}\mathcal B_{j,b})\big)_{a,b}
+      =\sg{i=j}I_3,\qquad
+ \big(\Lx_1(\mathcal C_{i,a}\mathcal C_{j,b})\big)_{a,b}
+      =\sg{i=j}\begin{pmatrix}1&0&0\\0&0&1\\0&1&1\end{pmatrix}. \tag{9}
+\]
+For $a,b<2$ the first pairing is
+$1+\sg{i<j+b}+\sg{j<i+a}$ by (7). This is $\sg{i=j}\sg{a=b}$
+in $\FF$. Terms pairing either component with $R$ vanish, and the
+$R,R$ pairing is $\W(tu_{i+1}u_{j+1})$. For the second matrix the $V,V$
+pairing is $\W(v_i v_j)$. The entries $V,Q$, $V,R$ and $Q,Q$ vanish
+by (7), and both $Q,R$ and $R,R$ give $\W(tu_{i+1}u_{j+1})$.
+
+\sect{Two more digits}
+Write $d(p)=\N_1(p)$ and $e(p)=p(1)$. Equation (6) gives
+\[
+ d(V_i^2)=1,\qquad d(Q_i)=i,\qquad e(Q_i)=i+1\quad\text{in }\FF. \tag{10}
+\]
+Indeed $T_1=\epsilon$, $T_2=w+\epsilon$ and $u_{i+1}(2)=i+1$ over
+the integers. All terms of $u_{i+1}$ have degrees of the same parity,
+so $u_{i+1}^2$ has only even powers. Applying (5) to those powers yields
+\[
+ d(Q_i^2)=\N_3(U_{i+1}^2)\equiv0,\qquad
+ \Lx_1(Q_i^2)=(\N_4-\N_3)(U_{i+1}^2)\equiv0\pmod4. \tag{11}
+\]
+
+\pagehead{4.\quad Lifting the Gram entries}
+{Return to integer polynomials and set $Y=x^4$. Let $\G(x^k)=g_k$ and
+$\langle f,h\rangle=\G(fh)$. Use $P_r(p)=x^r(Y-1)p(Y)$ for
+$0\le r\le3$.}
+
+For $d=d(p)$, $e=e(p)$ define the corrected polynomials
+$F_r(p)=P_r(p)-2B_r(p)$ by the following table.
+\[
+\begin{array}{c|cccc}
+ r&0&1&2&3\\ \hline
+ B_r(p)&0&dx+ex^3&e+dx^2&ex+dx^3
+\end{array} \tag{12}
+\]
+To calculate their pairings put $J_s(p)=\G(x^s p(Y))$ and
+$\Delta p=(Y-1)p$. The two cases of (2) give, with
+$\tau(Y^k)=g_k-g_{k-1}$,
+\[
+ J_{4i}(p)\equiv(\M_{i+1}-\M_i)(p),\qquad
+ J_2(p)\equiv2\M_1(p)+8\tau(p)\pmod{16}.
+\]
+Also $J_6(p)\equiv2\M_2(p)\pmod8$, and $J_s(p)\equiv0\pmod8$ for
+odd $s$. Since $\M_i(\Delta^2p)=2\N_i(p)$, it follows that
+\[
+\begin{aligned}
+ J_{4i}(\Delta p)&\equiv2\N_i(p),&
+ J_{4i}(\Delta^2p)&\equiv2\Lx_i(p)&&\pmod {16},\\
+ J_2(\Delta p)&\equiv J_6(\Delta p)\equiv2e(p)&&&&\pmod4,\\
+ J_2(\Delta^2p)&\equiv4d(p),&
+ J_6(\Delta^2p)&\equiv4\N_2(p)&&\pmod8 .
+\end{aligned}\tag{13}
+\]
+For example, $J_{4i}(\Delta p)$ is the difference of two consecutive
+first differences of $\M_i(p)$, hence is congruent to $2\N_i(p)$.
+For the second line use $M_{k+1}-M_k\equiv1\pmod2$.
+
+\lead{Pairings with the first four monomials.}
+All $\langle P_r(p),x^s\rangle$ with $s<4$ are even. For $r=1,2,3$
+the four entries after division by $2$ equal, respectively,
+$(0,e,0,d)$, $(e,0,d,0)$, $(0,d,0,e)$ modulo $2$.
+These are precisely the rows obtained by pairing $B_r(p)$ with the
+four monomials, since $\langle x^k,x^s\rangle\equiv\sg{4\mid k+s}$
+modulo $2$. Thus the corrected entries are multiples of $4$ for $r>0$.
+
+\lead{Pairings within the tail.}
+The corrections in (12) preserve the Gram entries modulo $4$. By (13),
+\[
+ \frac{\langle F_r(p),F_s(q)\rangle}{2}\equiv
+ \begin{cases}
+ \Lx_0(pq)&r+s=0,\\
+ \Lx_1(pq)&r+s=4,\\
+ 0&\text{otherwise}
+ \end{cases}\pmod2. \tag{14}
+\]
+When $r+s$ is odd the original pairing is divisible by $8$. This remains
+true after the corrections, which preserve the parity of all exponents.
+
+\sect{The contribution at precision sixteen}
+In characteristic two, $\tau(Y^{2k})=k+1$, by (1) and the parity of
+$M_{k+1}$. It follows that
+$\tau((\Delta p)^2)\equiv p(1)\pmod2$ by squaring term by term and
+taking the difference at consecutive $k$. Consequently
+\[
+ J_2(\Delta^2 p^2)\equiv4d(p^2)+8e(p)\pmod {16}. \tag{15}
+\]
+
+\pagehead{5.\quad The exceptional rows}
+{We now compute the entries of higher valuation in (14). We then specify the
+powers of two to extract before reducing the matrix modulo two.}
+
+The first seven moments are $(1,0,2,0,1,0,4)$ modulo $8$.
+For $B=B_1(p)$, $P=P_1(p)$, equations (12)--(13) yield
+$\langle B,P\rangle\equiv 2de+2ed\equiv0$ and
+$\langle B,B\rangle\equiv2d^2+2de$ modulo $4$. Hence (15) gives
+\[
+ \langle F_1(p),F_1(p)\rangle
+ \equiv4d(p^2)+8(e+d^2+de)\pmod {16}.
+\]
+For $p=Q_i$, $d+e$ is odd, so $e+d^2+de$ is odd. Equations (10)--(11)
+now show
+\[
+ \langle F_1(V_i),F_1(V_i)\rangle\equiv4\pmod8,\qquad
+ \langle F_1(Q_i),F_1(Q_i)\rangle\equiv8\pmod {16}. \tag{16}
+\]
+For $r,s>0$ with $r+s=4$ take $p=Q_i$. By (13),
+$\langle P_r(p),P_s(p)\rangle\equiv2\Lx_1(p^2)\equiv0\pmod8$.
+By the head pairings on page 4,
+$\langle B_r(p),F_s(p)\rangle\equiv0\pmod4$ and
+$\langle P_r(p),B_s(p)\rangle\equiv2(d^2+e^2)\equiv2\pmod4$.
+Subtracting the corrections one at a time gives
+\[
+ \langle F_r(Q_i),F_s(Q_i)\rangle\equiv4\pmod8. \tag{17}
+\]
+
+\sect{The ordered basis and its partners}
+Start with $1,x,x^2,x^3$. At index $4+12i+4a+r$ use
+$F_r(\mathcal B_{i,a})$ if $r=0$ and $F_r(\mathcal C_{i,a})$ otherwise.
+Here $0\le a<3$ and $0\le r<4$. The polynomial is monic of the indicated
+degree. Truncating at index $n-1$ therefore preserves the determinant.
+
+Suppose $n\ge4$. Divide each tail row by $2$, extracting $2^{n-4}$.
+Equations (9) and (14) give the following partners in a group of twelve.
+Class $0$ is its own partner. For $r>0$, the partner of $(a,r)$ has
+class $4-r$ and component $0,2,1$ for $a=0,1,2$, respectively.
+The only further entry is from $(2,r)$ to $(2,4-r)$ for $r>0$.
+
+\lead{Truncation.} Call a row deficient if its partner is absent. Only
+the final group can contain such rows. Denote its entries $(0,1),(1,1),
+(1,2),(1,3)$ by $A,B,C,D$, respectively. If $k=(n-4)\bmod12$, direct
+comparison of each offset $4a+r$ and its partner with $k$ gives
+\[
+\renewcommand{\arraystretch}{1.15}
+\begin{array}{c|cccccccccccc}
+ k&0&1&2&3&4&5&6&7&8&9&10&11\\ \hline
+ \text{deficient}&-&-&A&A&-&-&B&BC&BCD&BCD&BC&B\\
+ \text{extra column}&-&-&-&-&-&-&B&B&-&-&B&B\\ \hline
+ \text{total extra factors}&0&0&1&1&0&0&2&3&3&3&3&2
+\end{array}\tag{18}
+\]
+For example, $B$ has offset $5$ and partner offset $11$, so its row is
+deficient exactly when $6\le k\le11$. Divide each deficient row by a
+further $2$. If $B$ alone among the odd rows is deficient, divide column
+$B$ by $2$ as well.
+
+\pagehead{6.\quad Nonsingularity of the normalized matrix}
+{All divisions in (18) are integral. Indeed, deficient rows have no further
+entry in the pattern on page 5, so all their tail pairings are divisible by
+$4$ before scaling. Their head pairings are divisible by $4$ as well.}
+
+If column $B$ receives the extra division, symmetry gives the required
+divisibility in ordinary rows. Its diagonal has valuation three by (16).
+The only possible other deficient row is $C$, whose entry against $B$
+is divisible by $8$ by parity. Write $S$ for the resulting matrix over
+$\FF$. We show that $Sz=0$ implies $z=0$.
+
+\sect{The head and the extra column}
+The first four rows reduce to a permutation matrix against the head
+and vanish against the tail, including any extra column. Hence the head
+coordinates vanish.
+
+If column $B$ has been divided, restrict to the odd tail indices $I$.
+The rows in $I$ vanish on even tail columns by parity, so $S_{I,I}z_I=0$.
+On these indices the row divisor equals twice the column divisor,
+as $B$ is the only odd deficient row. Thus $S_{I,I}$ is symmetric.
+Its diagonal is zero except at $B$, where (16) gives $1$. In characteristic
+two the two terms of each off-diagonal pair cancel, giving
+\[
+ 0=z_I^{\mathsf T} S_{I,I} z_I=z_B^2 .
+\]
+Thus the extra column, whenever present, has zero coordinate.
+
+\sect{The other coordinates}
+Every nondeficient coordinate is paired with a nondeficient row. The
+equation of this partner row sets the coordinate to zero immediately unless
+the row has an additional entry from component $2$. Such additional entries
+are themselves in component $2$ and have partners in component $1$ earlier
+in the group. Those coordinates have already been forced to zero by rows
+without an additional entry. This proves vanishing for all ordinary columns.
+
+In (18), a remaining $A$ has diagonal $1$ by (16), and a remaining $C$
+has diagonal $1$ by (17) and zero coupling to the odd deficient columns
+that still matter. When $B,D$ are both deficient, the matrix on these
+two indices has the form
+$\left(\begin{smallmatrix}0&1\\1&*\end{smallmatrix}\right)$ by
+(16)--(17). It is invertible. This exhausts the table and proves
+$\det S=1$ in $\FF$.
+
+The bottom line of (18) equals $E(n)$, since $n\equiv k+4\pmod {12}$.
+The original determinant is thus $2^{n-4+E(n)}$ times an odd integer.
+Finally (1) gives $H_1=1$ and $H_2\equiv H_3\equiv2\pmod4$,
+as required. \hfill$\square$
+
+\sect{Verification and source}
+The accompanying Lean 4.33.1 file \texttt{Solution\_Full.lean} proves
+\texttt{HanA3.han\_A3}. Its product is the coefficientwise limit of the
+expanded polynomial factors. The proof uses the binary steps in (4)
+and treats the twelve possible truncations by a periodicity argument.
+
+{\small [1] Guo-Niu Han, \emph{Nonvanishing of the Hankel determinants of
+Mahler products}, arXiv:2612.42464v1 (2026), Part A and Conjecture 2.2.}
+\end{document}

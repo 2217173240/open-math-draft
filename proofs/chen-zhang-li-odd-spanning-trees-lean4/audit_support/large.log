@@ -1,0 +1,8 @@
+Wed Dec 30 08:14:41 UTC 2026
+through n=0 k=n+4 good=1 bad=0 maps=1 undirected marks=6
+through n=1 k=n+4 good=2 bad=0 maps=2 undirected marks=17
+through n=2 k=n+4 good=3 bad=1 maps=6 undirected marks=87
+through n=3 k=n+4 good=8 bad=4 maps=46 undirected marks=1107
+through n=4 k=n+4 good=63 bad=13 maps=1006 undirected marks=34707
+Five n+2 edgeless failures verified. Total maps=1081 marks=36429 PASS
+Wed Dec 30 08:14:42 UTC 2026

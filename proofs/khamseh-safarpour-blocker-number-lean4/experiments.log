@@ -1,0 +1,13 @@
+k=3: checked 202 normalized atom-count patterns; equality in 3
+  opposite overlaps (1, 1, 2), clique atom counts (0, 1, 2, 0, 0, 0, 0)
+  opposite overlaps (1, 1, 2), clique atom counts (1, 0, 2, 0, 0, 0, 0)
+  opposite overlaps (1, 1, 2), clique atom counts (1, 1, 0, 0, 0, 1, 0)
+k=3: 12 ranges, 7 forced and sufficient
+k=4: 15 ranges, 9 forced and sufficient
+k=5: 34 ranges, 16 forced and sufficient
+k=6: 40 ranges, 19 forced and sufficient
+k=7: 75 ranges, 29 forced and sufficient
+k=8: 85 ranges, 33 forced and sufficient
+k=9: 141 ranges, 46 forced and sufficient
+k=10: 156 ranges, 51 forced and sufficient
+k=3..18: checked 773680 residual-size and change tuples

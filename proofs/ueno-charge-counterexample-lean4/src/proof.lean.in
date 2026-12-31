@@ -1,0 +1,110 @@
+
+private def pairs : List Pair := [.ab,.ac,.ad,.bc,.bd,.cd]
+
+private def neighbors (f : Coloring) : List Coloring :=
+  pairs.flatMap (fun p => (pieces (both f p)).map fun s => swap f s p)
+
+private def singleCheck (s : Nat) : Bool :=
+  let i := singleIndex s
+  decide (i < 50) && (single i == s)
+
+private def jointCheck (m : Nat) : Bool :=
+  let i := jointIndex m
+  decide (i < 108) && (joint i == m)
+
+private def properCheck (f : Coloring) : Bool :=
+  ((f.a ||| f.b ||| f.c ||| f.d) == graph.verts) &&
+  (f.a &&& f.b == 0) && (f.a &&& f.c == 0) && (f.a &&& f.d == 0) &&
+  (f.b &&& f.c == 0) && (f.b &&& f.d == 0) && (f.c &&& f.d == 0) &&
+  (classes f).all singleCheck
+
+private def known (f : Coloring) : Bool :=
+  decide (idx f < 768) && (row (idx f) == f)
+
+private def distinct : List Coloring → Bool
+  | [] => true
+  | f :: fs => !(fs.contains f) && distinct fs
+
+private def isFull (f : Coloring) : Bool :=
+  (classes f).all (fun s => (s &&& vertices graph.ring) != 0)
+
+private def exitList (f : Coloring) : List Coloring :=
+  (neighbors f).filter (fun g => !(isFull g))
+
+/-- The labelled colorings, in the order used by the certificate. -/
+def members := (List.range 768).map row
+
+
+private def label (f : Coloring) : Nat := if isFull f then (exitList f).length + 1 else 0
+
+private def rowCheck (i : Nat) : Bool :=
+  let f := row i
+  let ns := neighbors f
+  (idx f == i) && properCheck f && pairs.all (fun p => jointCheck (both f p)) &&
+    ns.all known && distinct ns &&
+    ((i == 0) || (decide (parent i < i) && (neighbors (row (parent i))).contains f)) &&
+    (label f == tag i)
+
+private def count (j : Nat) : Nat :=
+  ((List.range 768).filter (fun i => tag i == j)).length
+
+private def via : List (Nat × Nat) → Nat → Nat
+  | [], _ => 0
+  | (i,r)::t, s => (if s.testBit i then r else 0) ||| via t s
+
+private def fast := via matrix
+
+private theorem via_iff {t : List (Nat × Nat)} {s j : Nat} :
+    (via t s).testBit j = true ↔ ∃ p ∈ t, s.testBit p.1 = true ∧ p.2.testBit j = true := by
+  induction t with
+  | nil => simp [via]
+  | cons p t ih =>
+    obtain ⟨i,r⟩ := p
+    cases h : s.testBit i <;> simp [via, h, ih]
+
+private theorem matrix_ok :
+    matrix = (List.range 68).map (fun i => (i,touch graph.edges (2^i))) := by decide +kernel
+
+private theorem graph_bound : graph.edges.all (fun p => decide (p.1 < 68 ∧ p.2 < 68)) = true :=
+  by decide +kernel
+
+private theorem fast_eq : fast = touch graph.edges := by
+  funext s
+  apply Nat.eq_of_testBit_eq
+  intro j
+  rw [Bool.eq_iff_iff, fast, via_iff, matrix_ok, touch_iff]
+  constructor
+  · rintro ⟨p,hp,hs,hj⟩
+    obtain ⟨i,_,rfl⟩ := List.mem_map.mp hp
+    refine ⟨i,hs,?_⟩
+    obtain ⟨w,hw,ha⟩ := touch_iff.mp hj
+    rw [Nat.testBit_two_pow, decide_eq_true_eq] at hw
+    exact hw.symm ▸ ha
+  · rintro ⟨i,hi,ha⟩
+    have bound : i < 68 := by
+      rcases ha with ha | ha
+      · exact (of_decide_eq_true (List.all_eq_true.mp graph_bound _ ha)).1
+      · exact (of_decide_eq_true (List.all_eq_true.mp graph_bound _ ha)).2
+    exact ⟨(i,touch graph.edges (2^i)), List.mem_map.mpr ⟨i,List.mem_range.mpr bound,rfl⟩,
+      hi, touch_iff.mpr ⟨i,Nat.testBit_two_pow_self,ha⟩⟩
+
+private theorem singleCert :
+    (List.range 50).all (fun i => ((fast (single i)) &&& single i) == 0) = true := by
+  decide +kernel
+
+private theorem countsCert : count 0 = 192 ∧ count 1 = 384 ∧ count 3 = 192 ∧ count 5 = 0 := by
+  decide +kernel
+
+/- Each small kernel reduction discharges one block, keeping peak memory low. -/
+private def Through (p : Nat → Bool) (n : Nat) := ∀ i, i < n → p i = true
+
+private theorem throughZero (p : Nat → Bool) : Through p 0 := fun _ h => (Nat.not_lt_zero _ h).elim
+
+private theorem extendThrough {p : Nat → Bool} {b k : Nat} (prev : Through p b)
+    (next : (List.range k).all (fun j => p (b+j)) = true) : Through p (b+k) := by
+  intro i hi
+  by_cases h : i < b
+  · exact prev i h
+  have t := List.all_eq_true.mp next (i-b) (List.mem_range.mpr (by omega))
+  simpa only [Nat.add_sub_of_le (Nat.le_of_not_gt h)] using t
+

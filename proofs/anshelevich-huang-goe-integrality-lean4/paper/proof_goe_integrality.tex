@@ -1,0 +1,385 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,top=0.95in,bottom=0.98in,left=1in,right=1in,headheight=15pt,headsep=16pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,xcolor,fancyhdr}
+\definecolor{ink}{HTML}{153851}
+\definecolor{teal}{HTML}{006D6C}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textcolor{ink}{GOE Eulerian numbers}}
+\fancyhead[R]{\small\textcolor{ink}{\nouppercase{\leftmark}}}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\renewcommand{\sectionmark}[1]{\markboth{#1}{}}
+\newcommand{\parthead}[2]{\markboth{#2}{}\noindent{\sffamily\bfseries\large\color{ink}#1}\par\medskip}
+\newcommand{\topic}[1]{\par\medskip\noindent{\bfseries\color{teal}#1}\enspace}
+\newcommand{\NN}{\mathbb{N}}
+\newcommand{\ZZ}{\mathbb{Z}}
+\newcommand{\B}{B_{n,j}}
+\newcommand{\J}[2]{J^{(#1)}_{#2}}
+\newcommand{\F}{F_{\lambda\mu}}
+\newcommand{\coef}[1]{[t^{#1}]}
+\newcommand{\aj}{a^{(n)}_j}
+\newcommand{\pj}{p^{(n)}_j}
+\newcommand{\mj}{\mu}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{prop}[theorem]{Proposition}
+\setlength{\parindent}{1.15em}
+\setlength{\parskip}{2pt}
+\setlength{\abovedisplayskip}{8pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{8pt plus 2pt minus 2pt}
+\setlength{\abovedisplayshortskip}{4pt plus 2pt}
+\setlength{\belowdisplayshortskip}{6pt plus 2pt}
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\noindent{\sffamily\small\bfseries\color{teal}COMBINATORICS \quad / \quad JACK EXTREME CHARACTERS}
+\par\vspace{7pt}
+\noindent{\LARGE\bfseries\color{ink}Integrality of the GOE Eulerian numbers\par}
+\vspace{4pt}
+\noindent{\large A binomial transform and an insertion model\par}
+\medskip\hrule\medskip
+\noindent\textbf{Abstract.}
+The GOE Eulerian numbers of Anshelevich and Huang are positive integers.
+Evaluating the defining expansion at negative reciprocals of even integers
+produces a triangular system with diagonal one. Its right side involves
+half the super Catalan numbers. A second triangular system yields an
+unweighted interpretation by decorated permutations. We also give a
+finite alternating formula and study a separate positivity conjecture
+for Jack connection coefficients.
+\medskip
+
+\parthead{1. The probability row}{The probability row}
+In the notation of Anshelevich and Huang~[1], set $\alpha=2$ and omit
+the argument $[2]$. The initial value is $p^{(1)}_0=1$. Put
+$\pj=0$ outside $0\le j<n$. For $n\ge2$ and $0\le j<n$, the restriction
+rule at the identity reads
+\begin{equation}
+ \pj=\frac{2(n-j)}{2n-j}\,p^{(n-1)}_{j-1}
+       +\frac{j+1}{2n-1-j}\,p^{(n-1)}_j . \tag{1}
+\end{equation}
+\begin{theorem}\label{main}
+For every $n\ge1$ and $0\le j<n$,
+\[
+ \boxed{\displaystyle \aj=(2n-1)!!\,2^{\,n-1-j}\pj\ \in\ \ZZ_{>0}.}
+\]
+\end{theorem}
+\noindent The proof uses only (1). To see its relation to the original
+character definition, put
+\[
+ \B(q)=\prod_{k=1}^{n-1-j}(1+2kq)\prod_{\ell=1}^{j}(1-\ell q).
+\]
+The normalized extreme characters $\tau_j$ in [1] satisfy
+$q^{\ell(\sigma)}=\sum_j\pj\B(q)\tau_j(\sigma)$, where
+$\ell(\sigma)$ is $n$ minus the number of cycles, including fixed points.
+At the identity, $\ell=0$ and $\tau_j=1$, giving
+\begin{equation}
+ \sum_{j=0}^{n-1}\pj\B(q)=1. \tag{2}
+\end{equation}
+These coefficients are unique. At $q=1/(i+1)$, terms with $j>i$
+vanish and $B_{n,i}(q)>0$, so one can solve in increasing order of $i$.
+
+Conversely, (1) implies (2) by induction from $B_{1,0}=1$. The two
+contributions of index $i$ in row $n$ to row $n+1$ multiply its old
+basis polynomial by
+\[
+ \frac{(i+1)(1+2(n-i)q)+2(n-i)(1-(i+1)q)}{2n+1-i}=1.
+\]
+Thus (1) determines precisely the probabilities of the character
+definition. It also implies strict positivity by induction, since each
+valid entry has at least one positive predecessor with a positive weight.
+
+\newpage
+\parthead{2. A triangular system with diagonal one}{Integrality}
+For $n\ge1$ and $m\ge0$, write
+\[
+ D_n=(2n-1)!!=\frac{(2n)!}{2^n n!},\qquad
+ H(n,m)=\frac{(2n)!(2m)!}{2\,n!\,m!\,(n+m)!}.
+\]
+\begin{lemma}\label{half}
+The half super Catalan number $H(n,m)$ is an integer.
+\end{lemma}
+\begin{proof}
+At $m=0$ it equals $\binom{2n-1}{n}$. The two ratios
+\[
+ \frac{H(n+1,m)}{H(n,m)}=\frac{2(2n+1)}{n+m+1},\qquad
+ \frac{H(n,m+1)}{H(n,m)}=\frac{2(2m+1)}{n+m+1}
+\]
+sum to four. Hence $H(n,m+1)=4H(n,m)-H(n+1,m)$, and induction
+on $m$, simultaneously for all $n\ge1$, proves the claim.
+\end{proof}
+
+\begin{prop}\label{tri}
+For $m\ge1$ the GOE row has binomial transform
+\begin{equation}
+ \boxed{\displaystyle \sum_{j=0}^{n-1}\binom{2m+j}{n+m}\aj=m^n H(n,m).} \tag{3}
+\end{equation}
+Here a binomial coefficient is zero when its lower index exceeds its upper index.
+\end{prop}
+\begin{proof}
+Set $q=-1/(2m)$ in (2) and write $r=n-1-j$. For $r\ge m$ the
+factor $1+2mq$ kills the term. For $r<m$, direct multiplication gives
+\[
+ (2m)^{n-1}\B\!\left(-\frac1{2m}\right)
+  = 2^r\frac{(m-1)!}{(m-1-r)!}\frac{(2m+j)!}{(2m)!}.
+\]
+Multiply (2) by
+\[
+ D_n(2m)^{n-1}\frac{(2m)!}{(m-1)!(n+m)!}=m^nH(n,m).
+\]
+The $j$-th summand is now $\aj$ times the binomial coefficient in (3),
+since $m-1-r=(2m+j)-(n+m)$. If $r\ge m$, both sides of this
+termwise identity vanish.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+Take $m=1,\ldots,n$ in that order. In (3), all $j<n-m$ have
+coefficient zero, while $j=n-m$ has coefficient one. Lemma~\ref{half}
+makes the right side integral. Subtracting the already determined
+terms gives $a^{(n)}_{n-m}\in\ZZ$. Positivity follows from (1).
+\end{proof}
+
+\topic{Example.}
+For $n=3$, the equations in order read $a_2=5$,
+$a_1+6a_2=48$, and $a_0+7a_1+28a_2=270$.
+They recover $(4,18,5)$. In every row the first equation gives
+$a^{(n)}_{n-1}=H(n,1)=\binom{2n}{n}/(n+1)$.
+
+\newpage
+\parthead{3. An unweighted insertion model}{Decorated permutations}
+The recurrence in [1] assigns rational weights to permutations. We will
+assign a finite set of colors at each insertion instead. The colors
+depend on the rank of the current object in its descent class.
+
+\begin{prop}\label{colors}
+For $n\ge1$ and $0\le j<n$ the numbers
+\[
+ b^{(n)}_j=\frac{2(2n+1)}{2n+1-j}\aj
+\]
+are positive integers. With out-of-range terms zero, they satisfy
+\begin{equation}
+ a^{(n+1)}_j=(n+1-j)b^{(n)}_{j-1}+(j+1)b^{(n)}_j. \tag{4}
+\end{equation}
+\end{prop}
+\begin{proof}
+Formula (4) is (1) after scaling. To prove integrality, let $N=2m+j$
+and $K=n+m$. The elementary adjacent-binomial identity gives
+\[
+ \binom NK-\binom N{K+1}
+  =\frac{2K+1-N}{K+1}\binom NK
+  =\frac{2n+1-j}{n+m+1}\binom NK .
+\]
+Multiply (3) by $2(2n+1)/(n+m+1)$. By Lemma~\ref{half} and its proof,
+\begin{equation}
+ \sum_{j=0}^{n-1}
+ \left[\binom{2m+j}{n+m}-\binom{2m+j}{n+m+1}\right]b^{(n)}_j
+ =m^nH(n+1,m). \tag{5}
+\end{equation}
+Again the first nonzero coefficient occurs at $j=n-m$ and equals one
+for $1\le m\le n$. Back substitution proves the assertion.
+\end{proof}
+
+\topic{Construction.}
+Start with the one-letter word $1$ and an empty color list. At size $n$,
+separate the decorated permutations by their number $j$ of descents.
+Within each class, order the pairs (word, color list) lexicographically,
+with ranks $\rho$ beginning at zero. For an object of rank $\rho$, put
+$L=2(2n+1)$ and $d=2n+1-j$. Append any color $c$ satisfying
+\[
+               0\le c<L,\qquad L\rho+c\equiv0\pmod d.
+\]
+Then insert the letter $n+1$ in any of the $n+1$ gaps, including the ends.
+The rule uses only the preceding list of objects.
+
+\begin{theorem}
+The number of resulting objects of size $n$ having $j$ descents is $\aj$.
+\end{theorem}
+\begin{proof}
+The claim holds at size one. Given it at size $n$, the numbers
+$L\rho+c$ before the congruence test run through $0,\ldots,L\aj-1$
+exactly once in class $j$. Proposition~\ref{colors} gives $d\mid L\aj$,
+so exactly $b^{(n)}_j$ pairs pass. Inserting after the last letter or
+at a descent preserves $j$ in $j+1$ ways. The other $n-j$ gaps
+increase it by one. Deleting the largest letter and the last color
+recovers the parent uniquely. Thus (4) counts the next level.
+\end{proof}
+
+\newpage
+\parthead{4. An explicit alternating formula}{Inverting the transform}
+Reverse a fixed row by writing $A_r=a^{(n)}_{n-1-r}$ and
+$A(t)=\sum_{r=0}^{n-1} A_rt^r$. The change of variables $z=t(1-t)$
+inverts (3) without any rational coefficients.
+\begin{prop}
+For every $0\le r<n$,
+\begin{equation}
+ A_r=\sum_{m=1}^{r+1}(-1)^{r+1-m}
+ \left[\binom{n+m}{r+1-m}+2\binom{n+m}{r-m}\right]m^nH(n,m). \tag{6}
+\end{equation}
+A negative lower index gives zero.
+\end{prop}
+\begin{proof}
+In formal power series, let $U_b(z)=\sum_{k\ge0}\binom{2k+b}{k}z^k$
+for $b\ge0$. Then
+\begin{equation}
+ U_b(t(1-t))=\frac{1}{(1-2t)(1-t)^b}. \tag{7}
+\end{equation}
+Indeed, the central binomial expansion gives
+$U_0(z)=(1-4z)^{-1/2}$, and Pascal's rule gives
+$U_{b+1}=U_b+zU_{b+2}$. The proposed right sides satisfy the same
+relations. These determine every coefficient after substitution,
+first by degree in $t$ and then by increasing $b$, since $z$ has
+zero constant term.
+
+Multiply (3) by $z^{m-1}$ and sum over $m\ge1$. In the term indexed by
+$r$, set $k=m-1-r$. Its binomial coefficient becomes
+$\binom{2k+n+1+r}{k}$, so
+\[
+ \sum_{m\ge1}m^nH(n,m)z^{m-1}
+      =\sum_{r=0}^{n-1} A_r z^r U_{n+1+r}(z).
+\]
+By (7),
+\[
+ A(t)=(1-2t)(1-t)^{n+1}
+          \sum_{m\ge1}m^nH(n,m)\bigl(t(1-t)\bigr)^{m-1}.
+\]
+Taking the coefficient of $t^r$ yields (6).
+\end{proof}
+
+\topic{An integer sum.}
+Iterating the proof of Lemma~\ref{half} gives
+\[
+ H(n,m)=\sum_{e=0}^{m}(-1)^e\binom me4^{m-e}
+                            \binom{2n+2e-1}{n+e}.
+\]
+Thus (6) can be written using only integer powers and binomial coefficients.
+For example, at $r=1$ it reads $A_1=2^n H(n,2)-(n+3)H(n,1)$.
+
+\topic{Formal verification.}
+The accompanying Lean file proves Theorem~\ref{main} from (1), the existence
+and identification of the normalized character expansion over $\mathbb C$,
+and the integrality and insertion recurrence of Proposition~\ref{colors}.
+The combinatorial construction, inversion and the following Jack results
+are separate mathematical arguments.
+
+\newpage
+\parthead{5. Jack connection coefficients}{Shifted-basis positivity}
+The conjecture labelled \texttt{ghc} in [1] concerns a different
+expansion. Fix $y=\alpha_2>0$ and use $x=\alpha_1$ as the variable.
+For partitions $\lambda,\mu$ of $n$, put
+\[
+ \F(x,y)=\langle\J{x}{\lambda},\J{y}{\mu}\rangle_y,\qquad
+ P_{k,j}(x)=\prod_{b=1}^{k-1-j}(1+bx)\prod_{a=1}^{j}(y-ax).
+\]
+The question is whether every $\F$ is a nonnegative linear combination
+of the $P_{n,j}$. Dividing by $\|\J{y}{\mu}\|_y^2>0$ then gives the
+coefficients for the connection matrix. All signs here refer to fixed
+$y>0$. We use the integral Jack normalization of [1].
+
+\topic{Product rule.}
+If $C>0$, $0\le j<k$ and $-(j+1)C/y\le S\le(k-j)C$, the identity
+\[
+ (C+Sx)P_{k,j}=
+ \frac{(j+1)C+yS}{j+1+y(k-j)}P_{k+1,j}
+ +\frac{(k-j)C-S}{j+1+y(k-j)}P_{k+1,j+1}
+\]
+has nonnegative coefficients. Both $j$ and $k-j$ are nondecreasing
+along either branch. The same bounds therefore suffice at all later steps.
+
+\begin{theorem}\label{families}
+The shifted-basis conjecture holds in every degree in the cases
+$\lambda=(n)$, $\mu=(1^n)$, $\lambda=\mu$, and, for $n\ge2$,
+$\lambda=(n-1,1)$.
+\end{theorem}
+\topic{One-row source.}
+Index cells by $(a,b)$ starting at $(0,0)$. By the Cauchy specialization
+of [1, Hypergeometric Functions],
+\[
+ F_{(n),\mu}(x,y)=n!\prod_{(a,b)\in\mu}\bigl(y+(yb-a)x\bigr).
+\]
+If the diagram has width $w$ and height $h$, the first row and first
+column together contribute $y^w P_{w+h-1,h-1}$. For each remaining cell
+$-h\le yb-a\le yw$, so the product rule applies throughout.
+
+\topic{One-column target.}
+Write $p_d$ for the power sums in this section. Since
+$\J{y}{(1^n)}=n!e_n$, the power-sum expansion of $e_n$ gives
+\[
+ F_{\lambda,(1^n)}(x,y)=n!(-1)^n\J{x}{\lambda}\big|_{p_d=-y}
+       =n!\prod_{(a,b)\in\lambda}(y+a-bx).
+\]
+The last equality is the Jack content specialization in the proof of
+the Cauchy identity in [1]. The first row contributes $yP_{w,w-1}$.
+Every remaining factor satisfies $-w(y+a)/y\le-b\le0$, as required.
+
+\topic{Diagonal.}
+By triangularity and the leading monomial coefficient in [1],
+$F_{\lambda,\lambda}$ is a positive constant times
+$\prod_{s\in\lambda}(1+\mathrm{leg}(s)+x\,\mathrm{arm}(s))$.
+Let $M=\max_i(\lambda_i-\lambda_{i+1})$, with zeros appended. The
+last $M$ cells of a maximizing row contribute $P_{M,0}$. A cell with
+leg $d-1$ in row $i$ has arm strictly less than
+$\lambda_i-\lambda_{i+d}\le dM$. Hence each remaining factor satisfies
+the product rule.
+
+\newpage
+\parthead{6. A Pieri argument and exact checks}{Jack coefficients in finite degrees}
+\topic{Source $(n-1,1)$.}
+To finish Theorem~\ref{families}, write $\nu\nearrow\mu$ for addition of
+one cell. The positive one-box Pieri rule in [1] and its adjoint give
+\[
+ \begin{aligned}
+ (1+(n-1)x)p_1\J{x}{(n-1)}
+   &=\J{x}{(n)}+(n-1)x\J{x}{(n-1,1)},\\
+ \partial_{p_1}\J{y}{\mu}
+   &=n\sum_{\nu\nearrow\mu} d_{\mu\nu}(y)\J{y}{\nu},
+ \qquad d_{\mu\nu}\ge0,\qquad \sum_\nu d_{\mu\nu}=1 .
+ \end{aligned}
+\]
+In the first line the leading row monomial fixes the first coefficient,
+and $[p_1^n]J=1$ fixes the other. In the second, the adjoint of $p_1$
+is $y\partial_{p_1}$, and comparison at $p_1^{n-1}$ gives the sum.
+Pair the first line with $\J{y}{\mu}$ and use the row formula. Writing
+$c_{ab}=yb-a$ and $\mu\setminus\nu=\{(a,b)\}$ gives
+\[
+ F_{(n-1,1),\mu}
+   = n!\sum_{\nu\nearrow\mu} d_{\mu\nu}(y)
+       \left(y-\frac{c_{ab}}{n-1}\right)
+       \prod_{(i,j)\in\nu}(y+c_{ij}x).
+\]
+The coefficient is nonnegative since $c_{ab}\le(n-1)y$. Each product
+has a positive expansion at size $n-1$. Applying the product rule with
+$C=1,S=0$ raises the size to $n$. \hfill$\square$
+
+\topic{Exact finite certificate.}
+The accompanying \texttt{check\_ghc.py} verifies the conjecture for
+\emph{all} pairs in degrees $1$ through $12$ and every $y>0$. Here is
+why a finite calculation suffices. Write $d(\rho)$ for the number of
+parts and $N=\binom n2$. The script interpolates the power-sum
+coefficients $u_{\lambda\rho}(x)$ of each Jack polynomial from rational
+Gram--Schmidt calculations. It checks the normalization, dominance
+triangularity and $\deg u_{\lambda\rho}\le n-d(\rho)$ coefficientwise.
+Off-diagonal inner products have degree at most $2n-1$, so their
+vanishing at $2n$ distinct positive integers proves orthogonality
+identically. These checks certify the candidate polynomials by the
+defining properties in [1].
+
+The matrix of the $P_{n,j}$ in powers of $x$ has determinant of absolute
+value $D(y)=\prod_{i=1}^{n-1}\prod_{k=1}^{n-i}(i+ky)$. Indeed, evaluate
+at $x=y/i$, $1\le i\le n$, multiplying row $i$ by $i^{n-1}$. The result
+is triangular with diagonal $y^{i-1}(i-1)!\prod_{k=1}^{n-i}(i+ky)$.
+The evaluation matrix alone has absolute Vandermonde determinant
+$y^N\prod_{i=1}^n(i-1)!$, giving the claim.
+
+Now $\F=\sum_\rho z_\rho y^{d(\rho)}u_{\lambda\rho}(x)u_{\mu\rho}(y)$
+has $y$-degree at most $n$. By Cramer's rule the coefficient of $P_{n,j}$
+in $D(y)\F$ has degree at most $N+n-j$. Interpolation at $1,\ldots,N+n+1$
+gives only nonnegative integer coefficients. In degrees $6$ and $7$,
+respectively, $241$ of $726$ and $528$ of $1575$ coefficients are nonzero.
+The general case beyond the families proved above remains open here.
+
+\par\medskip\hrule\smallskip
+{\small\noindent [1] M.~Anshelevich and Y.-C.~Huang,
+\emph{Gaussian Ensembles, Jack Extreme Characters, and Jack Positivity},
+arXiv:2612.40890v1 (2026), especially the Jack Extreme Characters
+and Hypergeometric Functions sections and Open Problem~1.\par}
+\end{document}

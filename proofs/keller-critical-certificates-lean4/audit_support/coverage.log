@@ -1,0 +1,235 @@
+failed 2026-12-30T06:38:18+00:00 citations.json curl: (56) The requested URL returned error: 404
+failed 2026-12-30T06:38:19+00:00 semantic.json curl: (56) The requested URL returned error: 429
+failed 2026-12-30T06:38:20+00:00 mo.html curl: (56) The requested URL returned error: 403
+failed 2026-12-30T06:38:52+00:00 zenodo.json curl: (22) The requested URL returned error: 400
+failed 2026-12-30T06:42:19+00:00 openalex-search.json curl: (56) The requested URL returned error: 429
+failed 2026-12-30T06:42:25+00:00 mo-print.html curl: (56) The requested URL returned error: 404
+failed 2026-12-30T06:50:39+00:00 wrs-search.html curl: (56) The requested URL returned error: 404
+requests 250 from 2026-12-30T06:38:06+00:00 to 2026-12-30T06:53:38+00:00
+anaxia-4489536cfd.paths.gz 213 exact []
+  subtrees (descendants) {}
+blake-4c2e3100e2.paths.gz 78659 exact []
+  subtrees (descendants) {'Graph-Theory': 3271, 'Graph-Coloring': 271, 'Combinatorics': 1879, 'Group-Theory': 34, 'Algebra': 1192, 'Formal-Lean': 70, 'Discrete-Mathematics': 889, 'Equitable-Graph-Coloring': 16, 'Coherent-Colorings': 40, 'Graph-Algorithms': 394, 'Combinatorial-Topology': 7, 'Graph-Parity': 2, 'Graphon-Theory': 90, 'Graph-Burning': 122}
+  topical paths ['Analysis/Hake-Keller-Pogorzelski-Lattice-Hardy-Higher-Powers-20261226', 'Combinatorics/Keller-Zerbib-Treewidth-Piercing-Sharp-Joint-Parameter-Bounds-20261229', 'Graph-Theory/Ahanjideh-Ekim-Yildiz-Triangle-Free-Full-Degree-Matching-Conjectures-20261226', 'Graph-Theory/Bai-Cortes-Naserasr-Quiroz-Triangle-Free-Exact-Distance-Square-Roots-NPComplete-1542', 'Graph-Theory/Bai-Cortes-Naserasr-Quiroz-TriangleFree-ExactDistance-SquareRoot-NPComplete-20261226', 'Graph-Theory/Li-Li-Wang-Wang-Balanced-Triangle-Free-Explicit-Large-P-Quota-20261229', 'Line-graph-signature/high-girth-marking-transfer', 'Probability/Cantwell-Moore-SIS-Regular-Tree-Exact-High-Degree-Cubic-Threshold-20261228', 'Probability/Dhar-Bassler-Zia-XIE-Exact-Scaling-Function-Critical-Graphon-Rectangular-Crossover-20261226', 'Zero-Forcing/triangle-free-five-regular-4160', 'Zero-Forcing/twin-free-exact-shore-4214']
+blake-77972442d9.paths.gz 78540 exact []
+  subtrees (descendants) {'Graph-Theory': 3259, 'Graph-Coloring': 271, 'Combinatorics': 1863, 'Group-Theory': 34, 'Algebra': 1177, 'Formal-Lean': 70, 'Discrete-Mathematics': 889, 'Equitable-Graph-Coloring': 16, 'Coherent-Colorings': 40, 'Graph-Algorithms': 394, 'Combinatorial-Topology': 7, 'Graph-Parity': 2, 'Graphon-Theory': 90, 'Graph-Burning': 122}
+  topical paths ['Analysis/Hake-Keller-Pogorzelski-Lattice-Hardy-Higher-Powers-20261226', 'Combinatorics/Keller-Zerbib-Treewidth-Piercing-Sharp-Joint-Parameter-Bounds-20261229', 'Graph-Theory/Ahanjideh-Ekim-Yildiz-Triangle-Free-Full-Degree-Matching-Conjectures-20261226', 'Graph-Theory/Bai-Cortes-Naserasr-Quiroz-Triangle-Free-Exact-Distance-Square-Roots-NPComplete-1542', 'Graph-Theory/Bai-Cortes-Naserasr-Quiroz-TriangleFree-ExactDistance-SquareRoot-NPComplete-20261226', 'Graph-Theory/Li-Li-Wang-Wang-Balanced-Triangle-Free-Explicit-Large-P-Quota-20261229', 'Line-graph-signature/high-girth-marking-transfer', 'Probability/Cantwell-Moore-SIS-Regular-Tree-Exact-High-Degree-Cubic-Threshold-20261228', 'Probability/Dhar-Bassler-Zia-XIE-Exact-Scaling-Function-Critical-Graphon-Rectangular-Crossover-20261226', 'Zero-Forcing/triangle-free-five-regular-4160', 'Zero-Forcing/twin-free-exact-shore-4214']
+infi-5e9f8387ec.paths.gz 4041 exact []
+  subtrees (descendants) {'adjacent-math': 851, 'problems': 3022, 'research-audits': 159}
+infi-cfe45380be.paths.gz 310 exact []
+  subtrees (descendants) {'adjacent-math': 283, 'problems': 23, 'research-audits': 0}
+infi-e1e6254aa2.paths.gz 4138 exact []
+  subtrees (descendants) {'adjacent-math': 851, 'problems': 3069, 'research-audits': 209}
+journal-9e5edb81b7.paths.gz 12823 exact []
+  subtrees (descendants) {'papers': 12811}
+  topical paths ['papers/iis-2611-00353-degree-six-triangle-free-five-colouring-scope-audit', 'papers/iis-2611-00564-critical-exterior-square-energy-need-not-imply-a-zero']
+old-1fc998e5e0.paths.gz 26164 exact []
+  subtrees (descendants) {'results': 7886, 'lean/Conjectures': 12955}
+  topical paths ['integrations/mission-proofs', 'integrations/prove2me', 'lean/Conjectures/Erdos1011Mycielskian.lean', 'lean/Conjectures/GirthCliqueFreeTargets', 'lean/Conjectures/TriangleFreeIndependenceRatio.lean', 'results/abss-triangle-free-packing', 'results/chvatal-toughness', 'results/erdos-917-critical-graphs', 'results/erdos-faudree-ordman-clique-ratio', 'results/maximal-triangle-free-colourings', 'results/triangle-free-correspondence-packing', 'results/triangle-free-independence-ratio']
+old-ad93849ae5.paths.gz 26183 exact []
+  subtrees (descendants) {'results': 7887, 'lean/Conjectures': 12973}
+  topical paths ['integrations/mission-proofs', 'integrations/prove2me', 'lean/Conjectures/Erdos1011Mycielskian.lean', 'lean/Conjectures/GirthCliqueFreeTargets', 'lean/Conjectures/TriangleFreeIndependenceRatio.lean', 'results/abss-triangle-free-packing', 'results/chvatal-toughness', 'results/erdos-917-critical-graphs', 'results/erdos-faudree-ordman-clique-ratio', 'results/maximal-triangle-free-colourings', 'results/triangle-free-correspondence-packing', 'results/triangle-free-independence-ratio']
+oma-c049e66799.paths.gz 268998 exact []
+  subtrees (descendants) {'proofs': 127372, 'reductions': 77400, 'statements': 60209, 'content': 1700, 'evidence': 86, 'research': 9}
+  topical paths ['content/biology/problems/chvatal-sankoff-dna-alphabet.json', 'content/proposals/prime-graph-question-integral-group-rings.json', 'proofs/Erdos1182.erdos_1182.variants.chvatal.lean', 'proofs/chvatal-sankoff-binary.lean', 'proofs/opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree', 'proofs/opg-double-critical-graph-conjecture', 'proofs/opg-list-colorings-of-edge-critical-graphs', 'proofs/opg-odd-cycle-transversal-in-triangle-free-graphs', 'proofs/opg-unions-of-triangle-free-graphs', 'proofs/opg-unions-of-triangle-free-graphs.lean', 'proofs/vizing-independence-critical-graphs', 'reductions/opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree', 'reductions/opg-circular-chromatic-number-of-triangle-free-planar-graphs', 'reductions/opg-double-critical-graph-conjecture', 'reductions/opg-list-colorings-of-edge-critical-graphs', 'reductions/opg-odd-cycle-transversal-in-triangle-free-graphs', 'reductions/opg-unions-of-triangle-free-graphs', 'reductions/vizing-independence-critical-graphs', 'reductions/wp-chvatal-s-toughness-conjecture', 'statements/chvatal-sankoff-binary.lean', 'statements/opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree.lean', 'statements/opg-circular-chromatic-number-of-triangle-free-planar-graphs.lean', 'statements/opg-double-critical-graph-conjecture.lean', 'statements/opg-list-colorings-of-edge-critical-graphs.lean', 'statements/opg-odd-cycle-transversal-in-triangle-free-graphs.lean', 'statements/opg-unions-of-triangle-free-graphs.lean', 'statements/prime-graph-question-integral-group-rings.lean', 'statements/vizing-independence-critical-graphs.lean', 'statements/wp-chvatal-s-toughness-conjecture.lean']
+oma-e2a6c49786.paths.gz 269250 exact []
+  subtrees (descendants) {'proofs': 127426, 'reductions': 77597, 'statements': 60209, 'content': 1700, 'evidence': 86, 'research': 9}
+  topical paths ['content/biology/problems/chvatal-sankoff-dna-alphabet.json', 'content/proposals/prime-graph-question-integral-group-rings.json', 'proofs/Erdos1182.erdos_1182.variants.chvatal.lean', 'proofs/chvatal-sankoff-binary.lean', 'proofs/opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree', 'proofs/opg-double-critical-graph-conjecture', 'proofs/opg-list-colorings-of-edge-critical-graphs', 'proofs/opg-odd-cycle-transversal-in-triangle-free-graphs', 'proofs/opg-unions-of-triangle-free-graphs', 'proofs/opg-unions-of-triangle-free-graphs.lean', 'proofs/vizing-independence-critical-graphs', 'reductions/opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree', 'reductions/opg-circular-chromatic-number-of-triangle-free-planar-graphs', 'reductions/opg-double-critical-graph-conjecture', 'reductions/opg-list-colorings-of-edge-critical-graphs', 'reductions/opg-odd-cycle-transversal-in-triangle-free-graphs', 'reductions/opg-unions-of-triangle-free-graphs', 'reductions/vizing-independence-critical-graphs', 'reductions/wp-chvatal-s-toughness-conjecture', 'statements/chvatal-sankoff-binary.lean', 'statements/opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree.lean', 'statements/opg-circular-chromatic-number-of-triangle-free-planar-graphs.lean', 'statements/opg-double-critical-graph-conjecture.lean', 'statements/opg-list-colorings-of-edge-critical-graphs.lean', 'statements/opg-odd-cycle-transversal-in-triangle-free-graphs.lean', 'statements/opg-unions-of-triangle-free-graphs.lean', 'statements/prime-graph-question-integral-group-rings.lean', 'statements/vizing-independence-critical-graphs.lean', 'statements/wp-chvatal-s-toughness-conjecture.lean']
+plot-68449e9a3b.paths.gz 5 exact ['MinimalPrimeGraph.py', 'MinimalPrimeGraphExamples.py']
+  subtrees (descendants) {}
+  topical paths ['MinimalPrimeGraph.py', 'MinimalPrimeGraphExamples.py']
+receipts-6923c6a007.paths.gz 26979 exact []
+  subtrees (descendants) {'receipts': 26967}
+spark-35f5611121.paths.gz 29413 exact []
+  subtrees (descendants) {'results/graph-theory': 883, 'results/combinatorics': 589}
+  topical paths ['results/probability/de-ambroggio-et-al-2026-section-4-critical-comb']
+tt-9099defb5f.paths.gz 136141 exact []
+  subtrees (descendants) {'D5/S3/Combinatorics': 10715, 'D5/S3/Combinatorics/Graph': 5786, 'Blueprint/D5/S3/Combinatorics': 12413, 'Reg/D5/S3/Combinatorics': 2120, 'Problems': 3242, 'Library': 4811}
+  topical paths ['D5/S3/Combinatorics/Graph/StarFormingTriangleFreeRefutation', 'D5/S3/Combinatorics/Graph/Walks/ChvatalErdos', 'D5/S3/Combinatorics/Graph/Walks/DenseTriangleFreeConfigurations', 'D5/S3/Combinatorics/SpectralGraph/TwinFreeThetaRecurrence', 'D5/S3/Combinatorics/SpectralGraph/TwinFreeThetaSeparation', 'D5/S3/Combinatorics/SpectralGraph/TwinFreeThetaStructure', 'Library/Analysis/kellerpinchoverpogorzelski2021rellich', 'Library/Convexity/sands1979keller', 'Library/Geometry/chvatal1975polytopes', 'Library/GraphInvariants/chvatalerdos1972hamiltonian', 'Library/Topology/trureturing2026trianglefreedualblocks', 'Library/TriangleFreeGraphs', 'Library/TriangleFreeGraphs/agarwalbasakdubeyghosh2026laddercuts', 'Library/TriangleFreeGraphs/allaganetal2026choicenumber', 'Library/TriangleFreeGraphs/beatoncameron2022largestindependenceroot', 'Library/TriangleFreeGraphs/carotuzazarb2026exactness', 'Library/TriangleFreeGraphs/chandrakar2025hexagonalgridcuts', 'Library/TriangleFreeGraphs/chenvanderholstwang2026highchromatic', 'Library/TriangleFreeGraphs/cherkashingordeev2022listcolor', 'Library/TriangleFreeGraphs/colmenarejoklein2026chromatic', 'Library/TriangleFreeGraphs/galvin2025hoffmanlondon', 'Library/TriangleFreeGraphs/garrido2025upcolordomination', 'Library/TriangleFreeGraphs/haggkvist1982oddcycles', 'Library/TriangleFreeGraphs/ilic2026linegraphrandic', 'Library/TriangleFreeGraphs/luczak2024strongbrandtthomasse', 'Library/TriangleFreeGraphs/oboudi2013starlikeorder', 'Library/TriangleFreeGraphs/santra2026cliquefree', 'Library/TriangleFreeGraphs/zhangdong2026welsh', 'Library/VertexAlgebra/keller2026barneswall', 'Library/Zeros/sokal2004chromatic', 'Problems/beaton-cameron-2022-triangle-free-independence-order', 'Problems/sahbi-2026-star-forming-triangle-free-refutation']
+tt-b89ddf1d5b.paths.gz 136146 exact []
+  subtrees (descendants) {'D5/S3/Combinatorics': 10715, 'D5/S3/Combinatorics/Graph': 5786, 'Blueprint/D5/S3/Combinatorics': 12413, 'Reg/D5/S3/Combinatorics': 2120, 'Problems': 3242, 'Library': 4811}
+  topical paths ['D5/S3/Combinatorics/Graph/StarFormingTriangleFreeRefutation', 'D5/S3/Combinatorics/Graph/Walks/ChvatalErdos', 'D5/S3/Combinatorics/Graph/Walks/DenseTriangleFreeConfigurations', 'D5/S3/Combinatorics/SpectralGraph/TwinFreeThetaRecurrence', 'D5/S3/Combinatorics/SpectralGraph/TwinFreeThetaSeparation', 'D5/S3/Combinatorics/SpectralGraph/TwinFreeThetaStructure', 'Library/Analysis/kellerpinchoverpogorzelski2021rellich', 'Library/Convexity/sands1979keller', 'Library/Geometry/chvatal1975polytopes', 'Library/GraphInvariants/chvatalerdos1972hamiltonian', 'Library/Topology/trureturing2026trianglefreedualblocks', 'Library/TriangleFreeGraphs', 'Library/TriangleFreeGraphs/agarwalbasakdubeyghosh2026laddercuts', 'Library/TriangleFreeGraphs/allaganetal2026choicenumber', 'Library/TriangleFreeGraphs/beatoncameron2022largestindependenceroot', 'Library/TriangleFreeGraphs/carotuzazarb2026exactness', 'Library/TriangleFreeGraphs/chandrakar2025hexagonalgridcuts', 'Library/TriangleFreeGraphs/chenvanderholstwang2026highchromatic', 'Library/TriangleFreeGraphs/cherkashingordeev2022listcolor', 'Library/TriangleFreeGraphs/colmenarejoklein2026chromatic', 'Library/TriangleFreeGraphs/galvin2025hoffmanlondon', 'Library/TriangleFreeGraphs/garrido2025upcolordomination', 'Library/TriangleFreeGraphs/haggkvist1982oddcycles', 'Library/TriangleFreeGraphs/ilic2026linegraphrandic', 'Library/TriangleFreeGraphs/luczak2024strongbrandtthomasse', 'Library/TriangleFreeGraphs/oboudi2013starlikeorder', 'Library/TriangleFreeGraphs/santra2026cliquefree', 'Library/TriangleFreeGraphs/zhangdong2026welsh', 'Library/VertexAlgebra/keller2026barneswall', 'Library/Zeros/sokal2004chromatic', 'Problems/beaton-cameron-2022-triangle-free-independence-order', 'Problems/sahbi-2026-star-forming-triangle-free-refutation']
+Changed Blakestone vs solver root blake-4c2e3100e2.root ['Additive-Combinatorics', 'Algebra', 'Analysis', 'Combinatorics', 'Discrete-Mathematics', 'Functional-Analysis', 'Geometry', 'Graph-Theory', 'Linear-Algebra', 'Mathematical-Physics', 'Number-Theory', 'Probability', 'Representation-Theory', 'Theoretical-Computer-Science']
+Changed Blakestone vs solver root blake-77972442d9.root ['Additive-Combinatorics', 'Algebra', 'Analysis', 'Combinatorics', 'Discrete-Mathematics', 'Functional-Analysis', 'Geometry', 'Graph-Theory', 'Linear-Algebra', 'Number-Theory', 'Probability']
+hex children ['https://hexagonmath.org/sitemap/pages.xml', 'https://hexagonmath.org/sitemap/2609-0.xml', 'https://hexagonmath.org/sitemap/2610-0.xml', 'https://hexagonmath.org/sitemap/2611-0.xml', 'https://hexagonmath.org/sitemap/2612-0.xml', 'https://hexagonmath.org/sitemap/2612-1.xml', 'https://hexagonmath.org/sitemap/2612-2.xml']
+hex URLs 13819 unique 13819 matching [] sample ['https://hexagonmath.org/2612.12053v1']
+   0 Matching works 0 works Show 10 50 100 No works match those fields. © 2026 Hexagon Mathematics Fou
+   1 Matching works 0 works Show 10 50 100 No works match those fields. © 2026 Hexagon Mathematics Fou
+   2 Matching works 0 works Show 10 50 100 No works match those fields. © 2026 Hexagon Mathematics Fou
+   3 Matching works 0 works Show 10 50 100 No works match those fields. © 2026 Hexagon Mathematics Fou
+   4 Matching works 0 works Show 10 50 100 No works match those fields. © 2026 Hexagon Mathematics Fou
+   5 Matching works 0 works Show 10 50 100 No works match those fields. © 2026 Hexagon Mathematics Fou
+lum URLs 1732 unique 1732 matching [] sample ['https://research.luminaryoddities.org/LO-2026-0855/v/1/read']
+   0 Results for “2612.46338”. Search terms Search entries 0 Subjects All subjects Mathematics Compute
+   1 Results for “minimal prime graph”. Search terms Search entries 0 Subjects All subjects Mathematic
+   2 Results for “MPGC”. Search terms Search entries 0 Subjects All subjects Mathematics Computer Scie
+   3 Results for “twin-free core”. Search terms Search entries 0 Subjects All subjects Mathematics Com
+   4 Results for “4-critical triangle-free”. Search terms Search entries 0 Subjects All subjects Mathe
+   5 Results for “degree three in minimal prime graph complements”. Search terms Search entries 0 Subj
+left 0 153 unique. Initial page total 153 matching []
+  adjacent [('chvatal-sankoff-binary', 'Chvátal–Sankoff constant: tighter certified bounds')]
+left 1 6 unique. Initial page total 6 matching []
+  adjacent []
+left 2 0 unique. Initial page total 0 matching []
+  adjacent []
+left 3 2043 unique. Initial page total 2042 matching []
+  adjacent [('opg-unions-of-triangle-free-graphs', 'Unions of triangle free graphs'), ('opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree', 'Bounding the chromatic number of triangle-free graphs with fixed maximum degree'), ('opg-circular-chromatic-number-of-triangle-free-planar-graphs', 'Circular coloring triangle-free subcubic planar graphs'), ('opg-odd-cycle-transversal-in-triangle-free-graphs', 'Odd-cycle transversal in triangle-free graphs'), ('oeis-a246826', 'A246826: Numbers n such that there is no prime of a prime twin pair between n² + n and n² + 3*n + 2.'), ('mo-37923', 'Does every triangle-free graph with maximum degree at most 6 have a 5-colouring?'), ('arxiv-1812.08420', 'Strengthening the Murty-Simon conjecture on diameter 2 critical graphs'), ('opg-weak-pentagon-problem', 'Weak pentagon problem'), ('arxiv-2207.02271', 'Maximum size of a triangle-free graph with bounded maximum degree and matching number'), ('Erdos596.erdos_596.variants.K4_K3_exceptional_iff', 'Erdős Problem 596 — K4 K3 exceptional iff'), ('mo-240116', 'Triange-free graph and its complement has Lovász number > 3'), ('oeis-a113543', 'A113543: Numbers both squarefree and triangle-free.'), ('arxiv-1912.13328', 'Structure and colour in triangle-free graphs'), ('Erdos1175.erdos_1175', 'Erdős Problem 1175'), ('oeis-a119414', 'A119414: Number of triangle-free graphs g on n nodes for which the chromatic number chi(g) equals r(g) = ceiling((Delta(g) + 1 + omega(g))/'), ('Erdos23.erdos_23', 'Erdős Problem 23 — erdos 23'), ('TuzaConjecture.tuza_conjecture', "Tuza's conjecture"), ('Erdos619.erdos_619.variants.add_edges_diam_three', 'Erdős Problem 619 — add edges diam three'), ('Erdos23.erdos_23.variants.n5', 'Erdős Problem 23 — n5'), ('mo-339826', 'Edge orientation of finite triangle-free graphs'), ('oeis-a389646', 'A389646: Maximum number of edges that need to be removed from a triangle-free graph on n vertices to make it bipartite.'), ('erdos-738', 'Erdős Problem 738'), ('Erdos595.erdos_595', 'Erdős Problem 595 ($250)'), ('Erdos1175.erdos_1175.variants.aleph_one', 'Erdős Problem 1175 — aleph one'), ('mo-123918', 'Maximum fractional chromatic number of a 4-regular triangle-free graph (updated)'), ('arxiv-2610.32789', 'Triangle-Free Sets in Exact-Distance Hamming Graphs'), ('arxiv-2610.32789-c2', 'Triangle-Free Sets in Exact-Distance Hamming Graphs'), ('SimpleGraph.theorem2', 'Theorem 2.'), ('mo-435881', 'Number of triangle-free graphs with prescribed number of edges'), ('Erdos1013.erdos_1013.parts.i', 'Erdős Problem 1013 — i'), ('SimpleGraph.theorem1', 'Theorem 1.'), ('Erdos151.erdos_151.variants.cliqueFree_three', 'Erdős Problem 151 — cliqueFree three'), ('arxiv-2303.09513', 'A Triangle-free, 4-chromatic ℚ³ Euclidean Distance Graph Scavenger Hunt!'), ('Erdos619.erdos_619.variants.h_three_le', 'Erdős Problem 619 — h three le'), ('Erdos1175.erdos_1175.variants.threshold_formulation', 'Threshold reformulation variant.'), ('Erdos619.erdos_619.variants.h_five_le', 'Erdős Problem 619 — h five le'), ('ReedOmegaDeltaChi.reed_conjecture_-_6_-_2', "Reed's omega, delta, and chi conjecture — reed conjecture Δ 6 ω 2"), ('Erdos619.erdos_619.variants.h_three_lower', 'Erdős Problem 619 — h three lower'), ('Erdos23.erdos_23.variants.n5_tight', 'Erdős Problem 23 — n5 tight'), ('Erdos1104.erdos_1104.variants.upper', 'Erdős Problem 1104 — upper'), ('Erdos1104.erdos_1104.variants.lower', 'Erdős Problem 1104 — lower'), ('Erdos802.erdos_802.variants.r_eq_three', 'Erdős Problem 802 — r eq three'), ('Erdos1022.erdos_1022.variants.lt_two', 'Erdős Problem 1022 — lt two'), ('SimpleGraph.lemma4', 'Lemma 4.'), ('mo-285301', 'maximum independent set in d-regular graphs'), ('mo-266531', 'The rank of a "triangle-free" matrix'), ('Erdos23.erdos_23.variants.n1', 'Erdős Problem 23 — n1'), ('Erdos1013.erdos_1013.parts.ii', 'Erdős Problem 1013 — ii')]
+left 4 3 unique. Initial page total 3 matching []
+  adjacent [('arxiv-1812.08420', 'Strengthening the Murty-Simon conjecture on diameter 2 critical graphs')]
+left 5 2612 unique. Initial page total 2611 matching []
+  adjacent [('opg-circular-chromatic-number-of-triangle-free-planar-graphs', 'Circular coloring triangle-free subcubic planar graphs'), ('Erdos802.erdos_802.variants.r_eq_three', 'Erdős Problem 802 — r eq three'), ('Erdos619.erdos_619.variants.h_three_le', 'Erdős Problem 619 — h three le'), ('Erdos619.erdos_619.variants.add_edges_diam_three', 'Erdős Problem 619 — add edges diam three'), ('opg-bounding-the-chromatic-number-of-triangle-free-graphs-with-fixed-maximum-degree', 'Bounding the chromatic number of triangle-free graphs with fixed maximum degree'), ('Erdos619.erdos_619.variants.h_three_lower', 'Erdős Problem 619 — h three lower'), ('Erdos151.erdos_151.variants.cliqueFree_three', 'Erdős Problem 151 — cliqueFree three'), ('mo-295162', 'Is it possible to characterize all finite groups G whose coprime graph contains precisely three or precisely four leaves?'), ('prime-graph-question-integral-group-rings', 'The Prime Graph Question for integral group rings'), ('mo-37923', 'Does every triangle-free graph with maximum degree at most 6 have a 5-colouring?'), ('Erdos1032.erdos_1032.variants.five', 'Erdős Problem 1032 — five'), ('Erdos1032.erdos_1032.variants.simonovits_toft', 'Erdős Problem 1032 — simonovits toft'), ('arxiv-2003.09162', 'On 3-flow-critical graphs'), ('arxiv-2207.02271', 'Maximum size of a triangle-free graph with bounded maximum degree and matching number'), ('ReedOmegaDeltaChi.reed_conjecture_-_6_-_2', "Reed's omega, delta, and chi conjecture — reed conjecture Δ 6 ω 2"), ('Erdos1032.erdos_1032.variants.dirac_six', 'Erdős Problem 1032 — dirac six'), ('Erdos1013.erdos_1013.parts.ii', 'Erdős Problem 1013 — ii'), ('SimpleGraph.theorem1', 'Theorem 1.'), ('Erdos1032.erdos_1032', 'Erdős Problem 1032'), ('opg-list-colorings-of-edge-critical-graphs', 'List colorings of edge-critical graphs'), ('SimpleGraph.lemma4', 'Lemma 4.'), ('mo-123918', 'Maximum fractional chromatic number of a 4-regular triangle-free graph (updated)'), ('Erdos944.erdos_944.variants.dirac_conjecture.k_sub_one_not_prime', 'Erdős Problem 944 — k sub one not prime'), ('arxiv-1811.11806', 'Fractional coloring with local demands and applications to degree-sequence bounds on the independence number'), ('mo-285301', 'maximum independent set in d-regular graphs'), ('vizing-independence-critical-graphs', "Vizing's independence number conjecture for edge-chromatic critical graphs"), ('arxiv-1812.06288', 'A De Bruijn-Erdős theorem in graphs?'), ('arxiv-1812.06288-c2', 'A De Bruijn-Erdős theorem in graphs?'), ('mo-333362', 'Structure of color critical graph'), ('arxiv-2208.07335', 'Properties of 8-contraction-critical graphs with no K₇ minor'), ('oeis-a338513', 'A338513: a(n) is the number of Chvátal-satisfying spurious graphical n-sequences.'), ('mo-198072', 'Generalization of groups with non-connected prime graph'), ('oeis-a119414', 'A119414: Number of triangle-free graphs g on n nodes for which the chromatic number chi(g) equals r(g) = ceiling((Delta(g) + 1 + omega(g))/'), ('bujtas-et-al-majority-coloring-edge-critical', 'Mixed deletion signs in majority C-edge-critical graphs'), ('mo-254963', 'Bound on chromatic number for a class of graphs'), ('the-exact-value-of-the-ramsey-number-r-3-10-p-0057', 'The exact value of the Ramsey number R(3,10)'), ('arxiv-2610.32789', 'Triangle-Free Sets in Exact-Distance Hamming Graphs'), ('arxiv-2610.32789-c2', 'Triangle-Free Sets in Exact-Distance Hamming Graphs')]
+WRS records 14045 versions 14237 matching []
+WRS nearby [('WRS-P013529', 'Roman tuple domination on Mycielskians of paths, cycles and complete bipartite graphs'), ('WRS-P012796', 'Perfect Italian domination on graphs and their Mycielskians'), ('WRS-P012081', 'Sharp bounds and invariance for secure domination under the Mycielski construction'), ('WRS-P011241', 'Open and closed trace separation in Mycielski graphs'), ('WRS-P006820', 'A twin-free right-heavy expander with a linear entropy-shape surplus'), ('WRS-P004821', 'Typical twin-free trees have linearly many sedentary vertices'), ('WRS-P000630', 'The complexity of general position in Mycielski graphs')]
+WRS version intersections {'46338 46338v1 46338v2 46338v3': 0, 'mpgc mpgcs': 0, 'keller & triangle triangles mycielski mycielskian': 8, 'minimal & prime & graph graphs & complement complements': 31, 'twin twins & saturation saturations & critical': 0, 'mycielski mycielskian & critical & graph graphs': 0, 'keller & critical & graph graphs': 1, 'critical & triangle & certificates & saturation saturations': 14, 'keller & prime & graph graphs': 2}
+WRS titles for nontrivial intersections
+  WRS-P000005-v3 Distinct stability laws for Wigner entropy and non-Gaussian structure
+  WRS-P000005-v4 Distinct stability laws for Wigner entropy and non-Gaussian structure
+  WRS-P000005-v5 Distinct stability laws for Wigner entropy and non-Gaussian structure
+  WRS-P000005-v6 Distinct stability laws for Wigner entropy and non-Gaussian structure
+  WRS-P000005-v7 Distinct stability laws for Wigner entropy and non-Gaussian structure
+  WRS-P000005-v8 Distinct stability laws for Wigner entropy and non-Gaussian structure
+  WRS-P000005-v9 Distinct stability laws for Wigner entropy and non-Gaussian structure
+  WRS-P000007-v3 Finite models of quantum light that preserve Wigner positivity and the energy budget
+  WRS-P000007-v4 Finite models of quantum light that preserve Wigner positivity and the energy budget
+  WRS-P000012-v6 The active entropy photon-number inequality: exact minima, energy budgets and input rigidity
+  WRS-P000012-v7 The active entropy photon-number inequality: exact minima, energy budgets and input rigidity
+  WRS-P000016-v1 What limits local entropy change? A static spectral criterion for quantum chains
+  WRS-P000016-v2 What limits local entropy change? A static spectral criterion for quantum chains
+  WRS-P000054-v2 Photon costs and input rigidity at Gaussian entropy limits
+  WRS-P000411-v2 Pattern avoidance with cycles of length at most three
+  WRS-P000482-v1 Equality in the graph triangle-up Laplacian bound
+  WRS-P000721-v2 Genealogical clocks for nested resetting: correlations, dimensions, and accumulation
+  WRS-P001154-v1 Pair-dispersion conventions and sharp recurrence onsets in three-column arrays
+  WRS-P001367-v1 Composite resonances and ballistic Cesàro mixing on discrete tori
+  WRS-P001803-v1 A missing point in cutting designs with constant hyperplane intersection sums
+  WRS-P002387-v1 Lie-type denominator blocks and effective bounds for automorphism ratios
+  WRS-P002478-v1 Homeomorphism type of the full-dimensional Fell hyperspace
+  WRS-P002933-v1 Sparse cocycle bases and linear bounds on characteristic, chromatic, and flow roots
+  WRS-P003665-v1 Exact inverse-noncrossing Hecke support of dual pure generators in finite Coxeter systems
+  WRS-P003866-v1 The exact square minimum and the rectangular-worm transition
+  WRS-P004204-v1 Minimal congruence data for circulant defect semigroups
+  WRS-P005572-v1 Partial-character degree data and group structure
+  WRS-P006146-v1 A quarter-dimension principle for strong cyclic phase retrieval
+  WRS-P006469-v1 Ordinary Gromov–Hausdorff obstructions from finite symmetries and approximate involutions
+  WRS-P006545-v1 Phase-sensitive small-dimension circuits for absolute maximal entanglement
+  WRS-P006547-v1 Finite algebraic models of multipartite Floquet exclusions
+  WRS-P007093-v1 A superquadratic edge cost for combinatorial-Laplacian peak state transfer
+  WRS-P007231-v1 Contact graphs of closed graphs and the limits of ambient contact data
+  WRS-P007427-v1 Weighted boundary squares and capacity at infinity
+  WRS-P007638-v1 Square-zero batching of matrix conjugacy sums
+  WRS-P007825-v1 Polynomial reconstruction from the poset of isotone self-maps
+  WRS-P008127-v1 First pose returns and enclosed areas of periodically alternating circular arcs
+  WRS-P008505-v1 Restricted Radon partitions: finite Tverberg bounds and failure of a sharp coefficient
+  WRS-P008932-v1 Spatial noise, spectral laws and colour readout in free hyperbolic samples
+  WRS-P009165-v1 An explicit order bound from soluble conjugacy-class cliques
+  WRS-P009302-v2 Coloured locality, cycle differences and Fourier thresholds for split classes
+  WRS-P009332-v1 Membership, Knapsack and conjugacy in recursive lamp extensions
+  WRS-P009338-v1 Germ stabilizers and subgroup obstructions in Thompson’s V
+  WRS-P009717-v1 Alternating kernels and parity in Bender–Knuth actions
+  WRS-P010878-v1 Projective degrees of Gaussian moment secants with two and three components
+  WRS-P010890-v1 Teleportation and deterministic LOCC on weighted hypergraph tensors
+  WRS-P011204-v1 Rational recurrence and geometric certificates for linear constraint loops
+  WRS-P011415-v1 Cubic slope ideals and minimal generators beyond the pentads
+  WRS-P011446-v1 Rectangular support edges and shortest corridors in the partition graph
+  WRS-P011646-v1 Counting mismatches and adjacent swaps in finite transductions
+  WRS-P012563-v1 Point constraints and finite sections of fractional Hardy inequalities on the integers
+  WRS-P013413-v1 Connected minimum forcing sets and optimality of greedy deletion
+  WRS-P013547-v1 Domination in projective complement designs and their traces
+  WRS-P013619-v1 Uniqueness and mass selection for relaxed Keller–Segel energies with power attraction
+  WRS-P013718-v1 Counting ordinary and parabolic Kazhdan-Lusztig coefficients by word positions and matching tests
+WRS Q&A 20513 matches []
+WRS page intersections per guide.json
+   ('minimal', 'prime', 'graph') 14 ['WRS-P003358-v1', 'WRS-P003665-v1', 'WRS-P005851-v1', 'WRS-P007231-v1', 'WRS-P007501-v1', 'WRS-P007829-v1', 'WRS-P008000-v1', 'WRS-P008518-v1', 'WRS-P011019-v1', 'WRS-P011415-v1']
+   ('minimal', 'prime', 'graphs') 3 ['WRS-P005851-v1', 'WRS-P007231-v1', 'WRS-P011415-v1']
+   ('prime', 'graph', 'complements') 5 ['WRS-P001024-v1', 'WRS-P001540-v1', 'WRS-P002737-v1', 'WRS-P012424-v1', 'WRS-P013547-v1']
+   ('prime', 'graph', 'complement') 32 ['WRS-P000425-v1', 'WRS-P000482-v1', 'WRS-P001024-v1', 'WRS-P004132-v1', 'WRS-P005051-v1', 'WRS-P005306-v1', 'WRS-P005581-v1', 'WRS-P006820-v1', 'WRS-P007491-v1', 'WRS-P007499-v1', 'WRS-P007726-v1', 'WRS-P007846-v1', 'WRS-P008695-v1', 'WRS-P008975-v1', 'WRS-P009024-v1', 'WRS-P009166-v1', 'WRS-P010542-v1', 'WRS-P011021-v1', 'WRS-P011044-v1', 'WRS-P011415-v1', 'WRS-P011548-v1', 'WRS-P011634-v1', 'WRS-P011754-v1', 'WRS-P012436-v1', 'WRS-P012733-v1', 'WRS-P013547-v1']
+   ('keller', 'prime', 'graph') 1 ['WRS-P009165-v1']
+   ('keller', 'critical', 'graph') 0 []
+   ('critical', 'twin', 'triangle') 0 []
+   ('triangle', 'critical', 'certificates', 'saturation') 0 []
+repo0.json 0 []
+repo1.json 1 [(None, 'plotnw/minimal-prime-graphs')]
+repo2.json 0 []
+omapr0.json 0 []
+omapr1.json 0 []
+omapr2.json 6 [(364698, 'Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.H2.R2.H1.R1.H3.R1.H2.R1.H1.R1'), (365026, 'Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.H2.R2.H1.R1.H2.R1.H1.R1.H1.R1'), (365628, 'Erdos1182.erdos_1182.variants.small_values.R2.H2.R1.H2.R2.H1.R1.H2.R1.H2.R1.H1.R1'), (56367, 'Erdos23.erdos_23.variants.n5.R2.H2.R3.H1.R2.H2.R1'), (54833, 'Erdos23.erdos_23.variants.n5.R2.H2.R3.H1.R1.H2.R1.H2.R1'), (244605, 'Erdos128.erdos_128.R4')]
+ttissue0.json 0 []
+ttissue1.json 0 []
+ttissue2.json 5 [(35240, 'Preregister: Bahadır–Gözüpek–Doğan §6 connected total k-uniform graphs for every even k ≥ 10'), (39046, 'Preregister: original LPR Conjecture 5.2 — finite induced basis for maximal triangle-free D4 graphs'), (29095, 'Open problem (preregistration): prove Antony–Lafond–Monti–Sinaimeri Problem 3 (Grids with diagonals), arXiv:2610.14681'), (22167, 'Open problem (preregistration): prove Alfuraidan–Khan–Sauras-Altuzarra Problem 30 (arXiv:2610.26875): an infinite connected twin-free theta family separating the Laplacian and signless equalities'), (24204, 'Open problem (preregistration): refute Wang–Qin–Xia Conjecture 1.3 (arXiv:2509.26170): a stable loopless family with unstable nontrivial P₄ pairs')]
+ttpr0.json 0 []
+ttpr1.json 0 []
+ttpr2.json 2 [(26015, 'Alfuraidan–Khan–Sauras-Altuzarra Problem 30: an infinite twin-free theta family'), (38950, 'math(graph): refute the one-third degree boundary classification')]
+code0.json 1 [(None, 'math/daily/arxiv-trending-math-daily-2026-12-30.signals.json')]
+code1.json 0 []
+code2.json 0 []
+code3.json 0 []
+code4.json 0 []
+code5.json 0 []
+author0.json {'logins': [], 'total_count': 0}
+author1.json {'logins': [], 'total_count': 0}
+anaxia-4489536cfd.md hits 0
+blake-4c2e3100e2.md hits 0
+blake-77972442d9.md hits 0
+infi-5e9f8387ec.md hits 0
+infi-e1e6254aa2.md hits 0
+journal-9e5edb81b7.md hits 0
+main-forty.md hits 0
+old-1032.md hits 0
+old-1fc998e5e0.md hits 0
+old-ad93849ae5.md hits 0
+plot-68449e9a3b.md hits 4
+pr1.md hits 0
+pr2.md hits 0
+pr3.md hits 0
+pr4.md hits 0
+pr5.md hits 0
+receipts-6923c6a007.md hits 0
+spark-35f5611121.md hits 0
+near-blake0.txt hits 0
+near-blake1.txt hits 0
+near-blake2.txt hits 0
+near-blake3.txt hits 0
+near-blake4.txt hits 0
+near-blake5.txt hits 0
+near-infi0.txt hits 0
+near-journal0.txt hits 0
+near-old0.txt hits 0
+near-old1.txt hits 0
+near-old2.txt hits 0
+near-old3.txt hits 0
+near-old4.txt hits 0
+near-oma0.txt hits 0
+near-oma1.txt hits 0
+near-oma2.txt hits 0
+near-oma3.txt hits 0
+near-oma4.txt hits 0
+near-spark0.txt hits 0
+near-tt0.txt hits 0
+near-tt1.txt hits 0
+near-tt2.txt hits 0
+near-tt3.txt hits 0
+near-tt4.txt hits 0
+spark-LEDGER.md.txt hits 0
+infi-ResearchBacklog.zh.md.txt hits 0
+infi-TopicBranchManifest.json.txt hits 0
+oma-announced_claims.json.txt hits 0
+followups.json hits 1
+anaxia-all.json hits 0
+pr1.md closure map entries 0
+pr2.md closure map entries 0
+pr3.md closure map entries 27
+pr4.md closure map entries 32
+pr5.md closure map entries 40
+main-forty.md closure map entries 32
+Final-head delta versus initial query
+blake 4c2e3100e24a4523a6a7be01837563b12ae6f3a2 78659 new 119 removed 0 new adjacent []
+journal 9e5edb81b7e4ffb5382e26c7323ea947caa4c9d4 12823 new 0 removed 0 new adjacent []
+receipts 6923c6a007ced06c223a46aab54a821712c59ce8 26979 new 0 removed 0 new adjacent []
+tt b89ddf1d5bdcfbe053caf23507e8e0632ba600ac 136146 new 5 removed 0 new adjacent []
+oma e2a6c49786b58c4d2f4c95312df74a3c90408ee0 269250 new 252 removed 0 new adjacent []
+plot 68449e9a3b18958ba6a3526b9b00429671ac616e 5 new 0 removed 0 new adjacent []
+spark 35f5611121d81fca7a1a5d15939bd70eacdbb424 29413 new 0 removed 0 new adjacent []
+infi e1e6254aa269890b9ba3250fd0634e31168b43d4 4138 new 97 removed 0 new adjacent []
+old ad93849ae5ba6bda09657581e50d619c3ae6547b 26183 new 19 removed 0 new adjacent []
+anaxia 4489536cfd2b861c784489a49f5b81e938f0051b 213 new 0 removed 0 new adjacent []
+PR snapshot unchanged True

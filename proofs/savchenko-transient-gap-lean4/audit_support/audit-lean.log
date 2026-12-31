@@ -1,0 +1,82 @@
+'Savchenko.transient_iff_reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Savchenko.almost_iff_sup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Savchenko.power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Savchenko.transient_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Savchenko.principal : {I : Type u_1} → (I → I → ℝ) → (F : Finset I) → Matrix ↥F ↥F ℝ
+'Savchenko.principal' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Savchenko.eigs : {J : Type u_1} → [Fintype J] → [DecidableEq J] → Matrix J J ℝ → Finset ℂ
+'Savchenko.eigs' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Savchenko.radius : {J : Type u_1} → [Fintype J] → [DecidableEq J] → Matrix J J ℝ → ℝ
+'Savchenko.radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Savchenko.radii : {I : Type u_1} → (I → I → ℝ) → Finset I → Set ℝ
+'Savchenko.radii' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Savchenko.intrinsic : {I : Type u_1} → (I → I → ℝ) → ℝ
+'Savchenko.intrinsic' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Savchenko.lambdaN : {I : Type u_1} → (I → I → ℝ) → ℕ → ℝ
+'Savchenko.lambdaN' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Savchenko.AlmostQuasiNilpotent : {I : Type u_1} → (I → I → ℝ) → Prop
+'Savchenko.AlmostQuasiNilpotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Savchenko.entryPow : {I : Type u_1} → (I → I → ℝ) → ℕ → I → I → ℝ≥0∞
+'Savchenko.entryPow' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Savchenko.term : {I : Type u_1} → (I → I → ℝ) → I → I → ℕ → ℝ≥0∞
+'Savchenko.term' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Savchenko.Transient : {I : Type u_1} → (I → I → ℝ) → Prop
+'Savchenko.Transient' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Savchenko.transient_iff_reciprocal : ∀ {I : Type u_1} (M : I → I → ℝ),
+  Savchenko.Transient M ↔
+    BddAbove (Savchenko.radii M ∅) ∧
+      ∃ R,
+        R * Savchenko.intrinsic M = 1 ∧ ∀ (i j : I), ∑' (k : ℕ), ENNReal.ofReal R ^ k * Savchenko.entryPow M k i j ≠ ∞
+'Savchenko.transient_iff_reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Savchenko.almost_iff_sup : ∀ {I : Type u_1} (M : I → I → ℝ),
+  BddAbove (Savchenko.radii M ∅) → (Savchenko.AlmostQuasiNilpotent M ↔ ∃ T, sSup (Savchenko.radii M T) = 0)
+'Savchenko.almost_iff_sup' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Savchenko.greenTail : {I : Type u_1} → (I → I → ℝ) → Finset I → ℕ → ℝ
+'Savchenko.greenTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Savchenko.power_bound : ∀ {I : Type u_1} (M : I → I → ℝ),
+  (∀ (i j : I), 0 ≤ M i j) →
+    Savchenko.Transient M →
+      ∀ (T : Finset I),
+        IsLUB (Savchenko.radii M T) 0 →
+          ∀ (n : ℕ), 0 < n → (Savchenko.lambdaN M n / Savchenko.intrinsic M) ^ (n + n) ≤ Savchenko.greenTail M T n
+'Savchenko.power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Savchenko.transient_gap : ∀ {I : Type u_1} [Infinite I] (M : I → I → ℝ),
+  (∀ (i j : I), 0 ≤ M i j) →
+    Savchenko.Transient M →
+      Savchenko.AlmostQuasiNilpotent M →
+        Tendsto (fun n => ↑n * (Savchenko.intrinsic M - Savchenko.lambdaN M n)) atTop atTop
+'Savchenko.transient_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Savchenko.transient_gap : ∀ (M : ℕ → ℕ → ℝ),
+  (∀ (i j : ℕ), 0 ≤ M i j) →
+    Savchenko.Transient M →
+      Savchenko.AlmostQuasiNilpotent M →
+        Tendsto (fun n => ↑n * (Savchenko.intrinsic M - Savchenko.lambdaN M n)) atTop atTop
+Savchenko.power_bound : ∀ (M : ℕ → ℕ → ℝ),
+  (∀ (i j : ℕ), 0 ≤ M i j) →
+    Savchenko.Transient M →
+      ∀ (T : Finset ℕ),
+        IsLUB (Savchenko.radii M T) 0 →
+          ∀ (n : ℕ), 0 < n → (Savchenko.lambdaN M n / Savchenko.intrinsic M) ^ (n + n) ≤ Savchenko.greenTail M T n
+def Savchenko.principal.{u_1} : {I : Type u_1} → (I → I → ℝ) → (F : Finset I) → Matrix ↥F ↥F ℝ :=
+fun {I} M F => of fun i j => M ↑i ↑j
+def Savchenko.eigs.{u_2} : {J : Type u_2} → [Fintype J] → [DecidableEq J] → Matrix J J ℝ → Finset ℂ :=
+fun {J} [Fintype J] [DecidableEq J] A => (A.map Complex.ofReal).charpoly.roots.toFinset
+def Savchenko.radius.{u_2} : {J : Type u_2} → [Fintype J] → [DecidableEq J] → Matrix J J ℝ → ℝ :=
+fun {J} [Fintype J] [DecidableEq J] A => sSup ((fun z => ‖z‖) '' ↑(Savchenko.eigs A))
+def Savchenko.radii.{u_1} : {I : Type u_1} → (I → I → ℝ) → Finset I → Set ℝ :=
+fun {I} M T => {r | ∃ F, Disjoint F T ∧ Savchenko.radius (Savchenko.principal M F) = r}
+def Savchenko.intrinsic.{u_1} : {I : Type u_1} → (I → I → ℝ) → ℝ :=
+fun {I} M => sSup (Savchenko.radii M ∅)
+def Savchenko.lambdaN.{u_1} : {I : Type u_1} → (I → I → ℝ) → ℕ → ℝ :=
+fun {I} M n => sSup {r | ∃ F, #F = n ∧ Savchenko.radius (Savchenko.principal M F) = r}
+def Savchenko.AlmostQuasiNilpotent.{u_1} : {I : Type u_1} → (I → I → ℝ) → Prop :=
+fun {I} M => ∃ T, IsLUB (Savchenko.radii M T) 0
+def Savchenko.entryPow.{u_1} : {I : Type u_1} → (I → I → ℝ) → ℕ → I → I → ℝ≥0∞ :=
+fun {I} M x x_1 x_2 => Nat.brecOn (motive := fun x => I → I → ℝ≥0∞) x (Savchenko.entryPow._f M) x_1 x_2
+def Savchenko.term.{u_1} : {I : Type u_1} → (I → I → ℝ) → I → I → ℕ → ℝ≥0∞ :=
+fun {I} M i j k => ENNReal.ofReal (Savchenko.intrinsic M)⁻¹ ^ k * Savchenko.entryPow M k i j
+def Savchenko.Transient.{u_1} : {I : Type u_1} → (I → I → ℝ) → Prop :=
+fun {I} M =>
+  BddAbove (Savchenko.radii M ∅) ∧ 0 < Savchenko.intrinsic M ∧ ∀ (i j : I), ∑' (k : ℕ), Savchenko.term M i j k ≠ ∞
+def Savchenko.greenTail.{u_1} : {I : Type u_1} → (I → I → ℝ) → Finset I → ℕ → ℝ :=
+fun {I} M T n => ∑ s ∈ T, ∑ t ∈ T, ∑' (k : ℕ), (Savchenko.term M s t (k + n)).toReal

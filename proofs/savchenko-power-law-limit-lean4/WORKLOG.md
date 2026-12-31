@@ -1,0 +1,39 @@
+# Savchenko power-law question | working record
+
+## Scope and primary text (30 December 2026, Singapore)
+
+Inspected the supplied source at lines 308–313, 357–384, 698–758 and 763–789. The question is the unnumbered display immediately before Corollary 3 in §4, on p. 11 of [arXiv:2612.17583v1](https://arxiv.org/abs/2612.17583). The latest unversioned source downloaded for this track is byte-identical to the supplied TeX. The current abstract page lists only v1. I use \(A=a=1\) and the unique positive \(a_n\) solving the section equation, and prove \(a_n\to1\). The quantity \(\theta_n\) is \(a_n-1\), not its logarithm. The infinite sum of the positive coefficients is one. The separately numbered conjecture about weighted summability is not the question here.
+
+Read the Wave 9b report, §5 of the proof notes and the priority protocol. I checked the algebra of the suggested obstruction. With \(w_k=k^{-1-d}\), \(d=\delta\), \(T_n=\sum_{k>n}w_k\), \(S_n=\sum_{k\le n}k^{-d}\), \(U_n=\sum_{k\le n}(k-1)k^{-d}\), the exact identity \(T_n=\sum_{k\le n} w_k((1+\theta_n)^k-1)\) gives
+\(nR_n\ge n\theta_n+(U_n/(2nS_n))(n\theta_n)^2\). The ratio \(U_n/(nS_n)\) tends to \((1-d)/(2-d)\), strictly positive. Thus the quadratic term survives even for \(d\) close to 1 (fixed throughout each limit).
+
+## Approach for the exact answer
+
+For the formal proof I use \(z=\exp(u/n)\), so no binomial-to-exponential remainder has to be made uniform. Set \(M_{n,j}=n^{d-j-1}\sum_{k=1}^n k^{j-d}\) for \(j\ge0\). Monotone integral comparisons for either sign of \(p=j-d>-1\) give \(M_{n,j}\to1/(j+1-d)\). Every \(M_{n,j}\) is between 0 and \(M_{n,0}\), since \((k/n)^j\le1\). This supplies the majorant in Tannery's theorem after expanding the scaled section increase in exponential powers. With \(n^d T_n\to 1/d\), its limiting equation is
+\[
+F_d(u)=\sum_{j\ge0}\frac{u^{j+1}}{(j+1)!(j+1-d)}=\frac1d .
+\]
+It suffices to bracket the logarithm of the exact root, then compare \(n\log a_n\) and \(n(a_n-1)\) using \((a_n-1)/a_n\le\log a_n\le a_n-1\). The term \(j=1\) makes \(F_d(u)>u/(1-d)\) at all \(u>0\). No inverse-limit exchange or inference from sampled data is needed.
+
+## Priority work
+
+The gate is documented in PRIORITY.md. Munday and Knight get exactly the same limiting series for different input coefficients, and Bacher and Sportiello give the corresponding moment bounds for a more general tail in their characteristic-function argument. These precedents make any priority assertion about the constant or method inappropriate. Neither source I checked states this root limit for the exact zeta law. The arXiv API was initially throttled. I checked the arXiv source, abstract, cached successful Atom copy, author listings, indexes, relevant GitHub subtrees, and independent web results.
+
+## Implementation and checks
+
+* 13:29–13:32. Retrieved the unversioned source, live abstract and related preprints using the requested proxy. Queried the gate platforms with the scripts in PRIORITY.md. The first arXiv API and citation requests were rate limited. A later Atom ID query and separate Semantic Scholar citation endpoint succeeded. The regular search led to the escape-rate and Darling–Mandelbrot precedents, checked against the original TeX.
+* 13:32–13:35. Tested Mathlib signatures, then replaced an all-library exploratory import with ten specific imports. All Lean runs used the designated project, an absolute source path and the shared directory lock. No package builds. The proofs index positive coefficients by \(k=i+1\) and identify the infinite normalizer with Mathlib's Riemann zeta function. For the actual positive root the first coefficient gives a finite upper test point. Continuity and strict monotonicity give existence and uniqueness. The fallback in the root definition is unreachable for every \(n\ge1\) in scope.
+* A nonexistent field-division lemma and a membership term that did not elaborate were replaced with clearing the positive denominator and a direct set membership proof. The two sums bracketing the integral from \(n\) to infinity differ by \(w_n\), so the scaled error is at most \(1/n\). For \(p>-1\) the endpoint sums on \([1,n]\) give
+  \(0\le \sum k^p-\int_1^n x^p\,dx\le1+n^p\). Dividing by \(n^{p+1}\) proves the needed power-sum estimate.
+* 13:35–13:41. Bounded all moments before taking the limit through the exponential series. The Lean index is one less than the index in the paper. An extra reassociation after division by a power failed because the expression was already left associated. A subtraction inequality needed the explicit constant argument. At the actual root I refactored the common \(n^\delta\) before applying the mass split. The final elaboration issue involved substituting through the definition of the proposed constant, fixed by rewriting the equality in the hypothesis.
+* A direct Riemann-sum argument at \(1+u/n\) would have required a uniform approximation and an endpoint estimate. The exponential test and first moment bound avoid both. Lean integrates \(x^{j-\delta}u^{j+1}/(j+1)!\) on \((0,1]\), justifies exchanging the integral and sum by summability of the integrals of the norms, and uses the exponential series away from zero. Bracketing at fixed test points then gives the logarithmic root limit. The logarithm inequalities recover the actual displacement.
+* The first complete run with 14 public theorems passed at 13:41. The only dependencies printed were propext, Classical.choice and Quot.sound. The disproof theorem excludes every common finite real limit. The separate strict_limsup and not_proposed results address the displayed value directly.
+* 13:42–13:44. Wrote check_exact.py using integer square roots, outward-rounded products and powers at scale \(10^{24}\), and the true infinite tail bounds \(2/\sqrt{n+1}\le T_n\le2/\sqrt n\) for \(\delta=1/2\). Each bisection enforces opposite signs in the original defining equation after cancellation of zeta. The second check uses exact Fraction arithmetic for 50 nonnegative series terms. Beyond term 50 the ratio is at most \(u/51\), so a geometric remainder controls the cut. See exact.log for four finite ranges and five certified limits. No proof depends on the experiments.
+* Tectonic 0.17.0 produced two pages with no warnings or box diagnostics. Inspected both renderings. The recompiled Poppler images were byte-identical to the inspected ones. The first page gives the quadratic disproof, the second the exact limit. Lean proves the stronger route.
+* 13:44–13:49. Checked the large repository directories separately, including the untruncated statements and reductions. The proofs tree had a 100,000-path cutoff. Scoped search retries returned zero. Compacted large catalogues and third-party text into the local evidence archive. The resulting search summary matched the pre-compaction summary byte for byte. The optional offline priority check runs separately using python3 -B catalogues.py.
+
+## Final verification
+
+The serialized replay via ./verify.sh reached its success line at about 13:50:55 Singapore time. It waited for the shared lock and then invoked Lean 4.33.1 from the designated project on the absolute file. The 14 dependency lines in lean-check.log are byte-identical to the earlier complete run. There were no warnings, extra lines or disallowed dependencies. The outer interactive shell initially tried to store the already completed script's status in zsh's read-only variable named status. This caused a wrapper-only diagnostic after the verifier had printed its final success line, with no effect on the file, logs or test results. I independently reran the output parser, source scan, exact arithmetic and log checks. No change was needed in verify.sh.
+
+The delivered Lean file has SHA-256 b71006bd532417c1c16b66f5f6c735f0b770bee04bcfbf0061aea2056a23e442. The evidence archive contains 114 entries whose checksums were verified. No independent audit was conducted.

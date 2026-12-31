@@ -1,0 +1,9 @@
+lib/lean/Init.olean
+lib/lean/Init.olean
+lib/lean/Mathlib/Analysis/Matrix/Order.olean
+lib/lean/Mathlib/Analysis/Convex/SpecificFunctions/Pow.olean
+lib/lean/Mathlib/Analysis/Convex/Jensen.olean
+lib/lean/Mathlib/Analysis/CStarAlgebra/ContinuousFunctionalCalculus/Order.olean
+lib/lean/Mathlib/Analysis/SpecialFunctions/ContinuousFunctionalCalculus/Rpow/Order.olean
+lib/lean/Mathlib/Data/Matrix/ColumnRowPartitioned.olean
+lib/lean/Mathlib/Tactic.olean

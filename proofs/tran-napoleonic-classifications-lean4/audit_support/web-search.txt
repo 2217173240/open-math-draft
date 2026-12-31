@@ -1,0 +1,196 @@
+[
+  {
+    "window": "2026-12-30 08:52–08:54 UTC",
+    "method": "search_query",
+    "queries": [
+      "\"Napoleonic triangles on the sphere from similar chord triangles\" \"Tran\" \"8.3\" classification",
+      "\"2610.21408\" \"Napoleonic\" proof extension theorem arXiv",
+      "hyperbolic Napoleon theorem \"isosceles\" common apex angle equilateral consecutive triangles hyperbolic Kiepert",
+      "Quang Hung Tran geometer github publications pdf Napoleon spherical triangles chords isosceles beta-points"
+    ],
+    "urls": [
+      "https://mathworld.wolfram.com/KiepertsTheorem.html",
+      "https://borowiecki.dev/abs/2610.21408",
+      "https://arxiv.org/abs/2610.21408",
+      "https://qhtran.org/publications/",
+      "https://heldermann-verlag.de/jgg/jgg16/j16h1mick.pdf#page=3",
+      "https://mathworld.wolfram.com/NapoleonsTheorem.html",
+      "https://auetd.auburn.edu/bitstream/handle/10415/571/BAKER_CHARLA_6.pdf?isAllowed=y&sequence=1#page=34",
+      "https://files.znu.edu.ua/files/Bibliobooks/Inshi83/0062408.pdf#page=296",
+      "https://archive.lib.msu.edu/crcmath/math/math/k/k063.htm",
+      "https://oeis.org/A195284/a195284.pdf#page=71",
+      "https://users.math.uoc.gr/~pamfilos/Yiu.pdf#page=45",
+      "https://mathematicalolympiads.wordpress.com/wp-content/uploads/2012/08/forum-geometricorum-all-volumes.pdf#page=435",
+      "https://en.wikipedia.org/wiki/Napoleon_points",
+      "https://www.maths.gla.ac.uk/wws/cabripages/hyperbolic/congruence.html",
+      "https://www.mdpi.com/3042-402X/2/3/10",
+      "https://www.mathnet.ru/eng/person182840",
+      "https://jwilson.coe.uga.edu/EMT669/essays/concurrent.html",
+      "https://qhtran.org/problems/",
+      "https://en.wikipedia.org/wiki/Napoleon%27s_theorem",
+      "https://paperzz.com/doc/7942489/triangle-centers-and-kiepert-s-hyperbola-except-where-ref...",
+      "https://www.emergentmind.com/open-problems/hyperbolic-classification-isosceles-apex-angle-napoleon-configuration",
+      "https://www.youtube.com/watch?v=xapJu-mT86c"
+    ],
+    "errors": []
+  },
+  {
+    "window": "2026-12-30 08:52–08:54 UTC",
+    "method": "search_query",
+    "queries": [
+      "\"Napoleonic\" \"isosceles\" \"hyperbolic\" equilateral triangle Dipierro Noakes Valdinoci classification apices 2026 arxiv",
+      "\"Napoleonic\" \"chord triangles\" \"DEF\" equilateral sphere apex classification question solution \"Tran\"",
+      "\"2610.21408\" Napoleonic site:github.com OR site:hexagonmath.org OR site:worldresearchstate.com OR site:research.luminaryoddities.org",
+      "\"Quang Hung Tran\" site:github.com triangle geometry OR \"qhtran.org\" OR \"napoleonicsphere\""
+    ],
+    "urls": [
+      "https://www.emergentmind.com/open-problems/hyperbolic-classification-isosceles-apex-angle-napoleon-configuration",
+      "https://www.emergentmind.com/open-problems/synthetic-proof-spherical-napoleon-angle-criterion",
+      "https://scirate.com/search?q=au%3ATran_Q+in%3Amath",
+      "https://journals.sns.it/index.php/annaliscienze/article/download/6849/2295/4185#page=5",
+      "https://scirate.com/search?page=1&q=au%3AHung+in%3Amath",
+      "https://scirate.com/?date=2026-10-21&page=174&range=31",
+      "https://scirate.com/search?q=au%3AHung+in%3Amath",
+      "https://scirate.com/search?page=1&q=au%3ATran+in%3Amath",
+      "https://xincui.me/research?q=isosceles+triangles",
+      "https://studylib.net/doc/29015703/book-en",
+      "https://xincui.me/research?q=triangle+density",
+      "https://xincui.me/research?q=fat+triangles"
+    ],
+    "errors": []
+  },
+  {
+    "window": "2026-12-30 09:02–09:04 UTC",
+    "method": "search_query",
+    "queries": [
+      "\"Napoleonic constructions in the hyperbolic plane\" \"apex\" extension Kiepert generalization centers theorem 2026",
+      "\"Napoleon\" \"chord triangles\" sphere \"apices\" isosceles 2026 classification arxiv \"equilateral\" spherical",
+      "\"Napoleonic\" \"equilateral\" spherical hyperbolic \"Quang Hung Tran\" problem solution proof conjectures github.com Zixuan He",
+      "\"Q. H. Tran\" \"Napoleonic\" or \"Quang Hung Tran\" github.io math PDF research geometry site:github.com"
+    ],
+    "urls": [
+      "https://arxiv.org/abs/2610.21408",
+      "https://borowiecki.dev/abs/2610.21408",
+      "https://www.researchgate.net/publication/363802706_A_Napoleon-like_Theorem_for_Quadrilaterals",
+      "https://www.scribd.com/document/1064097985/book-en-20260619",
+      "https://fliphtml5.com/dkln/ssnj/forum-geometricorum-all-volumes2013-25-omegaleph/",
+      "https://faculty.evansville.edu/ck6/encyclopedia/etc.html",
+      "https://scirate.com/search?q=au%3ATran_Q+in%3Amath",
+      "https://studylib.net/doc/29015703/book-en",
+      "https://scirate.com/search?page=1&q=au%3ATran+in%3Amath"
+    ],
+    "errors": []
+  },
+  {
+    "window": "2026-12-30 09:02–09:04 UTC",
+    "method": "search_query",
+    "queries": [
+      "\"Kiepert\" hyperbolic triangle \"isosceles\" \"equilateral\" sphere similarly oriented Napoleon theorem generalization 2026",
+      "\"Napoleon\" \"spherical triangles\" equilateral \"Napoleonisation\" new 2026 proofs isosceles chord vertex classification -site:arxiv.org",
+      "\"2610.21408\" mathematics \"Question 8.2\" or \"Question 8.3\" -site:arxiv.org -site:scirate.com",
+      "geometry \"Napoleonic\" \"hyperbolic\" solved site:worldresearchstate.com OR site:github.com OR site:alphaxiv.org OR site:zenodo.org"
+    ],
+    "urls": [
+      "https://mathworld.wolfram.com/KiepertsTheorem.html",
+      "https://www.cut-the-knot.org/Curriculum/Geometry/Kiepert.shtml",
+      "https://files.znu.edu.ua/files/Bibliobooks/Inshi83/0062408.pdf#page=296",
+      "https://cut-the-knot.org/Curriculum/Geometry/Kiepert.shtml",
+      "https://heldermann-verlag.de/jgg/jgg16/j16h1mick.pdf#page=3",
+      "https://jcgeometry.org/Articles/Volume1/JCG2012V1pp65-71.pdf#page=2",
+      "https://mathworld.wolfram.com/NapoleonsTheorem.html",
+      "https://auetd.auburn.edu/bitstream/handle/10415/571/BAKER_CHARLA_6.pdf#page=34",
+      "https://hoclieuxanh.com/download-file/2dba0f82-b5e0-4d5b-8cb7-43da3d546422/Geometry%20of%20the%20Triangle.pdf#page=41",
+      "https://www.heldermann.de/JGG/JGG25/JGG251/jgg25003.htm",
+      "https://services.artofproblemsolving.com/download.php?id=YXR0YWNobWVudHMvMy8xL2Q1ZWFkMjFlOTkwYjY5ZDE2YzYzNGVhYmY5MjhiYWJhYTY5ZTZk&rn=SkNHMjAxMi5wZGY%3D#page=66",
+      "https://en.wikipedia.org/wiki/Napoleon_points",
+      "https://www.mdpi.com/3042-402X/2/3/10",
+      "https://wiki.nitrosworld.org/wiki/Napoleon_points",
+      "https://www.scribd.com/document/1066728104/FG-2004",
+      "https://www.academia.edu/67759478/The_Kiepert_Pencil_of_Kiepert_Hyperbolas",
+      "https://www.researchgate.net/publication/228551122_The_Kiepert_pencil_of_Kiepert_hyperbolas",
+      "https://www.scribd.com/document/1068806391/Volume-3-2003",
+      "https://www.scribd.com/document/79001111/JCG2012",
+      "https://en.wikipedia.org/wiki/Equilateral_triangle",
+      "https://en.wikipedia.org/wiki/Kiepert_conics"
+    ],
+    "errors": []
+  },
+  {
+    "window": "2026-12-30 09:05–09:07 UTC",
+    "method": "open",
+    "queries": [
+      "open https://qhtran.org/publications/",
+      "open https://arxiv.org/abs/2610.21408",
+      "open https://www.emergentmind.com/open-problems/hyperbolic-classification-isosceles-apex-angle-napoleon-configuration",
+      "open https://www.emergentmind.com/open-problems/synthetic-proof-spherical-napoleon-angle-criterion"
+    ],
+    "urls": [
+      "https://qhtran.org/publications/",
+      "https://arxiv.org/abs/2610.21408",
+      "https://www.emergentmind.com/open-problems/hyperbolic-classification-isosceles-apex-angle-napoleon-configuration",
+      "https://www.emergentmind.com/open-problems/synthetic-proof-spherical-napoleon-angle-criterion"
+    ],
+    "errors": []
+  },
+  {
+    "window": "2026-12-30 09:05–09:07 UTC",
+    "method": "search_query",
+    "queries": [
+      "\"2610.21408\" \"Napoleonic\" site:github.com OR site:gitlab.com OR site:hal.science OR site:zenodo.org OR site:mathoverflow.net OR site:arxiv.org OR site:researchgate.net OR site:qhtran.org",
+      "\"Quang Hung Tran\" \"Napoleonic\" after:2026-10-15 proof solution conjecture beta point -site:scirate.com -site:arxiv.org",
+      "\"hyperbolic\" \"Napoleonic\" Mckay generalisation equilateral apices Dipierro theorem 2026 new preprint spherical geometry Kiepert",
+      "\"apex angle\" \"Napoleon\" hyperbolic apices isosceles sides classifications isosceles triangles \"Kiepert\" common angles"
+    ],
+    "urls": [
+      "https://arxiv.org/abs/2502.16964",
+      "https://journals.sns.it/index.php/annaliscienze/article/download/6849/2295/4185#page=1",
+      "https://journals.sns.it/index.php/annaliscienze/article/download/6849/2295/4185#page=12",
+      "https://borowiecki.dev/abs/2610.21408",
+      "https://arxiv-troller.com/paper/3345749/",
+      "https://www.emergentmind.com/open-problems/hyperbolic-classification-isosceles-apex-angle-napoleon-configuration",
+      "https://journals.sns.it/index.php/annaliscienze/article/download/6849/2295/4185#page=3",
+      "https://olymp.maths4u.sbs/courses/geometry3/practice?lang=en",
+      "https://slimjectvitamins.com/accel-vitamin-b-complex-capsules/?_=%2Fabs%2F2502.16964%23CD3DgejCa2b3OIySVEszRQc%3D",
+      "https://journals.sns.it/index.php/annaliscienze/article/download/6849/2295/4185#page=7",
+      "https://portal.mardi4nfdi.de/wiki/Napoleonic_Triangles_on_the_Sphere",
+      "https://portal.mardi4nfdi.de/wiki/An_analogue_of_Napoleon%27s_theorem_in_the_hyperbolic_plane",
+      "https://scirate.com/?date=2025-02-26&page=48&range=31"
+    ],
+    "errors": []
+  },
+  {
+    "window": "2026-12-30 09:09–09:12 UTC",
+    "method": "literature_search_query",
+    "queries": [
+      "\"Napoleonic triangles\" hyperbolic sphere chord triangles 2610.21408 classification angle equilateral isosceles Tran",
+      "\"equilateral\" hyperbolic \"Napoleon\" apex construction isosceles spherical generalizations Napoleonic Kiepert"
+    ],
+    "urls": [],
+    "errors": [
+      "http 403 Forbidden: Some(\"{\\\"detail\\\":\\\"Literature search is unavailable.\\\"}\")"
+    ]
+  },
+  {
+    "window": "2026-12-30 09:09–09:12 UTC",
+    "method": "search_query",
+    "queries": [
+      "\"Tran Quang Hung\" Napoleonic \"github\" spherical isosceles triangles PDF site:github.com OR site:github.io OR site:qhtran.org",
+      "\"2610.21408\" \"proof\" \"Napoleonic\" -arxiv.org spherical chord triangles classified -scirate",
+      "\"tam giác\" \"Napoleon\" \"Trần Quang Hùng\" cầu hyperbolic đỉnh github công trình 2026 sphere angles",
+      "\"Napoleonic triangles\" \"Tran\" site:worldresearchstate.com OR site:github.com OR site:isitsolved.com OR site:mathoverflow.net OR site:leanprover.zulipchat.com OR site:alphaxiv.org"
+    ],
+    "urls": [
+      "https://itsdavis.com/solved-conjectures/results/erdos-purdy-spherical-triangles/review/",
+      "https://www.emergentmind.com/open-problems/synthetic-proof-spherical-napoleon-angle-criterion",
+      "https://scirate.com/search?q=au%3ATran_Q+in%3Amath",
+      "https://o2.edu.vn/wp-content/uploads/2020/08/Epsilon_No2.pdf#page=131",
+      "https://epsilonvn.github.io/archives/epsilon_vol20_2021August.pdf#page=115",
+      "https://arxiv-troller.com/?q=paper%3A+2610.21408",
+      "https://www.scribd.com/document/903821715/Ph%E1%BA%A7n-3-Ph%C6%B0%C6%A1ng-Phap-M%E1%BB%9F-R%E1%BB%99ng-Va-Sang-T%E1%BA%A1o-Cac-%C4%90%E1%BB%8Bnh-L%C3%BD-Trong-Hinh-H%E1%BB%8Dc-C%E1%BB%95-%C4%90i%E1%BB%83n",
+      "https://o2.edu.vn/wp-content/uploads/2020/08/epsilon_vol20_2021August.pdf#page=115",
+      "https://www.studocu.vn/vn/document/truong-dai-hoc-ngoai-thuong/luyen-thi-dh/bai-toan-ve-duong-thang-euler-trong-hinh-hoc-math-101/155065109"
+    ],
+    "errors": []
+  }
+  ,{"window":"2026-12-30 09:16–09:17 UTC","method":"search_query and open","queries":["\"A Napoleon-like Theorem for Quadrilaterals\" Quang Hung Tran \"quadrilateral\" squares abstract Euclidean 2022 2116247 proof","open https://doi.org/10.1080/00029890.2022.2116247"],"urls":["https://www.researchgate.net/publication/363802706_A_Napoleon-like_Theorem_for_Quadrilaterals","https://www.johndcook.com/blog/2023/02/27/like-napoleon/","https://groups.io/g/Quadri-and-Poly-Geometry/topics?after=1737689486066818646&page=7","https://groups.io/g/Quadri-and-Poly-Geometry/topics?after=1737465001397359594&page=7","https://www.researchgate.net/publication/240702835_Generalizing_Van_Aubel_Using_Duality","https://openurl.ebsco.com/results?bquery=AU+Tran%2C+Quang-Hung&page=1&sid=ebsco%3Aocu_results%3Acache","https://openurl.ebsco.com/results?bquery=AU+Hung%2C+Tran+Quang&link_origin=none&searchDescription=Hung%2C+Tran+Quang&sid=ebsco%3Aocu%3Arecord","https://openurl.ebsco.com/results?bquery=AU+Tran%2C+Quang-Hung&link_origin=&searchDescription=Tran%2C+Quang-Hung&sid=ebsco%3Aocu%3Arecord","https://openurl.ebsco.com/results?bquery=AU+Quang-Hung%2C+Tran&page=1&sid=ebsco%3Aocu_results%3Acache"],"errors":["The DOI resolver was inaccessible in the web tool. The indexed abstract and author bibliography identify a quadrilateral theorem."]}
+]

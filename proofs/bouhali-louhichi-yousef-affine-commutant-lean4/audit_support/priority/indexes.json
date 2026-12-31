@@ -1,0 +1,726 @@
+{
+  "code-id": 2,
+  "code-iis": 0,
+  "code-other": 0,
+  "code-phrase": 0,
+  "code-source": 0,
+  "oma-issue-author": 0,
+  "oma-issue-id": 0,
+  "oma-issue-word": 67,
+  "oma-pr-author": 0,
+  "oma-pr-id": 0,
+  "oma-pr-word": 90,
+  "repo-author": 0,
+  "repo-id": 0,
+  "repo-phrase": 0,
+  "repo-topic": 0,
+  "true-issue-author": 0,
+  "true-issue-id": 0,
+  "true-issue-word": 100,
+  "true-pr-author": 0,
+  "true-pr-id": 0,
+  "true-pr-word": 99,
+  "user-ab": 0,
+  "user-ay": 11,
+  "user-il": 0,
+  "authors": {
+    "Aissa": [
+      "2612.43333",
+      "2604.18650",
+      "2503.14200",
+      "2409.14361",
+      "2403.10813"
+    ],
+    "Issam": [
+      "2612.43333",
+      "2604.18650",
+      "2503.14200",
+      "2503.09112",
+      "2409.14361",
+      "2403.10813",
+      "2403.10811",
+      "1704.04757",
+      "1504.06928",
+      "1307.7649",
+      "1107.3951",
+      "1004.0121"
+    ],
+    "Yousef": [
+      "2612.43333",
+      "2604.18650",
+      "1903.00294"
+    ]
+  },
+  "api": {
+    "supp/oa-key.xml": [
+      "http://arxiv.org/abs/2604.18650v1",
+      "http://arxiv.org/abs/2612.43333v1"
+    ],
+    "more/arxiv-id.xml": [
+      "http://arxiv.org/abs/2612.43333v1"
+    ],
+    "http/phrase.xml": [
+      "http://arxiv.org/abs/2612.43333v1"
+    ]
+  },
+  "latest": {
+    "offset": 0,
+    "data": []
+  },
+  "zenodo": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "sitemaps": {
+    "hex-pages.xml": {
+      "size": 4,
+      "exact": []
+    },
+    "hex-2611-0.xml": {
+      "size": 1432,
+      "exact": []
+    },
+    "lumi-map.xml": {
+      "size": 1732,
+      "exact": []
+    },
+    "hex-2609-0.xml": {
+      "size": 38,
+      "exact": []
+    },
+    "hex-2610-0.xml": {
+      "size": 569,
+      "exact": []
+    },
+    "hex-2612-2.xml": {
+      "size": 1921,
+      "exact": []
+    },
+    "hex.xml": {
+      "size": 7,
+      "exact": []
+    },
+    "hex-2612-0.xml": {
+      "size": 4926,
+      "exact": []
+    },
+    "hex-2612-1.xml": {
+      "size": 4887,
+      "exact": []
+    }
+  },
+  "full_luminary_count": 855,
+  "luminary": {
+    "lum-2612.43333": [],
+    "lum-Bouhali": [],
+    "lum-Toeplitz": [
+      "Pólya frequency for a harmonic-curvature family at every positive real parameter",
+      "Exact functional quantization of weighted random series",
+      "Real zeros and interlacing windows from a pole pair of least modulus",
+      "Sum-of-squares exponents of Hermitian forms near the boundary of positivity",
+      "A sixth-order obstruction to total positivity of an arithmetic theta trace kernel"
+    ],
+    "lu-Bergman": [
+      "Greedy points on compact surfaces: optimal transport rate and the Green potential of infinite sequences"
+    ],
+    "lu-biharmonic": [],
+    "lu-commutant": [
+      "Sharp output ranges and bias frontiers for stabilizer purity estimation"
+    ],
+    "lu-right-terminating": []
+  },
+  "hex": {
+    "hex-2612.43333": [],
+    "hex-Bergman": [
+      [
+        "2612.09138",
+        "One relation in free group algebras and their tensor products"
+      ],
+      [
+        "2612.08786",
+        "A Smoothly Bounded Convex Domain with Noncompact Automorphism Group Is of Finite Type"
+      ],
+      [
+        "2612.06479",
+        "Smooth boundary extension of biholomorphisms and continuous proper holomorphic maps"
+      ],
+      [
+        "2612.06215",
+        "Embedding algebras in strongly clean rings"
+      ],
+      [
+        "2612.02095",
+        "Hankel Operators on Weighted Bergman Spaces with Regular Békollé–Bonami Weights"
+      ],
+      [
+        "2612.02092",
+        "Sharp constants for a variant of Korenblum's problem in the Bergman space $A^2(\\mathbb D)$"
+      ],
+      [
+        "2612.01490",
+        "Attainable lattices after a counterexample to the invariant subspace problem"
+      ],
+      [
+        "2612.01384",
+        "A Counterexample to Yau's conjecture on bounded pseudonconvex homogeneous domains"
+      ],
+      [
+        "2612.00612",
+        "Bounded convex domains in $\\mathbb{C}^2$ whose Bergman kernels have interior zeros"
+      ],
+      [
+        "2612.00166",
+        "A logarithmic mean perspective averaging approach to tracial functional calculus"
+      ],
+      [
+        "2611.01474",
+        "Grothendieck–Dieudonné infinitesimal lifting holds over pro-Artinian targets, with pro-Tor comparison and residue-field lifting"
+      ],
+      [
+        "2611.01158",
+        "A two-pole test of the Liu (2018) conjecture on the norm of the Bergman projection"
+      ],
+      [
+        "2611.00542",
+        "The relations of a Lie subalgebra considered by Tao: a complete presentation"
+      ],
+      [
+        "2611.00014",
+        "The Möbius pseudodistance of the annulus and an improved lower bound for Korenblum's constant"
+      ],
+      [
+        "2610.00696",
+        "A contact and coefficient correction for Korenblum's constant"
+      ],
+      [
+        "2610.00417",
+        "The third unit in the adjoint tower of group involutions"
+      ],
+      [
+        "2610.00399",
+        "A covering-strip and moment certificate for Korenblum's constant"
+      ],
+      [
+        "2609.00133",
+        "A Universal Noncommutative Splitting Algebra for Polynomials"
+      ]
+    ],
+    "hex-Bouhali": [],
+    "hex-Louhichi": [],
+    "hex-Toeplitz": [
+      [
+        "2612.11730",
+        "Common Zeros of Planar Landau Eigenfunctions"
+      ],
+      [
+        "2612.10686",
+        "Invertibility and partial indices of Toeplitz operators of finite interval type with trinomial symbols"
+      ],
+      [
+        "2612.10551",
+        "Elliptic Mittag-Leffler Chirp-Z Evaluation, Self-Dual Kummer-Hankel Duality, Coordinate-Ring DAG Varieties, and p-Adic Deformation Collapse"
+      ],
+      [
+        "2612.09590",
+        "How high a polynomial degree is needed to beat linear estimation?"
+      ],
+      [
+        "2612.09583",
+        "Cyclotomic Sign-Flip Obstructions to Artin-Twist Phase Laws, Toeplitz-Trimmed Spectral Covariance Hom Recovery, and Consecutive-Level Selmer Stabilization"
+      ],
+      [
+        "2612.08872",
+        "Non-Homomorphic Entropic Fibring, Zero-Collision Frontier Rings, Difference-Cover Capacity Bounds, and Higher-Moment Matrix Tomography"
+      ],
+      [
+        "2612.08631",
+        "An Elementary Proof of Cattani's Mixed Hodge-Riemann Theorem on Arbitrary Convex Sets"
+      ],
+      [
+        "2612.07790",
+        "Adaptive KP-ABE for Span Programs from SXDH"
+      ],
+      [
+        "2612.06830",
+        "Universal Form-Factor Differential Transcendence for Massive Integrable 1+1D Quantum Field Theories and Quantum Spin Chains"
+      ],
+      [
+        "2612.06583",
+        "Universal Independent-Set Cooling No-Go, Numerical Scaling Evidence for an r = Omega(sqrt(L)) Quantum-Wire Horizon, and Minimax LP Witness Stencils for Local Free-Fermion Repair"
+      ],
+      [
+        "2612.04214",
+        "Almost-All Order-Four Tensor Isomorphism, Characteristic-Zero Odd-Order Inversion Obstructions, and Partitioned Order Reductions"
+      ],
+      [
+        "2612.06939",
+        "Exponential Dynamical Localization for the Kicked Rotor at Arbitrary Kick Strength"
+      ],
+      [
+        "2612.06629",
+        "Bulk eigenvalue asymptotics for dense Fisher--Hartwig Toeplitz matrices"
+      ],
+      [
+        "2612.05105",
+        "Recovering the symbol of a stationary determinantal process on the integers"
+      ],
+      [
+        "2612.04951",
+        "Super-Logarithmic Gaps for Non-Commutative Rank, Dimension-Dependent Bounds, and Tightness of the Multilinear Partition-Rank Constant 2^d"
+      ],
+      [
+        "2612.04139",
+        "Pairwise Distinctness of the Multithreshold Graph Classes C_t"
+      ],
+      [
+        "2612.03108",
+        "Certified Tight Bounds on the Backward-Shift Operator Norm on $H^6(\\mathbb{D})$"
+      ],
+      [
+        "2612.02407",
+        "Monomial immanants of skew Jacobi–Trudi matrices"
+      ],
+      [
+        "2612.01269",
+        "Refutation of Rigid Alternative-Hypothesis Zero Lattices and Smooth-Drift Shell Closures Under the Riemann Hypothesis"
+      ],
+      [
+        "2612.01729",
+        "Sharp rank thresholds for multilevel Toeplitz matrices"
+      ],
+      [
+        "2612.00913",
+        "A Kernel-Verified Uniform Bound of 0.85084 for the Krzyż Coefficient Problem"
+      ],
+      [
+        "2612.00814",
+        "Rank Costs of the Tensor Swap and Its Secant Loci"
+      ],
+      [
+        "2612.00202",
+        "The cost of time invariance in private continual counting"
+      ],
+      [
+        "2612.00023",
+        "Grothendieck's two Lubin-Tate lattices and their elementary divisors"
+      ],
+      [
+        "2611.01362",
+        "A Mehler-Hardy Domain Obstruction for the Null-Cone Gravitational Clock and a Log-Berezin-Toeplitz Regularization"
+      ],
+      [
+        "2610.00535",
+        "Coefficient Dynamics and Consecutive Toeplitz Minors for the de Bruijn–Newman Famil"
+      ],
+      [
+        "2610.00521",
+        "Coefficient Dynamics and Consecutive Toeplitz Minors for the de Bruijn–Newman Family"
+      ],
+      [
+        "2610.00385",
+        "Convolution Smoothing in the Turán Hierarchy: The Blind Zone Extends from Order 43 to Order 61, and Empirically to Order 68"
+      ],
+      [
+        "2610.00322",
+        "The Willow Transform and the Blind Zone Theorem: A Sharp Obstruction in the Turán Hierarchy for the Riemann ξ-Function"
+      ],
+      [
+        "2610.00275",
+        "The Willow Transform and the Blind Zone Theorem: A Sharp Information-Theoretic Obstruction in the Turán Hierarchy for the Riemann xi-Function"
+      ],
+      [
+        "2610.00142",
+        "Noncommutative Buzano-Dragomir Inequality and Applications"
+      ]
+    ],
+    "hex-biharmonic": [
+      [
+        "2612.10452",
+        "The biharmonic index of trees: another proof of a conjecture of Siami and Motee"
+      ],
+      [
+        "2612.08331",
+        "Every Biharmonic Hypersurface in a Sphere Has Constant Mean Curvature, as Conjectured in 2008"
+      ],
+      [
+        "2611.01399",
+        "One logarithm in flat four-space: the biharmonic propagator on a round three-sphere is a log-correlated field, Dyson's circular ensemble, free fermions, Voiculescu's free entropy and Haldane's lowest Landau level"
+      ]
+    ],
+    "hex-right-terminating": []
+  },
+  "lefttosolve": {
+    "lts-2612.43333": {
+      "total": 152,
+      "asof": "2026-12-30T04:52:02.336Z",
+      "ids": [
+        "positivity-order-6",
+        "type-ii-code-72",
+        "e-flip-3d",
+        "e-det-exact-matching",
+        "e-polygrid-steinitz",
+        "logic-capturing-ptime",
+        "g-classify-polytestable-hereditary",
+        "g-price-of-stability-undirected-constant",
+        "finance-rough-cev-critical-uniqueness",
+        "dnf-deterministic-relative-counting",
+        "one-parameter-module-pencils",
+        "e-dyn-matching",
+        "arxiv-2612-14686-conj-6-12",
+        "mansour-conjecture",
+        "mo-433333",
+        "pareto-largest-loss-dominance",
+        "g-pmms-approximation-constant",
+        "hadwiger-s-conjecture-for-t-7-p-0114",
+        "efx-existence-additive",
+        "linear-constraint-loops-integer-termination",
+        "e-pseudosegment-cutting",
+        "saw-one-step-ratio-limit",
+        "quantum-zhang-yeung-inequality-von-neumann-entropy",
+        "mo-261270",
+        "mo-261267",
+        "e-rect-delaunay-chromatic",
+        "mo-261265",
+        "shuffle-squares-4-avoidable",
+        "g-knyazev-argentati-sine",
+        "fermionic-k-body-purity-slater-maximal",
+        "mo-261287",
+        "e-track-number-planar",
+        "pr-vs-npr",
+        "mo-261275",
+        "median-comparisons",
+        "recaman-witness-descent",
+        "simplicial-volume-euler-characteristic-conjecture",
+        "boyd-mahler-rational-multiplier-congruence",
+        "mo-261217",
+        "forest-quiver-topological-zero-pole",
+        "mo-261273",
+        "planar-3-tree-maximum-track-number",
+        "best-fit-random-order",
+        "positivity-general",
+        "squares-are-p-for-p-4-rudin-p-0098",
+        "how-many-ordered-quadruples-are-needed-to-cover-every-rankin-p-0034",
+        "e-topp77-zipper",
+        "singer-conjecture-l2-cohomology",
+        "krw-constant-loss",
+        "mo-261256",
+        "song-golomb-cyclic-hadamard-periods",
+        "atomic-ionization-energies-convexity",
+        "e-mwt-ptas",
+        "deterministic-linear-space-dynamic-membership-exponent",
+        "mo-261219",
+        "balancing-conjecture-holomorphic-forms",
+        "gal-gamma-positivity-flag-homology-spheres",
+        "g-two-sided-simes",
+        "perrin-padovan-perfect-powers",
+        "elliptic-q-system-xyz-bethe-ansatz-completeness",
+        "perfect-rhythmic-tilings-least-thresholds",
+        "e-ccv-nc",
+        "nikolov-rafailov-constant-powered-distance-sums",
+        "ban-linial-internal-partitions-eight-regular",
+        "k6-minor-free-hom-distinguishing-closed",
+        "mo-261255",
+        "fpt-not-equal-w1-conjecture",
+        "beat-gilbert-varshamov-binary",
+        "wp-spherical-bernstein-s-problem-a-generalization-of-bernstein-s-problem",
+        "kaplansky-zero-divisor-conjecture",
+        "maximum-clique-disk-graphs-complexity",
+        "b2-tcs-7035",
+        "linear-mds-length-conjecture",
+        "gromov-conjugate-radius-scalar-curvature-bound",
+        "e-misr-ptas",
+        "unitriangular-conjugacy-class-asymptotics",
+        "egres-102-exact-square-free-2-matching",
+        "choi-problem-quantum-circuit-complexity",
+        "floating-body-homothety-conjecture",
+        "cyclotomic-numerical-semigroups-complete-intersections",
+        "straubing-therien-level-four",
+        "shellsort-worst-case-pratt",
+        "perfect-odd-bh-sets-kovacevic",
+        "discounted-sum-automata-equivalence",
+        "laugesen-robin-eigenvalue-ratio-convex-plane",
+        "all-even-point-sets-in-r3",
+        "chvatal-sankoff-binary",
+        "prescribed-class-sizes-connected-max-degree-delta",
+        "positive-density-mean-free-powers",
+        "bourgain-demeter-kth-powers-in-arithmetic-progressions-k-3-p-0113",
+        "chemical-graph-minimum-wiener-index-four-regular",
+        "ramsey-vertex-deletion-ratio-log-bound",
+        "decision-tree-vs-block-sensitivity",
+        "polymer-collapse-transition-exists",
+        "well-ve-covered-girth-eight",
+        "ufa-complement-exponential",
+        "well-ve-covered-girth-seven",
+        "disk-minimization-conjecture-odd-stecklov-neumann",
+        "g-pl-gd-middle-stepsize-rate",
+        "brualdi-shen-directed-four-cycle-decomposition",
+        "bpp-versus-bqp-for-languages-no-promise-no-oracle-are-they-e-p-0001",
+        "boolean-bohnenblust-hille-uniform",
+        "lieb-thirring-semiclassical-gamma-one-three-dimensions",
+        "longest-path-longest-cycle-common-vertices-k-connected",
+        "minimal-lattice-length-six-crossing-knots",
+        "finance-prophet-secretary-finite-size-limit",
+        "claborn-fossum-vanishing-excellent-regular-local-rings",
+        "ppt-squared-dim4",
+        "sundaram-partial-row-sums-character-table-symmetric-group",
+        "levine-conjecture-langford-triplet-sequences",
+        "stern-shifted-hankel-determinants-nonvanishing",
+        "saari-s-conjecture-constant-moment-of-inertia-forces-a-relat-p-0016",
+        "beltway-ring-distances-polynomial-time",
+        "finance-skewed-cauchy-diversification-order",
+        "blair-gouli-andreou-nullity-conjecture",
+        "bipartite-strong-chromatic-index-delta-squared",
+        "lieb-oxford-constant-equals-uniform-electron-gas",
+        "cameron-praeger-block-transitive-six-designs",
+        "exchange-only-lieb-oxford-constant",
+        "evans-lanoue-tree-from-random-subtree-lengths",
+        "low-dimensional-grunewald-ohalloran-conjecture",
+        "grothendieck-serre-conjecture",
+        "isbell-gordon-game-cyclic-primes",
+        "dimension-six-stabilization-zero-sum-fp6",
+        "b2-tcs-0771",
+        "watson-binary-rank-kronecker-cube",
+        "greenberg-mu-zero-good-ordinary-irreducible",
+        "march-young-kinetic-energy-upper-bound",
+        "discrete-lane-emden-critical-exponent-zd",
+        "harshad-quotient-sequences-from-one-terminate",
+        "multiplier-conjecture-cyclic-difference-sets",
+        "kneser-graph-kg-2k-plus-1-k-domination-number-asymptotics",
+        "ctln-clique-rule-threshold-linear",
+        "uniform-degree-diophantine-definition-z-number-fields",
+        "ctln-clique-rule-threshold-logarithmic",
+        "uniform-rwise-t-intersection-extremal",
+        "singularity-category-strong-generation-conjecture",
+        "kohnen-period-conjecture-modular-forms",
+        "fewest-connected-induced-subgraphs-cut-vertices",
+        "power-saving-bk-sets-of-kth-powers",
+        "mo-249345",
+        "binary-xrays-of-permutations-score-sequences",
+        "expected-bonsai-counts-determine-rooted-tree",
+        "march-young-kinetic-energy-upper-bound-three-dimensions",
+        "aharoni-berger-ziv-common-independent-set-cover",
+        "periodic-airy-kdv-strichartz-estimate-in-l8-p-0097",
+        "gegenbauer-turan-shifted-parameter-coefficient-positivity",
+        "lefschetz-standard-conjecture",
+        "lang-conjecture-uniform-bound-integral-points-elliptic-curves",
+        "odd-exceptions-coprime-central-band-binomial-gcd",
+        "lee-yang-first-zero-covering-conjecture",
+        "bcc-crystallization-n-site-periodic-coulomb"
+      ],
+      "direct": []
+    },
+    "lts-Bergman": {
+      "total": 39,
+      "asof": "2026-12-30T04:52:02.336Z",
+      "ids": [
+        "mo-327137",
+        "mo-473444",
+        "mo-65121",
+        "arxiv-2407.02087",
+        "mo-133715",
+        "arxiv-1904.00359",
+        "mo-232000",
+        "arxiv-2103.02890",
+        "mo-282833",
+        "mo-62494",
+        "mo-481237",
+        "mo-195210",
+        "mo-132441",
+        "mo-218045",
+        "mo-265361",
+        "mo-107212",
+        "mo-472830",
+        "mo-421433",
+        "mo-498132",
+        "mo-443003",
+        "mo-506221",
+        "mo-249865",
+        "mo-139299",
+        "mo-318799",
+        "mo-45666",
+        "mo-226221",
+        "arxiv-2302.03433",
+        "mo-64231",
+        "arxiv-2108.10498",
+        "mo-368966",
+        "mo-442608",
+        "mo-85150",
+        "mo-198298",
+        "mo-481427",
+        "factorizable-number-of-finite-groups",
+        "mo-182326",
+        "mo-168464",
+        "mo-423071",
+        "mo-466698"
+      ],
+      "direct": []
+    },
+    "lts-Bouhali": {
+      "total": 0,
+      "asof": "2026-12-30T04:52:02.336Z",
+      "ids": [],
+      "direct": []
+    },
+    "lts-Toeplitz": {
+      "total": 77,
+      "asof": "2026-12-30T04:52:02.336Z",
+      "ids": [
+        "mo-201867",
+        "mo-492624",
+        "mse-5129856",
+        "arxiv-2303.13398",
+        "arxiv-2401.04869",
+        "mo-234646",
+        "oeis-a374140",
+        "arxiv-2611.09301",
+        "oeis-a374068",
+        "oeis-a356491",
+        "oeis-a374067",
+        "arxiv-2610.16723",
+        "oeis-a356492",
+        "arxiv-2203.11338",
+        "mo-322988",
+        "mo-32704",
+        "oeis-a356493",
+        "mo-507826",
+        "mo-32213",
+        "oeis-a352478",
+        "arxiv-2407.02087",
+        "mo-22697",
+        "mo-191145",
+        "oeis-a369833",
+        "oeis-a331491",
+        "mo-289016",
+        "arxiv-2202.11288",
+        "mo-69419",
+        "oeis-a356490",
+        "oeis-a352177",
+        "arxiv-2605.02186",
+        "mo-283285",
+        "mo-39255",
+        "mo-110994",
+        "oeis-a374242",
+        "mo-251786",
+        "mo-421334",
+        "mo-511211",
+        "mo-495247",
+        "mo-508040",
+        "oeis-a359559",
+        "mo-247828",
+        "mo-100857",
+        "oeis-a369831",
+        "arxiv-1812.06586",
+        "arxiv-2007.02618",
+        "mo-472830",
+        "mo-400809",
+        "arxiv-2103.11947",
+        "mo-89035",
+        "mo-262995",
+        "oeis-a083392",
+        "mo-245140",
+        "mo-248014",
+        "mo-147419",
+        "mo-334626",
+        "mo-512681",
+        "mo-266207",
+        "mo-146164",
+        "mo-449640",
+        "oeis-a228638",
+        "mo-109175",
+        "mo-240194",
+        "mo-139635",
+        "mo-384166",
+        "mo-197894",
+        "oeis-a085807",
+        "mo-59634",
+        "mo-78777",
+        "mo-230695",
+        "mo-301860",
+        "mo-317314",
+        "mo-485574",
+        "mo-289548",
+        "mo-512635",
+        "mo-376942",
+        "arxiv-2008.05916"
+      ],
+      "direct": []
+    },
+    "lts-biharmonic": {
+      "total": 15,
+      "asof": "2026-12-30T04:52:02.336Z",
+      "ids": [
+        "arxiv-2007.06527",
+        "chen-biharmonic-submanifold-conjecture",
+        "arxiv-2312.07985",
+        "mo-125135",
+        "mo-407709",
+        "mo-231626",
+        "mo-215692",
+        "mo-299031",
+        "mo-212391",
+        "arxiv-2103.04202",
+        "mo-292826",
+        "arxiv-1808.09393",
+        "arxiv-2502.01466",
+        "arxiv-2104.11686",
+        "arxiv-2412.20094"
+      ],
+      "direct": []
+    },
+    "lts-commutant": {
+      "total": 32,
+      "asof": "2026-12-30T05:06:09.785Z",
+      "ids": [
+        "mo-342588",
+        "mo-396347",
+        "mo-458470",
+        "mo-458470-c2",
+        "mo-322569",
+        "mo-238261",
+        "mo-299263",
+        "mo-136288",
+        "mo-453821",
+        "mo-34260",
+        "mo-514910",
+        "mo-48572",
+        "mo-283815",
+        "mo-406152",
+        "mo-501318",
+        "mo-143415",
+        "mo-366559",
+        "mo-134127",
+        "mo-532",
+        "mo-252765",
+        "mo-402729",
+        "arxiv-2509.00227",
+        "mo-60655",
+        "mo-501691",
+        "mo-408462",
+        "mo-121879",
+        "mo-344683",
+        "mo-445329",
+        "mo-236762",
+        "mo-24440",
+        "mo-51680",
+        "mo-36998"
+      ],
+      "direct": []
+    },
+    "lts-phrase": {
+      "total": 7,
+      "asof": "2026-12-30T05:06:09.785Z",
+      "ids": [
+        "mo-477799",
+        "mo-99947",
+        "rta58-strongly-nonoverlapping-right-linear-confluence",
+        "madlener-otto-conjecture",
+        "oeis-a266736",
+        "mo-343150",
+        "mo-343150-c2"
+      ],
+      "direct": []
+    }
+  }
+}

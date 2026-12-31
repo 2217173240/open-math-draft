@@ -1,0 +1,84 @@
+Submission and local primary SHA-256 checks passed
+Timestamped requests 296 verified response files 289
+Failure 2026-12-30T06:49:50+00:00 openalextopic.json supplemental lookup failed curl: (56) The requested URL returned error: 429
+Failure 2026-12-30T06:50:54+00:00 oa-citations.json supplemental lookup failed curl: (56) The requested URL returned error: 429
+Failure 2026-12-30T06:50:55+00:00 oa-phrase.json supplemental lookup failed curl: (56) The requested URL returned error: 429
+Failure 2026-12-30T06:56:53+00:00 oa-cite-check.json supplemental lookup failed curl: (56) The requested URL returned error: 429
+Failure 2026-12-30T06:56:55+00:00 sem-scholar.json supplemental lookup failed curl: (56) The requested URL returned error: 429
+Failure 2026-12-30T07:00:15+00:00 anaxia-all-commits.json later success GraphQL: By the time this query traverses to the authors connection, it is requesting up to 1,000,000 possible
+Failure 2026-12-30T07:00:31+00:00 anaxia-map-cf5e1df9.md later success curl: (56) The requested URL returned error: 404
+2611.19228 TeX 1766c18b57b635e4ce1ab68087ba5ca13afbfbc79cd3b1cc6521f34aaac46283 PDF ac2449f317ed15e9a8f97d6cdb41b11089968d07dc8d732590ed31145cccbb92
+2604.27592 TeX 4a29fbd5eaaaeb696fa14882a9ad1604b9166df9540e4b6ad45a8038e60a4923 PDF afd12a208c66a03cc81223707b7435ef667fbd366dd03e82935e566a6c778068
+code-blake.json 0 {}
+code-id.json 3 {'pragyaangaur/paperlane': 1, 'koutya0akari/arxiv-plug-in-for-mixi2': 1, 'CHEN-si-yu/LINGQIDATA': 1}
+code-isitsolved.json 0 {}
+code-name.json 8 {'ehijano/rss_fetch': 8}
+code-phrase.json 4 {'Hwzw/algebra-number-theory-drafts': 4}
+code-rest.json 0 {}
+code-statement.json 3 {'Hwzw/algebra-number-theory-drafts': 3}
+code-title.json 0 {}
+open-math-agents-pr-author.json 0 []
+open-math-agents-pr-id.json 0 []
+open-math-agents-pr-nullity.json 2 [393454, 130087]
+readme-id.json 0 []
+readme-statement.json 0 []
+repos-author.json 0 []
+repos-id.json 0 []
+repos-phrase.json 0 []
+repos-title.json 0 []
+search-blake.json 0 []
+search-iis.json 0 []
+trureturing-issue-author.json 0 []
+trureturing-issue-id.json 0 []
+trureturing-issue-nullity.json 2 [32912, 32874]
+trureturing-pr-author.json 0 []
+trureturing-pr-id.json 0 []
+trureturing-pr-nullity.json 6 [32270, 18273, 32933, 36254, 18372, 32398]
+lum sitemaps 1 URLs 1732 unique 1732
+hex sitemaps 7 URLs 13819 unique 13819
+id LTS 195 unique 195 Hexagon/Luminary [0, 0] broad hits {}
+author LTS 0 unique 0 Hexagon/Luminary [0, 0] broad hits {}
+surname LTS 0 unique 0 Hexagon/Luminary [0, 0] broad hits {}
+nullity LTS 4 unique 4 Hexagon/Luminary [0, 0] broad hits {}
+power LTS 16 unique 16 Hexagon/Luminary [0, 0] broad hits {}
+coeff LTS 281 unique 281 Hexagon/Luminary [13, 24] broad hits {'mo-208366': 'Power series with matrix coefficients', 'mo-515594': 'Total positivity of Hadamard powers of binomial matrix'}
+poly LTS 14 unique 14 Hexagon/Luminary [0, 0] broad hits {}
+formula LTS 2041 unique 2041 Hexagon/Luminary [0, 0] broad hits {'oeis-a125790': 'A125790: Rectangular table where column k equals row sums of matrix power A078121ᵏ, read by antidiagonals.'}
+fulltitle LTS 5 unique 5 Hexagon/Luminary [0, 0] broad hits {}
+WRS 14045 20513 14237 102867
+WRS versions read 44
+WRS-P000620-v1 Certified signs of odds-based beta median approximations
+WRS-P000903-v1 Local Gibbs-quench rethermalization in XX spin chains
+WRS-P003925-v1 Exact weighted two-by-two matrix Waring coverage over odd finite fields
+WRS-P004969-v1 Local rethermalization with a retained end field in the XX chain
+WRS-P004971-v1 All-temperature endpoint transients and finite-chain errors for an XX impurity
+WRS-P005190-v1 A cancellation-preserving boundary-to-bulk crossover for the XX-chain response
+WRS-P007439-v1 Attainable Fisher information in Jordan models and minimum outcomes in spin factors
+anaxia 4489536cfd2b861c784489a49f5b81e938f0051b 4489536cfd2b861c784489a49f5b81e938f0051b
+1337 ad93849ae5ba6bda09657581e50d619c3ae6547b ad93849ae5ba6bda09657581e50d619c3ae6547b
+inf 1e8744fb3d11dec491b493b584b9f891d824105e 10f5bbb8ef2d7f3a357bff32fa20b7b6d748b881
+spark 35f5611121d81fca7a1a5d15939bd70eacdbb424 35f5611121d81fca7a1a5d15939bd70eacdbb424
+p39 b84060823a0765d09085c810b809d4e8fbfab21e b84060823a0765d09085c810b809d4e8fbfab21e
+blake dc93ab67099a098c2cbf819eed3df778ac497fc5 f525870d328970ec6512453758421c08e2cf241f
+tt b89ddf1d5bdcfbe053caf23507e8e0632ba600ac 7d71e96611e45333bcbca3e78eaf95d678cc1f00
+journal 9e5edb81b7e4ffb5382e26c7323ea947caa4c9d4 9e5edb81b7e4ffb5382e26c7323ea947caa4c9d4
+receipts 6923c6a007ced06c223a46aab54a821712c59ce8 6923c6a007ced06c223a46aab54a821712c59ce8
+anaxia-map-035c0c31.md 39
+anaxia-map-09ef548b.md 40
+anaxia-map-155e0104.md 35
+anaxia-map-46165cf3.md 38
+anaxia-map-c3575db7.md 37
+anaxia-map-cf5e1df9.md 28
+anaxia-map-dd937b22.md 34
+anaxia-map-main.md 32
+anaxia-map-pr3.md 27
+anaxia-map-pr4.md 32
+anaxia-map-pr5.md 40
+11 Mathlib imports, 35 private theorems, 2 private definitions, 1 public theorem, clean token scan
+Axiom probes {'propext, Classical.choice, Quot.sound': 35, 'propext, Quot.sound': 3}
+Identical render 1 a22a13880c0eb2cf0602473f2de70772e869d941ead3275515b411e54b891421
+Identical render 2 dbb9e6cb5448224d6a939b90259dda2b73ab3de1ebf5561cafe64996cdfc7b30
+Identical render 3 6fa12aadf9b53f78399c2426cbfc5dd93c2f839327e90610be0ecd25e769a9fa
+Identical render 4 2c91f15bbf49e7899d9097bd9eb169ae65330943672bc32a1816a6f36901ba03
+Identical render 5 0684f59e0e416a48dc40ac385b6511dfc2a8643b2898b0bf8dcc2ebe0c7f69e8
+PASS

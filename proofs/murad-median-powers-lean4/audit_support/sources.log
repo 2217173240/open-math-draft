@@ -1,0 +1,87 @@
+page 1 pixel SHA256 of RGB at 144 dpi f2c67824c9a250fde7fa7c2dc95766b1116515231fbfb18b90a03ade663176ee equal True
+page 2 pixel SHA256 of RGB at 144 dpi 98bab80eb7f628f5f40db9232559fa61f457ebec2ddb7ee35a0a2a85b94e409d equal True
+page 3 pixel SHA256 of RGB at 144 dpi 4194af78aca56714ca08522bf032aaeef66450323180c6cce161768e32be5af6 equal True
+page 4 pixel SHA256 of RGB at 144 dpi 6b65fd2ecd3a94746b0ea8c31165dc9533495a145bdb4538bbeb4f5a532b7ad3 equal True
+page 5 pixel SHA256 of RGB at 144 dpi 51b97aaed243d3ee830ff2e7c342a409b0033e68a699fcf2cd4e6b5b4c22b6a1 equal True
+page 6 pixel SHA256 of RGB at 144 dpi 87e7192552249d1b18495181c2aff3cb3cf47788da4cf1e884482c59fb52974d equal True
+arXiv main.tex ed8ed93a263cd358ac6baff2cbd4d073c4b50d9db90bbf187452244ca9a865c3 equal True
+arXiv source.tgz 58cf05484df5aa976e6a07c17ef484ef5df18495c975ae446e92df04343a069c equal True
+live/2603.00001.pdf 29 cabaa2144534805d7b63dcbe89db27af958a09ee7dd4d1cca976e8d7c7281a25 equal True
+Submission history From: Mohammad Hassan Murad [view email] [v1] Thu, 25 Dec 2025 13:58:23 UTC (179 KB) [v2] Sun, 8 Mar 2026 18:41:24 UTC (179 KB) [v3] Sun, 21 Jun 2026 05:33:31 UTC (34 KB)
+p. 1 relating them to Apollonius’s identity on medians and establish a more general result valid for both
+p. 27 family of triangles can be reduced to a classical metric relation on medians. Indeed, the radius of each power circle is equal to the length of the corresponding median of the triangle. Consequently, the total area of the three power circles is proportional to the sum of the squares of the medians. As Theorem 6.3. The sum of the squares of the medians of a triangle is equal to three-fourths the sum
+p. 28 where 𝑚𝑎, 𝑚𝑏, 𝑚𝑐 denote the medians of △𝐴𝐵𝐶, respectively. the sum of the squares of the medians, and hence to the invariance of
+live/2603.28822.pdf 29 41be6d0e9a8b269ff9085a75ad12ccd9b3f341afb0eae927a8319251d69dcfdc equal True
+Submission history From: Mohammad Hassan Murad [view email] [v1] Sun, 29 Mar 2026 05:59:37 UTC (81 KB) [v2] Fri, 17 Jul 2026 16:22:39 UTC (20 KB)
+p. 11 Corollary 4.3. The sum of the squares of the median lengths of a triangle in the family  satisfies Proof. The median from the vertex 𝑧1 has length
+live/2607.28653.pdf 9 543638ecd7975896f41f3c82e43a8ca1d7946d209c10f70996d1e8990e8a1586 equal True
+Submission history From: Mohammad Hassan Murad [view email] [v1] Thu, 25 Jun 2026 03:29:19 UTC (13 KB) [v2] Sun, 30 Aug 2026 18:31:24 UTC (10 KB)
+p. 1 2𝑛 + 1, are called the power circles of 𝑃 . The segment 𝐴𝑘𝑀𝑘is called the median corresponding
+p. 2 𝐴0𝐴1𝐴2𝐴3𝐴4is shown in brown. Here 𝑚0 denotes the length of the median 𝐴0𝑀0.
+p. 3 median corresponding to the vertex 𝐴𝑘, then the radius of the 𝑘th power circle is 𝑚𝑘. Consequently,
+p. 5 It remains to compute the median length. Identifying the plane with ℂ, the complex coordinate
+p. 7 side vectors, and the median vectors. Therefore, all of the quadratic invariants established below
+p. 8 where 𝑚𝑘 = |𝐴𝑘𝑀𝑘| denotes the median corresponding to the vertex 𝐴𝑘. Proof. Apply Lemma 2 to the median vectors 𝐴⃖⃖⃖⃖⃖⃖⃖⃖⃖⃖⃗ 𝑘𝑀𝑘and use Proposition 1. □ Example 1. Let 𝑚𝑝,𝑞 denote the length of the median of the regular 𝑝-gon of density 𝑞. Using the Thus, the regular pentagon and the regular pentagram have the same median length.
+live/2608.11208.pdf 27 2f824d511e072821369ae26abe555b2ce8c2df01ed15f4c767f0e83e45dc5442 equal True
+Submission history From: Mohammad Hassan Murad [view email] [v1] Sat, 27 Jun 2026 17:11:44 UTC (18 KB) [v2] Fri, 14 Aug 2026 21:55:41 UTC (27 KB)
+live/2611.20477.pdf 35 93864aa1dcd0a3783fdff7b2dcf1d54c1a26a0b759ec0739d017c701fe97b941 equal True
+Submission history From: Quang Hung Tran [view email] [v1] Mon, 16 Nov 2026 03:40:14 UTC (36 KB)
+live/2612.47043.pdf 33 0ecc8f063d70d44fda5d3d333afb994d8b343ae40a80f5c96fb80980846dba26 equal True
+Submission history From: Mohammad Hassan Murad [view email] [v1] Sun, 27 Dec 2026 04:42:52 UTC (44 KB)
+p. 1 pth powers of the side lengths is constant. Outside the equilateral family, only 2, 4 and 6 squared chords excludes all remaining positive exponents outside the equilateral family.
+p. 2 The equilateral family refers to the conic D = C(O, R/2). A family with another conic may Corollary 1.2. For a fixed outer circle, outside the equilateral family, two distinct positive real p /∈ 2Z outside the equilateral family. closes with questions about median powers and sums of squared chords at a fixed step.
+p. 3 MA, mA Midpoint of BC and median length mA = |AMA|
+p. 9 Theorem 4.1. For R = 1, outside the equilateral family, I2 is invariant precisely for the ellipse
+p. 10 Proof. Outside the equilateral family, Theorem 4.1 gives only one configuration with invariant Corollary 4.5. Outside the equilateral family, at most four distinct triangles of P have any
+p. 11 Theorem 5.2. Outside the equilateral family, I3 is invariant precisely for the concentric ellipse
+p. 13 vertex. Zero gives the equilateral family. The angle claim follows from (10.5). □ the equilateral family. If infinitely many rotations about O each take some member of the first
+p. 21 area is constant. Both conditions characterize the equilateral family, for which L1 = 3√3 R
+p. 26 iθA |2 = h gives the third row. The median formula gives ∑︁
+p. 32 12.1. Median powers on a fixed circle. Apollonius’s theorem gives 4m2 Outside the equilateral family, can Jp be invariant for any p > 0 other than 2 and 4?
+p. 33 (2026), arXiv:2608.11208, revision in preparation. [18] M. H. Murad, Power Circles and Power Sums of Odd-Sided Poncelet Polygons, in preparation.
+arxivsearch0.html arXiv:2612.47043 A Classification of Power-Sum Invariants of Poncelet Triangles and the Golden Ratio
+arxivsearch0.html arXiv:2608.11208 Siebeck--Marden Theorems and Symmetric Parametrizations of Cyclic Polygons
+arxivsearch0.html arXiv:2607.28653 An Affine Approach to Metric Invariants of Poncelet Polygons
+arxivsearch0.html arXiv:2603.28822 A Symmetric Polynomial Approach to Poncelet Triangles Inscribed in a circle and circumscribed about Central Conics
+arxivsearch0.html arXiv:2603.15657 A Vector Generalization of Euler's Quadrilateral Theorem
+arxivsearch0.html arXiv:2603.00001 Generalized Chapple--Euler Relation
+arxivsearch0.html arXiv:2502.08656 Parable of the Parabola
+arxivsearch0.html arXiv:2501.10795 Poncelet pairs of a circle and parabolas from a confocal family and Painlevé VI equations
+arxivsearch0.html arXiv:2302.07840 Causally-interpretable meta-analysis: clearly-defined causal effects and two case studies
+arxivsearch0.html arXiv:1408.5126 Some new Wyman-Adler type static relativistic charged anisotropic fluid spheres compatible to self-bound stellar modeling
+arxivsearch0.html arXiv:1210.0712 A family of well behaved charge analogues of Durgapal's perfect fluid exact solution in general relativity
+arxivsearch0.html arXiv:1209.4435 A new well behaved class of charge analogue of Adler's relativistic exact solution
+arxivsearch1.html arXiv:2603.00001 Generalized Chapple--Euler Relation
+arxivsearch2.html arXiv:2612.47043 A Classification of Power-Sum Invariants of Poncelet Triangles and the Golden Ratio
+arxivsearch2.html arXiv:2611.20477 Tangent lengths and invariants of Poncelet polygons between two circles
+arxivsearch2.html arXiv:2607.28653 An Affine Approach to Metric Invariants of Poncelet Polygons
+arxivsearch2.html arXiv:2603.00001 Generalized Chapple--Euler Relation
+arxivsearch2.html arXiv:2410.18863 Exploring a Geometric Conjecture, Some Properties of Blaschke Products, and the Geometry of Curves Formed by Them
+left 0 151 151 151
+[]
+left 1 3 3 3
+[('arxiv-2309.16978', 'Counting pairs of conics over finite fields that satisfy the Poncelet n-gon condition'), ('mo-386051', 'Compass and straightedge construction of Poncelet polygons'), ('mo-355513', "What is a geometric construction corresponding to elliptic curve addition for Poncelet's Porism?")]
+left 2 1281 1281 1281
+[]
+left 3 2 2 2
+[]
+hex?.xml 13796 []
+lumi.xml 1732 []
+hex0.html Browse Search results Browse the Hexagon catalog. Search Hexagon ⌕ Search Advanced search Matching works 0 works Show 10 50 100 No works match those fields.
+links 0 match []
+hex1.html Browse Search results Browse the Hexagon catalog. Search Hexagon ⌕ Search Advanced search Matching works 3 works Show 10 50 100 hexagon: 2612.11093 v 3 math.DS — Dynamical Systems Rational Confocal Elliptical Billiards: Full 2-Torsion Period Collapse, Genus-0 Parametriz
+links 3 match []
+hex2.html Browse Search results Browse the Hexagon catalog. Search Hexagon ⌕ Search Advanced search Matching works 0 works Show 10 50 100 No works match those fields.
+links 0 match []
+hex3.html Browse Search results Browse the Hexagon catalog. Search Hexagon ⌕ Search Advanced search Matching works 0 works Show 10 50 100 No works match those fields.
+links 0 match []
+lumi-papers.html A to Z Index of all papers Every paper in the Luminary Research Archive, in title order, linked to its latest edition. papers 855 A B C D E F G H I J K L M N O P Q R S T U V W Z A A binary counterexample to the reported cube hyperdeterminant count 2026-12-24 · Edition 2
+links 855 match []
+lumi0.html Catalogue All Research Results for “2612.47043”. Search terms Search entries 0 Subjects All subjects Mathematics Computer Science Statistics Physics All subfields No entries match these filters. Subjects & subfields Browse subjects Close Counts are distinct papers. Cros
+links 0 match []
+lumi1.html Catalogue All Research Results for “Poncelet”. Search terms Search entries 0 Subjects All subjects Mathematics Computer Science Statistics Physics All subfields No entries match these filters. Subjects & subfields Browse subjects Close Counts are distinct papers. Cross-
+links 0 match []
+lumi2.html Catalogue All Research Results for “"median powers"”. Search terms Search entries 0 Subjects All subjects Mathematics Computer Science Statistics Physics All subfields No entries match these filters. Subjects & subfields Browse subjects Close Counts are distinct papers.
+links 0 match []
+lumi3.html Catalogue All Research Results for “"Mohammad Hassan Murad"”. Search terms Search entries 0 Subjects All subjects Mathematics Computer Science Statistics Physics All subfields No entries match these filters. Subjects & subfields Browse subjects Close Counts are distinct
+links 0 match []

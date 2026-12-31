@@ -1,0 +1,417 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,left=1.02in,right=1.02in,top=.93in,bottom=.95in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\setlength{\parindent}{1.15em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\F}{\mathbb F_2}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\G}{\mathcal G}
+\newcommand{\B}{\mathcal B}
+\newcommand{\set}[1]{\{#1\}}
+\newcommand{\card}[1]{\lvert #1\rvert}
+\newcommand{\sm}{\setminus}
+\newcommand{\ind}[1]{[\,#1\,]}
+\newcommand{\dd}{\mathrm d}
+\begin{document}
+\begin{center}
+{\Large\bfseries Prescribing an edge in an odd spanning tree}\\[4pt]
+{\large Forests, parity and a dominating clique}\\[6pt]
+{\small A solution to Chen--Zhang--Li, Problem 6.3}
+\end{center}
+\begin{abstract}
+We give a finite structural characterization for every clique size and outside
+graph. Each forest of the outside graph determines which vertices must
+attach to the clique. Only components with multiple attachments can tie
+clique vertices together. The remaining attachments enter through parity
+alone. A binary sumset test then decides whether the family of forest
+certificates covers every allowed pattern. We also obtain a sharp component
+test for clique edges and a sharp large-clique corollary.
+\end{abstract}
+
+\section{The question and the criterion}
+All graphs are finite, simple and undirected. Let $D$ be a set of $k\ge2$
+vertices, let $H$ be a graph on a disjoint set $X$, and assume $k+|X|$ is
+even. Add edges between the clique on $D$ and $H$ so that every vertex of
+$X$ has a neighbour in $D$. These are the graphs in $\G(k,H)$.
+A spanning tree is \emph{odd} if every vertex has odd degree.
+The question in \cite[Problem 6.3]{CZL} asks when every edge of every
+member belongs to an odd spanning tree. Different edges can use different
+trees.
+
+For an edge $e$ to be tested, take one representative of the following
+types, retaining all indicated choices of vertices of $H$.
+\begin{itemize}
+\setlength{\itemsep}{1pt}
+\item A clique edge $ab$, with $a,b\in D$ distinct.
+\item A crossing edge $ua$, for each $u\in X$, with $a\in D$ fixed.
+\item An edge $uv$ of $H$, for each such edge.
+\end{itemize}
+Initially put $L_x=D$ for every $x\in X$. For a crossing mark $ua$ put
+$L_u=\{a\}$. As observed in \cite[Section 6]{CZL}, it suffices to keep
+just one attachment per vertex, retaining the mark. Thus the relevant
+patterns for this mark are maps $f$ with $f(x)\in L_x$. Indeed the reduced
+graphs belong to the original family, and any tree in a reduced graph
+remains available after restoring edges. Permutations of $D$ justify the
+representatives.
+
+The criterion uses a catalogue $\B_e$ built below from $k,H,e$. Each entry
+$B$ consists of lists $A_{B,x}\subseteq D$, a subset $O_B\subseteq X$
+and bits $\beta_{B,d}$ for $d\in D$. In the first construction all lists
+are full or singletons. The intended meaning is that $f(x)\in A_{B,x}$
+for every $x$ and that the number of vertices in $O_B$ of colour $d$ has
+parity $\beta_{B,d}$.
+
+\section{A test with no attachment map}
+Choose one row $j_B$ for each $B\in\B_e$. A row is either a list at a vertex
+$u\in X$ or a parity at a colour $c\in D$. In the binary vector space
+$\F^{\B_e}$ form a target $t$ and columns $z(x,d)$ by the following rule.
+Here $\ind{P}$ is $1$ if $P$ holds and $0$ otherwise.
+\[
+\begin{array}{c|c|c}
+ j_B & t_B & z(x,d)_B\\ \hline
+ \text{list at }u & 1 & \ind{x=u}\ind{d\notin A_{B,u}}\\
+ \text{parity at }c & 1+\beta_{B,c} & \ind{x\in O_B}\ind{d=c}
+\end{array}
+\]
+We use ordinary set addition in this vector space, starting from the
+singleton containing the zero vector. In particular repeated ways of
+producing a vector count only once.
+
+\begin{theorem}\label{thm:main}
+The desired pairs $(k,H)$ are exactly those passing the following test
+for every mark above. Construct $\B_e$ by the forest rule in Section~3
+or by the directed rule in Section~5. For every row selection require
+\begin{equation}\label{eq:sum}
+       t\ \notin\ \sum_{x\in X}\{z(x,d):d\in L_x\}.
+\end{equation}
+The rule includes the empty graph $H$ and vertices isolated in $H$.
+\end{theorem}
+
+\begin{proof}[Proof of the covering step]
+Call a map accepted if it meets all lists and parities in at least one
+entry. A map evades the catalogue precisely if one can name a failed
+row in every entry. For a named list row this failure contributes a
+$1$ at its unique vertex. For a parity row failure is exactly the
+opposite parity. Consequently simultaneous failure means
+$\sum_x z(x,f(x))=t$. Independent choices from the local lists $L_x$
+give exactly the sumset in \eqref{eq:sum}. This proves the equivalence
+once the catalogue constructions are justified. If there are no entries,
+the empty row selection has its target in the sumset and the mark fails.
+\end{proof}
+
+The test can be exponential.
+One can accumulate a sumset a vertex at a time, or discard a row
+selection as soon as its projection to the rows already chosen is
+impossible. A selected list failure can simply remove its allowed colours
+from $L_u$. Equal profiles need be retained only once. For example, for
+edgeless $H$ there is just one outside forest, no pinned incidences from
+that forest, and at most $2^k$ parity vectors, independent of $|X|$.
+
+\section{The forest rule}\label{sec:forest}
+Take a spanning forest $J$ of $H$ with any number of components.
+Include the marked edge if it is internal to $H$. Call a vertex a
+\emph{port} if its degree in $J$ is even, counting degree zero.
+A crossing mark requires its outside end to be a port. Discard any
+forest with a component without a port.
+
+\noindent
+Let $O$ consist of the unique ports of all components having one port
+each. In each remaining component $K$ assign distinct labels from $D$
+to its $p_K\ge2$ ports. A crossing mark must agree with a label whenever
+its end is labelled. Make the assigned labels singleton lists at the
+corresponding vertices and use full lists elsewhere.
+
+Form an incidence graph on $D$ and one new vertex for each such $K$.
+Join the new vertex to the labels used in $K$. Add $ab$ if this is the
+mark. Reject cycles. In particular, two components linking the same
+pair of labels are forbidden. If $\delta$ is $1$ for a clique mark and
+$0$ otherwise, acyclicity implies
+\[
+        \sum_K(p_K-1)+\delta\le k-1,\qquad
+        \sum_K p_K\le 2(k-1-\delta).
+\]
+The first inequality counts edges minus the number of new vertices.
+The second uses $p_K\le 2(p_K-1)$. Thus at most $2(k-1-\delta)$
+outside vertices need individual labels in any entry, however large $H$
+is. All single-port components are treated together.
+
+Let $D_1,\ldots,D_m$ be the nonempty traces on $D$ of the incidence
+components, including isolated clique vertices. Let $a_d$ be the degree
+of $d$ in the incidence graph. For each binary vector $\beta$ on $D$
+put
+\[
+        t_i=\#\{d\in D_i:a_d+\beta_d\equiv0\pmod 2\}.
+\]
+Retain the lists, $O$ and $\beta$ as one catalogue entry precisely when
+\begin{equation}\label{eq:budget}
+\begin{cases}
+ t_1=0, &m=1,\\[2pt]
+ \displaystyle\sum_{i=1}^m \lambda(t_i)\le 2(m-1)
+ \ \text{ and }\ \sum_i t_i\equiv0\pmod2, &m>1,
+\end{cases}
+\quad
+ \lambda(t)=\begin{cases}2&t=0,\\t&t>0.\end{cases}
+\end{equation}
+Vectors with more than $|O|$ ones, or a different parity of the number
+of ones, can be omitted.
+
+\begin{lemma}\label{lem:inc}
+For a fixed allowed map $f$, an odd spanning tree through $e$ exists
+exactly when some entry of the forest rule accepts $f$.
+\end{lemma}
+\begin{proof}
+The restriction of a tree to $X$ is a forest $J$. Each outside vertex
+has only one possible attachment, so the attachment is used exactly at
+the ports. Connectivity forces every component to have a port. Two ports
+of the same component attaching to one vertex create a cycle. Contracting
+the outside components and removing the single-port leaves gives the
+incidence graph, with the unmarked clique edges still to be added.
+Conversely these operations preserve the component count and forest
+property in both directions when expanding each contracted tree and
+restoring the leaves. Single-port components add precisely the parities
+$\beta$ to the clique degrees.
+
+The missing clique edges must form a tree between the $m$ components.
+When $m=1$ no further edge is possible. Otherwise each component needs
+a positive number of new incidences. At least $t_i$ are needed at the
+vertices requiring a parity change. If $t_i=0$ the minimum positive number
+is two. This proves necessity of \eqref{eq:budget}.
+
+Conversely spend these minima, with one incidence at each vertex needing
+a parity change, or two at a single vertex when $t_i=0$. The unspent
+amount to reach $2(m-1)$ is even. Put it at any one clique vertex.
+The positive component totals are a tree degree sequence. Indeed for
+$m>2$ some total is one and another is at least two. Remove the former,
+decrement the latter and apply induction, using the single edge for
+$m=2$. Assign each incident edge to one of its allocated endpoints
+within the component. The clique supplies every required edge between
+distinct components. No parallel edge or loop is produced since the
+component tree is simple. This completes the proof.
+\end{proof}
+
+\section{A rooted form of the completion test}
+We give a second derivation, corresponding to the formal proof. Order the
+mark as $rs$ and orient a tree towards $r$, with $s$ pointing to $r$.
+Make $r$ point to itself as a counting convention. The number of arrows
+received is the degree minus one at nonroots and the degree plus one
+at the root. These counts must all be even.
+
+Delete all clique-to-clique arrows except the prescribed arrow, retaining
+the counting loop. The tails of the deleted arrows are the free roots
+$F\subseteq D$. Temporarily make them point to themselves but omit these
+arrows from all counts. The resulting parent map $p$ has strictly
+decreasing height on every nonconstant arrow. Let $b(v)$ be the terminal
+root reached from $v$, and $R=\{v:b(v)=r\}$. Put
+\[
+ a_v=\#\{x\notin F:p(x)=v\},\qquad
+ n_v=a_v\bmod 2,\qquad N=\sum_v n_v.
+\]
+The forest includes the mark and has no other ordinary clique edge.
+
+\begin{lemma}\label{lem:root}
+A completion exists precisely when $n_v=0$ outside $D$,
+$N\le |F|$, $N\equiv |F|\pmod2$, and, if $F\ne\varnothing$,
+\[
+       \text{some }v\in R\cap D\text{ satisfies } (n_v=1\text{ or }N<|F|).
+\]
+Equivalently, there are nonnegative integers $q_v$ supported on $D$,
+summing to $|F|$, with $a_v+q_v$ even everywhere, and with a positive
+$q_v$ in $R$ whenever $F$ is nonempty.
+\end{lemma}
+
+\newpage
+\begin{proof}
+The integer formulation reduces to the displayed conditions by starting
+with $q_v=n_v$ and placing all even slack at the specified vertex of $R$.
+If $F$ is empty all counts must already be even. In a completion take
+$q_v$ to count the new arrows received at $v$. Some arrow must enter $R$
+if there are free roots. This gives necessity.
+
+For sufficiency, initially only the component $R$ is reached. Spend a
+positive count in the reached part on the outgoing arrow of a free root.
+Choose the new component to contain an unspent count if any unreached
+component has one. Otherwise choose any unreached component. As long as
+there are still components left, the remaining sum is positive and the
+reached part has a positive count. Each new arrow joins a fresh component
+to the reached part, so the result is a tree. All required parities hold.
+\end{proof}
+
+\section{The directed catalogue}\label{sec:directed}
+The next construction makes Lemma~\ref{lem:root} symbolic. It produces
+the lists and bits of Section~2 without specifying where the outside
+vertices leaving $H$ attach. Write $V=X\cup D$. Choose the following data.
+\begin{itemize}
+\setlength{\itemsep}{2pt}
+\item Choose $F\subseteq D\sm\{r,s\}$ and $O\subseteq X$. For each
+$x\notin O$ choose a fixed parent $p(x)$. The arrow at each $x\in O$
+has a vacant destination in $D$.
+\item Choose a height in $\{0,\ldots,|V|-1\}$ at each vertex and a set
+$C\subseteq V\sm F$. Choose nonnegative $q_v$ supported on $D$ summing
+to $|F|$, with some $q_v>0$ in $C$ if $F\ne\varnothing$.
+\end{itemize}
+The following arrow rules apply whenever the destination is specified.
+The root and free roots point to themselves. The parent of $s$ is $r$.
+Every other requirement below concerning ordinary arrows includes the
+arrow at $s$. Ordinary arrows decrease height, use edges of $H$ when both
+ends are outside, and can have both ends in $D$ only at the mark. An
+arrow with tail in $C$ must have its head in $C$. No fixed arrow from
+$X$ goes to $D$.
+
+Discard choices violating these rules at a fixed arrow. Start with full
+lists on $X$. For $x\in O$ retain precisely the destinations $d\in D$
+for which $x\to d$ obeys the arrow rules. For every fixed arrow
+$d\to x$ with $d\in D$, $x\in X$, intersect the list at $x$ with $\{d\}$.
+For each $v\in V$ compute
+\[
+       \beta_v=\bigl(q_v+\#\{x\notin F\cup O:p(x)=v\}\bigr)\bmod2.
+\]
+Discard a choice with $\beta_v=1$ for $v\in X$. The lists, the set $O$
+and the bits on $D$ give the directed catalogue entry.
+
+\begin{proof}[Verification of the directed rule]
+An accepting map fills each vacant destination with $f(x)$. The list
+intersections verify both directions of all crossing arrows, and strict
+descent excludes directed cycles. In particular two opposite uses of the
+same crossing edge are impossible. The only terminal vertices are the
+specified roots. Closure of $C$ under taking parents and $C\cap F$ empty
+give $C\subseteq R$. The parity rows are exactly $a_v+q_v$ even. Apply
+Lemma~\ref{lem:root}.
+
+Conversely, orient any witness tree as in Section~4. Take the free roots
+and $q$ from its deleted arrows, take $O$ to consist of the outside
+vertices pointing into $D$, and set $C=R$. Distances to the original
+root furnish heights. This plan accepts the given map. Together with
+the covering step this proves Theorem~\ref{thm:main} in both forms.
+\end{proof}
+
+\newpage
+\section{Shortcuts and boundary cases}
+Let $W$ join distinct vertices of $X$ with a common neighbour in $H$.
+Write $w(U)$ for the number of odd components of $W[U]$ and $w=w(X)$.
+In a connected component of $H$, even walks give the classes of $W$.
+They are the two parts of a nontrivial bipartite component, one class
+for an isolate, and one for a nonbipartite component, since an odd closed
+walk changes parity. Thus $w=o(H)+2b(H)$ in the notation of
+\cite[Theorem 2.19]{CZL}.
+
+\begin{corollary}\label{cor:cl}
+All clique marks are universally possible precisely when $w<k-2$ for
+$k>2$, or $w<2$ for $k=2$.
+\end{corollary}
+\begin{proof}
+For $k>2$ fix $ab$. Start with all outside vertices attached as leaves.
+If some colour outside $\{a,b\}$ has even multiplicity, the clique can
+be completed through $ab$. Indeed let $j\ge1$ count such colours and
+let $t$ count the parity changes still needed at $a,b$ after adding $ab$.
+In \eqref{eq:budget} the minimum sum is $2(k-2)-j+\lambda(t)$, which
+suffices since $j\equiv t\pmod2$ and $\lambda(t)\le j$. If all external
+colours have odd multiplicity, one of their classes must have an edge
+of $W$ to its complement, since otherwise each uses a distinct odd
+component. Replace the two corresponding leaf attachments by edges to
+their common neighbour. This changes both multiplicities by one, and
+leaves only single-port components. For $k=2$ both colours have equal
+parity. If both are odd and $w<2$, the same switch makes both even.
+
+For the converse, if $k>2$ and $w\ge k-2$, assign a different odd
+component to each external colour and assign everything left to $a$.
+For $k=2$ and $w\ge2$, make both classes odd in the same way. The colouring
+is constant on $W$-components. In each component of a witness forest
+$J$, colours along walks alternate between at most two values. A
+one-colour component has just one port and odd order. In a two-colour
+component each colour count is congruent to the number of internal edges
+plus its number of ports, by summing the odd degrees on that side. The
+order has the parity of the total number of ports. Hence for one port
+only its colour has odd count, and for two ports both counts are even.
+Suppress every two-port component to an edge and remove single-port
+components. This leaves a tree on $D$ containing $ab$. Its odd-degree
+vertices are exactly the colours of even multiplicity. For $k>2$ a tree
+containing $ab$ must have a leaf outside $\{a,b\}$, as seen by removing
+$ab$. For $k=2$ both degrees must be one. Both conclusions contradict
+the chosen colouring.
+\end{proof}
+
+For a crossing mark at $u$, the inequality $w(X\sm\{u\})<k-1$ is
+sufficient. Start with all leaf attachments. A nonempty set of colours
+of even multiplicity suffices by \eqref{eq:budget} without a forced
+clique edge. If all are odd, at least one of the other $k-1$ colours
+has an edge to a different colour in $W[X\sm\{u\}]$. The preceding
+switch keeps the specified attachment. For an internal mark $xy$,
+choose a third vertex $z$ adjacent to $y$ and first switch $x,z$ to
+$y$. The same argument works if $w(X\sm\{x,y,z\})<k-1$. The second
+pair avoids the first three vertices, so even a centre among those
+three causes no cycle. One may exchange $x$ and $y$.
+
+In particular, when $k\ge|X|+4$ the answer is affirmative exactly when
+$H$ has no component $K_2$. Indeed each internal edge then extends to a
+two-edge path, and all three bounds hold. An isolated edge cannot be
+used with single attachments as its ends would be adjacent leaves.
+The uniform threshold cannot drop by two, since edgeless $H$ of order
+$k-2>0$ fails the clique test.
+
+\newpage
+\section{Examples and checks}
+For a concrete illustration, the following are the numbers of marks
+that fail the universal test when $k=2$. Each crossing column counts
+one representative per vertex of $H$, as in Section~1. A mark fails
+if even one choice of allowed neighbours prevents its use.
+\[
+\begin{array}{l|ccc}
+H&\text{clique}&\text{crossing}&\text{internal}\\\hline
+P_4 & 0 & 4 & 3\\
+K_4\text{ minus one edge} & 0 & 0 & 1\\
+K_4 & 0 & 0 & 0
+\end{array}
+\]
+All three outside graphs have $w=0$. The component test for existence
+alone therefore cannot distinguish their answers to the marked problem.
+
+\paragraph{Why the incidence test matters.}
+For $k=2$, let $H$ be the diamond with edges
+$01,02,03,12,13$ and attach $0,1$ to $a$ and $2,3$ to $b$. The edge $01$
+fails. Rooting an odd tree at that edge, both ends and every other vertex
+have an even number of children. The first pair must come from
+$\{2,3,a\}$. After any such choice the two remaining vertices have no
+common earlier neighbour. In particular two opposite switches cannot
+be assumed compatible. Conversely, on a four-vertex path the two
+internal vertices can attach to different clique vertices, joining
+them through the path. Repeating a label or also forcing the clique
+edge creates a cycle.
+
+For a crossing obstruction, let one end of $P_4$ attach to $a$ and the
+other three vertices to $b$. The first attachment joins vertices of
+ambient degree two. They would be adjacent leaves in any odd tree using
+that edge.
+
+\paragraph{Finite checks.}
+For the table one can enumerate all length-four Pr\"ufer words on six
+letters with every multiplicity even. A letter has degree one plus its
+multiplicity. Keep a decoded tree exactly when all its edges are available,
+and mark every edge it uses. Repeating this for the sixteen single
+attachment maps gives the table. The accompanying test also compares
+both catalogue rules and the sumset calculation for all labelled $H$
+with $2\le k$ and $k+|X|\le6$, including the odd orders as negative
+controls. For the reduction to one attachment it tests all nonempty
+neighbour sets at those orders. These computations are checks on the
+constructions and are unnecessary for the proof.
+
+\paragraph{Formal scope.}
+The accompanying Lean file proves Theorem~\ref{thm:main} via the directed
+rule and the integer and scalar forms of Lemma~\ref{lem:root}. It retains
+trivial lists on $D$ and parity rows on all of $V$, which lets an
+impossible row exclude an entry. The unrooted rule and the shortcuts
+are additional arguments given here.
+
+\begin{thebibliography}{1}
+\bibitem{CZL} H. Chen, G. Zhang and J. Li,
+\emph{Extremal and structural results on odd spanning trees},
+arXiv:2612.42630v1, 26 December 2026. See Sections 2.4, 5 and 6.
+\end{thebibliography}
+\end{document}

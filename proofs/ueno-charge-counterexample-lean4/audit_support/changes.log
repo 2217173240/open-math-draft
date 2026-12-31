@@ -1,0 +1,13 @@
+math 6176ceacd14e2f6d5a595583af22dd2861497079 494 False 14 ['Algebra', 'Analysis', 'Combinatorics', 'Convex-Geometry', 'Geometry', 'Graph-Theory', 'KELVIN-RESEARCH-INDEX.md', 'Linear-Algebra', 'Mathematical-Physics', 'Number-Theory', 'REVIEW-FIRST-20261229.md', 'Statistics', 'Theoretical-Computer-Science', 'Topology'] []
+2026-12-30T05:35:52+00:00 2026-12-30T05:35:53+00:00 changed-Combinatorics.json 0 298264
+2026-12-30T05:35:53+00:00 2026-12-30T05:35:54+00:00 changed-Graph-Theory.json 0 532819
+solved-conjectures f696f2571625ecf10d8b6735fdd91850f8edfae7 26082 False 28 ['CONTENTS.md', 'HISTORY.md', 'README.md', 'docs', 'docs/lean-status-written.md', 'docs/lean-status.md', 'docs/verification.md', 'lean', 'lean/Conjectures.lean', 'lean/Conjectures', 'lean/Conjectures/ElementarySelfChiefFactor.lean', 'lean/Conjectures/ElementarySelfChiefFactor', 'lean/Conjectures/ElementarySelfChiefFactor/ChiefFactors.lean', 'lean/Conjectures/ElementarySelfChiefFactor/Factor.lean', 'lean/Conjectures/ElementarySelfChiefFactor/Levels.lean', 'lean/Conjectures/ElementarySelfChiefFactor/NormalSubgroups.lean', 'lean/Conjectures/ElementarySelfChiefFactor/QuasiDiscrete.lean', 'lean/Conjectures/ElementarySelfChiefFactor/RestrictedPower.lean', 'lean/Conjectures/ElementarySelfChiefFactor/SelfSimilar.lean', 'lean/Conjectures/ElementarySelfChiefFactor/SelfSimilarTopology.lean', 'lean/Conjectures/ElementarySelfChiefFactor/Stacking.lean', 'lean/ProofAudit.lean', 'results', 'results/elementary-self-chief-factor', 'results/elementary-self-chief-factor/FORMALIZATION.md', 'results/elementary-self-chief-factor/README.md', 'scripts', 'scripts/verify_lean.sh'] []
+Graph-Theory 35200fefc3482e2231ef50d440123f794ce9adea False 3234
+changed ['Kelvin-Lu-Principal-Moment-Random-Graph-Polynomial-Decoder-20261230', 'Kelvin-PhamVu-Corona-Strict-Modality-Logconcavity-Defects-20261230']
+hits ['Bousquet-Deschamps-Lehtila-Parreau-OP44-WorstOrientation-LocatingDomination-RandomGraphs-20261229', 'Guenin-Cargese-Kempe-Equivalence-All-Regular-Planar-Multigraphs-20261228', 'Nonbacktracking-Kemeny-Sharp-Extrema-and-Trace-Gap-20261226']
+Combinatorics 940e562115d88e21d67a41dffadf6599e4d70346 False 1808
+changed ['Kelvin-Loehr-Quasisymmetric-Plethysm-Alphabet-Order-Classification-20261230']
+hits []
+2026-12-30T05:36:03+00:00 2026-12-30T05:36:04+00:00 latest-KELVIN-RESEARCH-INDEX.md 0 150258
+2026-12-30T05:36:04+00:00 2026-12-30T05:36:04+00:00 latest-README.md 0 99632
+2026-12-30T05:36:04+00:00 2026-12-30T05:36:05+00:00 latest-CONTENTS.md 0 818478

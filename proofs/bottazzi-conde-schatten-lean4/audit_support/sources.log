@@ -1,0 +1,10 @@
+BYTE MATCH bc.pdf
+BYTE MATCH e1.pdf
+BYTE MATCH er-paper__main.pdf
+BYTE MATCH er-paper__main.tex
+BYTE MATCH bc.tex
+8ffe20502c55309672c160e2f7b61eee640c66d64fa9e76980c3eeed5e276414  live/bc.pdf
+cfcce04bc2a713a31753baad7eb2b332fb9311a94e8bdf999968603c4eb38ad2  live/e1.pdf
+c42d07815e83c7c769c33f14ae10e5570c553ae23cef1fb1ab28fb00d4fe9cf4  live/er-paper__main.pdf
+e82e78d52bf6e1371450f49196d16bbd7579b1fb2ce40809652c639918b0fcf1  live/er-paper__main.tex
+ec2bc5e174690faf93477b57aa2e1d437d4ff56627e8a31a2b379487495d0b88  source/bc.tex

@@ -1,0 +1,17 @@
+all naturally labelled orders of sizes 0..5 [1, 1, 2, 7, 40, 357]
+order 2 cuts 1 without full singleton 0
+order 3 cuts 4 without full singleton 0
+order 4 cuts 18 without full singleton 1
+order 5 cuts 108 without full singleton 8
+order 6 cuts 923 without full singleton 72
+empty, point Counter({(0, 0, 0): 1}) Counter({(0, 0, 0): 1, (1, 1, 1): 1})
+chain order two, incorrect d>1 filter [(2, 1, 1), (2, 2, 2)]
+a,b 1 1 singleton degree n/2 [] crossing coefficient 1
+a,b 1 3 singleton degree n/2 [(1, 0, 3)] crossing coefficient 3
+a,b 2 2 singleton degree n/2 [] crossing coefficient 4
+a,b 3 1 singleton degree n/2 [(0, 1, 3)] crossing coefficient 3
+signed constant and forbidden term 1 1 1 -1 diagonal -1
+signed constant and forbidden term -2/3 7/5 -3/2 -63/20 diagonal -441/100
+signed constant and forbidden term 11/2 -3/7 2/11 12/847 diagonal -36/5929
+order 18 first discrepancy (k,d,u,left,right) (3, 10, 6, 38, 40)
+Direct closure, support, signed-factor, product and cut checks passed.

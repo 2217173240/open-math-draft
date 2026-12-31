@@ -1,0 +1,49 @@
+UTC 2026-12-30 05:10:32–05:10:57  ./verify.sh  exit 0  private copy, no PDF preinstalled
+Portable transcript. Host paths removed.
++ lake env lean --version
++ lake env lean Solution_Full.lean
+Verified 208 public theorems with exactly the standard three axioms and no diagnostics.
++ python3 -B certificate.py
+trace rows [-0.197225001632, -0.197224117736] [0.181200331323, 0.181201215219] [0.197344194008, 0.197345077904] 
+           [-0.0875887713988, -0.0875878875040] [0.0159772095044, 0.0159780933993] [0.0203663202203, 0.0203672041152]
+trace determinant [0.0127196747389, 0.0127201007686]
+u [0.0844625203734, 0.0845230110269] v [-2.08629287312, -2.08615315883]
+q=1 row [-0.0986127217895, -0.0986118378947] [0.0678065735855, 0.0678074574803] [0.0747866813959, 0.0747875652908] [0.266463173781, 0.266464057677] [-0.284812924434, -0.284812924433]
+c [0.934772456854, 0.934842710331]
+q=-1 rows [0.000872985388023, 0.000880167884143] [-0.0248374677123, -0.0248365838174] 
+          [0.00162034180990, 0.00162621811798] [-0.0207501231013, -0.0207492392064]
+q=-1 determinant [0.0000219801632289, 0.0000222773573584]
+All rational interval checks passed.
++ tectonic --keep-logs --outdir tmp/verify-_cnzrnjd --only-cached paper/proof_bouhali_toeplitz.tex
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Bouhali.Disk.affine_equality
+Public theorem audits: 208
+Axioms: propext, Classical.choice, Quot.sound
+Lean diagnostics: 0
+Independent rational interval certificate: passed
+TeX diagnostics: 0
+SHA256 6079e9d09dd5bc9a84de0187219b678d1a71c023861a5fbbd7aa395fb2b8a936  Solution_Full.lean
+SHA256 79df7d017fba03515f66a270cc29911fd29354d15840507176ddbdd6180b8b48  paper/proof_bouhali_toeplitz.tex
+SHA256 9aea77798daa92a2b3357d3d3b569430acaa515bf836a2c60240eeb6447f7079  paper/proof_bouhali_toeplitz.pdf
+
+note: using only cached resource files
+note: Running TeX ...
+note: Rerunning TeX because "proof_bouhali_toeplitz.out" changed ...
+note: Running xdvipdfmx ...
+note: Writing `tmp/verify-_cnzrnjd/proof_bouhali_toeplitz.pdf` (103.8515625 KiB)
+note: Writing `tmp/verify-_cnzrnjd/proof_bouhali_toeplitz.log` (11.4384765625 KiB)
+note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)
+
+Engine log identical, delivered and replay SHA256 2d34aeaac2fbea93c8b167520ad93c3f97270d679a539a76206f9f5890a5ab2c
+Lean log identical across delivery, replay and module compile SHA256 41abe03b25755cc5970caf3c7e4c7317727ce96bd0031cb040d6ce4593a2acc0
+Tectonic 0.17.0, Poppler 26.11.0, pdftoppm -scale-to 1024 -png
+1.png byte match 1a782bdccaca62f48778c60a3976835a1f24f4dc8411ad9da8d9358159e943f8
+2.png byte match c135b036c467c90cae69feb2dc38c342e09d518f34547f1a379cdfbdb33909c2
+3.png byte match 245356faef9830d7f2cd97a8735be50813fa325ccd1b2c7401f40105d976011f
+4.png byte match 23591ceb2b4d290c44914e9fc46a1906b454e06e0c539c768518c8b5fb85bd05
+5.png byte match 5e2a2a9dffbbc8feb5704c2212c43976b821b3bc93dae7d7e1438822c02ad858
+6.png byte match 8d43314cd15cdd7d192c1328dbd904cb5d5604194cba6c5a3b8ef0a1885fbb90
+text byte match e03b1903c12c63b02e4e35b7da9d1295894bcceea26e9aa32ef0557876ea19c7
+UTC 2026-12-30 05:17:47–05:17:54  auxiliary Bridge.lean exit 0
+SHA256 aee3c067f18fa91f65b2e29d5016c6026ae0cdc41ad7414b02c74eedd2dd58a5 Bridge.lean
+SHA256 eb647f9649de33ab4784839b6deb4bbac157746db41332e476f4164225d3b99a bridge.txt

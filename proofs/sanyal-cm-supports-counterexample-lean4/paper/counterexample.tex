@@ -1,0 +1,276 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=27mm,top=24mm,bottom=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,xcolor}
+\definecolor{accent}{HTML}{125E61}
+\definecolor{ink}{HTML}{1A2B3A}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\raggedbottom
+\newcommand{\run}[2]{\noindent{\color{accent}\small\sffamily\bfseries
+UNCONDITIONAL LATTICES\hfill #1 \enspace / \enspace #2}\par
+\vspace{5pt}{\color{accent}\hrule height .6pt}\vspace{9pt}}
+\newcommand{\head}[1]{\par\vspace{5pt}{\large\sffamily\bfseries\color{ink}#1}\par}
+\newcommand{\bzero}{\widehat{0}}
+\newcommand{\bone}{\widehat{1}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\s}{\sigma}
+\newcommand{\Fix}{\operatorname{Fix}}
+\newcommand{\card}[1]{\lvert #1\rvert}
+\newcommand{\QQ}{\mathbb{Q}}
+\newcommand{\cH}{\widetilde H}
+\newcommand{\cC}{\widetilde C}
+\newcommand{\rank}{\operatorname{rk}}
+\newcommand{\FF}{\mathcal{F}}
+\newcommand{\OP}{\Delta}
+\newcommand{\dd}{\mathbin{\triangle}}
+\newcommand{\st}{\mathbin{*}}
+\begin{document}
+
+\run{01}{CONSTRUCTION}
+{\fontsize{22}{26}\selectfont\sffamily\bfseries\color{ink}
+Missing supports in a Cohen--Macaulay\\
+unconditional lattice\par}
+\vspace{3pt}
+\textbf{Theorem.}
+There is a finite unconditional lattice of rank five, Cohen--Macaulay
+over $\QQ$, in which the support $\{1,2,3\}$ does not occur.
+This answers Sanyal's question \texttt{q:cm-supports} in the negative
+[1]. The same example works over every field.
+
+Write $I=\{0,1,2,3\}$, so that the omitted support is $J=\{0,1,2\}$
+after relabeling. Given commuting involutive order automorphisms $s_i$,
+write $s_D=\prod_{i\in D}s_i$. The support of $x$ is the set of indices
+$i$ for which $s_i x\ne x$. Unconditionality requires, for every $D\subseteq I$,
+\[
+   \Fix(s_D)=\bigcap_{i\in D}\Fix(s_i)=L_D,
+   \qquad L_D\text{ is a graded lattice of rank }5-|D|.
+\]
+The Cohen--Macaulay condition requires the reduced homology of the
+order complex of each open interval $(x,y)$ to vanish outside degree
+$\rho(y)-\rho(x)-2$, where $\rho$ denotes rank. It applies to $L$ alone.
+
+We first build the part visible in proper coordinate sections. We then
+add symbols on which the sign group acts freely. They give enough
+cones to prove homology vanishing in the ambient lattice while leaving
+all proper coordinate sections unchanged.
+
+\head{1 \quad The elements and the order}
+Put $j(0)=1$ and $j(i)=0$ for $i\ne0$. Let $G$ be the group of subsets
+of $I$ under symmetric difference. A face is a set of at most four
+symbols chosen by the following rules.
+
+\textbf{Special symbols.}
+Choose at most one pair $(i,\s)\in I\times\{0,1\}$. Its two base
+symbols are $p_i^\s(0)$ and $p_i^\s(1)$. Either or both may be used.
+For each $k\in I\setminus\{i,j(i)\}$ one may also take at most one of
+$w_i^\s(k,0)$ and $w_i^\s(k,1)$, provided both base symbols are present.
+All special symbols in the face must use the same pair $(i,\s)$.
+
+\textbf{Free symbols.}
+Independently, for each color $c\in I$, one may take at most one
+symbol $u(c,g)$ with $g\in G$. The four-symbol bound applies to the
+entire face, including its special symbols.
+
+Order the faces by inclusion and adjoin a new greatest element $\bone$.
+The minimum is $\bzero=\varnothing$. Intersections of faces are faces.
+If two faces have a common upper face, their union is a face since all
+prerequisites remain present and the upper face respects every exclusion.
+Thus meets are intersections and joins are unions when allowed, with
+join $\bone$ otherwise. This gives a finite lattice $L$.
+
+\textbf{Ambient rank.}
+Between comparable faces add missing base symbols first, then any
+remaining symbols. A face of size less than four can be enlarged by a
+free symbol of an unused color. Consequently $\rho(x)=|x|$ on faces
+and $\rho(\bone)=5$ give a rank function.
+
+\newpage
+\run{02}{FIXED LATTICES}
+\head{2 \quad The action and the missing supports}
+
+For $D\subseteq I$ let $\eps_a$ be the indicator of $a\in D$, with
+addition of bits taken modulo two. Fix $\bone$ and act on symbols by
+\[
+\begin{aligned}
+ p_i^\s(b)&\longmapsto p_i^{\s+\eps_i}(b+\eps_{j(i)}),\\
+ w_i^\s(k,t)&\longmapsto w_i^{\s+\eps_i}(k,t+\eps_k),\\
+ u(c,g)&\longmapsto u(c,g\dd D).
+\end{aligned}
+\]
+The maps preserve inclusion and the face rules. Composition takes
+symmetric differences, giving the required commuting involutions.
+
+\textbf{Fixed points.}
+Suppose $D\ne\varnothing$. A fixed face contains no free symbol,
+since translation changes its label and a color occurs at most once.
+A nonempty fixed face therefore uses a single pair $(i,\s)$.
+Its precise conditions are
+\[
+ i\notin D,\qquad
+ j(i)\in D\ \Longrightarrow\ \text{both base symbols occur},\qquad
+ w_i^\s(k,t)\text{ present}\ \Longrightarrow\ k\notin D.
+\]
+Changing $\s$ changes the pair, a swap fixes only the double base
+among nonempty base sets, and a changed $w$ cannot coexist with its
+original sign. These are precisely the conditions for every $s_a$ with
+$a\in D$ to fix the face. The endpoints and the identity case are
+immediate. Fixed sets are sublattices since automorphisms preserve
+meets and joins.
+
+\textbf{Ranks.}
+Write $A=I\setminus D$. If $A$ is empty, the two endpoints are all
+that remain. Otherwise every maximal chain of proper fixed elements
+stays in a single pair $(i,\s)$ with $i\in A$. The base symbols give two steps if $j(i)\in A$
+and one simultaneous step otherwise. After both are present, each
+$k\in A\setminus\{i,j(i)\}$ gives one step, in either order and with
+either sign. Hence every maximal chain has
+\[
+     1+\mathbf{1}_{j(i)\in A}+|A\setminus\{i,j(i)\}|=|A|
+\]
+proper elements. Explicitly, the rank of a nonempty fixed face is its
+size minus $\mathbf{1}_{j(i)\in D}$, and the top has rank $|A|+1$.
+Together with the ambient rank this verifies every section.
+
+\textbf{The obstruction.}
+Write $K$ for the set of occupied $w$-indices on a face. The fixed-point
+description gives the complete support calculation.
+\[
+\begin{array}{@{}ll@{}}
+\toprule
+\text{Element} & S(x)\\
+\midrule
+\bzero\text{ or }\bone & \varnothing\\
+\text{A face containing a free symbol} & I\\
+\text{A single base symbol} & \{i,j(i)\}\\
+\text{Both base symbols, no free symbols} & \{i\}\cup K\\
+\bottomrule
+\end{array}
+\]
+In the last row $j(i)\notin\{i\}\cup K$. Since
+$j(i)\in\{0,1\}$ for every $i$, neither $\{0,1,2\}$ nor $\{0,1,3\}$
+occurs. The section on $\{0,1,2\}$ has six disjoint proper components,
+one per signed active index, each conical at the two-base face. In
+particular this section fails Cohen--Macaulayness.
+
+\newpage
+\run{03}{HOMOLOGY}
+\head{3 \quad A gluing lemma for order complexes}
+
+For a finite ordered set $U$, let $\OP(U)$ be the complex of chains,
+including the empty chain. Grade augmented simplicial chains by number
+of vertices, so degree zero is spanned by the empty chain. On an
+increasing list the boundary is the alternating sum of single deletions,
+with $\partial[\,]=0$. Two deletions in opposite orders cancel. Write
+$E_t(U)$ if every cycle on lists of length $q<t$ bounds in $\OP(U)$.
+Equivalently $\cH_m(\OP(U))=0$ for $m<t-1$. Fix any coefficient field.
+
+A least vertex makes $E_t$ true for every $t$. Prepending that vertex,
+with value zero if it is already present, gives a contraction
+$\partial h+h\partial=1$. We also use the following gluing rule.
+Suppose every chain of $U_1\cup U_2$ lies wholly in one of the two sets.
+If both satisfy $E_t$ and the intersection satisfies $E_{\max(t-1,0)}$,
+then the union satisfies $E_t$. Indeed, write a cycle as $a+b$ on the
+two sides. The common chain $\partial a=-\partial b$ in the intersection
+bounds there, say $\partial c=\partial a$. For lists of length zero take
+$c=0$. The cycles $a-c$ and $b+c$ can now be filled on their own sides.
+
+\textbf{Cover lemma.}
+Let $F$ be a finite index set for a cover of $U$ by upward closed sets
+$U_e$. For nonempty $D\subseteq F$, suppose $U_D=\bigcap_{e\in D}U_e$
+is empty or has a least element. Call $D$ feasible if $U_D\ne\varnothing$,
+and declare $\varnothing$ feasible with $U_\varnothing=U$.
+Let $M\subseteq F$ be feasible. Assume that whenever $B\subseteq M$,
+$a\in F\setminus D$ and $D\cup B$ and $D\cup\{a\}$ are feasible, there
+is a $B'\subseteq B$ such that
+\[
+       |B'|\ge |B|-1,\qquad D\cup\{a\}\cup B'\text{ is feasible}.
+\]
+If $|M|\ge n$, or $M=F\ne\varnothing$, then $E_n(U)$ holds.
+More strongly, for any ordered set $Y$ placed above all vertices of $U$,
+$E_k(Y)$ implies $E_{k+n}(U\cup Y)$.
+
+\textbf{Proof.}
+For disjoint $D,H\subseteq F$ put
+\[
+        R(D,H)=Y\cup\bigcup_{a\in H} U_{D\cup\{a\}}.
+\]
+We prove $E_{k+n}$ for this union
+whenever $B\subseteq M\cap H$, $D\cup B$ is feasible, and either
+$|B|\ge n$ or $B=H\ne\varnothing$. Induct on $|H|$. If $H$ is empty
+then $n=0$. If $B=H\ne\varnothing$, remove any $a\in H$. The single
+piece with $Y$ is a cone and suffices if $|H|=1$. Otherwise both the
+remaining union and its intersection with that piece satisfy the same
+induction hypotheses with $B$ and $H$ shortened by $a$, and with $D$
+enlarged by $a$ for the intersection. Apply the gluing rule.
+
+If $B\ne H$, remove $a\in H\setminus B$. The remaining union retains
+$B$. An empty piece can be ignored. Otherwise the intersection uses
+$D\cup\{a\}$ and the exchange condition supplies $B'$ for
+$\max(n-1,0)$. This suffices for gluing since the piece with $Y$ is
+a cone. The chain condition holds throughout by upward closure, using
+the least vertex of a chain outside $Y$. Start with $D=\varnothing$,
+$H=F$ and $B=M$.\hfill$\square$
+
+\newpage
+\run{04}{INTERVALS AND LINKS}
+\head{4 \quad Applying the lemma}
+
+Fix $x<y$ in $L$, put $U=(x,y)$ and $n=\rho(y)-\rho(x)-1$. The lower
+endpoint $x$ is a face. Let $F$ consist of symbols outside $x$ which
+can be added individually to $x$ respecting every rule except the size
+bound. If $y$ is a face, require the symbols to belong to $y$ as well.
+Set $U_e=\{z\in U:e\in z\}$. These sets cover $U$, since any larger
+face contains an available symbol, taking a missing base symbol first
+if necessary.
+
+Two symbols are compatible if they satisfy the pair and sign exclusions
+and the free color rule. For $\varnothing\ne D\subseteq F$,
+\[
+ U_D\ne\varnothing
+ \quad\Longleftrightarrow\quad
+ |D|\le n\ \text{ and the symbols of }D\text{ are pairwise compatible}.
+\]
+In fact, all prerequisites already lie in $x$, so under these conditions
+$x\cup D$ is the least point of $U_D$. Necessity follows from the rank
+bound and the exclusions. This criterion also agrees with the convention
+that the empty index set is feasible.
+
+\textbf{Choosing $M$.}
+If $y$ is a face then all of $F$ is pairwise compatible and $F$ is
+nonempty. Take any $n$ of its members if possible, and all of $F$
+otherwise. If $y=\bone$, at least $4-|x|=n$ colors have no free symbol
+in $x$. Choose $n$ such colors and take the free symbol with label
+$\varnothing$ in each. In either case $M$ is feasible and any member
+of $F$ conflicts with at most one member of $M$.
+
+To verify exchange, suppose $D\cup B$ and $D\cup\{a\}$ are feasible.
+If $B\subseteq D$, keep $B$. Otherwise delete from $B\setminus D$ the
+unique symbol conflicting with $a$, if one exists, or any one symbol
+there if none conflicts. This maintains compatibility and ensures the
+new union has size at most $|D\cup B|$. The lemma applies.
+
+\textbf{Every link.}
+Taking $Y$ empty gives $E_n(U)$. The strict rank function bounds every
+chain length by $n$, so reduced homology is concentrated in degree
+$n-1=\rho(y)-\rho(x)-2$, as required in [1]. For a chain of $m$ vertices
+in $U$, its link is the order complex of the $m+1$ successive open
+intervals placed one above another. Apply the stronger conclusion of
+the lemma from the last interval to the first. Their bounds add to
+$n-m$, which also bounds the length of a link simplex. This proves
+concentration in degree $n-m-1$, including empty links.
+
+\textbf{Size.}
+The special choices have counting polynomial
+$1+8(2t+t^2(1+2t)^2)$. Multiplying by $(1+16t)^4$, keeping degrees
+through four and adjoining $\bone$ gives $386\,202$ elements. This
+exceeds $3^4+1$, so the example does not decide the separate question
+on the number of elements.
+
+\vspace{4pt}
+{\color{accent}\hrule height .5pt}
+{\small [1] R. Sanyal, \emph{Unconditional Lattices}, arXiv:2612.45590v1
+(28 December 2026), definition of unconditionality and concluding
+questions \texttt{q:cm-faces} and \texttt{q:cm-supports}.}
+\end{document}

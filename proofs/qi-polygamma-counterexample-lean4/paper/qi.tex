@@ -1,0 +1,250 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm,top=21mm,bottom=23mm,footskip=12mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,xcolor}
+\definecolor{ink}{HTML}{193957}
+\definecolor{tone}{HTML}{226B6F}
+\newcommand{\runhead}[1]{\noindent{\color{tone}\small\sffamily
+  NORMALIZED POLYGAMMA REMAINDERS\hfill #1}\par
+  \vspace{-4pt}\noindent{\color{tone}\rule{\linewidth}{.5pt}}\par\vspace{7pt}}
+\newcommand{\heading}[1]{\par\medskip\noindent{\large\sffamily\bfseries\color{ink}#1}\par\smallskip}
+\newcommand{\ds}{\displaystyle}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\sg}[1]{D_{#1}}
+\newcommand{\half}{\tfrac12}
+\newcommand{\D}{\mathcal D}
+\newtheorem*{thm}{Theorem}
+\newtheorem*{lemma}{Secant lemma}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{3pt}
+\setlength{\abovedisplayskip}{8pt}
+\setlength{\belowdisplayskip}{8pt}
+\setlength{\abovedisplayshortskip}{5pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\raggedbottom
+\begin{document}
+\runhead{CONJECTURE 12.1}
+{\LARGE\bfseries\color{ink}\noindent
+A three-point obstruction to complete monotonicity\\[3pt]
+of normalized polygamma remainders\par}
+\medskip
+\noindent\textbf{Abstract.}
+Feng Qi conjectured that the negative logarithm of every normalized
+polygamma remainder is completely monotone. We show that already at
+truncation index zero, every sufficiently large polygamma order violates
+a positive-order derivative inequality. We derive a three-point
+inequality from the Taylor coefficients of the limiting negative logarithm.
+Two poles of the rescaled limit on the imaginary axis contradict it.
+
+\heading{1. The assertion and the result}
+Write $\psi=\Gamma'/\Gamma$. For integers $k\ge1$ and $m\ge0$, the
+positive-order branch of Qi's definitions in [1, \S1] is
+\begin{align*}
+ c_{k,n}&=B_{2n}\frac{(2n+k-1)!}{(2n)!},\qquad a=2m+k+2,\\
+ R_{k,m}(y)&=(-1)^{k-1}\psi^{(k)}(y)-\frac{(k-1)!}{y^k}
+ -\frac{k!}{2y^{k+1}}-\sum_{n=1}^{m}\frac{c_{k,n}}{y^{2n+k}},\\
+ T_{k,m}(y)&=\frac{y^a}{c_{k,m+1}}R_{k,m}(y),\qquad y>0.
+\end{align*}
+Here $B_n$ are the Bernoulli numbers. Put $\sg j f=(-1)^j f^{(j)}$,
+including $\sg0 f=f$. Complete monotonicity on $(0,\infty)$ requires
+smoothness and $\sg j f\ge0$ there for every $j\ge0$.
+Qi's Conjecture 12.1 asserts this for $-\log T_{k,m}$, also including
+$k=-1,0$. It suffices to use the displayed branch.
+\begin{thm}
+For every sufficiently large integer $k$ there exist $y>0$ and an
+integer $j\ge1$ such that
+\[
+ T_{k,0}(y)>0,\qquad \sg j[-\log T_{k,0}](y)<0.
+\]
+\end{thm}
+Near this point, $-\log T_{k,0}$ is smooth and equals
+$\log(1/T_{k,0})$. Thus the reciprocal formulation fails as well.
+The theorem gives no numerical threshold. It concerns ordinary
+derivatives in $y$ and leaves the degree question in [1, \S11] aside.
+
+\heading{2. Passing signs through a limit}
+\begin{lemma}
+Let $f_n,f$ be smooth on an open interval $I$ and $f_n\to f$ pointwise.
+If $\sg j f_n\ge0$ on $I$ for every $j\ge2$ and all sufficiently large
+$n$, then $\sg j f_n\to\sg j f$ pointwise for every $j\ge0$.
+\end{lemma}
+\begin{proof}
+Induct on $j$, starting with the hypothesis at order zero. Write
+$g_n=\sg j f_n$ and $g=\sg j f$. Since $g_n''=\sg{j+2}f_n\ge0$,
+for $a<x<b$ in $I$ the derivative $g_n'(x)$ lies between the
+secant slopes on $[a,x]$ and $[x,b]$. Each slope converges to the
+corresponding slope for $g$. Letting $a$ and $b$ approach $x$ traps
+both limit bounds at $g'(x)$. Negation gives the next signed derivative.
+\end{proof}
+
+\newpage
+\runhead{THE SCALING LIMIT}
+\heading{3. From the gamma function to a geometric series}
+We derive the required identity from the definitions. For $y>0$ and
+$N\ge1$, set
+\[
+ G_N(y)=y\log N+\log N!-\sum_{q=0}^{N}\log(y+q).
+\]
+Integration by parts $N$ times after the substitution $t=Nu$ gives
+\[
+ \int_0^N t^{y-1}(1-t/N)^N\,dt
+   =\frac{N^y N!}{y(y+1)\cdots(y+N)}=e^{G_N(y)} .
+\]
+Extend the integrand by zero past $N$. It tends to $t^{y-1}e^{-t}$
+and is dominated by that same function. Thus $G_N(y)\to\log\Gamma(y)$.
+The limit is smooth. Indeed, for $0<\alpha\le y\le\beta$ the $j$th
+derivative in $y$ of the gamma integrand is bounded in absolute value by
+\[
+ (t^{\alpha-1}+t^{\beta-1})e^{-t}|\log t|^j,
+\]
+an integrable function on $(0,\infty)$. The gamma integral is positive,
+so taking its logarithm preserves smoothness.
+
+For $k\ge1$ we have
+$\sg{k+1}G_N(y)=k!\sum_{q=0}^N(y+q)^{-k-1}>0$.
+The secant lemma therefore gives the exact identity
+\[
+ (-1)^{k-1}\psi^{(k)}(y)
+   = k!\sum_{q=0}^{\infty}(y+q)^{-k-1}. \tag{1}
+\]
+For $m=0$, $B_2=1/6$ gives $c_{k,1}=(k+1)!/12$. Substituting (1)
+at $y=kx$ and factoring $k!/(kx)^{k+1}$ out of $R_{k,0}$ yields
+\begin{align}
+ S_k(x)&=\sum_{q=0}^{\infty}\left(1+\frac{q}{kx}\right)^{-k-1},
+ \notag\\
+ T_{k,0}(kx)&=12x\,\frac{k}{k+1}\left(S_k(x)-x-\half\right).
+ \tag{2}
+\end{align}
+The two subtractions in the parentheses come respectively from
+$(k-1)!/y^k$ and $k!/(2y^{k+1})$.
+
+For fixed $x>0$ the $q$th summand tends to $e^{-q/x}$. To obtain
+a summable majorant, put $\ell=\lfloor(k+1)/2\rfloor$ and
+$u=q/(kx)$. Since $k/2\le\ell$ and $2\ell\le k+1$, Bernoulli's
+inequality gives
+\[
+ (1+u)^{k+1}\ge ((1+u)^\ell)^2
+ \ge (1+\ell u)^2\ge (1+q/(2x))^2 .
+\]
+Dominated convergence now proves
+\begin{align}
+ S_k(x)&\longrightarrow S(x)=\frac1{1-e^{-1/x}},\notag\\
+ T_{k,0}(kx)&\longrightarrow H(x)=12x\left(S(x)-x-\half\right)
+   =6x\left(\frac{1+e^{-1/x}}{1-e^{-1/x}}-2x\right). \tag{3}
+\end{align}
+Every $S_k$ is increasing, by its termwise formula. We will use this
+to justify taking real logarithms on a common neighborhood even
+though (3) is only a pointwise convergence statement.
+
+\newpage
+\runhead{THE HOLOMORPHIC LOGARITHM}
+\heading{4. Positivity and the choice of logarithm}
+On $\D=\{z\in\C:\re z>0\}$ define
+\[
+ E(z)=e^{-1/z},\quad L(z)=\frac{1+E(z)}{1-E(z)}-2z,\quad
+ H(z)=6zL(z).
+\]
+If $1/z=a+ib$ with $a>0$, then $|E(z)|=e^{-a}<1$.
+Multiplying numerator and denominator by $1-\overline{E(z)}$ gives
+\[
+ \re L(z)=\frac{\sinh a}{\cosh a-\cos b}-\frac{2a}{a^2+b^2}>0.
+ \tag{4}
+\]
+To prove the strict sign, first note that $p(t)=t\cosh t-\sinh t$
+vanishes at zero and has derivative $t\sinh t>0$ for $t>0$.
+The double-angle identities with $t=a/2$ then imply
+$a\sinh a>2(\cosh a-1)$. Also $\sinh a\ge a$ and
+$2(1-\cos b)=4\sin^2(b/2)\le b^2$. Hence
+\[
+ (a^2+b^2)\sinh a
+ >2a(\cosh a-1)+2a(1-\cos b),
+\]
+which is (4) after division by positive factors. The principal logarithms
+in the following expression are therefore holomorphic throughout $\D$.
+\[
+ F(z)=-\log 6-\log z-\log L(z),\qquad e^{-F(z)}=H(z).
+ \tag{5}
+\]
+For positive real $x$, $L(x)>0$ and $F(x)=-\log H(x)$ is real.
+
+We also need $F(x)\ge0$. With $t=1/(2x)$,
+$H(x)=(3/t)(\coth t-1/t)$. The function
+$(3+t^2)\sinh t-3t\cosh t$ vanishes at zero and has derivative
+$t p(t)>0$ for $t>0$. Dividing its nonnegativity by $t^2\sinh t$
+gives $H(x)\le1$.
+
+\heading{5. Why a failure in the limit forces finite violations}
+Suppose the theorem fails. Choose a sequence of integers $k$ tending
+to infinity for which every positive-order sign holds wherever
+$T_{k,0}$ is positive. Fix $x>0$. Since $H(x)>0$,
+we have $S(x)>x+1/2$. By continuity choose $0<a<x<b$ with
+$S(a)>b+1/2$. For all sufficiently large chosen $k$ and every
+$u\in(a,b)$,
+\[
+ S_k(u)\ge S_k(a)>b+1/2>u+1/2.
+\]
+Thus $T_{k,0}(ku)>0$ there, and the functions
+$f_k(u)=-\log T_{k,0}(ku)$ are smooth. For every $j\ge1$ the absence
+of a violation implies
+\[
+ \sg j f_k(u)=k^j\sg j[-\log T_{k,0}](ku)\ge0.
+\]
+By (3) the $f_k$ converge pointwise to $F$ on this interval. Applying
+the secant lemma and using the order-zero bound above gives
+\[
+ (-1)^j F^{(j)}(x)\ge0\qquad(x>0,\ j\ge0). \tag{6}
+\]
+Here the complex derivatives on the positive axis agree with the
+ordinary real derivatives by restriction of a holomorphic function.
+
+\newpage
+\runhead{THE THREE-POINT TEST}
+\heading{6. A consequence of the Taylor signs}
+Take $0<r<c$. The disk $|z-c|<c$ lies in $\D$, so (5) and (6) yield,
+for $|u|\le1$, the absolutely convergent expansion
+\[
+ F(c-ru)=\sum_{j=0}^{\infty} A_j u^j,\qquad
+ A_j=\frac{r^j}{j!}(-1)^j F^{(j)}(c)\ge0.
+\]
+For every $w$ in the closed unit disk,
+\[
+ 3+4\re w+2\re(w^2)=(1+2\re w)^2+2(1-|w|^2)\ge0.
+\]
+Apply this inequality to $w=u^j$, multiply by $A_j$ and sum. We get
+\[
+ 3F(c-r)+4\re F(c-ru)+2\re F(c-ru^2)\ge0.
+\]
+Now fix $x>0$ and a purely imaginary $v$. Set $c=x+r$ and
+$u=(1+v/r)^{-1}$. Then $|u|\le1$, $r(1-u)=vu$ and $u\to1$ as
+$r\to\infty$. Consequently $c-ru\to x+v$ and
+$c-ru^2=x+vu(1+u)\to x+2v$. By continuity and (5),
+\begin{align*}
+ 3F(x)+4\re F(x+v)+2\re F(x+2v)&\ge0,\\
+ |H(x)|^3\,|H(x+v)|^4\,|H(x+2v)|^2&\le1. \tag{7}
+\end{align*}
+
+\heading{7. Two resonant boundary points}
+Choose $v=i/(4\pi)$. For $w\in\{v,2v\}$, $-1/w$ is respectively
+$4\pi i$ or $2\pi i$, so $E(w)=1$.
+As $x\downarrow0$ along the real axis,
+\[
+ \frac{1-E(w+x)}x\longrightarrow -E'(w)=-\frac1{w^2},
+ \qquad xH(w+x)\longrightarrow -12w^3.
+\]
+Indeed, $E$ is holomorphic near $w\ne0$, and in $xL(w+x)$ the
+subtracted term $2x(w+x)$ vanishes. At the origin $E(x)\to0$, so
+$H(x)/x\to6$. Multiplying (7) by $x^3$ now gives
+\[
+ \left|\frac{H(x)}x\right|^3 |xH(x+v)|^4 |xH(x+2v)|^2 \le x^3 .
+\]
+The left side tends to $6^3|12v^3|^4|12(2v)^3|^2>0$ and the right
+side tends to zero. This contradiction proves the theorem. \hfill$\square$
+
+\medskip
+\noindent{\color{tone}\rule{\linewidth}{.5pt}}\par
+\noindent\small
+[1] Feng Qi, \emph{On normalized remainders in the asymptotic expansions
+of the logarithm of the gamma function and of the polygamma functions},
+arXiv:2612.47060v1, 28 December 2026, \S\S1 and 12, Conjecture 12.1.
+\end{document}

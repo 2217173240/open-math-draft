@@ -1,0 +1,4 @@
+'HanC2.product_converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HanC2.shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HanC2.allowed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HanC2.han_C2' depends on axioms: [propext, Classical.choice, Quot.sound]

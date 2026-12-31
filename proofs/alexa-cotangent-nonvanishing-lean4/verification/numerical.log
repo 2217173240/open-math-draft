@@ -1,0 +1,22 @@
+negative-0 v (0, 0) simple True D 4 2A (4/25, -2/85, -8/289, -2/85) turns (28/425, 28/1445, 28/1445, 28/425) length^2 (4/25, 4/85, 4/289, 4/85) N 448/52200625 ell -7/4 with division by zero set to zero -7/4
+negative-1 v (0, -1/3) simple True D -81 2A (2/75, 2/85, 10/867, 2/85) turns (28/425, 28/1445, 28/1445, 28/425) length^2 (4/25, 4/85, 4/289, 4/85) N 896/469805625 ell 28/5 with division by zero set to zero 28/5
+two-reversed-0 v (0, 0) simple True D 1 2A (1/10, -1/20, -1/20, 1/10) turns (1/20, 1/50, 1/20, 2/25) length^2 (1/10, 1/40, 1/40, 1/10) N 1/40000 ell 1/2 with division by zero set to zero 1/2
+two-reversed-1 v (1/3, -1/3) simple True D -81 2A (1/30, 1/60, 1/60, 1/30) turns (1/20, 1/50, 1/20, 2/25) length^2 (1/10, 1/40, 1/40, 1/10) N 1/360000 ell 9/2 with division by zero set to zero 9/2
+reverse-0 v (0, 0) simple True D -4 2A (2/85, 8/289, 2/85, -4/25) turns (-28/1445, -28/1445, -28/425, -28/425) length^2 (4/85, 4/289, 4/85, 4/25) N -448/52200625 ell 7/4 with division by zero set to zero 7/4
+reverse-1 v (0, -1/3) simple True D 81 2A (-2/85, -10/867, -2/85, -2/75) turns (-28/1445, -28/1445, -28/425, -28/425) length^2 (4/85, 4/289, 4/85, 4/25) N -896/469805625 ell -28/5 with division by zero set to zero -28/5
+pole-0 v (0, 0) simple True D 1 2A (1/2, -1/10, -1/10, 0) turns (1/5, 1/20, 1/10, 1/4) length^2 (1/2, 1/10, 1/20, 1/4) N 1/800 ell None with division by zero set to zero -1/4
+pole-1 v (1/5, -3/5) simple True D -25 2A (1/10, 3/50, 1/25, 1/10) turns (1/5, 1/20, 1/10, 1/4) length^2 (1/2, 1/10, 1/20, 1/4) N 1/4000 ell 125/24 with division by zero set to zero 125/24
+totalized-0 v (0, 0) simple True D 1 2A (1/5, -1/50, -1/20, 0) turns (2/25, 3/100, 1/20, 1/10) length^2 (2/5, 1/50, 1/20, 1/4) N 1/20000 ell None with division by zero set to zero 0
+totalized-1 v (2/17, -8/17) simple True D -289/5 2A (3/85, 13/850, 7/340, 1/17) turns (2/25, 3/100, 1/20, 1/10) length^2 (2/5, 1/50, 1/20, 1/4) N 73/5780000 ell 21097/2184 with division by zero set to zero 21097/2184
+crossing-0 v (0, 0) simple False D 2 2A (2/5, -1/50, -1/5, -1/2) turns (2/25, 2/25, -2/5, -2/5) length^2 (8/5, 1/50, 2/5, 1/2) N 0 ell 0 with division by zero set to zero 0
+crossing-1 v (2/3, 0) simple False D -162/65 2A (-2/5, 7/150, 1/5, -1/6) turns (2/25, 2/25, -2/5, -2/5) length^2 (8/5, 1/50, 2/5, 1/2) N -16/5625 ell -16/7 with division by zero set to zero -16/7
+collinear-inverses-0 v (0, 0) simple False D 0 2A (1/2, 1/10, -1/50, -2/5) turns (3/10, -1/50, -3/25, 1/5) length^2 (1/2, 1/5, 1/50, 4/5) N 0 ell 0 with division by zero set to zero 0
+collinear-inverses-1 v (6/13, -4/13) simple False D 0 2A (3/26, -3/130, -3/650, 6/65) turns (3/10, -1/50, -3/25, 1/5) length^2 (1/2, 1/5, 1/50, 4/5) N 0 ell 0 with division by zero set to zero 0
+collinear-through-origin-0 v (0, 0) simple False D 0 2A (0, 0, 0, 0) turns (0, 0, 0, 0) length^2 (1/4, 1/16, 1/144, 4/9) N 0 ell None with division by zero set to zero 0
+collinear-through-origin-1 v (2/5, 0) simple False D 0 2A (0, 0, 0, 0) turns (0, 0, 0, 0) length^2 (1/4, 1/16, 1/144, 4/9) N 0 ell None with division by zero set to zero 0
+parallelogram-0 v (0, 0) simple True D 4 2A (-1/2, -1/2, -1/2, -1/2) turns (-1, -1, -1, -1) length^2 (1, 1, 1, 1) N -1/2 ell -4 with division by zero set to zero -4
+parallelogram- other fixed point is infinity
+nonfixed [(-3, -3), (-1, -3), (-2, -2), (-3, -2)] incircle translated to first vertex 2 2A [6, -4, -2, 3] length^2 [4, 2, 1, 1] turns [2, 1, 1, 2] ell 0 sigma(0) (-19/5, -7/5)
+Enumeration excluding named controls: {'finite': 2008, 'simple': 1880, 'reversed': 940, 'poles': 480, 'ccw': 940, 'weak': 448, 'negative after orientation normalization': 48, 'zero by totalization only': 48, 'infinity': 8}
+weak regular w: ['(-2, -2)', '(-2, -1)', '(-3, 0)', '(-3, -1)']
+weak v (0, 0) simple True D 1 2A (1/20, 1/15, -1/30, -1/20) turns (1/30, 1/75, 0, 1/50) length^2 (1/40, 2/45, 1/90, 1/40) N 1/540000 ell 1/6 with division by zero set to zero 1/6

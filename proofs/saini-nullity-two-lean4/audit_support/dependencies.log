@@ -1,0 +1,46 @@
+Wed Dec 30 07:02:26 UTC 2026
+'Saini.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Saini.classification : ∀ {F : Type u_1} [inst : Field F] [CharZero F] [IsAlgClosed F] {n k : ℕ},
+  7 ≤ n →
+    2 ≤ k →
+      k ≤ n - 2 →
+        ∀ (B : Matrix (Fin n) (Fin n) F),
+          finrank F ↥B.mulVecLin.ker = 2 → ((Surjective fun p => p.1 ^ k + B * p.2 ^ k) ↔ 3 * k ≤ 2 * n + 2)
+'_private._stdin.0.Saini.rn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.Saini.disjDim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.Saini.disj_of_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.Saini.subspace_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.Saini.general3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.Saini.avoid3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.Saini.between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.Saini.artinianRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.Saini.invertibleRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.Saini.shifted_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.Saini.shift_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.Saini.squareRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.Saini.pow_part' depends on axioms: [propext, Quot.sound]
+'_private._stdin.0.Saini.RegularZero' depends on axioms: [propext, Quot.sound]
+'_private._stdin.0.Saini.root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.Saini.regRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.Saini.Represents' depends on axioms: [propext, Quot.sound]
+'_private._stdin.0.Saini.complement_over' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.Saini.onto_killing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.Saini.chain_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.Saini.perturbation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.Saini.obstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.Saini.dimProd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.Saini.graphChoice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.Saini.regularExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.Saini.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.Saini.split_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.Saini.regular_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.Saini.small_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.Saini.small_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.Saini.cut_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.Saini.choose_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.Saini.choose_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.Saini.boundedRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.Saini.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.Saini.hard_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.Saini.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Wed Dec 30 07:02:42 UTC 2026

@@ -1,0 +1,55 @@
+{
+  "utc": "2026-12-30T08:34Z",
+  "engine": "web.run search_query",
+  "groups": [
+    {
+      "queries": [
+        "\"2612.37252\" \"counterexample\" Okada disproof",
+        "\"RatCtdColHankel\" OR \"RatCtdColCount\" strict positivity disproof",
+        "\"rational connected colored counts\" solution github arxiv Hankel disproved"
+      ],
+      "results": [
+        "On Córdova-Shao algebraicity conjecture for m-Kronecker quivers and coprime dimensions (https://zga-arxiv.unionpdf.com/pdf/2612.37252#page=111)",
+        "On Córdova-Shao algebraicity conjecture for m-Kronecker quivers and coprime dimensions (https://zga-arxiv.unionpdf.com/pdf/2612.37252#page=102)",
+        "On Córdova-Shao algebraicity conjecture for m-Kronecker quivers and coprime dimensions (https://zga-arxiv.unionpdf.com/pdf/2612.37252#page=105)",
+        "On Córdova-Shao algebraicity conjecture for m-Kronecker quivers and coprime dimensions (https://zga-arxiv.unionpdf.com/pdf/2612.37252#page=97)",
+        "On Douglas' conjecture for m-Kronecker quivers (https://zga-arxiv.unionpdf.com/pdf/2611.04862#page=80)",
+        "On Córdova-Shao algebraicity conjecture for m-Kronecker quivers and coprime dimensions (https://zga-arxiv.unionpdf.com/pdf/2612.37252#page=104)"
+      ]
+    },
+    {
+      "queries": [
+        "\"4221719745891936\" \"Hankel\" Okada",
+        "\"4347738397044260638085285380732510013194019294765006968716293460\" Okada",
+        "\"rational connected coloured counts\" Hankel strict total positivity coloured grading counterexample Zixuan He"
+      ],
+      "results": [
+        "Combinatorics Dec 2026 (https://zga-arxiv.unionpdf.com/list/math.CO/2026-12?show=100&skip=0)",
+        "amphora/realmath-variants · Data Studio · Datasets at Hugging Face (https://huggingface.co/datasets/amphora/realmath-variants/viewer/default/train?p=8)",
+        "solved-conjectures/docs/lean-status.md at main · 1337isnot1337/solved-conjectures · GitHub (https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-status.md)",
+        "Conjectures — Fabian Arevalo (https://fabianarevalo.com/math)",
+        "Combinatorics Study Group - School of Mathematical Sciences (https://www.qmul.ac.uk/maths/research/seminars/combinatorics-study-group/)",
+        "Combinatorics Study Group - School of Mathematical Sciences (https://www.qmul.ac.uk/maths/research/seminars/combinatorics-study-group/index.html)",
+        "Discrete Math and Combinatorics Seminar - Department of Mathematics | University of South Carolina (https://orc.research.sc.edu/study/colleges_schools/artsandsciences/mathematics/beyond_classroom/colloquia_and_seminars/discrete_math_seminar/index.php)",
+        "math.CO — arXiv Combinatorics (https://www.arxiv.symmetricfunctions.com/category/math.CO?page=228)"
+      ]
+    },
+    {
+      "queries": [
+        "site:github.com/anaxia-research/ten-conjectures-combinatorics Okada \"Hankel\" conjectures Kronecker",
+        "site:github.com/1337isnot1337 \"Okada\" \"Hankel\" conjecture 8.2",
+        "site:worldresearchstate.com \"Okada\" \"Kronecker\" \"Hankel\" colored counts"
+      ],
+      "results": [
+        "Rule30PrizeKit/equivalents/CATALOG.md at main · WolframInstitute/Rule30PrizeKit · GitHub (https://github.com/WolframInstitute/Rule30PrizeKit/blob/main/equivalents/CATALOG.md)",
+        "-odd-zeta-values-moremath/llm/21-brown-2026-mellin-transfinite-diameter-rational-approx.md at master · rain-1/-odd-zeta-values-moremath · GitHub (https://github.com/rain-1/-odd-zeta-values-moremath/blob/master/llm/21-brown-2026-mellin-transfinite-diameter-rational-approx.md)",
+        "triple/triple.qmd at main · deleeuw/triple · GitHub (https://github.com/deleeuw/triple/blob/main/triple.qmd)",
+        "GitHub - anaxia-research/eBLLM · GitHub (https://github.com/anaxia-research/eBLLM)",
+        "GitHub - kbatseli/TKPSVD: Tensor Kronecker Product Singular Value Decomposition · GitHub (https://github.com/kbatseli/TKPSVD)",
+        "balodja (Vladimir Korolev) · GitHub (https://github.com/balodja)",
+        "OpenProblemsInNLA/tensor-computations/TR-15/README.md at main · ajt60gaibb/OpenProblemsInNLA · GitHub (https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/main/tensor-computations/TR-15/README.md)",
+        "combinatorics-on-words-research/MATH_CLAIMS.md at main · word-structures/combinatorics-on-words-research · GitHub (https://github.com/word-structures/combinatorics-on-words-research/blob/main/MATH_CLAIMS.md)"
+      ]
+    }
+  ]
+}

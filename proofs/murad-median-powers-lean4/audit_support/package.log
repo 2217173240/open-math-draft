@@ -1,0 +1,53 @@
+SHA-256 5029f52032fe2ae12a99ab2a678224d99c2f4b3d84753732d751c3a976f20869 Solution_Full.lean OK
+SHA-256 a9495963848f9296f424a32ddaf20a8c2700c74299cb6204c73b808203a93870 verify.sh OK
+SHA-256 2dfa4f5ee79759ed9d92b693ff29a696b2d428d88aff2f2a3bb2d99016cc6355 verify.log OK
+SHA-256 39e029b413d53b0605572898af0c55814aedbe3c48b38fd27d04e9b3b02ddc8c paper/median_powers.tex OK
+SHA-256 67b2d9b219aad0d30ae20420e6349cdb9f115807c997d628b8e3995f4fd26a05 paper/median_powers.pdf OK
+SHA-256 eb7c8120fc1d2d1d674de4389a5141007d6a051c2dd82cdeafec0543e8961675 paper/median_powers.log OK
+SHA-256 4f5e1bab632afe950c74ed84bbe168facda615f8901d6dfd7a4fe9a551a94677 paper/tectonic.log OK
+SHA-256 e940d11897955c0c6d980bed42b00c0323864d5eb5e8cbf094971b0a672db177 check_exact.py OK
+SHA-256 0b16104a1d9c36af0ff870c745645b622e2038c1259bfb97f8f2ff11f73b23f5 checks/independent.log OK
+identical check_exact.py
+identical verify.sh
+identical Solution_Full.lean
+identical paper/build.sh
+identical paper/median_powers.tex
+identical verify.log
+identical paper/median_powers.log
+identical exact.log checks/independent.log
+identical wave.log checks/wave9c.log
+Public entries ['CentralConic', 'Tangent', 'median', 'J', 'vertices', 'Member', 'Invariant', 'median_power_classification'] private theorems 72
+No banned declaration, control character or custom command in solver. Only heartbeat budget changed.
+Axiom reports and prebuilt dependencies OK. Imports 7 plus Init entries.
+../paper/tectonic.log 300 characters, warning/error/box/missing character count 0
+../paper/median_powers.log 9113 characters, warning/error/box/missing character count 0
+paper/tectonic.log 300 characters, warning/error/box/missing character count 0
+paper/median_powers.log 9113 characters, warning/error/box/missing character count 0
+tree 1337isnot1337/solved-conjectures b79480ade1b32fc493ed27b7c8106722e3b63f78 23813 file paths, broad hits []
+tree anaxia-research/ten-conjectures-combinatorics 09ef548b00863f9a714d99cd4a54a1349fb84476 188 file paths, broad hits []
+tree anaxia-research/ten-conjectures-combinatorics 0ee13056299d293b367f3b17265116606f972e66 187 file paths, broad hits []
+tree anaxia-research/ten-conjectures-combinatorics 25e47a9c882e18a40601f1412a55f3b8bd5a8a1d 187 file paths, broad hits []
+tree anaxia-research/ten-conjectures-combinatorics 4489536cfd2b861c784489a49f5b81e938f0051b 188 file paths, broad hits []
+tree anaxia-research/ten-conjectures-combinatorics a3d9bac3af2534f67de19792c213267d749f8d3b 188 file paths, broad hits []
+tree anaxia-research/ten-conjectures-combinatorics ebc5d0c667df063cff8aa76ddeaf54e9ddf9696f 188 file paths, broad hits []
+tree blakestone-x/math 3060808b7615d98d0bdb820f87117d25a4d5641e 68098 file paths, broad hits ['Additive-Sumsets/median-affine-orbit-obstruction-3881/check-fibers.cjs', 'Additive-Sumsets/median-affine-orbit-obstruction-3881/theorem.md']
+tree isitsolved/journal 344ffb66e19a27eca5ea1bb35bc1cc1ab9ee75b1 8525 file paths, broad hits []
+tree isitsolved/lean-receipts 6923c6a007ced06c223a46aab54a821712c59ce8 24673 file paths, broad hits []
+tree lefttosolve2/open-math-agents e8d111eb497b5db8d3074bfa6b0a29d1a96a8fa1 268485 file paths, broad hits []
+tree the-omega-institute/trureturing 0c518fcb092096867257466ce7721839651cc42b 126206 file paths, broad hits []
+live all retained successful raw responses match acquisition hashes
+tree anaxia-research/ten-conjectures-combinatorics 09ef548b00863f9a714d99cd4a54a1349fb84476 188 file paths, broad hits []
+tree anaxia-research/ten-conjectures-combinatorics 0ee13056299d293b367f3b17265116606f972e66 187 file paths, broad hits []
+tree anaxia-research/ten-conjectures-combinatorics 25e47a9c882e18a40601f1412a55f3b8bd5a8a1d 187 file paths, broad hits []
+tree anaxia-research/ten-conjectures-combinatorics 4489536cfd2b861c784489a49f5b81e938f0051b 188 file paths, broad hits []
+tree anaxia-research/ten-conjectures-combinatorics a3d9bac3af2534f67de19792c213267d749f8d3b 188 file paths, broad hits []
+tree anaxia-research/ten-conjectures-combinatorics ebc5d0c667df063cff8aa76ddeaf54e9ddf9696f 188 file paths, broad hits []
+tree blakestone-x/math ea5e39a8ce8a7678166c5a6ed2efbf8e9cccc678 68137 file paths, broad hits ['Additive-Sumsets/median-affine-orbit-obstruction-3881/check-fibers.cjs', 'Additive-Sumsets/median-affine-orbit-obstruction-3881/theorem.md']
+tree the-omega-institute/trureturing bba2bc43d24219329f475cf0e937df5b2557716b 126211 file paths, broad hits []
+refresh all retained successful raw responses match acquisition hashes
+OMA compare 153 commits 87 files {'added': 84, 'modified': 3}
+anaxia-09ef548b-Forty_Conjectures_README.md 40 claims, no C71
+anaxia-4489536c-Forty_Conjectures_README.md 32 claims, no C71
+anaxia-a3d9bac3-Forty_Conjectures_README.md 32 claims, no C71
+anaxia-ebc5d0c6-Fifty_Conjectures_README.md 27 claims, no C71
+PASS

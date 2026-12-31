@@ -1,0 +1,12 @@
+Wave 9e small degree 2 positive terms 4
+Wave 9e small degree 3 positive terms 12
+Wave 9e small degree 4 positive terms 24
+Wave 9e small degree 5 positive terms 40
+Wave 9e small degree 6 positive terms 72
+Wave 9e small degree 7 positive terms 98
+Wave 9e small degree 8 positive terms 144
+Wave 9e small degree 9 positive terms 198
+Wave 9e cells 500 least gap at 50 floor(gap * 1e8) 548283
+Bernstein intervals verified, 292 original and 9 new
+Three caps and 18 exact deficit bounds verified
+Exact complex normalization and Abel tests 2160 pole tests 45

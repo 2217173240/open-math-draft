@@ -1,0 +1,9 @@
+2026-12-30 08:05:07.901930+00:00
+Signed determinant test {'patterns': 21844, 'no': 19356, 'no clique in root': 10922, 'yes': 2488, 'no emissions': 7, 'saturated yes': 1466, 'saturated misses root': 880, 'uses slack to start': 663}
+Through order 2 {'maps': 2, 'sumsets': 2, 'clique yes': 2, 'empty': 0, 'profiles': 2, 'ordered marks': 2, 'nontrivial lists': 0, 'graphs': 1}
+Through order 3 {'maps': 16, 'sumsets': 28, 'clique yes': 2, 'empty': 0, 'profiles': 22, 'ordered marks': 14, 'nontrivial lists': 0, 'graphs': 3, 'clique no': 8, 'cross no': 4}
+Through order 4 {'maps': 108, 'sumsets': 202, 'clique yes': 14, 'empty': 2, 'profiles': 236, 'ordered marks': 60, 'nontrivial lists': 24, 'graphs': 7, 'clique no': 18, 'cross no': 20, 'H no': 2, 'cross yes': 6}
+Through order 5 {'maps': 1086, 'sumsets': 2244, 'clique yes': 14, 'empty': 10, 'profiles': 3556, 'ordered marks': 274, 'nontrivial lists': 1128, 'graphs': 19, 'clique no': 78, 'cross no': 148, 'H no': 28, 'cross yes': 6}
+Through order 6 {'maps': 21394, 'sumsets': 42220, 'clique yes': 132, 'empty': 42, 'profiles': 97634, 'ordered marks': 2144, 'nontrivial lists': 38984, 'graphs': 95, 'clique no': 210, 'cross no': 1024, 'H no': 312, 'cross yes': 340, 'H yes': 126}
+Arbitrary two-profile systems 2599 96089 empty ground and empty catalogue checked
+2026-12-30 08:05:15.649981+00:00 PASS

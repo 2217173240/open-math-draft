@@ -1,0 +1,34 @@
+2026-12-30T05:48:35+00:00 0 rest-quota-0.json 55 48e8d5bb2f0f6bef ["gh", "api", "rate_limit", "--jq", ".resources.code_search"]
+2026-12-30T05:48:35+00:00 Code search left {'limit': 10, 'remaining': 1, 'reset': 1798609756, 'used': 9}
+2026-12-30T05:49:22+00:00 0 rest-quota-0.json 55 b12d039d3ef14d08 ["gh", "api", "rate_limit", "--jq", ".resources.code_search"]
+2026-12-30T05:49:22+00:00 Code search left {'limit': 10, 'remaining': 7, 'reset': 1798609819, 'used': 3}
+2026-12-30T05:49:24+00:00 0 rest-0.json 19478 1247263aa71ec6f4 ["gh", "api", "-X", "GET", "search/code", "-f", "q=\"symmetric modulus\" \"Schatten\"", "-f", "per_page=100", "--jq", "{total_count,incomplete_results,items:[.items[]|[.repository.full_name,.path,.sha,.html_url]]}"]
+2026-12-30T05:49:24+00:00 RAW "symmetric modulus" "Schatten" 60 False
+2026-12-30T05:49:40+00:00 0 rest-quota-1.json 56 187333cc7c488a27 ["gh", "api", "rate_limit", "--jq", ".resources.code_search"]
+2026-12-30T05:49:40+00:00 Code search left {'limit': 10, 'remaining': 0, 'reset': 1798609819, 'used': 10}
+2026-12-30T05:50:25+00:00 0 rest-quota-1.json 55 791572f7ba912b01 ["gh", "api", "rate_limit", "--jq", ".resources.code_search"]
+2026-12-30T05:50:25+00:00 Code search left {'limit': 10, 'remaining': 9, 'reset': 1798609886, 'used': 1}
+2026-12-30T05:50:26+00:00 0 rest-1.json 56 75b26d9964a9f064 ["gh", "api", "-X", "GET", "search/code", "-f", "q=\"power-mean symmetric moduli\"", "-f", "per_page=100", "--jq", "{total_count,incomplete_results,items:[.items[]|[.repository.full_name,.path,.sha,.html_url]]}"]
+2026-12-30T05:50:26+00:00 RAW "power-mean symmetric moduli" 0 False
+2026-12-30T05:50:43+00:00 0 rest-quota-2.json 55 c9f5a8853406618e ["gh", "api", "rate_limit", "--jq", ".resources.code_search"]
+2026-12-30T05:50:43+00:00 Code search left {'limit': 10, 'remaining': 8, 'reset': 1798609886, 'used': 2}
+2026-12-30T05:50:44+00:00 0 rest-2.json 2153 b7866a649777b94e ["gh", "api", "-X", "GET", "search/code", "-f", "q=2612.45539", "-f", "per_page=100", "--jq", "{total_count,incomplete_results,items:[.items[]|[.repository.full_name,.path,.sha,.html_url]]}"]
+2026-12-30T05:50:44+00:00 RAW 2612.45539 7 False
+2026-12-30T05:51:00+00:00 0 rest-quota-3.json 55 ebd13f1786b18288 ["gh", "api", "rate_limit", "--jq", ".resources.code_search"]
+2026-12-30T05:51:00+00:00 Code search left {'limit': 10, 'remaining': 4, 'reset': 1798609886, 'used': 6}
+2026-12-30T05:51:01+00:00 0 rest-3.json 56 75b26d9964a9f064 ["gh", "api", "-X", "GET", "search/code", "-f", "q=\"Bottazzi\" \"power-mean\"", "-f", "per_page=100", "--jq", "{total_count,incomplete_results,items:[.items[]|[.repository.full_name,.path,.sha,.html_url]]}"]
+2026-12-30T05:51:01+00:00 RAW "Bottazzi" "power-mean" 0 False
+2026-12-30T05:51:18+00:00 0 rest-quota-4.json 56 a63210e44f4e5b5c ["gh", "api", "rate_limit", "--jq", ".resources.code_search"]
+2026-12-30T05:51:18+00:00 Code search left {'limit': 10, 'remaining': 0, 'reset': 1798609886, 'used': 10}
+2026-12-30T05:51:48+00:00 0 rest-quota-4.json 55 498c51a0e21152e3 ["gh", "api", "rate_limit", "--jq", ".resources.code_search"]
+2026-12-30T05:51:48+00:00 Code search left {'limit': 10, 'remaining': 9, 'reset': 1798609951, 'used': 1}
+2026-12-30T05:51:50+00:00 0 rest-4.json 30999 27081c8512ee5985 ["gh", "api", "-X", "GET", "search/code", "-f", "q=Schatten repo:blakestone-x/math repo:isitsolved/journal repo:isitsolved/lean-receipts repo:1337isnot1337/solved-conjectures", "-f", "per_page=100", "--jq", "{total_count,incomplete_results,items:[.items[]|[.repository.full_name,.path,.sha,.html_url]]}"]
+2026-12-30T05:51:50+00:00 RAW Schatten repo:blakestone-x/math repo:isitsolved/journal repo:isitsolved/lean-receipts repo:1337isnot1337/solved-conjectures 166 False
+2026-12-30T05:52:07+00:00 0 rest-quota-5.json 55 e5d105f81c1bf05b ["gh", "api", "rate_limit", "--jq", ".resources.code_search"]
+2026-12-30T05:52:07+00:00 Code search left {'limit': 10, 'remaining': 7, 'reset': 1798609951, 'used': 3}
+2026-12-30T05:52:07+00:00 0 rest-5.json 56 75b26d9964a9f064 ["gh", "api", "-X", "GET", "search/code", "-f", "q=symModulus repo:lluiseriksson/symmetric-modulus-norm-rigidity repo:a1ua/bourin-zhang-conj87-lean4 repo:mxym/math", "-f", "per_page=100", "--jq", "{total_count,incomplete_results,items:[.items[]|[.repository.full_name,.path,.sha,.html_url]]}"]
+2026-12-30T05:52:07+00:00 RAW symModulus repo:lluiseriksson/symmetric-modulus-norm-rigidity repo:a1ua/bourin-zhang-conj87-lean4 repo:mxym/math 0 False
+2026-12-30T05:52:24+00:00 0 rest-quota-6.json 55 9fff959cceed4793 ["gh", "api", "rate_limit", "--jq", ".resources.code_search"]
+2026-12-30T05:52:24+00:00 Code search left {'limit': 10, 'remaining': 5, 'reset': 1798609951, 'used': 5}
+2026-12-30T05:52:26+00:00 0 rest-6.json 2519 46c3eae162ebdac8 ["gh", "api", "-X", "GET", "search/code", "-f", "q=\"admissible Schatten\"", "-f", "per_page=100", "--jq", "{total_count,incomplete_results,items:[.items[]|[.repository.full_name,.path,.sha,.html_url]]}"]
+2026-12-30T05:52:26+00:00 RAW "admissible Schatten" 8 False

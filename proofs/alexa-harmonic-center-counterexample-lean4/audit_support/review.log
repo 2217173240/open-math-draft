@@ -1,0 +1,26 @@
+unchanged Solution_Full.lean 6a61012d1b893e1c
+unchanged verify.sh 14d43abf5d388f14
+unchanged leancheck.py 5a2b171ebd0ba090
+unchanged witness.py 39dafea94b56eac6
+unchanged variants.py e04f9f67f41997b8
+unchanged witness.log 407c07c5fda1e308
+unchanged variants.log 9e275210ea152d82
+unchanged lean.log 5de7552b44c61aa1
+unchanged verification.log a7c57b595afa5126
+unchanged paper/center.tex c2ef7ed02ac31077
+unchanged paper/center.pdf 44a7e556c402bd92
+unchanged paper/center.log 692a0f543d8744d1
+unchanged paper/tectonic.log 2700323db7635c43
+Public 31 private theorems 53 imports 9 dependencies {('Classical.choice', 'Quot.sound', 'propext'): 30, ('propext',): 1}
+../paper/center.log no diagnostic. Ignored package descriptions 1
+../paper/tectonic.log no diagnostic. Ignored package descriptions 0
+replay/center.log no diagnostic. Ignored package descriptions 1
+replay/tectonic.log no diagnostic. Ignored package descriptions 0
+page 1 same raster b8d936e81e7df9027c78492030ee4b1a9a0ff4ad91811930a7eb42746570ef5d
+page 2 same raster 15d9d659038d4295ec154eaeea97a9a153e981d7f1da12199d5726c7226a7847
+page 3 same raster 3d30d9b6945cdc66d0ea53ac82bd3b37f5d8e31a852b33b7565a6231702fe5e0
+page 4 same raster 1f2d95eef23163029dad6339ea248569ec0ddc6de0657c3b8b35941c65d65426
+page 5 same raster 300ffe594d516252e04bdc265edab179abc020faf47e8e57d12c564f8951322a
+page 6 same raster f1435521c7db07ab70fc181ce11ee620c74628cdf2772a255b2a9cfd0bb5aece
+PDF hashes 44a7e556c402bd92ffe3c92fc65f8a6495b3eae60efd263f16f144fcb7a6b949 5934ffc524a8572d04223aa246dda5470cf4091550acc529a65c9b1eceb8bbbc
+PASS

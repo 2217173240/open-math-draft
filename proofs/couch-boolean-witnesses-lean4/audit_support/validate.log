@@ -1,0 +1,65 @@
+Original package SHA-256 checks 15
+Six byte-compared replay inputs match original hashes
+Identical replay lean.log 10f07fb4998db30f0f6cadd85fa76aaf272716131153ac20693a88a3af116b14
+Identical replay verify.log 34218419ef58b6ea23f9aef93baa57695884a93439bbb76c42c73f9647c19bbd
+Identical replay small.log 964a645cfdb13cd1ad89e52742f1b51992a83b291a6e8ec2ee99dfe9160f1651
+Identical replay paper/witnesses.log 1ddad9f21f32fd1b1ca3ec824f192a3649614bd4171d725bc8c9a29b05e18ee9
+Both engine/driver pairs clear. Cold driver differs only in rerun notice and order.
+Pixel render match render/pg-1.png be45192b3a6c30264581214347e6aaf7a2593c778101e71f45c64006baec8bf7
+Pixel render match render/pg-2.png 13e0c6f44bf7047e6ed2553a58e1eb35f5ed112573d7b38658cacf5fbd7a49de
+Pixel render match render/pg-3.png 1ad0aa08ce8bb4d99bcb385e128ca351b8dd692406711f6780941c772d60f4c8
+Pixel render match render/pg-4.png 21401f5321cae0210587c2f4ac1827e7e88b30df191793aff07e1ee24a6a36fc
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+All public reports exactly propext, Classical.choice, Quot.sound: split_bound, nested_attainment, ideal_bound, tree_iff, tight_split_realizable, witness_structure, classification, recognition, exact_envelope, exists_best, root_output, exists_generated, product_counts, product_witness_iff, product_criterion, product_sizes
+Forbidden declarations, escape hatches, diagnostic flags: none found
+Live/reference match source.tgz a020eef33550b4a9b3b00892032589b9f0b0574bb36e8f16b4268e2993e2f3d5
+Live/reference match latest.pdf 7178b12dfd5b44c505995240b6a77f34c1eb6c4fa606de50fa0ce989842f4295
+Identical TeX/bibliography files, no OEIS identifier: 17
+ArXiv API [('http://arxiv.org/abs/2612.41817v1', '2026-12-25T06:09:25Z'), ('http://arxiv.org/abs/2212.13112v2', '2023-11-21T00:21:17Z')]
+Network commands logged 207 UTC 2026-12-30T05:13:40+00:00 2026-12-30T05:23:46+00:00
+Failures and non-200 statuses (each individual attempt, including recovered calls)
+2026-12-30T05:14:21+00:00 blake-code-words.json None exit 1
+2026-12-30T05:14:22+00:00 iis-code-id.json None exit 1
+2026-12-30T05:14:23+00:00 iis-code-words.json None exit 1
+2026-12-30T05:14:23+00:00 other-code-id.json None exit 1
+2026-12-30T05:14:24+00:00 other-code-words.json None exit 1
+2026-12-30T05:14:28+00:00 citations.json 429 exit 0
+2026-12-30T05:14:29+00:00 openalex.json 404 exit 0
+2026-12-30T05:14:29+00:00 openalex-title.json 429 exit 0
+2026-12-30T05:14:30+00:00 arxiv-topic.xml 429 exit 0
+2026-12-30T05:14:56+00:00 hex-page.html 404 exit 0
+2026-12-30T05:19:37+00:00 arxiv-title.xml 429 exit 0
+2026-12-30T05:19:46+00:00 ss2.json 429 exit 0
+2026-12-30T05:19:49+00:00 author-openalex-ork.json 404 exit 0
+2026-12-30T05:19:51+00:00 citation-opencitations.json 000 exit 35
+2026-12-30T05:20:02+00:00 arxiv-separate.xml 429 exit 0
+lts-id 152
+lts-auth 0
+lts-comp 21
+lts-cross 1
+lts-wit 2
+Luminary papers 855
+Luminary URLs 1732
+Hexagon sitemaps 7 URLs 13780 unique 13780
+Combinatorics ebed0f51625bfa4d1255a9aaefaf9ca09ee03c8c 1786 ['Kelvin-Random-Boolean-Lattice-Local-Defect-Poisson-Window-20261229', 'Kelvin-Random-Boolean-Lattice-Local-Defect-Poisson-Window-20261229/README.md', 'Kelvin-Random-Boolean-Lattice-Local-Defect-Poisson-Window-20261229/VERIFICATION.md', 'Kelvin-Random-Boolean-Lattice-Local-Defect-Poisson-Window-20261229/check-output.txt', 'Kelvin-Random-Boolean-Lattice-Local-Defect-Poisson-Window-20261229/check.js', 'Kelvin-Random-Boolean-Lattice-Local-Defect-Poisson-Window-20261229/manuscript.pdf', 'Kelvin-Random-Boolean-Lattice-Local-Defect-Poisson-Window-20261229/manuscript.tex']
+Combinatorics-0b529b3b21 0b529b3b21960aa088cc29c15db4653aa4dedd1f 1800 ['Kelvin-Random-Boolean-Lattice-Local-Defect-Poisson-Window-20261229', 'Kelvin-Random-Boolean-Lattice-Local-Defect-Poisson-Window-20261229/README.md', 'Kelvin-Random-Boolean-Lattice-Local-Defect-Poisson-Window-20261229/VERIFICATION.md', 'Kelvin-Random-Boolean-Lattice-Local-Defect-Poisson-Window-20261229/check-output.txt', 'Kelvin-Random-Boolean-Lattice-Local-Defect-Poisson-Window-20261229/check.js', 'Kelvin-Random-Boolean-Lattice-Local-Defect-Poisson-Window-20261229/manuscript.pdf', 'Kelvin-Random-Boolean-Lattice-Local-Defect-Poisson-Window-20261229/manuscript.tex']
+Discrete-Mathematics ee007c0e1fbb450cdb03274fffee511489eb109e 877 ['Couch-Kalinowski-EtAl-Comparable-Closure-Products-Of-Chains-20261229', 'Couch-Kalinowski-EtAl-Comparable-Closure-Products-Of-Chains-20261229/AUDIT.md', 'Couch-Kalinowski-EtAl-Comparable-Closure-Products-Of-Chains-20261229/Lean', 'Couch-Kalinowski-EtAl-Comparable-Closure-Products-Of-Chains-20261229/README.md', 'Couch-Kalinowski-EtAl-Comparable-Closure-Products-Of-Chains-20261229/manuscript.pdf', 'Couch-Kalinowski-EtAl-Comparable-Closure-Products-Of-Chains-20261229/manuscript.tex', 'CouchKalinowskiEtAl-ComparableClosures-AllProductsTwoChains-ExactProfileNestedDichotomy-20261230', 'CouchKalinowskiEtAl-ComparableClosures-AllProductsTwoChains-ExactProfileNestedDichotomy-20261230/README.md', 'CouchKalinowskiEtAl-ComparableClosures-AllProductsTwoChains-ExactProfileNestedDichotomy-20261230/VERIFICATION.md', 'CouchKalinowskiEtAl-ComparableClosures-AllProductsTwoChains-ExactProfileNestedDichotomy-20261230/lean', 'CouchKalinowskiEtAl-ComparableClosures-AllProductsTwoChains-ExactProfileNestedDichotomy-20261230/manuscript.pdf', 'CouchKalinowskiEtAl-ComparableClosures-AllProductsTwoChains-ExactProfileNestedDichotomy-20261230/manuscript.tex', 'CouchKalinowskiEtAl-ComparableClosures-AllProductsTwoChains-ExactProfileNestedDichotomy-20261230/verify.js', 'CouchKalinowskiEtAl-ComparableClosures-AllProductsTwoChains-ExactProfileNestedDichotomy-20261230/verify.log']
+Graph-Theory-0c2d691657 0c2d69165774e76863f2a49cf7b7349ba20b0178 3223 []
+Additive-Combinatorics 7a119a38833d9685035d7b286fac9de3c4bdf385 38 []
+journal-tree 344ffb66e19a27eca5ea1bb35bc1cc1ab9ee75b1 12784 ['papers/iis-2612-01603-conjecture-3-local-dimension-of-a-boolean-lattice-exact']
+lean-receipts-tree 6923c6a007ced06c223a46aab54a821712c59ce8 26979 ['receipts/16a8827e678a-erdos431-oai-ostmann-twoinfinitesummandsimpossible', 'receipts/664f92a27d87-mikesellitto-cd-index-boolean-lattice-existsunique-iscdindex']
+solved-conjectures-tree 939828692d35d0538dc78bd6064c1963b8cb08ac 26044 []
+solved-end af5136aa4db7c0b1148eb0f0847fa6fe5780cf89 26070 []
+Reconstructed bffadc89f0c3e6f1684ee0df902a8fdfaad12ecc 77970 hits ['Combinatorics/Kelvin-Random-Boolean-Lattice-Local-Defect-Poisson-Window-20261229', 'Discrete-Mathematics/Couch-Kalinowski-EtAl-Comparable-Closure-Products-Of-Chains-20261229', 'Discrete-Mathematics/CouchKalinowskiEtAl-ComparableClosures-AllProductsTwoChains-ExactProfileNestedDichotomy-20261230']
+Reconstructed 4c25638970b9bc401963fecc2fdb7dc1e0d1161c 78050 hits ['Combinatorics/Kelvin-Random-Boolean-Lattice-Local-Defect-Poisson-Window-20261229', 'Discrete-Mathematics/Couch-Kalinowski-EtAl-Comparable-Closure-Products-Of-Chains-20261229', 'Discrete-Mathematics/CouchKalinowskiEtAl-ComparableClosures-AllProductsTwoChains-ExactProfileNestedDichotomy-20261230']
+Anaxia 09ef548b00863f9a714d99cd4a54a1349fb84476 213 ['Forty_Conjectures/README.md']
+Anaxia 0ee13056299d293b367f3b17265116606f972e66 211 []
+Anaxia 25e47a9c882e18a40601f1412a55f3b8bd5a8a1d 211 []
+Anaxia 4489536cfd2b861c784489a49f5b81e938f0051b 213 ['Forty_Conjectures/README.md']
+Anaxia a3d9bac3af2534f67de19792c213267d749f8d3b 213 ['Forty_Conjectures/README.md']
+Anaxia ebc5d0c667df063cff8aa76ddeaf54e9ddf9696f 213 ['Fifty_Conjectures/README.md']
+ax-09ef548b-Forty_Conjectures-README.md 40 rows, no target
+ax-4489536c-Forty_Conjectures-README.md 32 rows, no target
+ax-a3d9bac3-Forty_Conjectures-README.md 32 rows, no target
+ax-ebc5d0c6-Fifty_Conjectures-README.md 27 rows, no target
+Offline validation passed

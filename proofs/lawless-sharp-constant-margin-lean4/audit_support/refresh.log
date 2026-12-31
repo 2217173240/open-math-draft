@@ -1,0 +1,73 @@
+snapshot 1337 ad93849ae5ba6bda09657581e50d619c3ae6547b ad93849ae5ba6bda09657581e50d619c3ae6547b
+snapshot sparkles 35f5611121d81fca7a1a5d15939bd70eacdbb424 35f5611121d81fca7a1a5d15939bd70eacdbb424
+snapshot infinilux 1e8744fb3d11dec491b493b584b9f891d824105e 10f5bbb8ef2d7f3a357bff32fa20b7b6d748b881
+2026-12-30T06:58:37+00:00 infinilux-delta.json 0 19363
+change infinilux ahead 8 94 ['Check the central deductions in nine preprint projects with Lean 4.36', 'Construct the labelled club tree, thinning, fusion and P-point obstruction', 'Verify the induced countable order construction for bounded rank-to-rank extender codes', 'Realize simultaneous countable orders and local Cantor antichains of rank-to-rank extenders', 'Merge pull request #2 from Infinilux/formalize/preprint-theorem', 'Verify concrete Abelian basis and PS1C name counts', 'Verify PS1C cardinal preservation and Easton closure', 'Verify literal finite-seed Mitchell extender calculations']
+diff hits []
+2026-12-30T06:58:39+00:00 end-infinilux-paths.json 0 271222
+new inventory infinilux 4143 added 98 dropped 0 new hits []
+2026-12-30T06:58:40+00:00 end-infinilux-problems-rank-to-rank-universal-countable-mitchell-posets-lean-README.md 0 4356
+2026-12-30T06:58:41+00:00 end-infinilux-research-audits-lean-preprint-cores-README.md 0 7658
+snapshot blake 00753821e047669be09911064d82ebc46db292b0 f525870d328970ec6512453758421c08e2cf241f
+2026-12-30T06:58:42+00:00 blake-delta.json 0 16850
+change blake ahead 8 67 ['Publish missing Schoenberg radius orders and general metabelian word-equation probability gaps', 'Complete unconditional two-sided pinwheel horizon Lean theorem in the same integer schedule model', 'Publish audited Fourier ratio classification, spherical occupancy phase, small-Hurst LDP and adaptive Thoma polynomial recovery', 'Resolve Yankovskiy Section 12.4: exact derived length three for all nonsquarefree exponents', 'Publish independently audited Rademacher basis counterexample and all-dimension singular measure theorem', 'Publish valuation-shift functional dichotomy and Lean arithmetic, two-sex branching, and partial SymISR distances', 'Refresh Kelvin research coordination and prior-overlap stops', 'Add independent source-packing dependency audit to Ohba endpoint verification']
+diff hits []
+2026-12-30T06:58:43+00:00 end-blake-root.json 0 44364
+2026-12-30T06:58:45+00:00 end-blake-sub-Algebra.json 0 113736
+changed subtree Algebra 1192 d0d1516b62845fb58c1f06aaeac8297bfec2192b
+2026-12-30T06:58:47+00:00 end-blake-sub-Analysis.json 0 318201
+changed subtree Analysis 3355 6596d965a8631c38360babe86638c1345703c6e6
+2026-12-30T06:58:48+00:00 end-blake-sub-Combinatorics.json 0 175031
+changed subtree Combinatorics 1879 c5216f3519cf40554d362f172b2022d8c64673ed
+2026-12-30T06:58:49+00:00 end-blake-sub-Geometry.json 0 391253
+changed subtree Geometry 3970 9fe39ed305da8b3eb4cdda4ac1752f9826762c10
+2026-12-30T06:58:50+00:00 end-blake-sub-Graph-Theory.json 0 303192
+changed subtree Graph-Theory 3272 c8bec9336edf810b0ea63ced7c48b962bd8960f8
+2026-12-30T06:58:52+00:00 end-blake-sub-Mathematical-Physics.json 0 161178
+changed subtree Mathematical-Physics 1711 870590fef9a416500ff0b3b2ab553a7d8afa5584
+2026-12-30T06:58:53+00:00 end-blake-sub-Number-Theory.json 0 90032
+changed subtree Number-Theory 925 6f8806213748e02cddcef1d19cbfd289e92e5211
+2026-12-30T06:58:54+00:00 end-blake-sub-Probability.json 0 1025450
+changed subtree Probability 11228 e36f47d18dcb7511a59cbef6888be5fbdaac840a
+2026-12-30T06:58:56+00:00 end-blake-sub-Representation-Theory.json 0 1696
+changed subtree Representation-Theory 20 2355e13ff696e7546f9c08caa23600fa3ba3faa6
+2026-12-30T06:58:57+00:00 end-blake-sub-Theoretical-Computer-Science.json 0 39099
+changed subtree Theoretical-Computer-Science 354 888e1f6a60c4cb7cea15d72bd64441313717ffd7
+new inventory blake 78689 added 70 dropped 0 new hits []
+2026-12-30T06:58:58+00:00 end-blake-Algebra-Yankovskiy-MetabelianGroups-UniformWordGap-AndSyndeticFailure-20261230-README.md 0 1429
+2026-12-30T06:58:59+00:00 end-blake-Algebra-Yankovskiy-PowerProbabilityGaps-AllNonsquarefree-ExactMinimumDerivedLengthThree-20261230-README.md 0 1671
+2026-12-30T06:59:00+00:00 end-blake-Analysis-Kelvin-YiZhang-Rademacher-ONB-Singular-Continuous-All-Dimensions-20261230-README.md 0 1721
+2026-12-30T06:59:01+00:00 end-blake-Combinatorics-Jalan-PinwheelCovering-SuperexponentialCriticalHorizon-PotentialTensorProduct-20261230-lean-complete-README.md 0 3129
+2026-12-30T06:59:02+00:00 end-blake-Geometry-CarandoGalicerPinasco-SchoenbergRadius-AllLqBalls-SharpMissingOrders-20261230-README.md 0 815
+2026-12-30T06:59:03+00:00 end-blake-KELVIN-LANE-COORDINATION.md 0 32397
+2026-12-30T06:59:04+00:00 end-blake-KELVIN-RESEARCH-INDEX.md 0 168530
+2026-12-30T06:59:04+00:00 end-blake-Mathematical-Physics-Kelvin-Chapdelaine-Elementary-Two-Group-Single-Row-Classification-20261230-README.md 0 1147
+2026-12-30T06:59:05+00:00 end-blake-Number-Theory-Korolev-ValuationShiftMultiplicity-AffineRationalityDichotomy-EntirePGF-20261230-README.md 0 2304
+2026-12-30T06:59:06+00:00 end-blake-Number-Theory-Korolev-ValuationShiftMultiplicity-TranscendentalDensities-AndPrimeProgressionLaws-20261230-lean-README.md 0 2928
+2026-12-30T06:59:07+00:00 end-blake-Probability-GordeevMotaYarovaya-TwoSexBranching-CorrectedSurvival-FemaleDichotomy-20261230-README.md 0 1734
+2026-12-30T06:59:07+00:00 end-blake-Probability-Kelvin-DebickiHashorvaRolski-Small-Hurst-Maximum-Large-Deviations-20261230-README.md 0 1514
+2026-12-30T06:59:08+00:00 end-blake-Probability-Kelvin-MaoXue-Fixed-Area-Spherical-Occupancy-Two-Scale-Fluctuations-20261230-README.md 0 2791
+2026-12-30T06:59:09+00:00 end-blake-REVIEW-FIRST-20261229.md 0 320189
+index terms REVIEW-FIRST-20261229.md ['-Fixed-Radii-Complexity/README.md) (sharp comparison factor and exact tractability transition). Independen']
+2026-12-30T06:59:10+00:00 end-blake-Representation-Theory-Kelvin-Ren-Thoma-Polynomial-Adaptive-Entropy-Recovery-20261230-README.md 0 2118
+2026-12-30T06:59:11+00:00 end-blake-Theoretical-Computer-Science-CardinalMannSuzukiTamuraZhou-SymISR-OrderPolytopes-TwoMoves-AndExactExtremalDistances-20261230-README.md 0 765
+snapshot journal 9e5edb81b7e4ffb5382e26c7323ea947caa4c9d4 9e5edb81b7e4ffb5382e26c7323ea947caa4c9d4
+snapshot receipts 6923c6a007ced06c223a46aab54a821712c59ce8 6923c6a007ced06c223a46aab54a821712c59ce8
+snapshot trure b89ddf1d5bdcfbe053caf23507e8e0632ba600ac c05e89b797d9c4c6cf0bcadafa1def29be76b9b4
+2026-12-30T06:59:12+00:00 trure-delta.json 0 1359
+change trure ahead 2 4 ['MUB: formalize unique possible scale on actual transported minimal face', 'Merge pull request #48279 from the-omega-institute/alexa/mub-minimal-anchor-scale-20261230']
+diff hits []
+2026-12-30T06:59:13+00:00 end-trure-root.json 0 2880
+2026-12-30T06:59:14+00:00 end-trure-sub-Blueprint.json 0 3515017
+changed subtree Blueprint 54557 0b7f21390955e0ec9891fb3888bc5f13c8f6a20b
+2026-12-30T06:59:16+00:00 end-trure-sub-D5.json 0 2280516
+changed subtree D5 35629 c383d294079a79c5eafdd28acb8438982ff1de02
+2026-12-30T06:59:19+00:00 end-trure-sub-Golden.json 0 2062421
+changed subtree Golden 26079 af1e1d5ed09c0b7fad96f2f4fa4d49d62abfd995
+new inventory trure 124615 added 26082 dropped 0 new hits ['Golden/Frozen/state/D5/S3/Quantum/Algebra/CStarSmaleHigherOrder.lean.json', 'Golden/Frozen/state/D5/S3/Quantum/Algebra/CStarDualMeanValue.lean.json']
+snapshot anaxia 4489536cfd2b861c784489a49f5b81e938f0051b 4489536cfd2b861c784489a49f5b81e938f0051b
+snapshot oma c527ba797e114a2642f9cb3d7a97a64ea0a4c7c3 21c771a84e939791cac771b039872fd8c667e3e8
+2026-12-30T06:59:22+00:00 end-oma-pr-0.json 0 3
+2026-12-30T06:59:26+00:00 end-oma-pr-1.json 0 284
+2026-12-30T06:59:31+00:00 end-oma-pr-2.json 0 154
+complete

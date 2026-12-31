@@ -1,0 +1,4 @@
+inventory 167 Counter({'def': 74, 'theorem': 70, 'private theorem': 17, 'abbrev': 2, 'inductive': 2, 'structure': 1, 'private def': 1})
+public proofs 70 additional explicit declarations 97
+replay all reports 70 dependency frequencies Counter({('propext', 'Classical.choice', 'Quot.sound'): 45, ('propext',): 15, ('propext', 'Quot.sound'): 8, (): 2})
+expanded all reports 167 dependency frequencies Counter({('propext', 'Classical.choice', 'Quot.sound'): 81, (): 52, ('propext',): 21, ('propext', 'Quot.sound'): 13})

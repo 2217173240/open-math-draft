@@ -1,0 +1,210 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,top=25mm,bottom=25mm,left=28mm,right=28mm,headheight=14pt,headsep=7mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\ind}[1]{\mathbf 1_{\{#1\}}}
+\newcommand{\norm}[1]{\lVert #1\rVert_m}
+\newcommand{\D}{\mathcal D}
+\newcommand{\cost}{w}
+\newcommand{\ex}{E}
+\DeclareMathOperator{\sgn}{sgn}
+\setlength{\parindent}{1.35em}
+\setlength{\parskip}{2pt}
+\raggedbottom
+\makeatletter
+\def\ps@note{%
+  \def\@oddhead{\normalfont\small\scshape Hankel determinants of Mahler products\hfil
+    \normalfont\small\thepage}%
+  \let\@evenhead\@oddhead
+  \def\@oddfoot{}\let\@evenfoot\@oddfoot}
+\makeatother
+\pagestyle{note}
+
+\begin{document}
+\thispagestyle{empty}
+\begin{center}
+{\LARGE\bfseries A sharp valuation for Hankel determinants\\[3pt]
+of binary Mahler products\par}
+\medskip
+{\large A proof of Han's Conjecture 2.1\par}
+\end{center}
+\begin{abstract}
+For a family of integer Mahler products we determine the exact power of two
+dividing every unshifted Hankel determinant. Two coefficient congruences
+identify the entries that can contribute to the lowest binary digit.
+Weights on row and column residues give a bound for every permutation
+in the determinant. Exactly one permutation contributes at that bound.
+\end{abstract}
+
+\section{The result and the two coefficient precisions}
+For $\rho\in\Z[x]$ with $\rho(0)=1$, write
+\[
+ G(x)=\prod_{k\ge0}\rho(x^{2^k})=\sum_{d\ge0}g_dx^d,\qquad
+ H_n(G)=\det(g_{i+j})_{0\le i,j<n}.
+\]
+The product is well defined in $\Z[[x]]$. All factors with $2^k>d$ equal
+$1$ modulo $x^{d+1}$, so each coefficient stabilizes. Separating the first
+factor gives $G(x)=\rho(x)G(x^2)$. Write
+$\norm{v}=\min(v\bmod m,(-v)\bmod m)$, taking residues in $[0,m-1]$.
+
+\begin{theorem}[Han {\cite[Conjecture 2.1]{Han}}]\label{thm:main}
+Let $m=2^r\ge4$ and let $t,u\ge1$ be integers. Suppose that $a,c$ are odd
+integers and that, coefficientwise,
+\[
+ \rho(x)\equiv 1+2^{t+u}ax+2^tcx^m\pmod{2^{t+u+1}}.
+\]
+Then $H_n(G)\ne0$ for every $n\ge1$, and
+\[
+ \nu_2(H_n(G))=t(n-1)+u\min\bigl(\norm n,\norm{n-1}\bigr).
+\]
+\end{theorem}
+
+Han's class A8a in Part A of \cite{Han} includes $m=4$, $t=u=1$.
+The larger values of $m$ allow the second term in the valuation to grow.
+We retain different precisions on and off the multiples of $m$.
+
+Let $\D=\{2^k:k\ge0\}$ and put
+\[
+ \cost(0)=0,\qquad \cost(d)=t+u\ind{m\nmid d}\quad(d>0).
+\]
+\begin{lemma}\label{lem:digits}
+For every $d\ge0$ there is an integer $z_d$ such that
+\[
+  g_d=2^{\cost(d)}z_d,\qquad
+  z_d\text{ is odd}\ \Longleftrightarrow\ d=0\ \text{or}\ d\in\D .
+\]
+\end{lemma}
+
+\begin{proof}
+We have $g_0=1$. For $d>0$ divisible by $m$, work modulo $2^{t+1}$.
+Every product of two nonconstant choices vanishes at this precision, as
+$2t\ge t+1$. Thus
+\[
+  G(x)\equiv 1+2^tc\sum_{k\ge0}x^{m2^k}\pmod{2^{t+1}}.
+\]
+Among positive multiples of $m=2^r$, the exponents $m2^k$ are precisely the
+powers of two. Each occurs once, and $c$ is odd.
+
+\newpage
+For $m\nmid d$, use the full precision $2^{t+u+1}$. A nonconstant choice
+from $2^{t+u}ax$ in any factor, together with a nonconstant choice from
+another factor, contributes a multiple of $2^{t+u+t}$. Consequently
+\begin{equation}\label{eq:split}
+ G(x)\equiv\prod_{k\ge0}(1+2^tcx^{m2^k})
+     +2^{t+u}a\sum_{k\ge0}x^{2^k}\pmod{2^{t+u+1}} .
+\end{equation}
+The product on the right has support in the multiples of $m$. The sum
+gives the claimed digit since $a$ is odd. All calculations can be performed
+in each fixed degree on a finite product.
+\end{proof}
+
+\section{The permutation supported on powers of two}
+We use the shifted power-of-two permutation from the proof of
+\cite[Theorem 2.1]{Cigler}. We include an argument for uniqueness that
+compares both a permutation and its inverse.
+
+\begin{lemma}\label{lem:perm}
+For every $N\ge0$ there is exactly one permutation $\pi$ of
+$\{0,\ldots,N\}$ fixing $0$ such that $i+\pi(i)\in\D$ for every $i>0$.
+\end{lemma}
+
+\begin{proof}
+For $N=0$ take the identity. For $N>0$, let $p$ be the smallest power of
+two greater than $N$. Then $N<p\le2N$. Use the reflection $i\mapsto p-i$
+on $[p-N,N]$ and apply induction on $[0,p-N-1]$. The intervals are
+disjoint, the first is nonempty and the second contains zero.
+
+For uniqueness, suppose that $\pi$ and $\tau$ are two such permutations.
+If they differ, choose the largest $i$ at which either their values or
+their inverse values differ. Both inverses have the same required property.
+By passing to inverses if necessary, assume $\pi(i)\ne\tau(i)$. Then
+$i>0$. If $\pi(i)>i$, equality of the inverse values there would give
+$\tau^{-1}(\pi(i))=i$, a contradiction. Likewise $\tau(i)\le i$.
+Thus $i+\pi(i)$ and $i+\tau(i)$ are distinct powers of two in $(i,2i]$,
+which is impossible.
+\end{proof}
+
+\section{Weights on residues}
+Let $s_i=i\bmod m$ and define
+\[
+  L_i=\ind{0<s_i<m/2},\quad U_i=\ind{m/2<s_i},\qquad
+  R_i=t\ind{i>0}+uL_i,\quad C_i=uU_i.
+\]
+Both indicators vanish at $0$ and at the midpoint of the residue interval.
+The relevant inequality for each entry is
+\begin{equation}\label{eq:weight}
+   R_i \le \cost(i+j)+C_j\qquad(i,j\ge0).
+\end{equation}
+When $i=0$ this is immediate, with strict inequality for $j>0$ since
+$t\ge1$. For $i>0$ and $m\mid i+j$, opposite residues give $L_i=U_j$,
+so equality holds. In the remaining case $\cost(i+j)=t+u\ge R_i$.
+
+Equality also holds whenever $i,j>0$ and $i+j\in\D$. Indeed, if
+$m\nmid i+j$, then $i+j$ is a power of two smaller than $m$, hence at
+most $m/2$. Positivity gives $i,j<m/2$, so $L_i=1$ and $U_j=0$.
+This is the second use of the assumption that $m$ is a power of two.
+\newpage
+
+\section{The first nonzero digit of the determinant}
+Set $N=n-1$, $s=N\bmod m$ and
+\[
+   D_N=\min(s,m-1-s).
+\]
+On each complete period the contributions of $L_i$ and $U_i$ cancel.
+In the remaining residues $0,\ldots,s$, the cumulative difference increases
+by one at $1,\ldots,m/2-1$, stays constant at $m/2$, and decreases by
+one at $m/2+1,\ldots,m-1$. Hence
+\begin{equation}\label{eq:total}
+ \sum_{i=0}^N(R_i-C_i)=tN+uD_N=:\ex .
+\end{equation}
+Also $D_N=\min(\norm N,\norm{N+1})$. For $s<m-1$ this follows by
+taking the minimum of $s,m-s,s+1,m-s-1$. At $s=m-1$ both sides are zero.
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+For a permutation $\sigma$ of $\{0,\ldots,N\}$, set
+\[
+   S(\sigma)=\sum_{i=0}^N\cost(i+\sigma(i)).
+\]
+Sum \eqref{eq:weight} with $j=\sigma(i)$. Each column occurs once, so
+\eqref{eq:total} yields $S(\sigma)\ge\ex$. The inequality is strict
+if $\sigma(0)\ne0$. By Lemma~\ref{lem:digits}, the Leibniz expansion is
+\[
+ H_n(G)=2^\ex\sum_\sigma \sgn(\sigma)\,
+        2^{S(\sigma)-\ex}\prod_{i=0}^N z_{i+\sigma(i)} .
+\]
+Every summand inside the sum is an integer. For such a summand to be odd,
+$\sigma$ must fix zero and all its positive index sums must be powers of
+two. By Lemma~\ref{lem:perm}, the only candidate is $\pi$. Conversely,
+equality holds in \eqref{eq:weight} at $(0,0)$ and at each positive pair
+$(i,\pi(i))$. Hence $S(\pi)=\ex$, and all factors $z_{i+\pi(i)}$ are odd.
+The sum is therefore odd, proving both assertions.
+\end{proof}
+
+\paragraph{Stability.}
+Any change to $\rho$ by $2^{t+u+1}\tau$, with $\tau\in x\Z[x]$ of
+arbitrary degree, preserves the parity of every $z_d$ in Lemma~\ref{lem:digits}.
+The same proof gives $H_n(G)\equiv 2^\ex\pmod{2^{\ex+1}}$ throughout the
+congruence class, even when $\ex$ exceeds the initial precision.
+
+\paragraph{Example.}
+For $m=8$ and $n=12$, the reflection intervals are $[5,11]$, $[4,4]$
+and $[1,3]$ with respective index sums $16$, $8$ and $4$. Exactly three
+positive rows incur the additional $u$, giving $\nu_2(H_{12})=11t+3u$.
+
+\paragraph{Formal verification.}
+The Lean 4 file \texttt{Solution\_Full.lean} proves the odd factorization
+in \texttt{HanA1.hankel\_odd\_part} and Theorem~\ref{thm:main} in
+\texttt{HanA1.han\_conjecture\_A1}.
+
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{Cigler} J. Cigler, \emph{A curious class of Hankel determinants},
+arXiv:1803.05164v2 (2018).
+\bibitem{Han} G.-N. Han, \emph{Nonvanishing of the Hankel determinants of
+Mahler products}, arXiv:2612.42464v1 (2026).
+\end{thebibliography}
+\end{document}

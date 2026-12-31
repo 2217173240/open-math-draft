@@ -1,0 +1,976 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Distinct sums with repeated shifts}
+\fancyhead[R]{\small Cyclic groups}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\allowdisplaybreaks[2]
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{claim}[theorem]{Claim}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\E}{\mathbb E}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\wt}{\operatorname{wt}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\codeg}{\operatorname{codeg}}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\mass}{\operatorname{mass}}
+\title{\bfseries Distinct sums with repeated shifts\\ in dense cyclic groups}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\vspace{-3.5em}
+\begin{abstract}
+We give a proof of the unrestricted-output conjecture of Lu, Wang and Zhang.
+For a linear number of unused outputs we create strict slack in every output
+load by trading weights on rectangles. When few outputs are unused we can
+prescribe their complement subject to the sum condition. In that case a
+four-edge transfer balances the weights, and switches on directed column
+differences absorb a small remainder. In both cases, a separate rounding
+argument handles shifts of linear multiplicity by partitioning the graph
+of a few translations into bounded pieces.
+\end{abstract}
+
+\section{Statement and strategy}
+
+Write $G=\Z/n\Z$ additively. In a sequence $X=(x_i)_{i\in I}$ the
+\emph{rows} are the occurrences $i$, and $A=\supp X=\{x_i:i\in I\}$.
+For a set or sequence $B$ let $\sigma(B)$ be its sum in $G$, counting
+occurrences for a sequence.
+
+\begin{theorem}\label{main}
+For every $\eps>0$ there is $n_0(\eps)$ such that the following holds for
+$n\ge n_0(\eps)$ and $1\le k<n$. If $|I|=k$, $|A|\ge(1/2+\eps)n$
+and $Y\subseteq G$ has size $k$, there is a bijection $i\mapsto y_i$
+from $I$ to $Y$ such that the elements $x_i+y_i$ are pairwise distinct.
+\end{theorem}
+
+This is Conjecture~8.13 of Lu, Wang and Zhang~\cite{LWZ}. Their
+prescribed-output corollary has a higher uniform support threshold.
+The distinct-row case also follows from the theorem of M\"uyesser
+and Pokrovskiy~\cite{MP} on large subsquares. Hou, Hu and Wang~\cite{HHW}
+and Di and Peng~\cite{DP} allow arbitrary repetitions when the columns
+are consecutive. We use none of these conclusions as a hypothesis.
+
+For $4\mid n$ the constant cannot be lowered. Take $k=n/2$ and use the
+even residues once each as rows and as columns. All sums are even, so
+distinct sums would exhaust the even residues. Their sum is $n/2$ in $G$,
+whereas the rows and columns together sum to zero.
+
+A \emph{cell} $(i,y)$ gives the triple $(i,y,x_i+y)$ of a row, a column
+and an output. These are separate vertex classes. We often write the
+row label in a triple, using a fixed representative occurrence of that
+label when needed. For allowed outputs $Z\subseteq G$ we keep just
+the triples with $x_i+y\in Z$. A matching consists of triples with no
+common vertices. A fractional matching gives the triples nonnegative
+weights such that the load at every vertex (the sum of incident weights)
+is at most one. We call three equally sized collections of rows, columns
+and outputs \emph{balanced}, and their charge is the row sum plus the
+column sum minus the output sum. They have size $t$ if each has $t$
+vertices. A perfect matching on them forces zero charge.
+
+We shall prove three ingredients.
+\begin{itemize}
+\item A positive fractional matching with weights comparable to $1/n$
+and all row and column loads one gives a matching missing $o(n)$ rows.
+Repeated shifts require special care in this step.
+\item If $n-k$ is at least a fixed positive multiple of $n$, we can
+reserve a few outputs and some disjoint cells. The fractional matching
+on the remaining instance has room to spare at every available output.
+The reserved cells and outputs handle all remaining rows and columns.
+\item For $k$ close to $n$ we choose a $k$-set $Z$ with the right sum.
+We build a small balanced zero-charge collection that can absorb
+any sufficiently small balanced zero-charge remainder. We also find
+a perfect fractional matching after removing this collection.
+\end{itemize}
+Throughout, constants in asymptotic notation can depend on the fixed
+positive density margins. We restrict to $0<\eps<1/4$ by decreasing it
+if necessary. All asymptotic statements are as $n$ tends to infinity.
+
+\section{Rounding when some shifts repeat many times}
+
+We give a finite estimate for rounding, in the spirit of
+Kahn~\cite{Kahn}. For a pair of distinct
+vertices its weighted codegree is the sum of weights of edges containing
+both vertices.
+
+\begin{lemma}\label{nibble}
+In a sequence of $3$-uniform hypergraphs on $O(n)$ vertices with fractional
+matchings of weights $M$ and maximum weighted codegrees $o(1)$, there
+are matchings of size at least $M-o(n)$.
+\end{lemma}
+\begin{proof}
+Fix $0<p<1/6$ and write $q=1-p$. In one round, activate each edge $e$
+independently with probability $p w_e$, where $w$ is the current
+fractional matching. Take the activated edges that meet no other
+activated edge. Their expected number is at least $p(1-3p)M$ by a union
+bound at the three vertices. Delete all vertices touched by activations.
+A given vertex $v$ survives with probability $b_v\ge q$. Independently of
+all other coins, retain it with probability $q/b_v$ if it survives,
+giving final probability $q$. We may further require each accepted
+edge to have all three vertex retention coins successful.
+
+For the rest of this proof count an edge only when it is the sole
+active trial meeting its vertices, treating a failed vertex retention
+coin as an active trial. The probability of this event is at least
+$p w_e$ times the probability all three vertices survive, since
+the latter probability includes the extra factor $1-pw_e$.
+Let $\delta$ be the current maximum weighted codegree. For any fixed
+set $B$ of at most five vertices the probability they all survive is
+\[
+ q^{|B|}\prod_{e:\,|e\cap B|\ge2}
+ (1-pw_e)^{1-|e\cap B|}=q^{|B|}(1+O(\delta)).
+\]
+Indeed, the product divides out repeated factors in the individual
+survival probabilities. The sum of weights in it is at most
+$\binom{5}{2}\delta$. In particular the probability is at least $q^{|B|}$.
+For an explicit upper bound, the probability that a set of $j$ vertices
+survives is at most $q^j+j^2\delta$. When adding one vertex to a set of
+$j$ vertices, the shared activation trials have total probability at
+most $j\delta$ by the codegree condition. The new survival probability,
+multiplied by the probability that none of the shared trials fires,
+equals the old survival probability times $q$. The new probability
+therefore exceeds that product by at most $j\delta$, proving the bound
+by induction. The expected number accepted is at least $p q^3 M$.
+
+On surviving edges use weights $w_e/q^2$, of expected total at least
+$qM$. Let $I_B$ indicate survival of $B$. For each vertex $v$, put
+\[
+ H_v=\sum_{e\ni v}w_e(I_e-q^2 I_{\{v\}}).
+\]
+For incident edges $e,f$ meeting only at $v$, the expected product of
+the two parenthesized terms is at most
+$q^5+25\delta-2q^2 q^3+q^4 q=25\delta$. For each $e$, incident edges
+sharing a second vertex with it, including $e$ itself, have total
+weight at most $2\delta$. The product in this case is at most one.
+Thus $\E H_v^2\le27\delta$. If $\delta\le r^2$ with $r>0$, the excess
+$E_v$ of the new load above one, truncated at zero, satisfies
+$r E_v\le4(r^2+H_v^2)$ since $q\ge1/2$. Hence $\E E_v\le112r$.
+Multiply each new edge weight by
+$\max(0,1-\sum_{v\in e}E_v)$. At a vertex of load $d>1$ the resulting
+load is at most $d\max(0,2-d)\le1$. Each load before this trimming is
+at most four, so the payment is at most $4\sum_v E_v$. The new maximum
+codegree is at most $4\delta$.
+
+With initial codegree $\delta_0$ choose $4^T\delta_0\le r^2$. The
+matchings in successive rounds are disjoint. On the original $N$
+vertices the expected residual weight in a round is at least $q$ times
+the current weight minus $448rN$, conditionally on the preceding rounds.
+Induction gives a matching of size at least
+\[
+               q^3(1-q^T)M-448TrN.
+\]
+Indeed the coefficient at $T+1$ is $pq^3$ plus $q$ times that at $T$,
+and each coefficient is at most one. Choose $p$ small, then $T$ large,
+then $r$ small at the desired accuracy. The codegree condition holds
+eventually. Since $M\le N=O(n)$ this proves the assertion.
+\end{proof}
+
+\begin{lemma}\label{round}
+Suppose $|I|=|Y|=K$, $A=\supp X$, and $Z\subseteq G$. For fixed
+$c,C,\gamma>0$ suppose all allowed cells have weights in $[c/n,C/n]$
+forming a fractional matching with row and column loads one. Suppose
+also that
+\[
+ |A|+|Y|\ge (1+\gamma)n,\qquad |A|+|Z|\ge (1+\gamma)n .
+\]
+Then there is a matching of size $K-o(n)$, uniformly over these instances.
+\end{lemma}
+\begin{proof}
+Order the distinct shifts by decreasing multiplicity $m_1,m_2,\ldots$
+and append zeros. We first separate the very frequent shifts from
+the shifts of small multiplicity.
+
+\paragraph{Bounded pieces.}
+Fix an integer $t\ge2$, write $v_1,\ldots,v_t$ for the first $t$
+shifts and put $q=t^2$. We can partition the bipartite vertex set
+of columns and outputs into pieces of size at most $S(t)$, independent
+of $n$, so that at most $2n/t$ edges of these translations cross pieces.
+Here we count an edge $y,z=y+v_j$ just once, before accounting for
+multiplicity.
+
+To prove this, partition $G$ itself and place both copies of a label
+in its part when present. Choose $R$ with
+$(1+1/q)^R>(2R+1)^t$. Starting with the remaining labels $U$
+and any $a\in U$, put
+\[
+ C_r=U\cap\left\{a+\sum_{j=1}^t b_jv_j:
+                   b_j\in\mathbb Z,\ |b_j|\le r\right\}.
+\]
+For some $0\le r<R$ we have $q|C_{r+1}|\le(q+1)|C_r|$.
+Otherwise growth from $|C_0|=1$ contradicts $|C_R|\le(2R+1)^t$.
+Take $C_{r+1}$ as a part and mark $C_{r+1}\setminus C_r$.
+At most $|C_{r+1}|/q$ labels are marked. A label in $C_r$ has all
+its neighbours in $U$ under the shifts $\pm v_j$ in this part.
+Delete the part and repeat. Every crossing edge touches a marked
+label in the earlier of its two parts. At most $n/q$ labels are
+marked, each incident with at most $2t$ edges counting both copies.
+This proves the claim with $S(t)=2(2R+1)^t$.
+
+\paragraph{Choosing the cutoffs.}
+For any integer $h\ge2$ start with $t_0=h$ and put
+$t_{i+1}=t_i+1+hS(t_i)$ for $0\le i<h$. Write $N(h)=t_h$.
+Take $h=h(n)$ tending to infinity so slowly that $hN(h)^2\le n$.
+This is possible since every fixed $h$ eventually qualifies.
+One of the $h$ disjoint bands $t_i<j\le t_{i+1}$ has total
+multiplicity at most $n/h$. Take $t=t_i$ and $L=t_{i+1}$ for this
+band. Call the first $t$ shifts heavy, set aside the band, and call
+the shifts beyond $L$ light. Then $t\ge h$, $L=o(n)$, $tS(t)=o(n)$,
+and the maximum light multiplicity $b$ satisfies
+\[
+        b S(t)\le n S(t)/L\le n/h=o(n).
+\]
+In particular the graph on the first $t$ shifts above is well defined
+for large $n$, since there are at least $\gamma n$ distinct shifts.
+
+\paragraph{Rounding the heavy rows.}
+For each edge $yz$ of the translation graph aggregate the weights of the
+heavy rows inducing it. The aggregate array has vertex loads at most one.
+Discard the crossing edges, losing total weight $o(n)$. Within each
+piece take a random bipartite matching with these edge probabilities,
+independently in different pieces. For completeness, any substochastic
+rectangular array $D$ is a convex combination of incidence arrays of
+matchings. With row sums $r$ and column sums $s$, the block matrix
+\[
+ \begin{pmatrix}D&\operatorname{diag}(1-r)\\
+ \operatorname{diag}(1-s)&D^{\mathsf T}\end{pmatrix}
+\]
+is doubly stochastic. Its positive support has a perfect matching by
+Hall's criterion, since each set of rows sends its mass into its
+neighbours. Subtract the minimum entry on such a matching times its
+permutation matrix and renormalize if necessary. Each step removes a
+positive entry, which proves the assertion on restricting to the
+original block. Here and below Hall's criterion follows by taking a
+maximum matching and following alternating paths from an unmatched
+left vertex. In the absence of an augmenting path the reachable left
+vertices outnumber their neighbours.
+
+Write $p_v$ for the probability that a column or output $v$ is unused.
+Here $L$ is the upper endpoint of the discarded band.
+Every column has at least $|A|+|Z|-n-L$ distinct incident light
+shifts and every output at least $|A|+|Y|-n-L$. Consequently
+$p_v\ge c\gamma/2$ for large $n$, since the light load was available
+even before the crossing edges were removed.
+
+Let $N_j$ count the chosen edges of shift $j\le t$. The expectation
+losses $m_j-\E N_j$ are nonnegative with sum $o(n)$. The contribution
+to $N_j$ from a piece is at most $S(t)$, so
+$\Var(N_j)\le S(t)\E N_j$. Thus
+\[
+ \E\sum_{j\le t}|N_j-m_j|\le o(n)+\sqrt{t S(t)n}=o(n).
+\]
+Excess edges can eventually be dropped and the others assigned to
+distinct occurrences of their shift.
+
+\paragraph{Reweighting the light rows.}
+Discard light cells with both endpoints in the same piece. The total
+weight discarded is at most $n S(t)bC/n=o(n)$, by counting ordered
+column-output pairs. Give each remaining cell $e=(i,y,z)$ weight
+\[
+ W_e=\frac{w_e\one_{\{y,z\ \mathrm{unused}\}}}{p_y p_z}.
+\]
+Independence between pieces gives $\E W_e=w_e$. For a row the expected
+load is at most one and the variance is $O(S(t)/n)$. In fact its cells
+form a matching between columns and outputs, so each summand is
+$O(1/n)$ and shares a piece with at most $2 S(t)$ summands. For a
+column or output $v$, condition on its being unused. Its expected load
+is at most one, since the original light load there was at most $p_v$.
+Contributions from different other pieces are independent and each is
+$O(b S(t)/n)$, by the multiplicity bound. Their total conditional
+variance is therefore $O(b S(t)/n)$. The load is zero when $v$ was used.
+
+Again the expected total excess over one is $o(n)$. The untrimmed loads
+are bounded by $4/(c\gamma)^2$, so the multiplicative trimming in
+Lemma~\ref{nibble} loses at most that constant times the total excess.
+The expected remaining light weight is at least
+the number of light rows minus $o(n)$. All codegrees are $O((1+b)/n)$,
+since a pair containing a row determines at most one cell and a
+column-output pair determines at most $b$ light cells. Combining the
+expectations for both kinds of rows gives an outcome for which the
+retained heavy count plus the trimmed light weight is at least
+$K-o(n)$. Dropping excess heavy edges leaves all light edges of positive
+weight available. Lemma~\ref{nibble} now gives the required matching. All the bounds
+are uniform over the instances in the statement.
+\end{proof}
+
+\paragraph{Removing the lower weight bound.}
+For rounding alone it suffices that the weights lie in $[0,C/n]$
+and that all row and column loads are one. The two intersection
+hypotheses can also be dropped. Indeed, fix an auxiliary $0<\zeta<1$.
+Multiply only the heavy bipartite array by $1-\zeta$ before taking
+matching marginals. Every endpoint now has unused probability at
+least $\zeta$, and its original light load is still at most that
+probability. The expected heavy loss increases by at most $\zeta n$.
+If fewer than $t$ shifts occur, pad the list of generators with zeros.
+The preceding estimates then give loss at most $\zeta n+o_\zeta(n)$.
+First taking $n$ large for fixed $\zeta$, and then letting $\zeta$
+decrease, gives the same uniform conclusion.
+
+\section{A linear number of unused outputs}
+
+\begin{lemma}\label{slack}
+Fix $\eta,\delta>0$. Suppose $|I|=|Y|=K\le(1-\delta)n$,
+$|A|\ge(1/2+\eta)n$. There is $\alpha>0$ depending only on
+$\eta,\delta$ such that for every $F\subseteq G$ with $|F|\le\alpha n$
+there is a fractional matching on $I,Y,G\setminus F$ with all row and
+column loads one and weights between $c/n$ and $C/n$ on all allowed
+cells, for some $c,C>0$ depending only on $\eta,\delta$.
+\end{lemma}
+\begin{proof}
+Begin with weight $1/K$ on every cell, allowing all outputs. Let
+\[
+ \ell_z=K^{-1}\sum_i\one_{\{z-x_i\in Y\}},\qquad D_z=1-\ell_z .
+\]
+Then $2\eta\le\ell_z\le1$ since $|A\cap(z-Y)|\ge2\eta n$.
+As $\sum_zD_z=n-K$ and the $n-K$ outputs missing from each row
+have total slack at most $(1-2\eta)(n-K)$, each row satisfies
+\[
+ \sum_{y\in Y}D_{x_i+y}\ge 2\eta(n-K).
+\]
+For every $y\in Y$ we also have
+\[
+ \sum_{a\in A}D_{a+y}
+ =K^{-1}\sum_{h\notin Y}\sum_i\one_{\{x_i+h-y\in A\}}
+ \ge K^{-1}(n-K)(2|A|-n)\ge2\eta(n-K).
+\]
+The inner sum includes at least one copy of each element of
+$A\cap(A+y-h)$. Put $\lambda=\eta\delta$ and call an output safe
+if $D_z\ge\lambda$. Each row has at least $\lambda n$ safe columns,
+and each column has at least $\lambda n$ safe representative rows,
+where one representative is fixed for each shift in $A$.
+
+For a cell $(i,y)$ a rectangle trade with $(j,v)$ subtracts the
+same amount at $(i,y),(j,v)$ and adds it at $(i,v),(j,y)$.
+It preserves row and column loads. For every cell whose output is
+not safe, trade a total $\theta/K$, distributed uniformly among
+partners $(j,v)$ with $j$ representative and both crossed outputs
+safe. There are at least $\lambda^2n^2$ partners. Perform all trades
+additively using the initial array. The total traded is at most
+$\theta K$. Each cell loses at most $\theta/K$ as a source and at
+most $\theta K/(\lambda^2 n^2)$ as a partner. Its gain is at most
+$2\theta/(\lambda^2 n)$, since the source must lie in its row or
+column and a prescribed crossed cell fixes at least one partner
+coordinate. The gain at any output is at most $2\theta K/(\lambda^2n)$,
+because for a fixed source each crossed output is obtained from at
+most $n$ partners. This uses distinct representative labels for $j$.
+
+For example $\theta=\lambda^3/16$ keeps all weights in $[1/(2K),2/K]$
+and safe loads at most $1-\lambda/2$. An initially unsafe output
+receives no additions and loses at least $\theta\ell_z$ as source.
+Hence all output loads are at most $1-\tau$ for
+$\tau=\min(\lambda/2,2\eta\theta)>0$.
+
+For each cell with output in $F$, trade its entire new weight, uniformly
+among representative partners for which the other three outputs avoid
+$F$. At least $|A|K-3n|F|\ge n^2/8$ partners are available for small
+$\alpha$. The total traded is at most $|F|$. Each allowed cell loses
+at most $8|F|/n^2$ as partner. It gains at most $16/n$ by the unit
+row and column loads, and any output gains at most $16|F|/n$ by the
+same counting as above. Taking $\alpha\le\min(1/48,\tau/32)$ keeps
+allowed weights in $[1/(4n),20/n]$ and every output load at most one.
+All forbidden cells now have weight zero.
+\end{proof}
+
+\begin{lemma}\label{manyholes}
+For each fixed $\delta>0$, Theorem~\ref{main} holds when
+$n-k\ge\delta n$.
+\end{lemma}
+\begin{proof}
+Apply Lemma~\ref{slack} with $\eta=\eps/2$ to fix an allowance $\alpha$,
+decreased so that $\alpha<\eps/4$. We describe how to reserve a matching
+$M_0$ and a set $R$ of outputs disjoint from its outputs, with
+$|R|+|M_0|\le\alpha n$. For every $x,y\in G$ we want linearly many
+edges $(a,b,a+b)$ in $M_0$ for which
+\[
+              x+b,\quad a+y\quad\text{are distinct elements of }R.
+ \tag{1}\label{free}
+\]
+Such an edge can be split to incorporate a new row with label $x$
+and a new column $y$.
+
+Choose a small fixed $p<\alpha/4$ and include each output independently
+in $R$ with probability $p$. For each $x,y$, among the $|A|k$ pairs
+$(a,b)\in A\times Y$ all but at most $3n$ have
+$a+b,x+b,a+y$ distinct. The expected number satisfying
+\eqref{free} and $a+b\notin R$ is at least
+$p^2(1-p)(|A|k-3n)$. With positive probability simultaneously
+$|R|\le2pn$ and the number for every $x,y$ is at least $\rho n^2$
+for some $\rho>0$ depending only on $p$.
+
+Here is an elementary concentration justification used also below.
+A function of $m$ independent variables changing by at most $B$ per
+coordinate has either tail at distance $u$ from its mean bounded
+by $\exp(-u^2/(2mB^2))$. Indeed, expose coordinates in turn and take
+the successive differences of conditional expectations. Each has
+conditional mean zero and absolute value at most $B$. By convexity
+its conditional exponential moment at $s$ is at most
+$\cosh(sB)\le\exp(s^2B^2/2)$. Multiply these bounds successively and
+use Markov's inequality with $s=u/(mB^2)$, also for the negative tail.
+In the count above $m=n$ and $B=3n$, so a union bound suffices.
+
+Fix such an $R$. Sample $\lfloor h n\rfloor$ independent uniform pairs
+from $A\times Y$, where $0<h<\min(\rho/48,\alpha/4)$. For every $x,y$, at least $\rho h n/2$ of the
+sampled pairs meet the requirements above, simultaneously with
+probability tending to one by the same tail bound. Two samples agree
+in their row, column or output with probability at most $6/n$.
+The expected number of conflicting pairs of samples is at most
+$3h^2 n$. With probability at least $1/2$ it is at most $6h^2 n$.
+Discard all samples involved in a conflict and all whose output is
+in $R$. The remaining cells, using representative rows, form $M_0$
+and still give at least $\rho h n/4$ choices for each $x,y$.
+
+Delete $M_0$'s rows and columns and forbid its outputs together with
+$R$. The support drops by at most $|M_0|$. Lemmas~\ref{slack} and
+\ref{round} apply, since both intersections in Lemma~\ref{round}
+have linear margins. We obtain a matching leaving $o(n)$ rows and as
+many columns. Pair these arbitrarily. For each pair split one unused
+edge of $M_0$ as in \eqref{free}. Each output already used in $R$
+rules out at most two choices for the current pair, by distinctness
+of the $a$'s and of the $b$'s. After $j$ splits at most $j+4j$ choices are lost to used edges or
+used outputs, so the splitting can be completed greedily. Keep all unsplit edges of $M_0$.
+\end{proof}
+
+\section{Balancing weights when both sets are nearly full}
+
+\begin{lemma}\label{densefrac}
+For each $\eta>0$ there is a constant $\nu>0$ such that if
+$|I|=|Y|=|Z|=K\ge(1-\nu)n$ and $|A|\ge(1/2+\eta)n$, then the
+allowed cells admit a perfect fractional matching with all weights
+in $[c/n,C/n]$ for positive constants depending only on $\eta$.
+\end{lemma}
+\begin{proof}
+Write $s=n-K$. First give each allowed cell weight $1/K$.
+All loads are at most one, all row loads are at least $1-s/K$,
+and the sum of the deficits in each part is the same number, at
+most $s$. A column or output can have a large individual deficit
+because of repetitions. Spread the \emph{original} deficit of each
+column equally over its incident representative rows, and do the
+same independently for every output. There are at least $|A|-s$
+choices for each spread. For every row the combined addition is
+$O(s/n)$, and the addition to any column from the output spreads
+is $O(s/n)$, since for a given column and output there is at most one
+representative. The reverse estimate is the same. Consequently all
+loads are $1+O(\nu)$ and each allowed weight lies between $1/K$
+and $O(1/n)$. Normalize every row by its load. Column and output
+loads remain $1+O(\nu)$ and sum to $K$ separately. All allowed weights
+are at least $1/(2n)$ if $\nu$ is sufficiently small.
+
+We now construct a signed correction for the columns. Let
+$\sum_{u\in Y}g(u)=0$ and $\|g\|_\infty\le D$. Extend $g$ by zero
+to $G$. For $h:G\to\mathbb R$ put
+\[
+ T_d=\{u\in Y:u+d\in Y\},\qquad c_d(h)=
+       |T_d|^{-1}\sum_{u\in T_d}h(u).
+\]
+We take $\nu\le\min(1/16,\eta/2000)$, so $|T_d|\ge n-2s>0$.
+Define the linear operator
+\[
+ Qh(x)=K^{-1}\left(\sum_{v\in Y}c_{v-x}(h)-
+                              \sum_{v\in Y}c_{x-v}(h)\right).
+\]
+Extending both sums to $G$ would make them equal. Thus
+$\|Qh\|_\infty\le (2s/K)\|h\|_\infty\le\|h\|_\infty/2$.
+Also $\sum_{x\in Y}Qh(x)=0$ by interchanging the indices.
+Consequently $I-Q$ is injective and hence surjective on the
+finite-dimensional space $\mathbb R^G$. Solve $(I-Q)h=g$. We have
+$\|h\|_\infty\le2D$ and $\sum_{x\in Y}h(x)=0$.
+For $u,v\in Y$ put
+\[
+ P(u,v)=\frac{h(u)-c_{v-u}(h)}K .
+\]
+Then $|P(u,v)|\le4D/K$ and
+\[
+ \sum_{v\in Y}(P(u,v)-P(v,u))=g(u),\qquad
+ \sum_{u\in T_d}P(u,u+d)=0.
+\]
+The first identity follows from $(I-Q)h=g$ and the second from the
+definition of $c_d$.
+
+For $u,t\in T_d$ let
+\[
+ W_d(u,t)=\{w:w,w+d\in Z,\ w-u,w-t\in A\}.
+\]
+This set is symmetric in $u,t$ and has size at least
+$2|A|-n-2s\ge\eta n$. Define, for $u\in T_d$,
+\[
+ N_d(u,w)=\frac1{|T_d|}\sum_{t\in T_d}
+ \frac{\one_{\{w\in W_d(u,t)\}}}{|W_d(u,t)|}
+ \big(P(u,u+d)-P(t,t+d)\big)
+\]
+and set it to zero for $u\notin T_d$. For fixed $w$ its sum in $u$
+is zero by skew symmetry. For $u\in T_d$ its sum in $w$ is $P(u,u+d)$
+by the zero sum for that difference. In all cases
+$|N_d(u,w)|\le8D/(K\eta n)$.
+
+In the representative row of label $z-y$ put the following signed
+change at column $y$ and output $z$:
+\[
+ B(y,z)=\sum_{d\in G}\big(N_d(y,z)-N_d(y-d,z-d)\big).
+\]
+Every nonzero term requires $y\in Y$, $z\in Z$, and $z-y\in A$.
+On a fixed row $a$ set $z=a+y$ and sum over $y$. Translation gives
+cancellation for each $d$. At a fixed output $z$ both sums in $y$
+vanish separately. At a fixed column $y\in Y$ summing in $z$ leaves
+the outgoing sum of $P$ minus its incoming sum, precisely $g(y)$.
+The cost in each cell is at most $16nD/(K\eta n)<18D/(\eta n)$
+when $D>0$ and is zero for $D=0$.
+
+Correct columns first. Interchanging columns and outputs and negating
+the shifts gives the same construction for the outputs, preserving the
+columns. For clarity, before row normalization the row loads lie in
+$[1-2\nu,1+4\nu]$ and the other loads in $[1,1+2\nu]$, since each
+spread has at least $n/2$ choices and each part has total deficit at
+most $s$. Hence each correction can take $D=8\nu$. Together they cost
+at most $288\nu/(\eta n)<1/(4n)$ per cell, proving the assertion.
+\end{proof}
+
+\section{Absorbing a balanced zero-charge remainder}
+
+A collection $B$ \emph{absorbs} a disjoint collection $S$ if there
+are perfect matchings on $B$ and on $B\cup S$. In the next lemma
+all collections consist of actual vertices, so disjointness in
+the row class means disjointness of occurrences.
+
+\begin{lemma}\label{absorb}
+Fix $\eta>0$. There is $\nu_0>0$ such that, given any $\alpha>0$,
+there is $\xi>0$ with the following property for all sufficiently
+large $n$. If $|A|\ge(1/2+\eta)n$ and
+$|Y|,|Z|\ge(1-\nu_0)n$, then there is a balanced collection $B$ of
+size at most $\alpha n$ that absorbs every balanced zero-charge
+collection $S$ of size at most $\xi n$ disjoint from $B$.
+\end{lemma}
+
+Our proof uses the idea of reflected partner edges and two matching
+templates from Lu, Wang and Zhang~\cite{LWZ}, related to distributive
+absorption~\cite{Mont,GKKO,MP}. We give the details because one class
+here may have density just above half, the sizes may differ, and the
+rows to be absorbed can repeat. The basic operation pairs opposite
+directed differences of columns. It needs only a two-set intersection
+in the sparse class.
+
+\subsection{An absorber for known vertices}\label{private}
+We first describe a construction with fresh auxiliary vertices for a
+given balanced zero-charge $S$ of size $t$. Call its two matchings
+the baseline and the augmented matching. Only the latter covers $S$.
+We will also keep track of the small groups of choices used in the
+construction. All auxiliary rows come from fixed representatives in
+$A$. When choosing them we may avoid all labels of rows in $S$.
+
+\paragraph{The initial choices.}
+Group $S$ arbitrarily into $t$ triples $(x,y,z)$ of one vertex of each
+class. None is required to be an edge. For each choose $a,b\in A$ and
+$u\in G$, and set
+\[
+  p=x+u,\quad q=a+y,\quad v=z-b,\quad c=p-a,\quad e=q-b .
+\]
+Require $p,q\in Z$ and $u,v,c,e\in Y$. Use the following edges:
+\[
+\begin{array}{ll}
+ \text{baseline}&(a,c,p),\ (b,e,q),\\[2pt]
+ \text{augmented}&(x,u,p),\ (a,y,q),\ (b,v,z).
+\end{array}
+\]
+We must still cover $u,v$ on the baseline side and $c,e$ on the
+augmented side. Record the two directed column pairs
+$u\to c$ and $v\to e$. A pair means that its tail needs baseline
+coverage and its head augmented coverage. Their differences sum to
+\[
+                  (c-u)+(e-v)=x+y-z.
+\]
+Thus the list of $2t$ differences $d_1,\dots,d_{2t}$ has sum zero.
+
+\paragraph{Cancellation by triangles.}
+Let $D_0=0$ and $D_i=\sum_{j\le i}d_j$. For each $i$ choose a fresh
+translate of the following closed directed walk in $Y$:
+\[
+        h\longrightarrow h-d_i\longrightarrow
+        h-D_i\longrightarrow h.
+\]
+Its differences are $-d_i,-D_{i-1},D_i$. Omit loops, identifying the
+two coincident consecutive vertices. The initial pairs have distinct
+endpoints, so $d_i\ne0$. Each walk now uses two or three vertices,
+each with one incoming and one outgoing pair. Its vertices therefore
+need coverage in both matchings. Pair the initial difference $d_i$
+with the walk's $-d_i$, and pair $D_i$ with the next walk's $-D_i$
+whenever $D_i\ne0$. The two boundary differences are zero.
+All pairs have now been grouped in twos with opposite differences.
+Each group uses four distinct columns, because it joins an initial
+pair to a fresh walk or joins two different walks.
+
+\paragraph{A switch.}
+Given $r\to r+d$ and $s+d\to s$, choose $w$ with
+$w,w+d\in Z$ and $f=w-r,\ g=w-s$ in $A$. Use
+\[
+\begin{array}{ll}
+ \text{baseline}&(f,r,w),\ (g,s+d,w+d),\\[2pt]
+ \text{augmented}&(f,r+d,w+d),\ (g,s,w).
+\end{array}
+\]
+This supplies exactly the prescribed coverages. Only the two rows
+and two outputs are new at this stage. The number of switches is at
+most $4t$, as there are at most $8t$ directed pairs in total.
+The baseline is a perfect matching on the auxiliary vertices, of
+size at most $10t$. The augmented matching covers these and $S$.
+
+\paragraph{Availability of the choices.}
+We give precise robustness details for later use. One may replace $A$
+by any $A_*\subseteq A$ of size at least $(1/2+\eta/2)n$, and $Y,Z$
+by $Y_*,Z_*$ each missing at most $\eta n/100$ elements of $G$.
+For the initial choices one can additionally require that no two
+of the four new columns are negatives of each other and none is its
+own negative. Impose the same restrictions within each translated
+walk. For sufficiently large $n$ there is a constant $\kappa>0$
+depending only on $\eta$ such that each step is possible even after
+forbidding any $\kappa n$ additional vertices per class. At a switch
+only the new vertices have to avoid the forbidden sets.
+
+Indeed, for the initial choices take $a,b$ independently and uniformly
+in $A_*$ and $u$ independently and uniformly in $G$. Each new label
+has point probabilities at most $1/|A_*|$ since we can expose all variables except
+one having coefficient $1$ or $-1$. In particular for $e=a+y-b$ one
+may first condition on $b$. A union bound over two rows, four columns
+and two outputs bounds membership and avoidance failures by
+$16\kappa+12\eta/100$, which is bounded away from one for small
+$\kappa$. The equalities to exclude between the new labels in a
+class, and the equalities of columns up to sign, each have probability
+$O(1/n)$. To check this, use
+\[
+              (u,\ v,\ c,\ e)=(u,\ z-b,\ x+u-a,\ a+y-b).
+\]
+Each forbidden equation involves some independent variable with
+coefficient $\pm1$ or $\pm2$, including in $u=c$ and $v=e$.
+Multiplication by two on $G$ has fibres of size at most two.
+The same argument gives the walk assertion by varying $h$. At a
+switch there are at least
+$2|A_*|-n-2|G\setminus Z_*|$ possible values of $w$ before avoiding
+the additional vertices. Each forbidden row or output rules out
+at most two values, and the paired columns ensure $f\ne g$ and $d\ne0$.
+This proves the robustness assertion, with $\kappa$ decreased if
+necessary. In particular the entire construction works greedily
+outside any prescribed sufficiently small linear forbidden set when
+$t$ is sufficiently small compared with $n$.
+
+\subsection{A matching template}
+
+We need a bipartite graph on two sets of $2m$ vertices, each with $m$
+designated flexible vertices. The following elementary version suffices.
+
+\begin{claim}\label{template}
+For every sufficiently large $m$ there is such a graph of bounded
+maximum degree in which deleting any equal numbers of flexible vertices
+on the two sides leaves a perfect matching. The degree bound is absolute.
+\end{claim}
+\begin{proof}
+Write $N=2m$, and call the other half on either side permanent.
+For each side independently take $D$ uniform random maps of its
+$N$ vertices onto the opposite permanent half with every fibre of
+size two. Join vertices to their images. Also add $D$ independent
+uniform perfect matchings across the full parts. The maximum degree
+is at most $4D$. For $1\le j\le N/8$ the probability that some $j$-set
+on a specified side has fewer than $j$ permanent neighbours is at most
+\[
+ \binom Nj\binom{N/2}j(2j/N)^{Dj}
+ \le \left[2^{D-1}\mathrm e^2(j/N)^{D-2}\right]^j .
+\]
+For the first inequality, expose one map as a permutation of two
+copies of the permanent half and use sampling without replacement.
+Take $D=128$. The base in brackets tends to zero uniformly for
+$j\le\sqrt N$ and is bounded by a fixed constant below one for
+$j\le N/8$. Thus the sum is $o(1)$.
+The probability that two opposite sets each of size at least $N/8$
+have no connecting edge is at most $4^N\exp(-DN/64)$, again by
+sampling without replacement. Fix an outcome avoiding all failures.
+
+After any allowed deletions a violation of Hall's criterion would
+give a set $U$ on the left and the complement $V$ of its neighbourhood
+on the right with $|U|+|V|$ larger than the common remaining size.
+There are no edges between them. Neither can have size at most $N/8$
+by permanent expansion on its own side, and larger sets also contradict
+the construction.
+\end{proof}
+
+\subsection{Reserving choices before the remainder is known}
+
+We now prove Lemma~\ref{absorb}. Representative rows, columns and
+outputs are viewed as separate copies of their label sets.
+A \emph{slot} is an ordered pair of distinct vertices in the same
+class. For a center $s\in G$ the three types of slots we use are
+\[
+  X_s:\ (a,s-a),\qquad
+  Y_0:\ (b,-b),\qquad
+  Z_s:\ (c,s-c).
+\]
+When $a+b=c$, the three second vertices also form an edge because
+$(s-a)-b=s-c$. The column center is always zero. In particular, a
+column chosen in an earlier step needs no advance knowledge of which
+switch will use it in the baseline.
+
+\paragraph{Centers and labels.}
+Choose a fixed number $l=l(\eta)$ of distinct centers such that all
+but at most $\eta n/2$ elements $a\in A$ have at least $40$ of the
+centers satisfying $s-a\in A$. To see this, take $l$ independent
+uniform centers. For each $a$, each trial succeeds with probability
+at least $1/2$, so the probability of fewer than $40$ successes can
+be made smaller than $\eta/8$ by taking $l$ large. Markov's inequality
+and the fact that the centers are distinct with probability $1-o(1)$
+give the claim. Use the good elements as $A_*$. Restrict column
+labels to $Y_*=Y\cap(-Y)$ and output labels to
+\[
+                    Z_*=Z\cap\bigcap_s(s-Z).
+\]
+Taking $\nu_0$ small enough in terms of $l,\eta$ gives the sizes
+required in Section~\ref{private}.
+
+Each initial step can now specify slots for all its new vertices.
+The four column mates are already determined. For each of its two
+baseline edges choose a center for the row and output so that their
+mates are available and distinct from all first vertices and previous
+mates in their own classes within the step. For each of the row and
+output, a specified collision rules out just one center. The $40$
+choices for the row more than suffice, since each class in this step
+has just two new vertices. Similarly each switch can specify slots
+for its two new rows and outputs using the two baseline edges.
+Its column slots have already been chosen. A translated walk only
+specifies column slots. These choices require at most eight slots
+in any one step. Mates of auxiliary vertices are used only in addition
+to the first vertices.
+
+For each possible specification of the \emph{inputs} to a step, there
+is a family of at least $\omega n$ choices whose newly specified
+slots are mutually vertex-disjoint across the whole family, with
+$\omega>0$ depending only on $\eta$. The inputs are the triple
+$(x,y,z)$, the two differences specifying a walk, or the two directed
+pairs for a switch. There are only $O(n^4)$ input specifications.
+To obtain each family greedily, forbid all previously chosen new
+vertices of the family, their negatives in the column class and all
+their preimages under the $l$ reflections in the row and output
+classes. This costs at most $16(l+1)$ labels per previous choice in
+each class. Apply the robustness in Section~\ref{private}, with $\omega$
+sufficiently small. At a switch only rows and outputs are new. This
+argument handles any admissible fixed inputs, regardless of their
+membership in the restricted auxiliary sets.
+
+\paragraph{Random slots.}
+Choose a constant $\beta>0$ sufficiently small in terms of
+$\eta,l,\alpha$ and the degree bound in Claim~\ref{template}.
+Independently mark each representative row and output with one of
+the $2l$ marks $(s,+),(s,-)$, each with probability $\beta$, leaving
+it unmarked otherwise. Mark each column $+$ or $-$ with probability
+$\beta$ each, otherwise leaving it unmarked. Retain a possible slot
+if its two vertices receive the corresponding marks in order.
+All retained slots are pairwise disjoint by injectivity of the
+reflections and exclusivity of the marks.
+
+For each fixed family of choices just constructed, events that all
+slots of a choice are retained are independent across choices and
+have probability at least $\beta^{16}$. The concentration estimate
+in Lemma~\ref{manyholes} and a union bound show that simultaneously
+every family has at least $\omega\beta^{16} n/2$ retained choices
+with probability $1-o(1)$. Each type $X_s,Z_s,Y_0$ has at most $n$
+possible slots and thus at most $\beta^2 n$ retained slots in
+expectation. By Markov's inequality the probability that any type
+has more than $\beta n$ retained slots is at most $(2l+1)\beta$.
+Fix a joint successful outcome.
+
+Suppose $S$ is disjoint from the reserved slots and has size
+$t\le\xi n$ and zero charge. We may perform the construction of
+Section~\ref{private} choosing only retained slots. At each step avoid
+all vertices already used, including mates, and the labels of $S$
+in their respective classes, except of course the specified inputs.
+There are $O(t)$ such forbidden vertices, and each excludes at most
+one choice in the corresponding disjoint family. Thus it suffices
+to choose $\xi$ small enough after $\beta,\omega$. Repeated labels
+in $S$ cause no difficulty since the rows in $S$ are distinct
+occurrences.
+
+Let $\mathcal D$ be the slots used. The baseline edges on their
+first vertices partition those vertices. For each baseline edge
+its three mates also form an edge. Therefore the number of used
+$X_s$ slots equals the number of used $Z_s$ slots for each $s$, and
+the number of used $Y_0$ slots equals their total over the row
+types. The vertices of $\mathcal D$ absorb $S$ by adding the mate
+edges to both matchings of Section~\ref{private}. We next ensure
+that the slots outside $\mathcal D$ can always be covered.
+
+\paragraph{Completing the reservoir.}
+Set $m=\lceil\beta n\rceil$. Extend the retained slots to disjoint
+families of $2m$ slots of each type $X_s,Z_s$ and $2lm$ of type $Y_0$.
+This is possible greedily. Each row type initially has at least
+$2|A|-n-2$ candidate first vertices, each other type at least
+$(1-2\nu_0)n-2$, and one used vertex rules out at most two candidates
+for each type. All extensions together use $O(l\beta n)$ vertices.
+Designate half of each type flexible, including all originally
+retained slots.
+
+For each $s$ put a graph from Claim~\ref{template} between $X_s$ and
+$Z_s$ slots. Put another such graph between all row slots together
+and all column slots. For every possible triple consisting of a row
+slot and one neighbour in each graph, the six endvertices form a
+balanced zero-charge collection, by their sums $s,0,s$ in class order.
+Reserve a private absorber for each such triple using
+Section~\ref{private} with $t=2$, disjoint from all slots and earlier
+private absorbers. There are at most $2lm$ times the square of the
+absolute degree bound such triples. Each absorber has size at most
+$20$. Writing $\Delta$ for the template degree bound, the union $B$
+of all slot vertices and all these private absorbers uses at most
+$(4+40\Delta^2)lm$ vertices per class. Taking $\beta$ small makes
+this less than $\min(\alpha,\kappa/2)n$ for large $n$, justifying
+the greedy choices by the robustness proved there. The choice
+of $\beta$ can be made before $\xi$, since no bound in this paragraph
+depends on $\xi$.
+
+For any eligible $S$ disjoint from $B$, use $\mathcal D$ as above.
+Removing these flexible slots deletes equal numbers on opposite sides
+of every template. Choose perfect matchings in the remaining templates.
+They partition all unused slots into available triples. Use the
+augmented private matching for each chosen triple and the baseline
+private matching for every other one. Together with the matching
+on $\mathcal D$ and $S$ these cover $B\cup S$ perfectly. Taking
+$S$ empty shows that $B$ itself has a perfect matching. This proves
+Lemma~\ref{absorb}.\hfill$\square$
+
+\section{Choice of outputs and conclusion}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+Apply Lemma~\ref{absorb} at margin $\eps$ to get $\nu_0$.
+Use the constants
+\[
+ \alpha=\eps/8000,\qquad \delta=\min(\nu_0,\alpha),
+ \qquad \eta=\eps/2.
+\]
+With this allowance $\alpha$ the absorber gives $\xi>0$ and a threshold.
+For the near-full branch we take $n$ large enough also for rounding
+at error $\xi n$ and weight bound $22/n$. If $n-k\ge\delta n$,
+Lemma~\ref{manyholes} applies with this same fixed $\delta$.
+The maximum of these thresholds depends only on $\eps$.
+
+Suppose $n-k\le\delta n$. Choose a $k$-set $Z$ of sum
+$\sigma(X)+\sigma(Y)$. Put $P=\{0,\ldots,k\}$ and let $d$ be the least
+nonnegative representative of $\sigma(P)-\sigma(X)-\sigma(Y)$.
+Write $d=kb+j$ with $0\le j<k$. Then $Z=(P\setminus\{j\})-b$
+has size $k$ and the required sum. This works even when $k=n-1$.
+In fact, the rest of the argument works for any $Z$ of this size and sum.
+
+Let the bank $B$ from Lemma~\ref{absorb} have size $b_0\le\alpha n$.
+Delete its vertices, taking just one occurrence for each of its row
+labels. The remaining classes have common size $K=k-b_0$, and
+\[
+ 2000(n-K)\le 2000(\delta+\alpha)n\le\eta n,\qquad
+ |\supp X_{\rm rem}|\ge |A|-b_0\ge(1/2+\eta)n.
+\]
+Lemma~\ref{densefrac} supplies a perfect fractional matching. Its proof
+gives weights at most $11/K\le22/n$. Indeed the preliminary weight
+is $1/K$, each of two spreads adds at most $2/n$, and normalization
+multiplies by at most two. The subsequent corrections cost less than
+$1/(4n)$. Apply Lemma~\ref{round} in its upper-bound-only form to
+get a matching $M$ leaving at most $\lfloor\xi n\rfloor$ rows.
+
+Write $S$ for the unused vertices outside the bank. It is balanced
+because each edge removes one vertex of each class. With charge
+denoted by $\chi$, additivity gives
+\[
+ 0=\sigma(X)+\sigma(Y)-\sigma(Z)=\chi(B)+\chi(V(M))+\chi(S).
+\]
+The first two terms on the right vanish by the baseline matching of
+the bank and by $M$. Thus $\chi(S)=0$. Group the three classes of
+$S$ arbitrarily into triples and absorb them into $B$. Joining this
+cover to $M$ uses all columns of $Y$ and all outputs of $Z$ once.
+At a repeated shift, assign the resulting cells bijectively to the
+original occurrences of that shift. This gives the desired ordering.
+\end{proof}
+
+\paragraph{Why freedom of the outputs matters.}
+Near full size the proof works for every $Z$ of the right cardinality
+and charge. With linearly many holes the unused outputs are chosen
+as part of the matching. A simple example illustrates the difference,
+in the spirit of the sharper prescribed-output examples in~\cite{LWZ}.
+
+Take $m=6u+1$ with $u\ge1$ and $n=3m$. Use once each as rows and
+columns the set $A$ of residues congruent to $0$ or $1$ modulo three.
+The support is $2n/3$. Pairing each label with itself works because
+$n$ is odd. But $\sigma(A)=3m(m-1)+m=m$ in $G$, so the prescribed
+set $Z=(A\setminus\{1\})\cup\{1+m\}$ has the required sum $2m$.
+Every bijection between the two copies of $A$ pairs as many zeros
+with zeros as ones with ones modulo three, since every row and column
+class has size $m$. Thus distinct outputs would have equal counts
+in classes zero and two. The set $Z$ has counts $m$ and $1$ in those
+classes, respectively.
+
+\clearpage
+\section*{Correspondence with the formal proof}
+
+The accompanying Lean 4 file \texttt{Solution\_Full.lean} proves
+\texttt{DistinctSums.lu\_wang\_zhang}. Its quantifiers use the index
+set $\mathrm{Fin}\,k$ throughout the final theorem. The image of the
+sequence defines its support. The ordering has image exactly $Y$,
+and both the ordering and the function of sums are injective.
+The proof above and the formalization use the same division into two
+ranges of $k$. There are several differences in the intermediate
+constructions.
+
+\paragraph{Rounding.}
+The formal proof uses multiplicity thresholds in place of a sorted
+list. It thins the heavy array as described after Lemma~\ref{round}.
+The resulting rounding statement needs only unit row loads, column
+and output loads at most one, and a uniform upper bound on cell
+weights. Its error is specified before the threshold on $n$ is chosen.
+
+\paragraph{Many holes.}
+The formal proof trades simultaneously from every cell, charging a full
+unit to a forbidden output and a small common fraction to every other
+output, in units of $1/K$. Both crossed outputs must be safe and all
+three other cells avoid forbidden outputs. To form the reserve it first
+chooses edges with distinct row labels, columns, sums and differences.
+For each fixed input this leaves at most three edges with a collision
+among the three outputs being tested. Greedy selection gives a linear
+family of disjoint tests, after which independent output marks suffice.
+
+\paragraph{Few holes.}
+The formal proof combines two pending differences at a time. If these
+are $d,e$, use a fresh translate of the three positions $0,d,d+e$.
+Switch against the two reversed steps and keep the single demand of
+difference $d+e$ when this is nonzero. This gives the same cancellation
+and size bound as the closed walks in Section~\ref{private}. The
+formal reservation gives columns separate colors for each center, with
+the same reflection $b\mapsto-b$ for all colors. The column template
+pools all these colors. The final argument uses multiset subtraction
+for both deletions and then realizes the resulting cover on the original
+indices, so occurrences of a repeated shift are never identified.
+
+\begin{thebibliography}{9}
+\bibitem{DP} Y. Di and X. Peng,
+A proof of Snevily's rearrangement conjecture,
+\href{https://arxiv.org/abs/2612.26628}{arXiv:2612.26628} (2026).
+\bibitem{GKKO} S. Gould, T. Kelly, D. K\"uhn and D. Osthus,
+Almost all optimally coloured complete graphs contain a rainbow Hamilton
+path, \emph{J. Combin. Theory Ser. B} \textbf{156} (2022), 57--100.
+\bibitem{HHW} J. Hou, C. Hu and H. Wang,
+A proof of the K\'ezdy--Snevily conjecture,
+\href{https://arxiv.org/abs/2612.18393}{arXiv:2612.18393} (2026).
+\bibitem{Kahn} J. Kahn, A linear programming perspective on the
+Frankl--R\"odl--Pippenger theorem,
+\emph{Random Structures Algorithms} \textbf{8} (1996), 149--157.
+\bibitem{LWZ} W. Lu, G. Wang and Z. Zhang,
+A dense Hall--Paige conjecture,
+\href{https://arxiv.org/abs/2612.44549v1}{arXiv:2612.44549v1} (2026).
+\bibitem{Mont} R. Montgomery, Spanning trees in random graphs,
+\emph{Adv. Math.} \textbf{356} (2019), 106793.
+\bibitem{MP} A. M\"uyesser and A. Pokrovskiy,
+A random Hall--Paige conjecture,
+\emph{Invent. Math.} \textbf{240} (2025), 779--867.
+\end{thebibliography}
+\end{document}

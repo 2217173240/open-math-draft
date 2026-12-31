@@ -1,0 +1,66 @@
+[
+  {
+    "UTC_window": "2026-12-30 09:46:53–09:47:35",
+    "query": [
+      "\"2609.00917\" \"quadrilateral\" nonvanishing Marc Alexa cotangent fixed point proof",
+      "\"The Discrete Harmonic Center of a Quadrilateral\" Alexa conjecture Remark 1 fixed points Dirichlet 2026",
+      "\"cotangent weight sum\" \"fixed points\" Möbius simple quadrilateral nonzero solution",
+      "\"cotWeightSum\" fixedpoint proof nonvanishing arxiv quadrilateral github"
+    ],
+    "results": [
+      "The Discrete Harmonic Center of a Quadrilateral (https://arxiv.org/abs/2609.00917)",
+      "The Discrete Harmonic Center of a Quadrilateral (https://borowiecki.dev/pdf/2609.00917#page=9)",
+      "The Discrete Harmonic Center of a Quadrilateral (https://borowiecki.dev/pdf/2609.00917#page=1)",
+      "The Discrete Harmonic Center of a Quadrilateral (https://www.alphaxiv.org/abs/2609.00917)",
+      "The Discrete Harmonic Center of a Quadrilateral (https://arxiv.cnoctave.top/pdf/2609.00917#page=9)",
+      "The Discrete Harmonic Center of a Quadrilateral (https://borowiecki.dev/pdf/2609.00917#page=10)",
+      "The Discrete Harmonic Center of a Quadrilateral (https://arxiv.cnoctave.top/pdf/2609.00917#page=7)",
+      "Nonvanishing of the cotangent-weight sum at Möbius fixed points (https://www.emergentmind.com/open-problems/nonvanishing-cotangent-weight-sum-mobius-fixed-points)",
+      "The Discrete Harmonic Center of a Quadrilateral (https://arxiv.cnoctave.top/pdf/2609.00917#page=6)",
+      "Le centre harmonique discret d’un quadrilatère | alphaXiv (https://www.alphaxiv.org/fr/abs/2609.00917)"
+    ]
+  },
+  {
+    "UTC_window": "2026-12-30 09:53:24–09:54:05",
+    "query": [
+      "\"Möbius involution\" \"cotangent\" \"quadrilateral\" nonzero nonvanishing Alexa proof outside kernel -site:arxiv.org",
+      "\"quadrilateral\" \"inverted corners\" \"cotangent\" nonvanishing Dirichlet critical fixed points sign Alexa",
+      "site:github.com \"2609.00917\" Alexa harmonic center \"quadrilateral\" proof",
+      "\"nonvanishing of the cotangent-weight sum\" solution proof open problem"
+    ],
+    "results": [
+      "Nonvanishing of the cotangent-weight sum at Möbius fixed points (https://www.emergentmind.com/open-problems/nonvanishing-cotangent-weight-sum-mobius-fixed-points)",
+      "The Discrete Harmonic Center of a Quadrilateral (https://borowiecki.dev/pdf/2609.00917#page=1)",
+      "Geometry of Circles and Spheres | PDF | Line (Geometry) | Sphere (https://www.scribd.com/document/945896039/Lowell-Coolidge-Julian-A-treatise-on-the-circle-and-the-sphere-Forgotten-Books-1916)",
+      "Sheaves and D-modules on Bun_G · Geometric Langlands (https://openmaths.org/courses/GL-GLC/GL-GLC-03.html)",
+      "Riemann — Nonvanishing, dependencies & the critical line (https://alexisdpc.github.io/riemann/technical.html)",
+      "Bounded anticanonical metrics on klt pairs and torus quotients · OpenAI Math Digest (https://masataka123.github.io/OpenAI-Math-Digest/en/papers/bounded-anticanonical-metrics/)",
+      "Asap7772/omnimath-hint-generator-qwen3-14b-filtered-lr5e7 · Data Studio · Datasets at Hugging Face (https://huggingface.co/datasets/Asap7772/omnimath-hint-generator-qwen3-14b-filtered-lr5e7/viewer/default/train?p=1)"
+    ]
+  },
+  {
+    "UTC_window": "2026-12-30 09:53:24–09:54:05",
+    "query": [
+      "site:worldresearchstate.com quadrilateral cotangent fixed point Alexa Rippa \"Zixuan He\"",
+      "site:github.com \"Rippa\" quadrilateral \"cotangent\" \"involution\" conjecture solved",
+      "Marc Alexa GitHub quad-center manuscript 2026 “Harmonic Center” quadrilateral energy author papers arxiv September December",
+      "\"2609.00917\" Alexa solved arxiv proof \"quadrilaterals\" -site:arxiv.org -site:alphaxiv.org"
+    ],
+    "results": [
+      "The Discrete Harmonic Center of a Quadrilateral (https://arxiv.org/abs/2609.00917)",
+      "The Discrete Harmonic Center of a Quadrilateral (https://arxiv.cnoctave.top/abs/2609.00917)",
+      "The Discrete Harmonic Center of a Quadrilateral (https://www.alphaxiv.org/abs/2609.00917)",
+      "The Discrete Harmonic Center of a Quadrilateral (https://borowiecki.dev/pdf/2609.00917#page=1)",
+      "The Discrete Harmonic Center of a Quadrilateral (https://papers.cool/arxiv/2609.00917)",
+      "Top arXiv papers (https://scirate.com/?date=2026-09-03&page=163&range=182)",
+      "Top arXiv papers (https://scirate.com/?date=2026-09-02&page=53&range=56)",
+      "The Discrete Harmonic Center of a Quadrilateral (https://www.researchgate.net/publication/413882129_The_Discrete_Harmonic_Center_of_a_Quadrilateral)",
+      "au:Alexa_M in:math - SciRate Search (https://scirate.com/search?q=au%3AAlexa_M+in%3Amath)",
+      "au:Alexa_M in:cs - SciRate Search (https://scirate.com/search?q=au%3AAlexa_M+in%3Acs)",
+      "Top arXiv papers (https://scirate.com/?archive=quant-ph&date=2026-09-04&page=69&range=7)",
+      "Top arXiv papers (https://scirate.com/?date=2026-09-05&page=85&range=31)",
+      "Le centre harmonique discret d’un quadrilatère | alphaXiv (https://www.alphaxiv.org/fr/abs/2609.00917)",
+      "Metric Geometry · Papers · Peer Revenue (https://peerrevenue.com/papers/math.MG?before=2026-09-02_2609.02384)"
+    ]
+  }
+]

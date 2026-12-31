@@ -1,0 +1,6 @@
+Source-level match after binder, qualification, explicit real numerator and whitespace normalization
+∀ ε : ℝ, 0 < ε → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∀ k : ℕ, 1 ≤ k → k < n →
+    ∀ x : Fin k → ZMod n, (1/2 + ε) * (n : ℝ) ≤ ((univ.image x).card : ℝ) →
+    ∀ Y : Finset (ZMod n), Y.card = k →
+  ∃ y : Fin k → ZMod n, Function.Injective y ∧ univ.image y = Y ∧
+    Function.Injective (fun i => x i + y i)

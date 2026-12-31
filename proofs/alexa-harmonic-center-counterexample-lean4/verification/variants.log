@@ -1,0 +1,5 @@
+delete collapsed cells at C, prescribed u=0: 34
+same deletion but inadmissible u=1: 34/3 < 2534/195
+compatible facet lift: 2534/195
+coefficient of free u in the affine bound at r_AC=0,1/2,1: -256/9 0 256/9
+trial minus harmonic energy at the origin: 1/156

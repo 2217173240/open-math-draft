@@ -1,0 +1,17 @@
+Shared gadget, far vertices 1 fresh vertices 7 verified
+Shared gadget, far vertices 2 fresh vertices 7 verified
+Shared gadget, far vertices 8 fresh vertices 7 verified
+Color row xz 1120 verified
+Color row xa 0112 verified
+Color row xb 1012 verified
+Color row xc 1102 verified
+Color row P1 0010 verified
+Color row P2 1000 verified
+Color row P3 0100 verified
+Color row E1 0011 verified
+Color row E2 0101 verified
+All leaf-color constraints verified
+Protected witnesses verified for m = 3
+Protected witnesses verified for m = 5
+Protected witnesses verified for m = 9
+Protected witnesses verified for m = 19

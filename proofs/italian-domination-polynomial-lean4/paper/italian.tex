@@ -1,0 +1,493 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm,headheight=15pt,headsep=9mm,footskip=12mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,array,xcolor,fancyhdr}
+\definecolor{ink}{HTML}{163F53}
+\definecolor{teal}{HTML}{00675F}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal]{hyperref}
+\hypersetup{pdftitle={Recognizing equal Italian domination polynomials},pdfauthor={Research note}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}\textsc{Italian domination polynomials}}
+\fancyhead[R]{\small\color{ink}Graph invariants}
+\fancyfoot[L]{\footnotesize\color{ink}30 December 2026}
+\fancyfoot[R]{\small\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{1.6em}
+\raggedbottom
+\newcommand{\sect}[1]{\section*{\color{ink}#1}}
+\newcommand{\lead}[1]{\par\smallskip\textbf{\color{teal}#1}\enspace}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\NN}{\mathbb N}
+\newcommand{\dc}{\mathcal D}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\set}[1]{\{#1\}}
+\newcommand{\co}[1]{\overline{#1}}
+\newcommand{\doi}[1]{\href{https://doi.org/10.5281/zenodo.#1}{Zenodo #1}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newtheorem{thm}{Theorem}
+\newtheorem{prop}[thm]{Proposition}
+\begin{document}
+{\color{teal}\small\bfseries RESEARCH NOTE \quad / \quad GRAPH THEORY}\par
+\vspace{3mm}
+{\LARGE\bfseries\color{ink}Recognizing equal Italian domination\\[2pt] polynomials\par}
+\vspace{2mm}
+\textbf{Abstract.} We characterize equality on all finite simple graphs by local
+integer relations on ordinary dominating sets, classified by how many of their
+members have external private neighbours. The relations admit nonnegative
+certificates of bounded support. A pair of graphs on nine vertices shows that
+the ordinary domination number can change within an Italian equivalence
+class. For graphs whose complements have maximum degree at most two,
+six component statistics classify all partners, even when the competing
+graph is unrestricted.
+
+\sect{1.\quad The question and the data}
+Shao and Zhao \cite{SZ} end their list of research directions in \S9 by asking
+which nonisomorphic graphs share their Italian domination polynomial.
+We give a test on any two graphs. It can require exponentially many ordinary
+subsets. Section 4 gives a direct component classification in one family.
+
+Let \(G\) be a finite simple undirected graph with vertex set \(E\) of size \(n\).
+Write \(N(v)\) for the open neighbourhood. An Italian dominating function
+is a map \(f:E\to\{0,1,2\}\) satisfying
+\[
+ f(v)=0\quad\Longrightarrow\quad\sum_{u\in N(v)}f(u)\ge 2 .
+\]
+Each such map contributes \(x^{\sum_v f(v)}\) to \(I_G(x)\), including
+all distinct maps related by automorphisms. Let \(\dc(G)\) consist of the
+ordinary dominating sets \(S\), those subsets meeting \(N(v)\) for every
+\(v\notin S\). For each such set put
+\[
+ M(S)=\{u\in S:\ \exists v\notin S,\ N(v)\cap S=\{u\}\},\qquad
+ b(S)=|M(S)|,\quad a(S)=|S|-b(S).
+\]
+Call the members of \(M(S)\) marked and the others free. Multiple external
+witnesses still mark a member only once. The set \(M(S)\) is the set
+\(a_1(S)\) of Beaton and Brown \cite[pp.~6--7]{BB}, also used by Beaton
+and Cameron \cite[p.~4]{BC}. A vertex whose only private neighbour is
+itself is free. A single isolated vertex illustrates the distinction.
+
+The table \(h_G(a,b)\) counts sets with these two statistics. Write
+\[
+ F_G(U,W)=\sum_{S\in\dc(G)}U^{a(S)}W^{b(S)},\qquad
+ D_G(z)=F_G(z,z).
+\]
+Thus \(D_G\) is the ordinary domination polynomial. Each mark needs its own
+outside witness, so every occupied cell satisfies \(a+2b\le n\).
+For the graph of order zero all three polynomials equal one.
+
+\newpage
+\sect{2.\quad The equivalence criterion}
+Write \(e_{a,b}\) for one copy of cell \((a,b)\). At each \(i,j\ge0\) form the
+two multisets
+\[
+ L_{ij}= e_{i+2,j}+e_{i,j+2},\qquad
+ K_{ij}= 2e_{i+1,j+1}+e_{i,j+1}.
+\]
+\begin{thm}\label{t:main}
+For any finite simple graphs \(G,H\) the following are equivalent.
+\begin{enumerate}
+\item Their Italian domination polynomials agree.
+\item Their table difference is a finite integer sum
+\(\displaystyle h_G-h_H=\sum_{i,j}q_{ij}(L_{ij}-K_{ij})\).
+\item There are finitely supported arrays \(p_{ij},r_{ij}\in\NN\) such that
+\[
+ h_G+\sum_{i,j}(p_{ij}K_{ij}+r_{ij}L_{ij})
+ =h_H+\sum_{i,j}(p_{ij}L_{ij}+r_{ij}K_{ij}).
+\]
+\end{enumerate}
+The signed array \(q\) is unique. In case of equality the common order
+is \(n\), and the two nonnegative arrays may be supported on \(i+2j\le n-4\).
+\end{thm}
+\begin{proof}
+The support \(S=\{u:f(u)>0\}\) must dominate. On a fixed dominating
+support every mark must carry two. Every outside vertex with at least two
+supporting neighbours already sees weight at least two. Hence choosing any
+subset of the free members to receive one, and giving two to all remaining
+support members, gives exactly the required maps, once each. The same
+forced-label observation occurs for minimum weight under the additional
+restraint condition in He \cite[Lemma~1]{He}. Here the full weight sum is
+\[
+ I_G(x)=F_G(x+x^2,x^2),\qquad
+ [x^k]I_G=\sum_{a,b} h_G(a,b)\binom{a}{k-a-2b},
+\]
+with out-of-range binomial coefficients zero.
+
+Let \(P=F_G-F_H\). If the Italian polynomials agree, \(P(Y+W,W)\)
+vanishes at \(W=Y^2\). Division in \(\ZZ[Y][W]\) by \(W-Y^2\)
+has zero remainder. Substituting \(Y=U-W\) gives
+\[
+ P=R Q,\qquad R=(U-W)^2-W,\qquad Q\in\ZZ[U,W].
+\]
+Conversely \(R(x+x^2,x^2)=0\). The coefficients of \(U^iW^jR\) are
+\(L_{ij}-K_{ij}\), and cancellation gives uniqueness of \(Q\).
+Taking the positive and negative parts of its coefficients gives (3),
+whose subtraction recovers (2).
+
+The all-two map is the unique map of weight \(2n\), so equality fixes the
+order. Give \(U,W\) weights 1 and 2. The unique highest term of \(R\)
+is \(W^2\), of weight 4. If \(Q\ne0\), its highest part times \(W^2\)
+cannot cancel, and \(P\) has weight at most \(n\). This proves the bound.
+\end{proof}
+
+\newpage
+\sect{3.\quad Testing the criterion and separating invariants}
+\lead{A deterministic test.}
+Starting with the signed table difference, process rows \(a\ge2\) in
+decreasing order. For each entry \(z\) in cell \((a,b)\), set that cell to
+zero and add \(2z,-z,z\) respectively to
+\[
+ (a-1,b+1),\qquad (a-2,b+2),\qquad (a-2,b+1).
+\]
+This subtracts \(zU^{a-2}W^b R\). Only lower rows change, and ordinary
+total degree never increases. The final rows \(a=0,1\) both vanish exactly
+in the case of equality, since no nonzero multiple of the monic quadratic
+\(R\) in \(U\) has \(U\)-degree less than two. Hence comparisons after the
+subset census require only a triangular array of integer operations.
+
+The nonnegative test also has a direct multiset interpretation. Add
+\(\sum(p_{ij}K_{ij}+r_{ij}L_{ij})\) on both sides. Exchange those extra
+groups on the \(H\) side for their partners. The resulting tables agree.
+This description permits padding. It makes no assumption that every
+intermediate table can be realized by a graph.
+
+\lead{Ordinary domination.}
+For an Italian collision, evaluating \(P=RQ\) on the diagonal gives
+\[
+ D_G(z)-D_H(z)=-zQ(z,z).
+\]
+Thus equality of \emph{both} polynomials is equivalent to \(R(U-W)\mid P\),
+by division by \(U-W\). Schubr \cite[Cor.~2.2]{Sub} and
+\cite[Cor.~3.2]{Shape} shows that the joint condition characterizes
+interchangeability under arbitrary substitutions of nonempty graphs.
+His Remark 3.3 in \cite{Shape} gives an implication through order seven.
+
+\begin{prop}\label{p:nine}
+Two nonisomorphic graphs on nine vertices can have equal Italian
+polynomials and different ordinary domination numbers.
+\end{prop}
+Take vertices \(0,\ldots,8\). Each token below denotes one unordered edge.
+\begin{center}\small\ttfamily
+\begin{tabular}{@{}cl@{}}
+\toprule
+A & 04 15 25 06 36 56 17 27 37 08 18 48 68 78\\
+B & 04 15 25 06 16 36 17 37 47 08 28 58 68 78\\
+\bottomrule
+\end{tabular}
+\end{center}
+Their only nonzero table differences, in the order \(A-B\), are
+\[
+\begin{array}{c|rrrrrr}
+(a,b)&(0,2)&(0,3)&(1,2)&(2,2)&(3,1)&(4,0)\\\hline
+ h_A-h_B&-1&1&-2&1&-2&1
+\end{array}
+\]
+Consequently \(F_A-F_B=(U^2+W)R\). Theorem~\ref{t:main} gives Italian
+equality, while \(D_A-D_B=-z^2-z^3\). The ordinary coefficients of
+degrees 1, 2, 3 are \(0,0,16\) and \(0,1,17\), respectively. This proves
+the proposition once the small table calculation below is established.
+We make no claim that nine is minimal.
+
+\newpage
+\sect{The subset calculation}
+Here is reproducible pseudocode for Proposition~\ref{p:nine}. The entries
+in the two rows are the neighbourhood masks, with bit \(j\) of value
+\(2^j\) representing vertex \(j\).
+\begin{center}\small\ttfamily
+\begin{tabular}{@{}crrrrrrrrr@{}}
+\toprule
+ &0&1&2&3&4&5&6&7&8\\\midrule
+A&336&416&160&192&257&70&297&270&211\\
+B&336&224&288&192&129&262&267&282&229\\
+\bottomrule
+\end{tabular}
+\end{center}
+\begin{verbatim}
+for m = 0,...,511:
+    marked = 0
+    for each i whose bit is clear in m:
+        t = m AND row[i]
+        if t = 0: discard this m and continue with the next m
+        if popcount(t) = 1: marked = marked OR t
+    b = popcount(marked)
+    increase cell (popcount(m) - b, b) by 1
+\end{verbatim}
+Here AND and OR act bitwise. Intersection with a row tests exactly one
+outside vertex. OR retains each mark once. The following nonzero rows
+give the counts for both graphs, indexed by support size \(s\) and
+\(b=0,\ldots,4\). Entries at larger \(b\) vanish.
+\begin{center}\small
+\begin{tabular}{@{}r rr@{}}
+\toprule
+\(s\)& \(A:\ (h_A(s-b,b))_{b=0}^4\) & \(B:\ (h_B(s-b,b))_{b=0}^4\)\\\midrule
+2 & \((0,0,0,0,0)\) & \((0,0,1,0,0)\)\\
+3 & \((0,0,6,10,0)\) & \((0,0,8,9,0)\)\\
+4 & \((1,18,32,17,4)\) & \((0,20,31,17,4)\)\\
+5 & \((18,56,28,4,0)\) & \((18,56,28,4,0)\)\\
+6 & \((41,37,3,0,0)\) & \((41,37,3,0,0)\)\\
+7 & \((30,6,0,0,0)\) & \((30,6,0,0,0)\)\\
+8 & \((9,0,0,0,0)\) & \((9,0,0,0,0)\)\\
+9 & \((1,0,0,0,0)\) & \((1,0,0,0,0)\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\lead{Exact certificate.}
+Use code \(0\) for a discarded subset and \(1+10a+b\) for a cell.
+To the 512 codes of \(A\) append \(3,13,13,32,32\), and to those of \(B\)
+append \(4,23,41,0,0\). The two sums of \(1024^{\rm code}\) coincide.
+Each multiplicity is at most 517, so there are no carries. Equating the
+digits gives the claimed difference. The accompanying Lean proof verifies
+the finite integer identity by kernel reduction, proves the no-carry
+argument and identifies all masks bijectively with subsets. Nonisomorphism
+follows because an isomorphism preserves all dominating subsets by size.
+
+\lead{A further distinction.}
+Even joint equality does not force equality of tables. The same loop gives
+\(F_C-F_D=-2(U-W)^2R\) for
+\begin{center}\small\ttfamily
+\begin{tabular}{@{}cl@{}}
+C & 04 14 05 25 35 16 26 36 07 27 37 47 08 18 28 48 58\\
+D & 03 04 14 15 25 06 26 46 27 37 47 57 08 18 28 38 68
+\end{tabular}
+\end{center}
+The two differences vanish after specialization. An isomorphism would preserve the table.
+
+\newpage
+\sect{4.\quad A classification by components of the complement}
+Let \(L=\co G\). When \(\Delta(L)\le2\), its components are paths and
+cycles, where \(P_j,C_j\) denote graphs on \(j\) vertices. The condition
+includes the empty graph by convention. Use the following six integers.
+\begin{center}\small
+\begin{tabular}{@{}cl@{}}
+\toprule
+\(a\)&isolated vertices of \(L\)\\
+\(b\)&isolated edge components of \(L\)\\
+\(s\)&vertices of degree two in \(L\)\\
+\(c_4,c_6\)&cycle components of lengths four and six, respectively\\
+\(w\)&vertices with exactly two distinct vertices at distance two in \(L\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+Here \(a,b\) are statistics of the entire complement, independent of the
+earlier cell indices. A path \(P_j\) contributes \(\max(0,j-4)\) to \(w\).
+A cycle \(C_j\) contributes \(j\) for \(j\ge5\), and zero for \(j=3,4\).
+
+\begin{thm}\label{t:dense}
+Suppose every degree of \(\co G\) is at most two. For any finite simple
+graph \(H\), equality \(I_G=I_H\) holds if and only if the orders agree,
+every degree of \(\co H\) is at most two, and the two complements have the
+same six integers. Within this class the nonisomorphic pairs are exactly
+those with different component multisets in the complement.
+\end{thm}
+
+\lead{Recognition.}
+The top degree fixes \(n\). When every degree of \(L\) is at most two, a
+vertex labelled zero has at most two non-neighbours other than itself.
+Their labels have total weight at most four. Thus every labelling of weight at least six
+works. Conversely, if a vertex has three neighbours in \(L\), label those
+three vertices two and all others zero. This weight-six labelling fails
+at the vertex in question. Consequently
+\[
+ [x^6]I_G=[x^6](1+x+x^2)^n
+ \quad\Longleftrightarrow\quad \text{every degree of }L\text{ is at most two}.
+\]
+The statement holds also when weight six is unavailable.
+
+\lead{Small supports.}
+For the count assume \(n\ge2\). Put \(B_j=\binom nj\) and
+\[
+ m=s-2c_4,\qquad p=\tbinom a2+b,\qquad
+ h=a(n-a)+n-a-s-2b,\qquad T=(n-3)m+2c_4 .
+\]
+A singleton dominates just when it is an isolate of \(L\), and is then
+marked. A pair fails to dominate just when its members have a common
+neighbour in \(L\). Each degree-two vertex witnesses one such pair.
+Two witnesses for the same pair force a four-cycle component, with all
+four degrees used. Each four-cycle supplies two doubly witnessed pairs.
+Thus exactly \(m\) pairs fail to dominate.
+
+\newpage
+\sect{Counting pairs and triples}
+For a dominating pair, one member is marked precisely when its partner
+has an \(L\)-neighbour outside the pair. Neither is marked for two
+isolates or for a whole isolated edge, giving \(p\) pairs. Exactly one is
+marked for an isolate with a non-isolate, or for a degree-one to degree-two
+edge of \(L\). These edges number \(n-a-s-2b\), by counting leaves outside
+isolated edges. Both types dominate. Together the singleton and pair
+contributions to \(F_G\) are
+\[
+ aW+pU^2+hUW+(B_2-m-p-h)W^2.                                    \tag{1}
+\]
+
+Every triple dominates. For each triple \(S\), call a pair inside it
+linked if it has a common \(L\)-neighbour \emph{outside} \(S\).
+Such a witness sees exactly the opposite member in \(G\). Consequently
+the number \(r(S)\) of links equals the number of marked members.
+We claim that, over all triples,
+\[
+ \sum r=T,\qquad \sum\binom r2=w,\qquad \sum\binom r3=2c_6.         \tag{2}
+\]
+
+\lead{One link.}
+For a singly witnessed pair, exclude its two members and the unique
+witness in choosing the third vertex. For a doubly witnessed pair,
+either witness remains available if the other is chosen. The count is
+\((m-2c_4)(n-3)+2c_4(n-2)=T\).
+
+\lead{Two links.}
+Two distinct pairs on a triple share one endpoint. In a triangle
+component, two links would put all three vertices in the triple,
+leaving no outside witness.
+In a square the only possible links are the two disjoint opposite pairs.
+In a path or a longer cycle the two other vertices must lie two steps
+from the common endpoint in opposite directions. Conversely those two
+distinct vertices and the endpoint form the required triple since the two
+intermediate vertices are outside it. The choice of endpoint counts each
+pair of links once, even when a third link occurs. This gives \(w\).
+
+\lead{Three links.}
+The two vertices just obtained are four steps apart along the route
+through the endpoint. They need a second route of length two for the
+third link. This happens precisely in a six-cycle, which has two alternating
+triples. This proves (2).
+
+By expanding \(U^{3-r}W^r=U^{3-r}(U+(W-U))^r\), the triple contribution
+to \(F_G\) is
+\[
+ B_3 U^3+T(W-U)U^2+w(W-U)^2U+2c_6(W-U)^3.                     \tag{3}
+\]
+For a support of size at least four, every outside vertex has at least two
+neighbours in it. Add \(\sum_{j=4}^{n}B_jU^j\) to (1) and (3).
+This determines the entire table and proves sufficiency.
+
+\newpage
+\sect{Recovering the six counts}
+Put \(d_j=[x^j]I_G\). Substitute \(U=x+x^2\), \(W=x^2\) in (1) and (3),
+so \(W-U=-x\). Collecting terms gives
+\begin{align*}
+ d_2&=a+p,\\
+ d_3&=a(n-2)+n-s+B_3-T+w-2c_6,\\
+ d_4&=B_2-m+3B_3-2T+w+B_4,\\
+ d_5&=3B_3-T+4B_4+B_5.
+\end{align*}
+In the second line the pair term is \(2p+h=a(n-2)+n-s\).
+
+For \(n\ge6\) the last line gives \(T\). Divide by \(n-3\) to recover
+quotient \(m\) and remainder \(2c_4\). Indeed \(2c_4\le2\lfloor n/4\rfloor
+<n-3\), with upper bounds \(2,2,4\) at \(n=6,7,8\) respectively,
+and \(n/2<n-3\) for \(n>6\). Then \(s=m+2c_4\), and \(d_4\)
+determines \(w\). Set
+\[
+ t=d_3-n+s-B_3+T-w=a(n-2)-2c_6 .
+\]
+Since \(0\le 2c_6\le n/3<n-2\), we have \(a=\lceil t/(n-2)\rceil\),
+even for negative \(t\). This determines \(c_6\), and finally
+\(b=d_2-a-\binom a2\).
+
+\lead{Small orders.}
+Orders zero and one are unique, with Italian polynomials \(1\) and
+\(x+x^2\). At order five, \(P_1+C_4\) has \(2c_4=n-3\), so division
+alone would fail. The table lists \((d_2,d_3,d_4)\) from the formulas
+above for all remaining cases. A plus denotes disjoint union in \(L\).
+Enumerating partitions of the order and allowing a cycle for each part of
+size at least three gives every possibility. The triples are distinct
+within each order.
+\begin{center}\small
+\begin{tabular}{@{}ll@{\hspace{10mm}}ll@{}}
+\toprule
+\(L\) of order 2--4 & \((d_2,d_3,d_4)\) & \(L\) of order 5 & \((d_2,d_3,d_4)\)\\\midrule
+\(2P_1\)&\(3,2,1\)&\(5P_1\)&\(15,30,45\)\\
+\(P_2\)&\(1,2,1\)&\(3P_1+P_2\)&\(7,24,45\)\\
+\(3P_1\)&\(6,7,6\)&\(2P_1+P_3\)&\(3,18,40\)\\
+\(P_1+P_2\)&\(2,5,6\)&\(2P_1+C_3\)&\(3,12,30\)\\
+\(P_3\)&\(0,3,5\)&\(P_1+2P_2\)&\(3,18,45\)\\
+\(C_3\)&\(0,1,3\)&\(P_1+P_4\)&\(1,12,35\)\\
+\(4P_1\)&\(10,16,19\)&\(P_1+C_4\)&\(1,8,31\)\\
+\(2P_1+P_2\)&\(4,12,19\)&\(P_2+P_3\)&\(1,12,40\)\\
+\(P_1+P_3\)&\(1,8,16\)&\(P_2+C_3\)&\(1,6,30\)\\
+\(P_1+C_3\)&\(1,4,10\)&\(P_5\)&\(0,7,31\)\\
+\(2P_2\)&\(2,8,19\)&\(C_5\)&\(0,5,25\)\\
+\(P_4\)&\(0,4,13\)&&\\
+\(C_4\)&\(0,0,9\)&&\\
+\bottomrule
+\end{tabular}
+\end{center}
+Complementation preserves isomorphism in both directions, and the
+component multiset determines a graph of maximum degree two. This
+finishes the proof of Theorem~\ref{t:dense}.\hfill\(\square\)
+
+\newpage
+\sect{5.\quad Examples and scope}
+For \(n\ge9\), take \(L=P_n\) and \(L'=P_{n-5}+C_5\). Their common
+tuple is \((0,0,n-2,0,0,n-4)\), but only the first is connected. Their
+complements are nonisomorphic and share their Italian polynomial. Both
+complements are connected, since each component would need at least
+\(n-2\) vertices. Similarly, arbitrary unions of cycles of length at least
+seven on a fixed number of vertices give one tuple \((0,0,n,0,0,n)\).
+
+Each of the six statistics is indispensable if the other five are retained.
+In each row of the following table, the two complements agree in the
+five unlisted coordinates and differ in the listed one. This follows by
+adding the path and cycle contributions.
+\begin{center}\small
+\begin{tabular}{@{}cllc@{}}
+\toprule
+Coordinate&\(L\)&\(L'\)&Values\\\midrule
+\(a\)&\(3P_1+P_4\)&\(P_1+2P_3\)&\(3,1\)\\
+\(b\)&\(P_1+P_2+P_4\)&\(P_1+2P_3\)&\(1,0\)\\
+\(s\)&\(4P_1+P_3\)&\(4P_1+C_3\)&\(1,3\)\\
+\(c_4\)&\(P_3+C_4\)&\(C_3+P_4\)&\(1,0\)\\
+\(c_6\)&\(P_4+C_6\)&\(P_5+C_5\)&\(1,0\)\\
+\(w\)&\(P_1+P_3+C_3\)&\(P_1+P_6\)&\(0,2\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Schubr \cite{Recon} reconstructs paths, cycles and specified unions from
+their own Italian polynomial. Theorem~\ref{t:dense} instead classifies
+partners for their complements, allowing unrestricted path and cycle
+multiplicities. The general test uses different data from the bivariate
+domination polynomial of Preen and Murray \cite{PM}, which counts subset
+size and external boundary size. On a dominating set that boundary always
+has size \(n-|S|\). It does not record which individual members have
+external private neighbours in that set.
+
+\lead{Verification scope.}
+The accompanying \texttt{Solution\_Full.lean} proves the direct coefficient
+identity, the support expansion, divisibility and the nonnegative certificate
+in Theorem~\ref{t:main}, and the exact difference, equality at every weight
+and nonisomorphism in Proposition~\ref{p:nine}. The support bound on the
+certificate, the extra example \(C,D\), and Theorem~\ref{t:dense} are given
+as mathematical arguments here. The plain Python check independently sums
+all ternary labels on both example pairs and on every path-cycle complement
+type through order nine. These tests are supplementary.
+
+\sect{References}
+\begingroup\small
+\makeatletter
+\renewcommand{\section}[2]{}
+\makeatother
+\begin{thebibliography}{9}
+\setlength{\itemsep}{2pt}\setlength{\parskip}{1pt}\raggedright
+\bibitem{SZ} P. Shao and C. Zhao. Counting Weight-\(k\) Italian Dominating Sets
+on Trees and Cycles. \arx{2610.00108v1}, 2026. Definitions 1.1 and 2.1,
+\S9, last item.
+\bibitem{BB} I. Beaton and J. I. Brown. The Average Order of Dominating Sets
+of a Graph. \arx{2008.06531}, 2020.
+\bibitem{BC} I. Beaton and B. Cameron. A Tight Upper Bound on the Average Order
+of Dominating Sets of a Graph. \arx{2208.10475v2}, 2022.
+\bibitem{He} Z. He. Connected exchanges for equality in restrained Italian
+domination. \href{https://worldresearchstate.com/research/papers/WRS-P013817/v/1/}{WRS-P013817, v1}, 2026.
+\bibitem{Sub} S. Schubr. Domination Polynomials under Graph Substitution:
+Italian, Roman, and Paired Domination. Edition 3, \doi{25612198}, 2026.
+\bibitem{Shape} S. Schubr. Shape and Roots of Domination-Type Polynomials:
+Unimodality, Peaks, Substitution, Integral Realizations and Galois Groups.
+Edition 6, \doi{25646376}, 2026.
+\bibitem{Recon} S. Schubr. Reconstructing paths and unions of cycles from the
+Italian domination polynomial. Edition 4, \doi{25640551}, 2026.
+\bibitem{PM} J. Preen and A. Murray. Bivariate Domination Polynomial.
+\arx{1708.03890}, 2017.
+\end{thebibliography}
+\endgroup
+\end{document}

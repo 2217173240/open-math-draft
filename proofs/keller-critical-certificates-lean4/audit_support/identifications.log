@@ -1,0 +1,15 @@
+Hovey N12, added B1B4, (core,far pairs) (12, 1)
+R1..4 B1..4 G1..4 map to Chvatal labels [2, 4, 10, 11, 3, 0, 5, 7, 9, 6, 1, 8]
+Chvatal vertex-critical. Edge removals still not colorable [(2, 3), (6, 11), (7, 8), (9, 10)]
+Edge-deletion MPGCs [(2, 8), (3, 7), (6, 10), (9, 11)]
+Four labelled critical subgraphs (removed pairs) [[(2, 3), (6, 11)], [(2, 3), (9, 10)], [(6, 11), (7, 8)], [(7, 8), (9, 10)]]
+G12 exact source rows, twins, two unsaturated-by-triangles pairs, 3-color partitions 2
+MO example, core and unblocked-by-triangle count (12, 2) partitions 1
+M(C7), both degree-four marks fail H at original vertex 3
+M(C9), both degree-four marks fail H at original vertex 3
+M(C11), both degree-four marks fail H at original vertex 3
+M(C13), both degree-four marks fail H at original vertex 3
+m 3 extra edges on image 62 induced requirement would discard this embedding
+m 5 extra edges on image 103 induced requirement would discard this embedding
+W18 + marked edge: remove [(1, 4), (2, 5), (2, 7), (3, 8), (4, 7), (5, 8), (9, 17)] to get an edge-critical H. H - marked edge coloring 010101010122222222 w=4 has no contact and differs.
+OK

@@ -1,0 +1,12 @@
+# Work log
+
+- Read the local audit and the source of Conjecture 2.21, including the running hypothesis that the constant term is exactly one. Checked Han’s Part M lifting lemma and digit argument.
+- Twisted the 3-adic coefficients by `(-1)^n`. In both cases the normalized first-order perturbation is a base-five digit sum. Row and column differences give its second forward difference as the correct reduced moment sequence. Computed the first 500 Jacobi pairs over both fields, with no zero pivot.
+- Derived a five-step lift using the first difference and the denominator `1+z+z²+z³+z⁴`. Testing the state recurrence and its closure.
+- Obtained a finite substitution by enumerating vertices and five child edges until closure. It has 9 edges on 5 vertices over F₃ and 208 edges on 111 vertices over F₇. Checked the initial 1,200 Jacobi outputs against the direct moment calculation. The final proof will check all local identities and boundary links inside Lean.
+- Replaced Laurent series by rescaled residuals B₀=1, B₁=X²F. The five-step identity B₅ₙ=Bₙ(X⁵) and its companion permit a backwards divisibility argument within each block.
+- The generic Lean development now compiles through `digit_regular`. It proves the five-step transfer, all-order vanishing bounds and nonzero leading coefficients, the triangular re-expression of Hankel rows, and the reduced digit-sum functional equation. Developing the integer lift and product definitions next.
+- Proved coefficientwise convergence of the actual infinite product in Lean, its functional equation, and the lift from arbitrary coefficientwise congruences mod p². The standalone 1,240-line file passed `lake env lean` under 4.33.1. Each of the two theorem axiom reports is exactly `[propext, Classical.choice, Quot.sound]`.
+- Independently regenerated the two tables by quadratic cancellation in ascending degree. The Python check reproduces the arrays byte for byte after whitespace removal, with 3 and 9 passes respectively.
+- Prepared the five-page Tectonic paper, including the executable finite check, the continued-fraction interpretation, and the proof for all indices. Rendered and inspected all five pages.
+- Ran `./verify.sh` to completion under Lean 4.33.1 and Tectonic 0.17.0. The source restrictions, two table comparisons, paper program, independent Lean build, both axiom reports and the TeX diagnostic checks passed. The final PDF matched the inspected page renderings pixel for pixel. The verification transcript is in `verification.log`.

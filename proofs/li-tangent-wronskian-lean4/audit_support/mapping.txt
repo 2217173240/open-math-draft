@@ -1,0 +1,84 @@
+
+-- Audit addendum. Append unchanged after Solution_Full.lean in a private copy.
+-- The next matrix uses ordinary integer positions, native analytic definitions
+-- and ordinary Wronskians. Check both the column order and the density factors.
+namespace Referee
+noncomputable section
+def density (u : ℝ) := (Real.sqrt (2 * Real.pi))⁻¹ * Real.exp (-(u^2)/2)
+def normal (x : ℝ) := ∫ t in Set.Iic x, density t
+theorem density_mathlib : Li.phi = density := by
+  funext x
+  simp [Li.phi, gaussianPDFReal, density]
+theorem cdf_mathlib : Li.Phi = normal := by
+  funext x
+  rw [Li.Phi_integral, density_mathlib]
+  rfl
+def component {n : ℕ} (s : Fin (n+1) → ℝ) (j : Fin (n+1+n)) :=
+  if hj : j.val < n+1 then s ⟨j.val,hj⟩
+  else s ⟨j.val-(n+1),by omega⟩
+def func {n : ℕ} (s : Fin (n+1) → ℝ) (j : Fin (n+1+n)) (t : ℝ) :=
+  if j.val < n+1 then normal (component s j*t)
+  else t*density (component s j*t)
+def sourceQ {n : ℕ} (s : Fin (n+1) → ℝ) (z : ℝ) :=
+  (Matrix.of fun i j : Fin (n+1+n) ↦
+    iteratedDeriv (i.val+1) (func s j) z / density (component s j*z)).det
+def sourceW {n : ℕ} (s : Fin (n+1) → ℝ) (z : ℝ) :=
+  (Matrix.of fun i j : Fin (n+1+n) ↦
+    iteratedDeriv i.val (deriv (func s j)) z).det
+theorem by_position {n : ℕ} (s : Fin (n+1) → ℝ) (j : Li.Index n) :
+    component s (finSumFinEquiv j) = Sum.elim s (fun i : Fin n ↦ s i.castSucc) j ∧
+    func s (finSumFinEquiv j) = Li.retained s j := by
+  cases j with
+  | inl j =>
+    constructor
+    · simp [component, j.isLt]
+    · funext t
+      simp [func, component, j.isLt, Li.retained, cdf_mathlib]
+  | inr j =>
+    have hj : ¬ n+1+j.val < n+1 := by omega
+    constructor
+    · simp [component, hj]
+      rfl
+    · funext t
+      simp [func, component, hj, Li.retained, density_mathlib]
+      exact Or.inl rfl
+theorem Q_agrees {n : ℕ} (s : Fin (n+1) → ℝ) (z : ℝ) : sourceQ s z = Li.Q s z := by
+  unfold sourceQ Li.Q
+  rw [← Matrix.det_submatrix_equiv_self (finSumFinEquiv : Li.Index n ≃ Fin (n+1+n))]
+  congr 1
+  ext i j
+  simp only [Matrix.submatrix_apply, Matrix.of_apply, (by_position s j).1,
+    (by_position s j).2, ← density_mathlib]
+  cases j <;> rfl
+theorem W_agrees {n : ℕ} (s : Fin (n+1) → ℝ) (z : ℝ) : sourceW s z = Li.W s z := by
+  unfold sourceW Li.W
+  rw [← Matrix.det_submatrix_equiv_self (finSumFinEquiv : Li.Index n ≃ Fin (n+1+n))]
+  congr 1
+  ext i j
+  simp only [Matrix.submatrix_apply, Matrix.of_apply, (by_position s j).2]
+theorem actual_W {n : ℕ} (s : Fin (n+1) → ℝ) (z : ℝ) :
+    sourceW s z = density (s (Fin.last n)*z) *
+      (∏ i : Fin n, density (s i.castSucc*z)^2) * sourceQ s z := by
+  rw [W_agrees, Li.W_relation, Q_agrees, Fintype.prod_sum_type,
+    Fin.prod_univ_castSucc, Finset.prod_pow, density_mathlib]
+  simp only [Sum.elim_inl, Sum.elim_inr, Li.front]
+  ring
+theorem source_all {n : ℕ} (hn : 1 ≤ n) {s : Fin (n+1) → ℝ}
+    (hp : ∀ i, 0 < s i) (ho : StrictMono s) (z : ℝ) :
+    sourceQ s z = Li.coefficient s * z^((2*n+1)*n) ∧
+    (sourceW s z = 0 ↔ z = 0) := by
+  refine ⟨(Q_agrees s z).trans (Li.factorization s z), ?_⟩
+  have h : 0 < density (s (Fin.last n)*z) * (∏ i : Fin n, density (s i.castSucc*z)^2) := by
+    rw [← density_mathlib]
+    exact mul_pos (Li.phi_pos _) (Finset.prod_pos fun _ _ ↦ pow_pos (Li.phi_pos _) _)
+  rw [actual_W, mul_eq_zero, or_iff_right h.ne', Q_agrees]
+  exact (Li.tangent_wronskian hn hp ho).2.2.1 z
+#print axioms density_mathlib
+#print axioms cdf_mathlib
+#print axioms by_position
+#print axioms Q_agrees
+#print axioms W_agrees
+#print axioms actual_W
+#print axioms source_all
+end
+end Referee

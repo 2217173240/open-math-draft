@@ -1,0 +1,4 @@
+'OddExtension.budget_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddExtension.through_iff_viable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddExtension.through_iff_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddExtension.problem_6_3' depends on axioms: [propext, Classical.choice, Quot.sound]

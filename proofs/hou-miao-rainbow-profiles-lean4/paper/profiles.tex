@@ -1,0 +1,379 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[left=25mm,right=25mm,top=24mm,bottom=25mm,headheight=14pt,headsep=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,xcolor}
+\usepackage[hidelinks]{hyperref}
+\definecolor{petrol}{RGB}{13,70,82}
+\definecolor{slate}{RGB}{70,86,103}
+\newcommand{\cD}{\mathcal D}
+\newcommand{\cB}{\mathcal B}
+\newcommand{\cZ}{\mathcal Z}
+\newcommand{\ind}[1]{\mathbf 1_{\{#1\}}}
+\newcommand{\card}[1]{\lvert #1\rvert}
+\newcommand{\set}[1]{\{#1\}}
+\newcommand{\sephead}[1]{\par\medskip\noindent{\sffamily\bfseries\color{petrol}#1}\enspace}
+\newcommand{\topic}[1]{\par\noindent{\large\sffamily\bfseries\color{petrol}#1\par}\smallskip}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\setlength{\parskip}{2.3pt}
+\setlength{\parindent}{1.1em}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\clubpenalty=9000
+\widowpenalty=9000
+\makeatletter
+\def\@oddhead{\small\sffamily\color{slate}RAINBOW INDEPENDENT SETS\hfil HOU AND MIAO \quad / \quad PROBLEM 3.1}
+\def\@oddfoot{\small\sffamily\color{slate}FINITE DETERMINATION \quad / \quad 30 DECEMBER 2026\hfil\thepage}
+\makeatother
+\begin{document}
+\noindent{\color{petrol}\hrule}\medskip
+\noindent{\LARGE\bfseries A finite formula for the rainbow threshold\par}
+\smallskip
+\noindent{\large\color{slate}Independent-set elimination, Hall cuts and residual degrees\par}
+\medskip
+\noindent
+For $k\ge3$ and $1\le m\le n$, let $f_{\cD(k)}(n,m)$ be the least $N$
+such that every family of $N$ independent $n$-sets in every finite simple
+graph of maximum degree at most $k$ has $m$ distinct pairwise nonadjacent
+representatives from $m$ distinct indices. This is the class supremum
+in Hou and Miao~[1, Problem 3.1]. Write $I_i$ for the row at index $i$.
+Arbitrary overlaps and repeated rows are allowed. Call a family \emph{bad}
+if it has no such representatives.
+
+\sephead{Answer.}
+Put $r=m-1$. For the test $\cB$ below, the exact value is
+\begin{equation}
+\boxed{\displaystyle
+ f_{\cD(k)}(n,m)=
+ \min\{N\in\mathbb Z : m\le N\le (k+1)r+1,\quad \cB(k,n,m,N)=0\}.}
+\end{equation}
+The formula uses finite sums of nonnegative integer vectors, comparisons,
+and a recursion on decreasing families of subsets. Its cost can be
+exponential. It gives matching constructions by reversing accepted steps.
+
+\sephead{The test.}
+Take $L=[N]$ and try all nonnegative integers $h,a$ satisfying
+\begin{equation}
+ h+a\le\min\{Nn,r(n+k)\},\qquad a\ge n,\qquad
+             N+n-2r\le h\le ka .
+\end{equation}
+For $X=[h]$ choose subsets $C_x\subseteq L$ for $x\in X$.
+In the test these describe which rows use $x$. A column is a pair
+$(C,D)$ of subsets of $L,X$, respectively, with
+\[
+ \card D\le k,\qquad C\cap C_x=\varnothing\quad(x\in D).
+\]
+Its vector, with three groups of coordinates, is
+\begin{equation}
+ \left(
+   \big(\ind{i\in C}\big)_{i\in L},\
+   \big(\ind{x\in D}\big)_{x\in X},\
+   \big(\ind{D\cap T=\varnothing,\ C\cap P\ne\varnothing}\big)_{T\subseteq X,\,P\subseteq L}
+ \right).
+\end{equation}
+Let $\cZ_0=\{0\}$ and form $\cZ_{j+1}$ by adding every legal column
+vector to every member of $\cZ_j$, retaining each sum once.
+For $(u,v,w)\in\cZ_a$ require
+\begin{equation}
+  u_i+\#\{x:i\in C_x\}=n\quad(i\in L),\qquad
+  v_x\le k\quad(x\in X).
+\end{equation}
+Use the cut test and the capacity recursion on the next page. Set
+$\cB=1$ if some choice passes all tests, and $\cB=0$ otherwise.
+
+\sephead{Reading a column.}
+Imagine a vertex in an independent set that has been set aside.
+It belongs to the rows in $C$ and sees the vertices in $D$.
+The first two coordinates pay for those incidences and degrees.
+The third counts whether the vertex remains available to a row in
+$P$ when \emph{all} the vertices in $T$ are chosen.
+
+\newpage
+\topic{1. Completing the formula}
+For each $T\subseteq X$ of size at most $m$ compute
+\begin{equation}
+ b(T)=\min_{P\subseteq L}
+ \left(N-\card P+\#\{x\in T:C_x\cap P\ne\varnothing\}+w_{T,P}\right).
+\end{equation}
+Initialize the demands and capacities by
+\[
+ \mathcal U=\{T\subseteq X:\card T\le m,\ b(T)\ge m\},\qquad
+ d_x=k-v_x .
+\]
+The last step is the following recursion $F(\mathcal U,d)$.
+Return one for an empty family of demands. Otherwise choose any
+$T\in\mathcal U$. For every distinct $x,y\in T$ with $C_x\cap C_y=\varnothing$
+and $d_x,d_y>0$, compute
+\begin{equation}
+ F\left(\{U\in\mathcal U:\{x,y\}\nsubseteq U\},\
+                   d-\mathbf e_x-\mathbf e_y\right).
+\end{equation}
+Return the maximum of these values, with the empty maximum zero.
+The last test passes if $F=1$. An empty or singleton demand therefore
+causes rejection. Every step erases at least the chosen demand.
+One may always try a demand with the fewest admissible pairs.
+
+\begin{theorem}\label{thm}
+For every $N\ge m$, there is a bad family on $N$ indices if and only if
+$\cB(k,n,m,N)=1$. Every passing choice lifts to a simple graph satisfying
+the original degree bound. Formula~{\rm(1)} holds.
+\end{theorem}
+
+\sephead{What has been eliminated.}
+Only $h$ locations have individual labels. An entire independent set
+of size $a$ has disappeared into sums of columns. The size bound in~(2)
+does not grow with $N$ once $Nn$ reaches $r(n+k)$. In particular $h$
+is at most both $r(n+k)-n$ and $kNn/(k+1)$. No graph, simultaneous
+assignment of representatives or list of edges appears as an input to
+the recurrence. Page~5 gives a quantitative comparison with host enumeration.
+
+\sephead{The matching fact.}
+On a set $S$ of vertices let $U_P=\bigcup_{i\in P}I_i$. The maximum
+number of distinct labels assignable to distinct vertices in $S$ is
+\begin{equation}
+ \min_{P\subseteq L}\big(N-\card P+\card{S\cap U_P}\big).
+\end{equation}
+Each cut is an upper bound by separating the labels outside $P$.
+If all cuts are at least $q\le N$, give every label the same $N-q$
+additional dummy options. Each nonempty set $P$ of labels now sees at
+least $\card P$ options. Hall's theorem gives distinct representatives
+for all labels, of which at least $q$ are real.
+
+For completeness, the Hall step follows by induction on the number of
+labels. If a nonempty proper subset has exactly as many neighbours as
+labels, match that subset first. The union inequality applied after adding
+that subset shows the remaining labels still satisfy Hall outside its
+neighbours. Otherwise choose one label and any neighbour. Removing both
+preserves all remaining inequalities by strictness. The empty and one-label
+cases are immediate.
+
+\newpage
+\topic{2. Why a bad family fits in the stated dimensions}
+Work on the support $V=\bigcup_i I_i$ and its induced graph.
+Let $M$ be a maximal rainbow independent set with the chosen indices
+recorded. It has at most $r$ vertices. The union of its rows and the
+open neighbourhoods of its vertices contains $V$. Indeed, a vertex
+outside that union belongs to an unused row and can be added to $M$.
+Thus
+\[
+                       \card V\le\min\{Nn,r(n+k)\}.
+\]
+The rows of $M$ matter here. A bound for unused rows alone need not
+control all the alternative representatives of a used row.
+
+\begin{lemma}\label{expand}
+If the family is bad, every nonempty $J\subseteq L$ satisfies
+$\card{U_J}\ge\card J+n-m+1$.
+\end{lemma}
+\begin{proof}
+Induct on $\card J$. Take $i\in J$ and apply (7) to the independent set
+$I_i$. There is a $P\subseteq L$ with
+\[
+ N-\card P+\card{I_i\cap U_P}\le r .
+\]
+It follows that $D=I_i\setminus U_P$ has at least $N-\card P+n-r$
+vertices. In particular $i\notin P$. By induction, or trivially in the
+empty case, $\card{U_{J\cap P}}\ge\card{J\cap P}$. This union and $D$
+are disjoint subsets of $U_J$. Their sizes sum to at least
+$\card{J\cap P}+N-\card P+n-r\ge\card J+n-r$.
+\end{proof}
+
+This also proves the finite stopping rule without a colouring theorem.
+A bad family admits an ordinary system of $N$ distinct representatives by
+Lemma~\ref{expand} and Hall. Greedily choosing an independent subset of
+these representatives removes at most $k+1$ at a time. At most $r$
+choices are possible, so $N\le(k+1)r$. The sharper upper bound $kr+1$
+for the threshold is known for the parameters of [1]. We use the direct
+stopping rule to keep the determination self-contained.
+
+Take a maximum independent set $A$ of the support, $a=\card A$,
+$X=V\setminus A$ and $h=\card X$. Then $a\ge n$ and $h\le ka$,
+since each vertex outside $A$ has a neighbour in $A$. Apply (7) to $A$.
+There exists $P$ with $N-\card P+\card{A\cap U_P}\le r$.
+As $N\ge m$, this $P$ is nonempty. Hence
+\[
+ h\ \ge\ \card{U_P}-\card{A\cap U_P}
+ \ \ge\ \card P+n-r-(r-N+\card P)
+ \ =\ N+n-2r .
+\]
+This proves every restriction in (2). It also explains the role of repeated
+indices. Except for at most $r-(N-\card P)$ vertices, all of $A$ uses
+only the $N-\card P$ labels outside the cut. The reduction keeps those
+exceptional vertices in the same sum as all other vertices of $A$.
+
+\sephead{An example of the size test.}
+When $m=2$ and $n>k$, (2) requires both $h\ge N+n-2\ge n$
+and $h\le n+k-a\le k$. This gives the value two immediately.
+For $n=k$, these bounds force $N\le2$ in any bad family. The two
+shores of $K_{k,k}$ attain that length, giving the value three.
+
+\newpage
+\topic{3. Exact extension and the lift}
+For necessity, record the incidence sets $C_x$ for $x\in X$. For each
+$y\in A$ let $C$ be the set of all indices containing $y$ and let $D$
+be its neighbours in $X$. This is a legal column because each row is
+independent. The sum of the $a$ columns satisfies (4). The residual
+degrees available in $X$ are exactly $k-v_x$.
+
+Let $H$ be the graph on $X$. Given $T\subseteq X$, define
+\[
+ S(T)=T\ \cup\ \{y\in A:D_y\cap T=\varnothing\}.
+\]
+If $T$ is independent in $H$, then $S(T)$ is independent, and every
+independent set whose trace on $X$ equals $T$ lies in $S(T)$.
+The right side of (5) is exactly (7) for $S(T)$. Each eligible column
+meeting $P$ contributes one vertex, however many labels it has in $P$.
+The contribution is counted once per copy of the column.
+Consequently a bad family forces an edge inside every demand.
+Conversely, if all demands contain edges, a rainbow of size $m$ would
+have trace $T$ with $\card T\le m$ and would give $b(T)\ge m$. Such a
+trace cannot be independent.
+
+\begin{lemma}\label{res}
+The recursion returns one if and only if there is a simple graph on $X$
+whose edges join disjoint incidence sets, of degrees at most $d_x$,
+with an edge inside each demand.
+\end{lemma}
+\begin{proof}
+Use induction on the number of demands. For no demands the empty graph
+works. Otherwise any realizing graph supplies an edge $xy$ in the
+chosen demand. Delete that edge. Both endpoint capacities can be
+decreased by one, and every demand retained in (6) still has an edge.
+In reverse, add the chosen edge to a realization at the next step.
+If it is already present, keep just one copy. Degrees increase by at
+most the units reserved, and the erased demands all contain this edge.
+This reasoning works for every choice of the first demand.
+\end{proof}
+
+\sephead{Reconstruction.}
+Pick any decomposition of an accepted sum into $a$ columns. Such a
+decomposition exists by the sumset recursion. Create a different vertex
+for each occurrence, even when two vectors or two columns coincide.
+Put no edges among these vertices. Give each its prescribed edges to
+$X$ and use Lemma~\ref{res} for the graph inside $X$. Degrees on the
+new side are $\card D\le k$ and those on $X$ are at most $v_x+d_x=k$.
+The incidence sets define the original $N$ rows, each of size $n$ by
+(4). No edge has a common row at its endpoints. The argument using
+$S(T)$ excludes every rainbow of size $m$ simultaneously.
+
+This proves Theorem~\ref{thm}. Fewer than $m$ labels can fail even on
+an edgeless graph with one repeated row. The stopping rule on page~3
+therefore gives (1), including the case $m=1$.
+
+\newpage
+\topic{4. Size of the reduction}
+Equal sums in (3) can be merged at each step. A running sum that
+already violates a row or degree upper bound can be deleted, because
+all later contributions are nonnegative. One need only store $w_{T,P}$
+for $\card T\le m$ and $N-\card P<m$. Each such entry can be capped at
+$m$ since only the comparison with $m$ in (5) matters.
+The capacity recursion can discard any demand containing another
+demand. Repeated states need be evaluated only once.
+These simplifications preserve acceptance and are optional.
+
+\sephead{A comparison in a growing regime.}
+Let $k=n=m=d\ge3$. The stopping rule uses at most $d^2$ indices and
+(2) gives at most $2d(d-1)$ vertices in total. With the running row and
+degree restrictions, (1) can be evaluated in
+\[
+                       2^{O(d^3\log d)}
+\]
+elementary bit operations. Here and below it suffices to consider
+$d\to\infty$. To see this, specifying at most $d$ positions per label
+on an ordered set of $O(d^2)$ positions costs $O(d^3\log d)$ bits in
+all. This bounds both the number of possible core incidence arrays
+and the number of ways to specify the incidence part of any prefix of
+columns. Lists of at most $d$ neighbours for those columns also cost
+$O(d^3\log d)$ bits. The number of different sums cannot exceed the
+number of generating prefixes. Even retaining all coordinates of (3)
+uses $2^{O(d^2)}$ bits per vector. Transitions iterate over at most
+$2^{O(d^2)}$ possible columns. Generate the core incidences by choosing
+at most $d$ positions per row.
+
+For a fixed vector, every branch of (6) uses at most $hd/2=O(d^3)$
+pairs. Exploring only the pairs in a single chosen demand at each step
+has branching factor at most $h^2$. Computing all cuts, manipulating
+subsets and retaining sums in a dictionary stays within the bound.
+Multiplying these bounds, including all candidate lengths and dimensions,
+leaves the stated exponent.
+
+\sephead{Why the comparison is substantive.}
+There really are bad families of length $\Theta(d^2)$ here. In the
+ordered-column construction of Aharoni et al.~[2], take
+$\lfloor d/2\rfloor+1$ columns of $d$ positions modulo $d$. From each
+column to every later column join position $j$ to positions $j,j+1$.
+The degree is at most $d$. An independent $d$-set occupies every
+position once, with column indices weakly decreasing around the circle.
+It is one column. Taking $d-1$ copies of each column thus fails.
+
+For this many indices, even on disjoint rows of length $d$ there are
+$2^{\Omega(d^4\log d)}$ labelled hosts of maximum degree at most $d$.
+Form $2d$ groups each of $\lfloor N/(2d)\rfloor$ whole rows, leaving
+unused rows isolated. Between each of the first $d$ groups and each
+of the last $d$ groups choose an arbitrary perfect matching. The
+$d^2$ independent choices each have $(d\lfloor N/(2d)\rfloor)!$
+possibilities. This compares with enumerating all labelled hosts.
+It implies no lower bound for other algorithms.
+
+\newpage
+\topic{5. A failed compression and checks}
+Merely retaining exact individual degrees into each incidence type
+does not determine the result. Take $k=3$, $n=m=N=6$ and two shores
+of six vertices. Use three copies of each shore as the six rows.
+In each of the following graphs every vertex sees three vertices of
+the other incidence type, with no other neighbours.
+
+\begin{center}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Cross edges & Maximum rainbow & Full representation\\
+\midrule
+Shifts $0,1,2$ modulo six & 4 & No\\
+Two disjoint copies of $K_{3,3}$ & 6 & Yes\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For the shifts, a rainbow of size five would take at least two vertices
+on either shore. Two distinct vertices on one shore exclude at least
+four on the other. A choice of two consecutive vertices on one shore
+and the two survivors on the other gives four. For the second graph
+choose opposite shores in the two components. Each selected triple
+can be assigned its three distinct labels.
+
+Take the first shore as $X$ and name the same three consecutive
+positions as the first triple in both graphs, using one component in
+the second graph. Exactly one column in the first graph misses this
+triple, compared with three in the second. It is this difference of
+simultaneous avoidance counts that (3) retains. Individual capacities
+alone lose it.
+
+\sephead{Verification.}
+The Lean file proves (1) with the two injections explicit, for arbitrary
+finite vertex types and for numbered finite graphs. It includes the
+support, expansion and outside bounds, the additive recursion, the
+capacity recursion and both directions of the reduction. The complexity
+comparison and examples on pages 5--6 are separate mathematical
+arguments. The accompanying bounded Python tests use direct index-first
+selection as a control. They include the two-biclique example of [1]
+and the cyclic small-slack example of [2].
+
+\sephead{Context.}
+Hou and Miao show why the earlier proposed ceiling formula fails.
+White~[3] extends their lower construction with products and repetitions.
+The determination here is a finite algorithm. It leaves room for simpler
+expressions and faster ways to evaluate the answer.
+
+\bigskip
+\topic{References}
+\noindent[1] X. Hou and T. Miao, \emph{Rainbow Independent Sets in Cycles and
+Graphs of Maximum Degree Two}, \href{https://arxiv.org/abs/2612.38967v1}
+{arXiv:2612.38967v1}, 23 December 2026, Problem 3.1.
+
+\noindent[2] R. Aharoni, J. Briggs, J. Kim and M. Kim, \emph{Rainbow independent
+sets in certain classes of graphs}, J. Graph Theory \textbf{104} (2023),
+557--584, \href{https://arxiv.org/abs/1909.13143}{arXiv:1909.13143}, Section 5.
+
+\noindent[3] C. White, \emph{Rainbow independent sets in graphs of bounded
+degree: a product construction}, \href{https://github.com/whiteshade15/arc-en-ciel-degre-borne/tree/684d4e29697a2ce6884a71bdae38b713bd35f566}
+{public note, commit 684d4e29}, 28 December 2026.
+\end{document}

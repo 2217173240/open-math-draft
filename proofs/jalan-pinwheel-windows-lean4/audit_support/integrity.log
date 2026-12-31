@@ -1,0 +1,9 @@
+Frozen inputs match 23
+Jalan unversioned PDF and extracted source match frozen copies
+AFTD 12 remote hashes and 11 exact module comparisons pass, with declared adaptations
+Only import Mathlib, declarations 76 public, 42 private proofs. Kernel checks 31
+Option settings [('Elab.async', 'false'), ('autoImplicit', 'false'), ('maxHeartbeats', '32000000'), ('maxRecDepth', '24000'), ('maxRecDepth', '40000')]
+Axiom distributions Counter({('propext', 'Classical.choice', 'Quot.sound'): 54, ('propext',): 15, ('propext', 'Quot.sound'): 5, (): 2})
+Local public names JalanWindows.window_iff JalanWindows.schedule_iff JalanWindows.schedule_nat JalanWindows.base_exact JalanWindows.optimizer_two JalanWindows.weighted_recurrence JalanWindows.compute_exact JalanWindows.delta_exact JalanWindows.weighted_sharp JalanWindows.jalan_problem_one JalanWindows.explicit_formula JalanWindows.bounded_residual
+Logs, generated sources, original and rebuilt text and all nine 1150-pixel renders match. No build diagnostics.
+PASS

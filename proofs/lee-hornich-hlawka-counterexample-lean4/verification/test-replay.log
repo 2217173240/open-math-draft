@@ -1,0 +1,16 @@
+real-kernel lower coefficients 49541241/3276850000000 37/384
+crude error radius 17/2500000000000 phase margin > 149299999993/5000000050000000000
+weight exponent interval -10000000001/1000000010000000001 -1/100000001
+scalar checks 6859
+Lee and TrureTuring endpoint signs are negative
+Lee positive defect between 11083/262144000000 and 2771/65536000000
+TrureTuring positive defect between 32767999657/32768000000 and 104857598903/104857600000
+tiny c sign lower bound > 6/10^9
+failed variants: common-scale match, reversed cut
+Parent thresholds 49541241/3276850000000 37/384 and signed-angle margins pass at the closed endpoints.
+Sharp envelope cost 11 and low-frequency lower-bound margin 358809/3276850000000
+The coarse 36 bound alone did not justify 11 on S. The new cost does.
+At u = 2^(10^8) the real density / Cauchy ratio is at most 101/160
+Opposite bank sign fails for all exponents equal to the lower endpoint.
+Quantitative projection lower bound exceeds 149299999993/10000000100000000000
+Omitting the radial Jacobian would change the homogeneous exponent to -1.

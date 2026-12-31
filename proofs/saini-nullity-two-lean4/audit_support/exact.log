@@ -1,0 +1,21 @@
+Zero primary types n=7..18: 76422 sufficient tests 4171 nonregular powers 5574 low-rank nonpowers 20378
+Triangular roots after nonorthogonal conjugation: 6/6
+witness zero n,k 7 2 rank target/M/N 0 0 0 reversed-order mismatches 0
+witness rank-one n,k 7 5 rank target/M/N 1 1 0 reversed-order mismatches 0
+witness full n,k 7 5 rank target/M/N 7 7 0 reversed-order mismatches 0
+witness equality t=d n,k 8 6 rank target/M/N 5 2 4 reversed-order mismatches 2
+witness equality t=d n,k 11 8 rank target/M/N 7 3 6 reversed-order mismatches 2
+witness equality t=d n,k 14 10 rank target/M/N 9 4 8 reversed-order mismatches 2
+witness equality t=d n,k 17 12 rank target/M/N 11 5 10 reversed-order mismatches 2
+  t,dim(W),dim(gW),overlap,weak/full bad dimensions: 3 3 0 0 2 2
+witness C(Z)=0 odd W n,k 8 6 rank target/M/N 3 2 1 reversed-order mismatches 2
+  t,dim(W),dim(gW),overlap,weak/full bad dimensions: 3 3 0 0 2 2
+witness high rank odd W n,k 8 6 rank target/M/N 3 2 1 reversed-order mismatches 2
+  t,dim(W),dim(gW),overlap,weak/full bad dimensions: 3 4 1 1 1 2
+witness cut, gW inside U n,k 8 6 rank target/M/N 4 2 2 reversed-order mismatches 2
+Rejected kernel-only complement: ranks N,N^2,N^3 3 1 0
+  t,dim(W),dim(gW),overlap,weak/full bad dimensions: 4 6 2 1 2 3
+witness oblique correction n,k 11 8 rank target/M/N 6 3 3 reversed-order mismatches 2
+Sparse hard targets by (n,dim ker(b) intersect im(b)), splits and valid: {'pairs': 1944, 'valid': 1566, (7, 2): 12, (8, 0): 120, (8, 1): 120, (8, 2): 420}
+Obstructions: actual coefficient/target pairs 21 exact chain probes 531
+PASS

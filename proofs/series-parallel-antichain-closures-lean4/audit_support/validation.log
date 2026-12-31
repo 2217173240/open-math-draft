@@ -1,0 +1,102 @@
+intact verify.sh 359aac800f8f4a6280ed8885213cab7a06b21bdf84427860f125138ee295275c
+intact check.sh 0561ccb104012a8144231011a5d763393415d41443be110811f4d38c211ce53e
+intact Solution_Full.lean 98d44c2a1b9d55dc65c1348918bead4edbe2b4ebc1c643bde567bec538a51413
+intact test_bridge.py fbe8821b1c463adc5e939271160faff780f56d7cc8de18ef66c1db850e09d572
+intact paper/antichains.tex 621bb63059b9a68222b9b8a6506608c6d1ab421d6039d672ea47e80b73eb3d7a
+intact paper/antichains.pdf dc703680602803fb023182beb445b5279d9b4175a4a15f8884357fbc3f2541b0
+intact paper/antichains.log c55c1cb9bc122c8beefe2eb269951bd86b727d777e044cda61f7f0a29d8c68f8
+intact paper/tectonic.log 3693e064cebbd68049d6c8e4f8c0b68b8557134119c02e1c498029cba53e39ed
+intact lean.log 3bd53086941ec686c5fbb6ef4d6fd5a98a1f6af0c1b7afbe477de60cbf2c3401
+intact verify.log 37ceeda01f1323d726d342596898b98587c5c7cae65b469941198eccb6337fbc
+intact arXiv-2610.23399/actual_paper.tex c5de17b5f64492bf184b19755858198ad93c2ae62a4c35b42ff5513979a07330
+intact arXiv-2610.23399/paper.pdf a64de2a3aed6e95fd939606a1bb4a5e872aa4769c3e05db6b24b1f4e068bc8e2
+imports 14 public ['projection', 'antichain_reconstruction', 'antichain_formula', 'george_yeats']
+lean.log diagnostics 0
+paper/tectonic.log diagnostics 0
+paper/antichains.log diagnostics 0
+audit_support/repro/lean.log diagnostics 0
+audit_support/repro/paper/tectonic.log diagnostics 0
+audit_support/repro/paper/antichains.log diagnostics 0
+Anaxia PR6 and historical map reads
+ax-pr3.md 27 c34b545ec4dd
+ax-pr4.md 32 aaadf554445c
+ax-pr5.md 40 e32033d926eb
+ax-pr6.md 38 afc07020cfd4
+ax-pr7.md 40 3b04cf72ac1c
+035c0c31db8fa32090d58bd621c48d5a9385ce66.md 39 502149608896
+09ef548b00863f9a714d99cd4a54a1349fb84476.md 40 e32033d926eb
+46165cf3fe615707a8eafba66b97fafb7b8f9c55.md 38 7a73a56e8020
+PAPERS.md 0 c6ff7081ec2a
+branch.md 35 b75529948759
+c3575db7.md 37 396fbba53ea5
+forty.md 32 aaadf554445c
+row33.md 34 b0339a1535c9
+primary and public c96 byte comparisons pass
+failed/not found citations.json 56 curl: (56) The requested URL returned error: 429
+
+failed/not found semantic.json 56 curl: (56) The requested URL returned error: 429
+
+failed/not found yeats.html 35 curl: (35) LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to www.math.uwaterl
+failed/not found gordon.pdf 60 curl: (60) SSL certificate problem: certificate has expired
+More details here: https
+failed/not found proofs-target.txt 56 curl: (56) The requested URL returned error: 404
+
+failed/not found statements-target.txt 56 curl: (56) The requested URL returned error: 404
+
+logged unique names 225
+immutable inputs verified
+hex-pages.xml 5
+hex-2609-0.xml 38
+hex-2610-0.xml 569
+hex-2611-0.xml 1432
+hex-2612-0.xml 4926
+hex-2612-1.xml 4887
+hex-2612-2.xml 2067
+Hexagon 13924 13924 []
+Luminary 1732 1732 855
+Luminary titles [('LO-2026-0518', 'A direct bijection between the vertices of a two-row preorder polytope and graded posets'), ('LO-2026-0641', 'Balance constants of hereditary classes of posets and the Gold Partition Conjecture'), ('LO-2026-0619', 'Face polynomials and zeros of Ehrhart numerators for products with a star poset'), ('LO-2026-0293', 'Rowmotion Orbits in Repeated Fence Posets'), ('LO-2026-0320', 'Separators in consecutive permutation-pattern packing posets'), ('LO-2026-0294', 'Toggle Order on Antichains of Fence Posets'), ('LO-2026-0622', 'Wilf classes at half overlap and the order of their packing posets')]
+search lum-0.html 0
+search lum-1.html 0
+search lum-2.html 6
+search lum-3.html 0
+search lum-4.html 1
+search lum-5.html 0
+search hex-0.html 0
+search hex-1.html 1
+search hex-2.html 39
+search hex-3.html 1
+search hex-4.html 1
+search hex-5.html 0
+LTS left-2610.23399.json [179] 179 179 []
+LTS left-George-Yeats.json [13] 13 13 []
+LTS left-antichain-closures.json [187] 187 187 [('arxiv-1905.06692', 'Antichain generating polynomials of posets')]
+LTS left-antichain-polynomial.json [3] 3 3 [('arxiv-1905.06692', 'Antichain generating polynomials of posets')]
+LTS left-convex-subsets-of-posets.json [2] 2 2 []
+LTS left-rowmotion.json [7] 7 7 []
+LTS sp-0.json [2028, 2028, 2028, 2028, 2028, 2028, 2028, 2028, 2028, 2028, 2028] 2028 2028 [('arxiv-1905.06692', 'Antichain generating polynomials of posets')]
+code-id.json 6
+code-iis.json 0
+code-more-alternative.json 1
+code-more-george.json 4
+code-more-journal.json 0
+code-more-older.json 9
+code-more-oma.json 0
+code-more-receipts.json 0
+code-others.json 0
+code-stone.json 0
+code-xy.json 34
+arxiv-lit.xml 21
+arxiv.xml 3
+authors-0.xml 3
+authors-1.xml 4
+authors-2.xml 6
+changes-oma.json ahead 116 113 []
+changes-solved.json ahead 4 28 []
+changes-stone.json ahead 2 24 []
+closing-oma.json ahead 218 176 []
+closing-solved.json ahead 3 34 []
+closing-stone.json ahead 6 64 []
+closing-tt.json ahead 2 4 []
+branch-change-ax.json ahead 4 128 []
+branch-change-infini.json ahead 3 35 []
+logged inputs, results, and page-count checks complete

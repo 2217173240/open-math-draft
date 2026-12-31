@@ -1,0 +1,44 @@
+2026-12-30T05:47:28+00:00 late-ana-head.json 0 131
+ana anaxia-research/ten-conjectures-combinatorics 4489536cfd2b861c784489a49f5b81e938f0051b {'sha': '4489536cfd2b861c784489a49f5b81e938f0051b', 'tree': 'db34462b4f27a989a52b37ea0dce41537c0e3e89', 'when': '2026-12-30T01:48:01Z'} True
+2026-12-30T05:47:29+00:00 ana-late.refs 0 498
+latest closure refs 4489536cfd2b861c784489a49f5b81e938f0051b	HEAD
+25e47a9c882e18a40601f1412a55f3b8bd5a8a1d	refs/heads/claude/project-thread-k078s5
+09ef548b00863f9a714d99cd4a54a1349fb84476	refs/heads/fifty-conjectures-closure-map
+4489536cfd2b861c784489a49f5b81e938f0051b	refs/heads/main
+0ee13056299d293b367f3b17265116606f972e66	refs/pull/1/head
+25e47a9c882e18a40601f1412a55f3b8bd5a8a1d	refs/pull/2/head
+ebc5d0c667df063cff8aa76ddeaf54e9ddf9696f	refs/pull/3/head
+a3d9bac3af2534f67de19792c213267d749f8d3b	refs/pull/4/head
+
+2026-12-30T05:47:29+00:00 late-author-head.json 0 131
+author li-ruijie/LogisNormIntegral be082495a7c4e1b6cb8d27c47d3005d0f18ef653 {'sha': 'be082495a7c4e1b6cb8d27c47d3005d0f18ef653', 'tree': '675039b6fa8b83b2ce07988937f27104bcde0aa6', 'when': '2026-12-24T06:38:40Z'} True
+2026-12-30T05:47:30+00:00 late-prev-head.json 0 131
+prev li-ruijie/logisticNormal 2951cac55e90536b1a53baddf780056a7e6fd42e {'sha': '2951cac55e90536b1a53baddf780056a7e6fd42e', 'tree': '5f16eaa5e83092b2cd1a3ef80b0d190cf6795f93', 'when': '2026-07-23T15:01:09Z'} True
+2026-12-30T05:47:31+00:00 late-many-head.json 0 131
+many 1337isnot1337/solved-conjectures f696f2571625ecf10d8b6735fdd91850f8edfae7 {'sha': '58a9a930614c041d340e9e71333da964cc3fb245', 'tree': 'b3f7d3cb5c4379704347fa9852fdd0267afd0e89', 'when': '2026-12-30T05:38:55Z'} False
+2026-12-30T05:47:33+00:00 late-many-tree.json 0 1424456
+late-many 26100 6 ['lean/Conjectures/HarmonicOvershoots/Wronskian.lean', 'lean/Conjectures/KVZGammaWronskian.lean', 'lean/Conjectures/KVZGammaWronskianDeterminants.lean', 'lean/Conjectures/KVZGammaWronskianJets.lean', 'lean/Conjectures/SimonTricomiWronskian.lean', 'results/simon-tricomi-wronskian']
+many added 18 removed 0
+2026-12-30T05:47:34+00:00 late-many-readme.md 0 99632
+2026-12-30T05:47:35+00:00 late-journal-head.json 0 131
+journal isitsolved/journal 344ffb66e19a27eca5ea1bb35bc1cc1ab9ee75b1 {'sha': '344ffb66e19a27eca5ea1bb35bc1cc1ab9ee75b1', 'tree': '6bf8ec6fdf1ad8df065ad3c289e6cb4e9e6893fb', 'when': '2026-12-29T23:37:20Z'} True
+2026-12-30T05:47:36+00:00 late-rcpts-head.json 0 131
+rcpts isitsolved/lean-receipts 6923c6a007ced06c223a46aab54a821712c59ce8 {'sha': '6923c6a007ced06c223a46aab54a821712c59ce8', 'tree': '8e445a7e358a0493882a852046274397fc6c6ffc', 'when': '2026-12-29T18:48:41Z'} True
+2026-12-30T05:47:37+00:00 late-blake-head.json 0 131
+blake blakestone-x/math 83425aea199c3f54413abf7c065677ffa1d588c8 {'sha': 'e289181af06439da02f52c30aec7cda791a5f08d', 'tree': '8aa09c0ee8d1083490990a14d6794955bdf44d3d', 'when': '2026-12-30T05:46:56Z'} False
+2026-12-30T05:47:38+00:00 late-blake-root.json 0 44252
+2026-12-30T05:47:39.217768+00:00 late-blake {'sha': 'e289181af06439da02f52c30aec7cda791a5f08d', 'tree': '8aa09c0ee8d1083490990a14d6794955bdf44d3d', 'when': '2026-12-30T05:46:56Z'} 0 2823755 b''
+pack	b133d4ad338716af86b8c28609b28992f595aa5b 8aa09c0ee8d1083490990a14d6794955bdf44d3d 78254 unique 09b967589241ebc129b4aa8d674bcb6755dbefe8cf146d6e70a1764a86e72e75
+late-blake 78254 3 ['Formal-Lean/Wang-et-al-Peak-Flux-Weak-Wronskian-Radial-Norm-20261226', 'Probability/Gueant-Gaussian-Mixtures-Projected-Convex-Order-Three-Components-20261227', 'Probability/Xia-Shi-Wen-Dynamic-Poisson-Voronoi-Low-Dimension-NonGaussian-Mixture-and-Critical-FCLT-20261224']
+blake added 58 removed 0
+2026-12-30T05:47:41+00:00 late-blake-readme.md 0 633293
+2026-12-30T05:47:41+00:00 late-tt-head.json 0 131
+tt the-omega-institute/trureturing df91f93277f79284622952815410dfa59c7b9294 {'sha': 'df91f93277f79284622952815410dfa59c7b9294', 'tree': 'bf607229bc61ac786772b8c5075fa7dbf9ba5ede', 'when': '2026-12-30T05:36:05Z'} True
+2026-12-30T05:47:43+00:00 late-oma-head.json 0 131
+oma lefttosolve2/open-math-agents c9de4d1bcfe2c00c71480a7670315388cfdb924d {'sha': '2aa8c5988192abc4c1744a9f00d18a6d9ee5bc09', 'tree': '8e17a9141a2a4d6d1f0023f21185efd1bd544faf', 'when': '2026-12-30T05:45:52Z'} False
+2026-12-30T05:47:44+00:00 late-oma-root.json 0 3363
+2026-12-30T05:47:55.743519+00:00 late-oma {'sha': '2aa8c5988192abc4c1744a9f00d18a6d9ee5bc09', 'tree': '8e17a9141a2a4d6d1f0023f21185efd1bd544faf', 'when': '2026-12-30T05:45:52Z'} 0 7183272 b''
+pack	c7b4e88bec82abe983ef9a54865f229f4d3822f5 8e17a9141a2a4d6d1f0023f21185efd1bd544faf 268569 unique 3126843bbbdc82965866f3a14030e25f4a410d7179792ab5a8a9052e7434be1b
+late-oma 268569 4 ['content/proposals/three-component-bivariate-gaussian-mixture-modes.json', 'proofs/g-learn-separated-gaussian-mixtures.lean', 'statements/g-learn-separated-gaussian-mixtures.lean', 'statements/three-component-bivariate-gaussian-mixture-modes.lean']
+oma added 74 removed 0
+2026-12-30T05:47:59+00:00 late-oma-readme.md 0 15157

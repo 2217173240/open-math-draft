@@ -1,0 +1,34 @@
+2610.00108.pdf final.pdf identical
+2610.00108.html final.html identical
+wrs-docs.json final-docs.json identical
+lo-0281.pdf z25612198.pdf identical
+lo-0289.pdf z25646376.pdf identical
+lo-0629.pdf z25640551.pdf identical
+mathesis0.pdf z24485552.pdf identical
+mathesis1.pdf z24485552.pdf identical
+same 855 Luminary titles, 0 new same-day TT or OMA query matches, Anaxia main and PR6 tree identical
+wrs-index.json 14045
+wrs-answers.json 20513
+wrs-docs.json 14237
+Web search receipts 13
+web-author-extra.json queries 4
+web-authors.json queries 4
+web-citations.json queries 4
+web-claim.json queries 4
+web-dominationprofiles.json queries 4
+web-equivalence.json queries 4
+web-priority.json queries 4
+web-private.json queries 4
+web-privatework.json queries 4
+web-profiles.json queries 4
+web-scholar.json queries 4
+web-strong.json queries 4
+web-weak.json queries 4
+exception 2026-12-30T09:44:38+00:00 reverse.json 0 429
+exception 2026-12-30T09:46:11+00:00 code5 1 0
+exception 2026-12-30T09:57:16+00:00 survey.html 0 403
+exception 2026-12-30T09:57:24+00:00 cjlu.html 0 412
+exception 2026-12-30T09:57:24+00:00 sci-cjlu.html 35 000
+exception 2026-12-30T09:57:24+00:00 cjlu-home.html 0 412
+exception 2026-12-30T10:05:10+00:00 oma-history 1 306
+PASS

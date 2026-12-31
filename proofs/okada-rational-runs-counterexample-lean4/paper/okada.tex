@@ -1,0 +1,233 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,top=21mm,bottom=23mm,footskip=12mm]{geometry}
+\usepackage{amsmath,amssymb,xcolor}
+\definecolor{ink}{HTML}{132E40}
+\definecolor{accent}{HTML}{006B63}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{1em}
+\newcommand{\head}[1]{\par\vspace{5pt}{\large\bfseries\color{ink}#1}\par\nobreak}
+\newcommand{\labelpage}[2]{{\small\sffamily\bfseries\color{accent}#1\hfill #2}\par
+  \vspace{1pt}{\color{accent}\hrule height .7pt}\vspace{7pt}}
+\newcommand{\bbN}{\mathbb{N}}
+\newcommand{\E}{\mathsf{E}}
+\newcommand{\N}{\mathsf{N}}
+\newcommand{\D}{\mathcal D}
+\newcommand{\coef}[1]{[u^{#1}]}
+\raggedbottom
+\begin{document}
+\labelpage{COMBINATORICS \quad / \quad HANKEL MATRICES}{30 DECEMBER 2026}
+{\LARGE\bfseries\color{ink}A negative minor for Okada's rational runs\par}
+\vspace{3pt}
+\textbf{Theorem.} Okada's Conjecture 8.2 [1] is false. Write $a_n$ for the number of
+connected colored gradings of surplus zero on $(\E\N\E\N\N)^n$ with $m=3$.
+Then
+\[
+                    \boxed{\displaystyle\det(a_{i+j+2})_{0\le i,j<17}<0.}             \tag{1}
+\]
+The conjecture asks for strict positivity of every minor of $(a_{i+j+1})_{i,j\ge0}$
+at every admissible triple. Here $(m,p,q)=(3,3,2)$ has $\gcd(p,q)=1$, $q\ge2$
+and $1<p/q=m/2$. The run lengths $\lfloor ip/q\rfloor-\lfloor(i-1)p/q\rfloor$
+are $1,2$, in that order. Thus (1) uses rows $0,\ldots,16$ and columns $1,\ldots,17$
+of the matrix in [1, Definition 8.1].
+
+\head{From gradings to a stack}
+Give each edge a grade $g_i\in\{0,1,2,3\}$ and one of $\binom{3}{g_i}$ colors.
+Larger grades have no colorings. At the boundary following the first $k$ edges put
+\[
+ H_k=\sum_{i\le k,\ w_i=\E}g_i-\#\{i\le k:w_i=\N\},\qquad
+ B_k=\#\{i\le k:w_i=\E\}-\sum_{i\le k,\ w_i=\N}g_i .
+\]
+Here edges start at 1, and $H_0=B_0=0$. A north edge $r$ needs nonnegative heights
+through $r$. Its horizontal precursor is
+$s=1+\max\{k<r:H_k\le H_r\}$.
+An east edge $s$ determines a node if it owns exactly $g_s>0$ north edges,
+meaning that their precursor is $s$. Its node ends at the last such edge.
+Connectedness requires all precursors, a node spanning the word, and
+$B_r\ge B_s$ for each north edge $r$ owned by a node at $s$.
+Zero surplus means $B_{\rm end}=1$ [1, Definitions 2.4--2.16].
+
+Push $g_s$ copies of $s$ on an east step and pop one copy on a north step.
+At a north step $r$, the height immediately before the pop is $H_r+1$.
+The last boundary of height at most $H_r$ precedes the push of the copy
+now popped, since the intervening heights all exceed $H_r$.
+This proves the precursor rule, including the case of a push of several copies.
+
+A spanning node must start at edge 1. Its last copy must be popped at the
+final step, leaving the stack empty for the first time since the initial push.
+Conversely, that first return finishes the first node and assigns every pushed
+copy. Every positive east grade therefore determines a node. The owner
+inequality applies to every north edge.
+
+\head{Relative balances}
+Keep one frame $(j,d)$ per active east edge, with $j$ copies left and
+$d$ units of balance above its post-east level. A positive east grade $j$
+opens $(j,0)$ and suspends the parent. An east grade zero adds one to the
+active $d$. A north grade $k$ requires $k\le d$ and changes the frame to
+$(j-1,d-k)$. Closing a child with remaining balance $e$ credits its parent
+with $1+e$, exactly the net change since suspension. Accept precisely when
+the sole root closes on the final step with $e=0$. Its post-east level is 1,
+so this is the required surplus condition.
+
+\head{One period}
+The first north step forces the first east grade to be at least two, since
+the root must also own the last north step. The total east grade is three
+and the total north grade is one. If the second east grade is one, its
+north step cannot spend anything. If it is zero, either of the last
+two north steps can spend the unit. The possible grade vectors and
+their respective color multiplicities are
+\[
+ (2,0,1,0,1)\ \mapsto\ 27,\qquad
+ (3,0,0,0,1)\ \mapsto\ 3,\qquad
+ (3,0,0,1,0)\ \mapsto\ 3 .
+\]
+Thus $a_1=33$. The proof below uses the same rule on all 170 edges.
+
+\newpage
+\labelpage{OKADA'S RATIONAL RUNS}{02 \quad / \quad EXACT COUNTING}
+\head{A finite polynomial recurrence}
+Index the period $W=\E\N\E\N\N$ from 0 in this calculation. For $h\ge1$,
+let $P_j(a,h)$ sum $u^d$ over all colored histories starting at phase $a$
+with one root and no active child at the end. Debt $j=0$ means the root
+closes on the last edge. Positive $j$ means it is still open. All phases are
+read modulo 5. At length zero, at a north start or for $j>3$, the polynomial
+is zero. At an east start,
+\[
+  (P_0,P_1,P_2,P_3)(a,1)=(0,3,3,1),\qquad a_n=\coef{0}P_0(0,5n).
+\]
+Set $\Delta f=(f-f(0))/u$ and $\D=1+3\Delta+3\Delta^2+\Delta^3$.
+For $h\ge2$ ending in an east edge, $P_0=0$ and
+$P_j(a,h)=uP_j(a,h-1)$ for $1\le j\le3$.
+For $h\ge2$ ending in a north edge use
+\begin{align*}
+ P_0(a,h)&=\D P_1(a,h-1),\\
+ P_j(a,h)&=\D P_{j+1}(a,h-1)
+    +u\sum_{r=1}^{h-1}P_j(a,r)P_0(a+r,h-r)
+     \qquad(1\le j\le3).
+\end{align*}
+Indeed, the last east edge can only be a grade-zero leaf. A final north edge
+owned by the root spends $k$ units with $\binom{3}{k}$ choices, hence $\D$.
+Otherwise it closes a child, leaving a still-open root. The cut immediately
+before that child's east edge is unique. The child runs independently above
+its own post-east level and contributes one plus its surplus. This proves
+the product term and exhausts the possibilities. These are the pathwise
+coefficients of [1, Eq.~(4.21)].
+
+\head{Exact arithmetic}
+Use $R=2^{1700}$ and store $f$ as $f(R)$. At length $h\le170$ even the
+total number of colored words is at most $8^h<R$. Each coefficient is
+therefore a base-$R$ digit. Multiplication by $u$ becomes multiplication
+by $R$, and $\Delta^k$ becomes integer division by $R^k$. The constant
+coefficient is the remainder modulo $R$. The first seven values agree
+with [1, Example 8.3] and equal
+\[
+ 33,\quad1712,\quad141630,\quad14591502,\quad1711451612,\quad
+ 218702781864,\quad29702342619483.
+\]
+In particular, the rotated word $\E\N\N\E\N$ would give the wrong first
+value, 3.
+
+\head{Why the shift matters}
+For $c_r=a_{r+1}$ the two leading determinant families are
+$\det(c_{i+j+s})_{0\le i,j<k}$, $s=0,1$. Strict positivity for all $k$
+in both families is the Stieltjes criterion with infinite support [2, 3].
+This is also the strictly positive Stieltjes continued-fraction criterion.
+Write $D_k$ for the unshifted determinant and $E_k$ for the shifted
+one, with $D_0=E_0=1$. Wherever the preceding denominators are nonzero,
+the successive Stieltjes coefficients after the initial mass $c_0$ are
+\[
+ \alpha_{2k-1}=\frac{E_kD_{k-1}}{D_kE_{k-1}},
+ \qquad
+ \alpha_{2k}=\frac{D_{k+1}E_{k-1}}{E_kD_k}.
+\]
+The calculation on the next page gives $D_1,\ldots,D_{17}>0$ and
+$E_1,\ldots,E_{16}>0$, but $E_{17}<0$. Equivalently, the coefficient
+$\alpha_{33}$ is negative. The disproof uses (1) alone and does not
+depend on a moment representation.
+
+\head{A second count}
+One can also split a completed word after its initial east edge into
+$g$ blocks, ending each block at a north step owned by the root of
+grade $g$. Before each such step comes a sequence of zero-grade leaves
+and whole children. Multiply their polynomials, giving each leaf weight
+$u$ and each child weight $uP_0$, then apply $\D$ at the owned north step
+to the accumulated balance polynomial. Summing over $g=1,2,3$ with
+weight $\binom3g$ reproduces the same 34 counts with ordinary coefficient
+vectors.
+
+\newpage
+\labelpage{OKADA'S RATIONAL RUNS}{03 \quad / \quad VERIFICATION}
+\head{Reproduction in Python 3}
+The list \texttt{a} starts at $a_1$. In fraction-free elimination the pivot at
+step $k$ is the leading determinant of size $k+1$. Indeed the active
+entries are the minors bordered onto the first $k$ rows and columns,
+by the two-by-two determinant identity of Desnanot and Jacobi.
+The previous pivot is the divisor, initially 1.
+{\fontsize{9.1}{10.35}\selectfont
+\begin{verbatim}
+W, B = 'ENENN', 2**1700
+P = [[[0]*5 for h in range(171)] for a in range(5)]
+def D(v):
+    return v + 3*(v//B) + 3*(v//(B*B)) + v//(B*B*B)
+for a in (0, 2):
+    P[a][1] = [0, 3, 3, 1, 0]
+for h in range(2, 171):
+    for a in (0, 2):
+        x, y = P[a][h], P[a][h-1]
+        if W[(a+h-1)%5] == 'E':
+            for j in (1, 2, 3):
+                x[j] = B*y[j]
+        else:
+            x[0] = D(y[1])
+            for j in (1, 2, 3):
+                x[j] = D(y[j+1]) + B*sum(
+                    P[a][r][j]*P[(a+r)%5][h-r][0]
+                    for r in range(1, h))
+a = [P[0][5*n][0] % B for n in range(1, 35)]
+def leads(s):
+    M = [[a[i+j+s] for j in range(17)] for i in range(17)]
+    prev = 1
+    for k in range(17):
+        v = M[k][k]
+        yield v
+        for i in range(k+1, 17):
+            for j in range(k+1, 17):
+                b = v*M[i][j] - M[i][k]*M[k][j]
+                M[i][j], r = divmod(b, prev)
+                assert r == 0
+        prev = v
+u, v = list(leads(0)), list(leads(1))
+assert min(u + v[:16]) > 0 and v[16] < 0
+print(a[:7], v[16])
+\end{verbatim}
+}
+The value of $-v[16]$ has the following consecutive decimal digits.
+{\fontsize{9.1}{10.35}\selectfont\color{ink}
+\begin{verbatim}
+4347738397044260638085285380732510013194019294765006968716293460
+9162433805332410947300649077329975510702360124915896968007153664
+3898093197995508293498929877400283325749862893085296075062386959
+6230548522998616793428476525521986329571247979033555352961196969
+6070734986977101161801747621681233316527297017673598899574818238
+0275921956083484414951913955489288702562721508458124155393132686
+0452581934622029694710753543590926935167726541038883980304128714
+234632413230675400165114231329980679120579995607726519245552
+\end{verbatim}
+}
+This proves (1). The accompanying Lean proof also verifies the sign by
+multiplying the minor on the left by an integer lower triangular matrix
+with positive diagonal. The product is upper triangular and has exactly
+one negative diagonal entry, with all others positive.
+\vfill
+{\footnotesize
+\textbf{References}\par
+[1] S.~Okada, \emph{On C\'ordova--Shao algebraicity conjecture for $m$-Kronecker quivers and coprime
+dimensions}, arXiv:2612.37252v1 (2026), Sections 2, 4, 6 and 8.\par
+[2] S.~Fallat, C.~R.~Johnson and A.~D.~Sokal, \emph{Total positivity of sums, Hadamard products
+and Hadamard powers}, arXiv:1612.02210v2, Theorem 2.8.\par
+[3] A.~D.~Sokal, \emph{The Euler and Springer numbers as moment sequences},
+arXiv:1804.04498v3, Theorem 2.2 and its refinement. See also G.-N.~Han and
+L.~Yang, \emph{Shifted Hankel determinants via Hankel continued fractions},
+arXiv:2611.21968v1, p.~4.\par
+}
+\end{document}

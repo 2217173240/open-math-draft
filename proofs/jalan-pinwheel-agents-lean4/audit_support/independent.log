@@ -1,0 +1,32 @@
+literal suffix graph: ordered lists 1..7 up to k=4, 1..5 at k=5, sorted k=5 from 2..7, named boundaries
+k count failing compressed largest failing density and witness, maximum finite length and witness IN SAMPLE
+0 1 1 0 0 () 0 ()
+1 7 6 1 1/2 (2,) 1 (2,)
+2 49 35 10 5/6 (2, 3) 3 (2, 3)
+3 343 187 63 31/30 (2, 3, 5) 7 (2, 3, 5)
+4 2405 627 78 103/90 (2, 3, 5, 9) 15 (2, 3, 5, 9)
+5 3321 54 0 153/140 (3, 4, 5, 6, 7) 34 (3, 4, 5, 6, 7)
+6 3 1 0 6/7 (7, 7, 7, 7, 7, 7) 6 (7, 7, 7, 7, 7, 7)
+distinct inputs 6129 including auxiliary compressions 6129 failures 911
+empty, period-one constant, unused and repeated labels, strict cutoff, max-gap pitfall, type count, and 34-slot nonruler PASS
+k=1..64 margins and shift; ruler words k=0..16; delete/merge tests 21532 plus singletons PASS
+calendar words, slots, exact scale 910 84627 24504480
+k sorted-tuples score-pruned calendar-certified visited-prefixes
+1 16 16 0 1
+2 136 136 0 1
+3 816 816 0 1
+4 3876 3859 17 6
+5 15504 15227 277 62
+6 54264 50500 3764 319
+7 170544 141310 29234 1201
+8 490314 334921 155393 3714
+9 1307504 654432 653072 8691
+10 3268760 1073069 2195691 16569
+11 7726160 1408288 6317872 23497
+12 17383860 1504926 15878934 33167
+13 37442160 1236705 36205455 34253
+14 77558760 754650 76804110 26020
+15 155117520 314116 154803404 13791
+16 300540195 78159 300462036 4610
+17 565722720 10058 565712662 939
+all nonempty sorted tuples covered 1166803109 PASS

@@ -1,0 +1,192 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[width=153mm,height=241mm,footskip=13mm]{geometry}
+\usepackage{amsmath,amssymb,xcolor}
+\definecolor{ink}{HTML}{153950}
+\definecolor{accent}{HTML}{146C6A}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\setlength{\abovedisplayskip}{8pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{8pt plus 2pt minus 2pt}
+\setlength{\abovedisplayshortskip}{5pt plus 1pt}
+\setlength{\belowdisplayshortskip}{5pt plus 1pt}
+\newcommand{\R}{\mathbb R}
+\newcommand{\linehead}[2]{\noindent{\small\sffamily\color{accent}#1\hfill #2}\par
+  \vspace{5pt}{\color{accent}\hrule height 0.6pt}\vspace{10pt}}
+\newcommand{\topic}[1]{\par\medskip{\large\bfseries\color{ink}#1}\par\nobreak}
+\newcommand{\labelword}[1]{\textbf{\color{ink}#1}}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\ev}{\mathcal E}
+\newcommand{\ta}{\mathcal T}
+\newcommand{\V}{\mathcal V}
+\newcommand{\m}[1]{\mathcal M(#1)}
+\pagestyle{plain}
+\raggedbottom
+\begin{document}
+\linehead{NORMAL SCALE MIXTURES}{01 \quad THE IDENTITY}
+{\LARGE\bfseries\color{ink} The reduced tangent Wronskian\\[3pt]
+of the normal scale family\par}
+\medskip
+Ruijie Li's Conjectures 2.15 and F.6 in \textup{[1]} ask for the same
+determinant at every order. We prove the formula by two triangular changes
+of polynomial rows. The second change keeps both column blocks in their
+original order, so the sign can be read from ordinary Vandermonde products.
+
+\topic{The cofactor and its sign}
+Write $\phi(x)=(2\pi)^{-1/2}e^{-x^2/2}$ and
+$\Phi(x)=\int_{-\infty}^x\phi(t)\,\dd t$. Fix an integer $K\ge 2$, set
+$n=K-1$ and $d=2n+1$, and take $s=(s_1,\ldots,s_K)\in\R^K$.
+For $D=\dd/\dd z$ define the $d$ rows of a matrix $M$ by
+\[
+ M_{r+1,i}=\frac{D^{r+1}\Phi(s_i z)}{\phi(s_i z)}
+ \quad(1\le i\le K),\qquad
+ M_{r+1,K+i}=\frac{D^{r+1}\!\bigl(z\phi(s_i z)\bigr)}{\phi(s_i z)}
+ \quad(1\le i\le n),
+\]
+where $0\le r<d$. Thus the order-zero row and the column $z\phi(s_Kz)$
+are deleted. The surviving columns are normalized after differentiation.
+Li's convention is $Q(z;s)=\det M$.
+
+\labelword{Theorem.} For every real $z$ and every real scale vector,
+\begin{align*}
+ Q(z;s)&=c_K(s)\,z^{(2K-1)(K-1)},\\
+ c_K(s)&=(-1)^{\lfloor n/2\rfloor}2^n s_K
+    \left(\prod_{i=1}^{n}s_i^3\right)
+    \left(\prod_{1\le i<j\le n}(s_i^2-s_j^2)^4\right)
+    \left(\prod_{i=1}^{n}(s_i^2-s_K^2)^2\right).
+\end{align*}
+For $0<s_1<\cdots<s_K$ this coefficient is nonzero. The origin is then
+the only real zero of $Q$, with multiplicity $(2K-1)(K-1)$.
+
+\topic{Two derivative sequences}
+Fix $z$ and use $X$ for a squared scale. Define polynomials in $X$ by
+$A_0=1$, $T_0=z$ and
+\begin{equation}
+ A_{r+1}=-XT_r,\qquad T_{r+1}=zA_{r+1}+(r+1)A_r. \tag{1}
+\end{equation}
+For $g(z)=\phi(sz)$ and $\lambda=s^2$ we have $Dg=-\lambda zg$.
+Differentiating this equality $r$ times and applying the product rule to
+$D^{r+1}(zg)$ gives precisely the two recurrences in (1). Induction yields
+\[
+ D^r g=gA_r(\lambda),\qquad D^r(zg)=gT_r(\lambda).
+\]
+Both polynomials have degree at most $r$. Their coefficients of $X^r$
+are $(-z)^r$ and $z(-z)^r$, respectively, by (1). These are coefficient
+statements even at $z=0$, where the degree can drop.
+
+\newpage
+\linehead{THE REDUCED TANGENT WRONSKIAN}{02 \quad POLYNOMIAL ROWS}
+\topic{Recovering the tangent columns}
+A prime now means differentiation in $X$. For all $r\ge 0$,
+\begin{align}
+ 2XA'_r&=(r+Xz^2)A_r-XzT_r, \tag{2}\\
+ 2XT'_r&=(r-1)T_r+(r+1)zA_r. \tag{3}
+\end{align}
+Both follow by simultaneous induction. The initial equations reduce to
+$0=0$. Differentiate the first recurrence in (1) and substitute (3) to get
+\begin{align*}
+ 2XA'_{r+1}&=-2XT_r-X(2XT'_r)=-(r+1)X(T_r+zA_r)\\
+            &=(r+1+Xz^2)A_{r+1}-XzT_{r+1}.
+\end{align*}
+Now differentiate the second recurrence in (1). The preceding calculation
+and (2) give
+\begin{align*}
+ 2XT'_{r+1}&=z(2XA'_{r+1})+(r+1)(2XA'_r)\\
+            &=r(r+1)A_r-2(r+1)XzT_r
+              =rT_{r+1}+(r+2)zA_{r+1}.
+\end{align*}
+This completes the induction. Eliminating $T_r$ between (1) and (2) gives
+\[
+ T_{r+1}=(1-Xz^2)A_r+2XA'_r.
+\]
+Since $D\Phi(s_i z)=s_i\phi(s_i z)$, row $r+1$ consists of the following
+linear functionals applied to $A_r$, with $\lambda_i=s_i^2$,
+\[
+ \ev_i(p)=s_i p(\lambda_i)\quad(1\le i\le K),\qquad
+ \ta_i(p)=(1-\lambda_i z^2)p(\lambda_i)+2\lambda_i p'(\lambda_i)
+ \quad(1\le i\le n).
+\]
+
+\topic{Two changes of rows}
+For a list $p=(p_0,\ldots,p_{d-1})$ let $\m{p}$ have row $r+1$ given
+by these functionals on $p_r$, all $\ev_i$ first. Write $b_r=X^r$.
+If $\deg p_r\le r$, linearity gives $\m{p}=C_p\m{b}$, where
+$(C_p)_{r+1,j+1}=[X^j]p_r$. This matrix is lower triangular. Consequently
+\[
+ Q(z;s)=\det\m{A}=(-z)^N\det\m{b},
+ \qquad N=\sum_{r=0}^{d-1}r=(2n+1)n.
+\]
+This multiplication of determinants requires no invertibility. In particular,
+it remains valid at the origin.
+
+Set $L(X)=\prod_{i=1}^{K}(X-\lambda_i)$. Replace $b$ by the list
+\[
+ p=\bigl(1,X,\ldots,X^{K-1},\ L,XL,\ldots,X^{n-1}L\bigr).
+\]
+Each entry is monic of its row degree, so $\det\m{b}=\det\m{p}$.
+Every polynomial in the second block vanishes at all the nodes. This makes
+the lower left block zero and leaves only the derivative term in $\ta_i$
+on the lower right.
+
+\newpage
+\linehead{THE REDUCED TANGENT WRONSKIAN}{03 \quad THE SIGN AND THE ZEROS}
+\topic{Evaluation in the original column order}
+For a list $u=(u_1,\ldots,u_m)$ put $B(u)_{r+1,j}=u_j^r$ for $0\le r<m$.
+Then $\det B(u)=\V(u)=\prod_{i<j}(u_j-u_i)$. Indeed, in descending order
+of $r$ from $m-1$ to $1$, subtract $u_1$ times row $r$ from row $r+1$.
+Expansion along the first column extracts $\prod_{j=2}^m(u_j-u_1)$ and
+reduces to the shorter list. The empty determinant is one.
+
+Let $w=(\lambda_1,\ldots,\lambda_n)$ and $\lambda=(w,\lambda_K)$.
+For $0\le r<n$ we have $\ta_i(X^r L)=2\lambda_i L'(\lambda_i)\lambda_i^r$.
+The block form is therefore
+\[
+ \m{p}=
+ \begin{pmatrix}
+ B(\lambda)\operatorname{diag}(s_i) & *\\
+ 0 & B(w)\operatorname{diag}\bigl(2\lambda_i L'(\lambda_i)\bigr)
+ \end{pmatrix}.
+\]
+Its determinant gives
+\[
+ Q(z;s)=(-z)^N 2^n s_K
+ \left(\prod_{i=1}^n s_i^3\right)
+ \V(\lambda)\V(w)\prod_{i=1}^n L'(\lambda_i).
+\]
+Write $G=\prod_{i=1}^n(\lambda_K-\lambda_i)$, so
+$\V(\lambda)=\V(w)G$. Factoring $X-\lambda_i$ out of $L$ shows that
+$L'(\lambda_i)=\prod_{j\ne i}(\lambda_i-\lambda_j)$, also for coincident
+nodes. Each pair among the first $n$ nodes occurs in both directions.
+The $n$ remaining factors have the opposite orientation to $G$. Thus
+\[
+ \prod_{i=1}^n L'(\lambda_i)
+   =(-1)^{\binom n2}\V(w)^2\,(-1)^n G.
+\]
+As $N=(2n+1)n$, the signs in $(-z)^N$ and $(-1)^n$ cancel.
+Among $0,\ldots,n-1$ exactly $\lfloor n/2\rfloor$ integers are odd, so
+$\binom n2\equiv\lfloor n/2\rfloor\pmod 2$. The remaining powers are
+$\V(w)^4G^2$. Reversing their differences preserves these even powers,
+giving exactly the stated formula.
+
+For strictly increasing positive scales all factors of $c_K$ are nonzero.
+The Wronskian of the derivatives of the retained functions equals
+$Q(z;s)\phi(s_Kz)\prod_{i=1}^n\phi(s_i z)^2$. The extra factors are
+positive, so this Wronskian is nonzero for $z>0$ as well. \hfill$\square$
+
+\topic{Small orders}
+For $K=1$ the single surviving entry is $s_1$. At $K=2$ the polynomial
+rows are $1,-zX,z^2X^2-X$, and the formula becomes
+\[
+ Q(z;s)=2s_2s_1^3(s_1^2-s_2^2)^2 z^3.
+\]
+The first two orders covered by the conjecture already illustrate the change
+of sign. At consecutive integer scales one obtains
+\[
+ Q\bigl(z;(1,2)\bigr)=36z^3,\qquad
+ Q\bigl(z;(1,2,3)\bigr)=-12\,441\,600z^{10}.
+\]
+
+\medskip
+{\small\labelword{[1]} Ruijie Li, \emph{Certified minimax normal-scale mixtures for the
+logistic-normal integral}.\\
+arXiv:2611.32270v3, 6 December 2026, pp.~11 and 45.}
+\end{document}

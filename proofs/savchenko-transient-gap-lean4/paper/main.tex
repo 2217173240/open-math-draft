@@ -1,0 +1,207 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1.08in,headheight=14pt,headsep=18pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{lmodern}
+\usepackage{xcolor}
+\definecolor{ink}{RGB}{22,61,80}
+\newcommand{\head}[1]{\par\bigskip\noindent{\large\bfseries\color{ink}#1}\par\nobreak\smallskip}
+\newcommand{\green}{G_T}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\N}{\mathbb N}
+\newcommand{\sect}[1]{M_{#1}}
+\newcommand{\dd}{\displaystyle}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1em}
+\pagestyle{myheadings}
+\markright{\small\scshape Finite sections of transient matrices}
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\noindent{\color{ink}\small\bfseries SPECTRAL THEORY \quad / \quad INFINITE MATRICES}\par
+\smallskip
+\noindent{\color{ink}\LARGE\bfseries
+Finite approximations to the intrinsic\\[3pt]
+radius of transient nonnegative matrices\par}
+\medskip
+\noindent\rule{\linewidth}{0.5pt}
+\smallskip
+
+\noindent
+For a transient matrix, suppose that deleting finitely many indices reduces
+the intrinsic spectral radius to zero. We bound the normalized spectral
+radius of \emph{every} section of order \(n\), raised to the power \(2n\),
+by the tails of finitely many convergent series. This proves the unnumbered
+conjecture in Section~7 of Savchenko~[1].
+
+\head{1. Definitions and result}
+\noindent
+Let \(M=(M_{ij})_{i,j\in I}\) be a matrix of nonnegative real numbers on
+an infinite index set. Write \(\sect F=(M_{ij})_{i,j\in F}\) for the
+principal matrix on a finite subset \(F\subset I\). For a finite square
+matrix \(A\), let \(\rho(A)\) be the maximum modulus of its complex
+eigenvalues, with value zero in order zero. Following [1, Section~1], put
+\[
+  \lambda_n(M)=\sup_{|F|=n}\rho(\sect F),
+  \qquad
+  L=\lambda(M)=\sup_{F\subset I,\ F\ \mathrm{finite}}\rho(\sect F).
+\]
+The second supremum is the intrinsic spectral radius. The standing
+finiteness convention in [1] gives \(L<\infty\). The normalized series in
+the definition of transience uses the real reciprocal of \(L\), hence
+\(L>0\). No value is assigned to \(0^{-1}\).
+
+The entries of \(M^0\) are Kronecker deltas. Each subsequent power is
+defined by matrix multiplication with nonnegative sums, allowing infinite
+values until finiteness is established. The matrix is \emph{transient} if
+\[
+   \sum_{k=0}^{\infty} L^{-k}(M^k)_{ij}<\infty
+   \qquad (i,j\in I).
+\]
+It is \emph{almost quasi-nilpotent} if some finite \(T\subset I\) satisfies
+\(\sup_{F\subset I\setminus T,\ F\ \mathrm{finite}}\rho(\sect F)=0\).
+This is precisely the finite co-order deletion in [1, Section~7].
+
+\head{Theorem}
+\noindent
+Under these two conditions, for every such \(T\) and every \(n\ge1\),
+\begin{equation}
+  \left(\frac{\lambda_n(M)}{L}\right)^{2n}
+    \le \green(n)
+    := \sum_{s,t\in T}\ \sum_{k=n}^{\infty}L^{-k}(M^k)_{st}.
+  \tag{1}
+\end{equation}
+Consequently \(n\bigl(L-\lambda_n(M)\bigr)\to+\infty\).
+Neither the infinite matrix nor any of its sections needs to be irreducible
+or aperiodic.
+
+\newpage
+\head{2. A finite window of visits}
+\noindent
+Fix \(F\subset I\) of order \(n\ge1\), and write \(A=\sect F\).
+Let \(P\) be the diagonal projection onto \(F\cap T\) and put
+\(K=(I_F-P)A\), where \(I_F\) is the identity. Thus \(K\) vanishes on rows indexed by \(T\).
+
+\medskip
+\noindent\textbf{The deletion forces \(K^n=0\).}
+Indeed, if \(Kx=zx\) with \(z\ne0\) and \(x\ne0\), then \(x\) vanishes on
+\(F\cap T\). The restriction of \(x\) to \(F\setminus T\) is nonzero, and
+the remaining equations give
+\[
+       \sect{F\setminus T}\,x|_{F\setminus T}=z\,x|_{F\setminus T}.
+\]
+The deleted intrinsic radius bounds the modulus of this eigenvalue by
+zero. This contradiction shows that the characteristic polynomial of
+\(K\) over \(\C\) is \(X^n\). Cayley--Hamilton proves the claim, including
+the cases \(F\cap T=\varnothing\) and \(F\subseteq T\).
+In walk language, a positive-weight walk of \(n\) steps cannot start all
+of its steps outside \(T\). Otherwise it contributes positively to \(K^n\).
+
+In particular, every positive-weight directed cycle meets \(T\), since
+one could traverse such a cycle outside \(T\) repeatedly. Conversely,
+if \(T\) meets every cycle, a walk of \(|D|\) steps inside a nonempty
+finite \(D\subset I\setminus T\) must have zero weight. A positive
+one would repeat a vertex and contain a cycle. Thus
+\(\sect D^{|D|}=0\), recovering the deletion condition.
+
+\medskip
+\noindent\textbf{An eigenvector inequality.}
+Take any eigenvalue \(z\) of \(A\) of modulus \(r>0\), choose a nonzero
+complex eigenvector \(x\), and write \(y_i=|x_i|\). Set
+\[
+      B=A/r,\qquad Q=K/r,\qquad e=Py.
+\]
+The triangle inequality gives \(r y_i\le\sum_{j\in F} A_{ij}y_j\).
+Thus \(y\le By\) and \(y\le e+Qy\) componentwise. All entries of
+\(B,Q,y,e\) are nonnegative, \(Q\le B\), and \(Q^n=0\).
+Iterating the latter vector inequality gives
+\[
+    y\le\sum_{j=0}^{n-1}Q^j e+Q^ny
+      \le \sum_{j=0}^{n-1}B^j e .
+\]
+Here \(Q^j e\le B^j e\) follows by induction from positivity.
+Since \(y\ne0\), we must have \(e\ne0\). Applying \(B^n\) and using
+\(y\le B^ny\) now yields
+\begin{equation}
+     y\le\sum_{k=n}^{2n-1}B^k e .
+     \tag{2}
+\end{equation}
+The right side allows all visits to \(T\) during the indicated times.
+Counting a walk more than once preserves the direction of the inequality.
+
+Choose \(s\in F\) maximizing \(e_s\). Then \(s\in T\) and
+\(e_s=y_s>0\). At this coordinate (2) gives
+\[
+   1\le \sum_{k=n}^{2n-1}\ \sum_{t\in F\cap T}
+      r^{-k}(A^k)_{st}\,\frac{e_t}{e_s}
+   \le \sum_{k=n}^{2n-1}\ \sum_{t\in F\cap T}r^{-k}(A^k)_{st}.
+   \tag{3}
+\]
+The maximum is taken only after restricting to \(T\). This avoids any
+assumption that an eigenvector has full support.
+
+\newpage
+\head{3. Comparison and passage to the supremum}
+\noindent
+For \(i,j\in F\) we have \((A^k)_{ij}\le(M^k)_{ij}\) at every \(k\).
+Equality holds at \(k=0\). In the induction step apply the preceding
+inequality at each intermediate index in \(F\), then enlarge the sum to
+all of \(I\). Every term is nonnegative. Transience ensures that each
+entry on the right is finite.
+
+By definition \(r\le\rho(A)\le L\). Substitute
+\(r^{-k}=(L/r)^k L^{-k}\) in (3). For any \(E\) dominating
+\((L/r)^k\) throughout the window, we obtain
+\[
+  1\le E\sum_{k=n}^{2n-1}\ \sum_{t\in F\cap T} L^{-k}(M^k)_{st}
+     \le E\,\green(n).
+  \tag{4}
+\]
+In particular \(E=(L/r)^{2n}\) works. Rearranging gives
+\((r/L)^{2n}\le\green(n)\), an inequality that also holds for \(r=0\).
+Taking the maximum over the finitely many eigenvalues proves the same
+bound for \(\rho(A)\). The function \(u\mapsto(u/L)^{2n}\) is continuous
+and increasing on \([0,\infty)\). Its sublevel set at \(\green(n)\) is
+closed and contains every order-\(n\) radius, hence also their supremum.
+This proves (1) without choosing a maximizing section.
+
+\head{4. Divergence of the scaled gap}
+\noindent
+Every inner sum in \(\green(n)\) is a tail of a convergent nonnegative
+series. The set \(T\) is fixed and finite, so \(\green(n)\to0\).
+Fix \(C>0\). For all sufficiently large \(n\),
+\[
+       n\ge 2C/L,\qquad \green(n)\exp(4C/L)<1.
+\]
+If an order-\(n\) eigenvalue modulus satisfied \(r>L-C/n\), then
+\(r>L/2\). For \(n\le k<2n\), the inequality \(1+u\le e^u\) gives
+\[
+   (L/r)^k
+     \le (L/r)^{2n}
+     \le \exp\!\left(\frac{2n(L-r)}{r}\right)
+     \le \exp(4C/L).
+\]
+This contradicts (4). Thus every order-\(n\) radius is at most \(L-C/n\),
+and the same holds for \(\lambda_n(M)\). It follows that
+\(n(L-\lambda_n(M))\ge C\) eventually for every \(C>0\), as required.
+\hfill\(\square\)
+
+\medskip
+\noindent
+Theorem~2 of [2], cited as reference~19 in [1], gives a positive lower
+bound for the scaled gap in the strong-digraph setting. The vanishing
+tail in (1) upgrades that bound to divergence.
+
+\head{References}
+\small
+\noindent
+[1] S. V. Savchenko, \emph{On finite sections of power series and infinite
+non-negative matrices}.\\
+\hspace*{1.4em}arXiv:2612.17583v1 (2026), Sections~1 and~7.\par
+\smallskip
+\noindent
+[2] S. V. Savchenko, \emph{On (Sub)stochastic and Transient Weightings of
+Infinite Strong Digraphs}.\\
+\hspace*{1.4em}arXiv:2311.13340v1 (2023), Theorem~2.
+\end{document}

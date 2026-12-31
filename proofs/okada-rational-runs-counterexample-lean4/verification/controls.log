@@ -1,0 +1,9 @@
+Original prefix and all 65 original reports match their pinned SHA-256 digests.
+Checked 115 theorems (65 original and 50 new) and 38 other new declarations.
+Matched 153 ordered reports, zero diagnostics and no extra dependencies.
+   25  no axioms
+   77  Classical.choice, Quot.sound, propext
+   38  Quot.sound, propext
+   13  propext
+Rejected all 4 source mutations and 5 transcript mutations in memory.
+Lean log SHA-256 f3749d4ebbefa07b7d64c7b0f6a448d0346ac465c191490b1a11baf942de8373

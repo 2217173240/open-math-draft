@@ -1,0 +1,14 @@
+plane drawing 68 196 129 (0, 67, 2, 3, 4) common denominator 898721671187956285596660225384804407162761
+identical CCW faces from TeX and Lean shells 129 steps Counter({True: 65, False: 63})
+seed 01023310121232302321031032031221001302030233213012310103320312023123 labelled 768 NF 192 full 576 F [(0, 384), (2, 192)]
+degrees [(8, 288), (9, 384), (10, 96)] arcs 6720 exit arcs 384 charge 192 768 slack -576
+interior exchanges 576 singleton exchanges 576
+component counts by pair [((0, 1), [(1, 416), (2, 352)]), ((0, 2), [(1, 416), (2, 352)]), ((0, 3), [(1, 416), (2, 352)]), ((1, 2), [(1, 416), (2, 352)]), ((1, 3), [(1, 416), (2, 352)]), ((2, 3), [(1, 416), (2, 352)])]
+controls OK including Ueno chorded n=0 fan 96
+distances in H from sealed [(0, 384), (1, 192)] in class from NF [(0, 192), (1, 192), (2, 192), (3, 192)]
+H components (size, sealed, capacity, near, full slack, distance margin) [((576, 384, 192, 192, -576, -576), 1)]
+Lean agrees on 768 distinct words, all predecessor edges, buckets, 50 classes of vertices, 108 unions and 4608 pair partitions
+TeX agrees on all 32 representatives, 192 pair cells with multiplicity, orbit sum 280
+Righi file 8bf9ac4fa23047012639febfc81db2e09ba64ca20ef9dc56e9b6d901e0379a2c
+old component sizes, repeated frequencies, fibers, old directed lifts 480 [(0, 96), (1, 96), (2, 96), (3, 96), (4, 96)] [(1, 384), (4, 96)] 4080
+states.tsv sha256 87baaaf8258289b2eaf9af890476b267f7cf2f6d1f0b57ebb799acdda840ddf4

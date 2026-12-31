@@ -1,0 +1,18 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'GrauRibas.KSymmetric' does not depend on any axioms
+'GrauRibas.PowerSymmetric' does not depend on any axioms
+'GrauRibas.reversible_of_kSymmetric' does not depend on any axioms
+'GrauRibas.kSymmetric_add' does not depend on any axioms
+'GrauRibas.two_inter_three_iff' depends on axioms: [propext]
+'GrauRibas.two_inter_three_iff_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrauRibas.finite_prime_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean transcript checked for 7 declarations.
+Checked 4096 word traces and negative controls for rotation alone.
+note: Running TeX ...
+note: Rerunning TeX because "main.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `main.pdf` (33.4833984375 KiB)
+note: Writing `main.log` (13.939453125 KiB)
+note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)
+Pages:           1
+Page size:       595.28 x 841.89 pts (A4)

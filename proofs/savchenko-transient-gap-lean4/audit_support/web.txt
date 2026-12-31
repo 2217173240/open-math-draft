@@ -1,0 +1,733 @@
+[
+  {
+    "whenUTC": "2026-12-30 05:31:01–05:32:39 UTC (bounded by local clock readings)",
+    "request": [
+      {
+        "q": "\"2612.17583\" Savchenko transient conjecture infinite matrix quasi nilpotent solutions"
+      },
+      {
+        "q": "\"almost quasi-nilpotent\" \"transient\" Savchenko finite sections n lambda matrix gap proof"
+      },
+      {
+        "q": "\"Savchenko\" \"transient weightings\" spectral radius finite subgraphs approximation graph 2311.13340 finite Markov subshifts"
+      },
+      {
+        "q": "site:github.com Savchenko Landau \"finite sections\" series non-negative matrices conjectures transient Sergei Valerievich"
+      }
+    ],
+    "items": [
+      {
+        "entry": "On (Sub)stochastic and Transient Weightings of Infinite Strong Digraphs (https://arxiv.org/abs/2311.13340)",
+        "urls": [
+          "https://arxiv.org/abs/2311.13340"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "On finite sections of power series and infinite non-negative matrices (https://zga-arxiv.unionpdf.com/pdf/2612.17583#page=15)",
+        "urls": [
+          "https://zga-arxiv.unionpdf.com/pdf/2612.17583#page=15"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "On (Sub)stochastic and Transient Weightings of Infinite Strong Digraphs - arXiv Combinatorics (https://www.arxiv.symmetricfunctions.com/paper/2311.13340v1)",
+        "urls": [
+          "https://www.arxiv.symmetricfunctions.com/paper/2311.13340v1"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "Power Series (https://mathworld.wolfram.com/PowerSeries.html)",
+        "urls": [
+          "https://mathworld.wolfram.com/PowerSeries.html"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "Top arXiv papers (https://scirate.com/?date=2026-12-16&page=174&range=31)",
+        "urls": [
+          "https://scirate.com/?date=2026-12-16&page=174&range=31"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "Список публикаций (https://www.itp.ac.ru/files/upload/2024-booklet.pdf#page=69)",
+        "urls": [
+          "https://www.itp.ac.ru/files/upload/2024-booklet.pdf#page=69"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "On finite sections of power series and infinite non-negative matrices (https://zga-arxiv.unionpdf.com/pdf/2612.17583#page=23)",
+        "urls": [
+          "https://zga-arxiv.unionpdf.com/pdf/2612.17583#page=23"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "Sergei V. Savchenko (https://www.itp.ac.ru/en/persons/savchenko-sergei-valerevich/)",
+        "urls": [
+          "https://www.itp.ac.ru/en/persons/savchenko-sergei-valerevich/"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "Top arXiv papers (https://scirate.com/?date=2026-12-14&page=73&range=56)",
+        "urls": [
+          "https://scirate.com/?date=2026-12-14&page=73&range=56"
+        ],
+        "failed": false
+      }
+    ]
+  },
+  {
+    "whenUTC": "2026-12-30 05:34:08–05:34:28 UTC (bounded by local clock readings)",
+    "request": {
+      "open": [
+        {
+          "ref_id": "https://www.mathnet.ru/eng/person8365"
+        },
+        {
+          "ref_id": "https://www.mathnet.ru/php/getFT.phtml?jrnid=rm&paperid=858&what=fullteng"
+        },
+        {
+          "ref_id": "https://www.mathnet.ru/eng/rm858"
+        },
+        {
+          "ref_id": "https://www.itp.ac.ru/en/persons/savchenko-sergei-valerevich/"
+        }
+      ]
+    },
+    "items": [
+      {
+        "entry": "Internal Error ()",
+        "urls": [],
+        "failed": true
+      },
+      {
+        "entry": "(https://www.mathnet.ru/php/getFT.phtml?jrnid=rm&paperid=858&what=fullteng ; rewritten summary of https://www.mathnet.ru/links/1c8e7edbbce16e7a9e21ac95748a883b/rm858_eng.pdf)",
+        "urls": [
+          "https://www.mathnet.ru/php/getFT.phtml?jrnid=rm&paperid=858&what=fullteng",
+          "https://www.mathnet.ru/links/1c8e7edbbce16e7a9e21ac95748a883b/rm858_eng.pdf"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "S. V. Savchenko, “On the spectra of finite submatrices of infinite irreducible matrices”, Russian Math. Surveys, 52:3 (1997), 619–620 (https://www.mathnet.ru/eng/rm858 ; rewritten summary of https://www.mathnet.ru/php/archive.phtml?wshow=paper&jrnid=rm&paperid=858&option_lang=eng)",
+        "urls": [
+          "https://www.mathnet.ru/eng/rm858",
+          "https://www.mathnet.ru/php/archive.phtml?wshow=paper&jrnid=rm&paperid=858&option_lang=eng"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "Sergei V. Savchenko (https://www.itp.ac.ru/en/persons/savchenko-sergei-valerevich/)",
+        "urls": [
+          "https://www.itp.ac.ru/en/persons/savchenko-sergei-valerevich/"
+        ],
+        "failed": false
+      }
+    ]
+  },
+  {
+    "whenUTC": "2026-12-30 05:34:37 UTC",
+    "request": {
+      "search_query": [
+        {
+          "q": "\"Finite Markov subshifts of countable Markov shifts\" Savchenko spectral radius proof rate of convergence"
+        },
+        {
+          "q": "\"finite cycle transversal\" transient infinite matrices \"spectral\" rate Savchenko principal submatrices weighted approximation log gap"
+        },
+        {
+          "q": "\"S. V. Savchenko\" \"On substochastic and transient weightings\" Linear Algebra Applications 2026 preprint digraphs published"
+        },
+        {
+          "q": "\"Савченко\" \"конечные марковские\" \"счетных\" подсдвиги спектральный радиус транзиентных матриц приближения"
+        }
+      ]
+    },
+    "items": [
+      {
+        "entry": "On (Sub)stochastic and Transient Weightings of Infinite Strong Digraphs (https://arxiv.org/abs/2311.13340)",
+        "urls": [
+          "https://arxiv.org/abs/2311.13340"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "On (Sub)stochastic and Transient Weightings of Infinite Strong Digraphs - arXiv Combinatorics (https://www.arxiv.symmetricfunctions.com/paper/2311.13340v1)",
+        "urls": [
+          "https://www.arxiv.symmetricfunctions.com/paper/2311.13340v1"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "8 GODOFREDO IOMMI, CAMILO LACALLE, AND YUKI YAYAM (https://www.mat.uc.cl/~giommi/hiddengibbsnoncompact-revision5.pdf#page=8)",
+        "urls": [
+          "https://www.mat.uc.cl/~giommi/hiddengibbsnoncompact-revision5.pdf#page=8"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "Anosov flows, growth rates on covers and group extensions of subshifts (https://link.springer.com/article/10.1007/s00222-020-00994-3)",
+        "urls": [
+          "https://link.springer.com/article/10.1007/s00222-020-00994-3"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "# PRESSURE METRICS FOR CUSPED HITCHIN COMPONENTS — 11 (https://websites.umich.edu/canary/HitchinPressureArxiv.pdf#page=11)",
+        "urls": [
+          "https://websites.umich.edu/canary/HitchinPressureArxiv.pdf#page=11"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "On finite sections of power series and infinite non-negative matrices (https://zga-arxiv.unionpdf.com/pdf/2612.17583#page=15)",
+        "urls": [
+          "https://zga-arxiv.unionpdf.com/pdf/2612.17583#page=15"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "PRESSURE METRICS FOR CUSPED HITCHIN COMPONENTS — 13 (https://websites.umich.edu/canary/HitchinPressureArxiv2.pdf#page=13)",
+        "urls": [
+          "https://websites.umich.edu/canary/HitchinPressureArxiv2.pdf#page=13"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "Suspension Flows Over Countable Markov Shifts (https://www.researchgate.net/publication/226288784_Suspension_Flows_Over_Countable_Markov_Shifts)",
+        "urls": [
+          "https://www.researchgate.net/publication/226288784_Suspension_Flows_Over_Countable_Markov_Shifts"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "Thermodynamic Formalism for Coded Shifts (https://tamara.ccny.cuny.edu/slides/CodedShifts-ICTP-2025%2850min%29_printable.pdf#page=2)",
+        "urls": [
+          "https://tamara.ccny.cuny.edu/slides/CodedShifts-ICTP-2025%2850min%29_printable.pdf#page=2"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "2 GODOFREDO IOMMI (https://www.mat.uc.cl/~giommi/mula1.pdf#page=2)",
+        "urls": [
+          "https://www.mat.uc.cl/~giommi/mula1.pdf#page=2"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "An annotated bibliography on the convergence of matrix products and the theory of joint/generalized spectral radius (https://kozyakin.github.io/jsrbib/JSRbib.html)",
+        "urls": [
+          "https://kozyakin.github.io/jsrbib/JSRbib.html"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "(https://armj.math.sunysb.edu/html-articles/Files-2015-2024/16-52/)",
+        "urls": [
+          "https://armj.math.sunysb.edu/html-articles/Files-2015-2024/16-52/"
+        ],
+        "failed": false
+      }
+    ]
+  },
+  {
+    "whenUTC": "2026-12-30 05:34:44 UTC",
+    "request": {
+      "search_query": [
+        {
+          "q": "\"Savchenko\" \"intrinsic spectral radius\" convergence \"finite\" principal transient infinity solutions arxiv 2026"
+        },
+        {
+          "q": "site:github.com \"Savchenko\" \"2612.17583\" finite sections power series \"transient\" solution matrix"
+        },
+        {
+          "q": "site:github.com \"Sergei V. Savchenko\" Landau \"digraphs\" OR \"matrices\" OR \"power series\" PDF"
+        },
+        {
+          "q": "\"On finite sections of power series and infinite non-negative matrices\" proof section 7 Savchenko v2 or new solution December 2026"
+        }
+      ]
+    },
+    "items": [
+      {
+        "entry": "On finite sections of power series and infinite non-negative matrices (https://arxiv.org/abs/2612.17583)",
+        "urls": [
+          "https://arxiv.org/abs/2612.17583"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "On finite sections of power series and infinite non-negative matrices (https://zga-arxiv.unionpdf.com/abs/2612.17583)",
+        "urls": [
+          "https://zga-arxiv.unionpdf.com/abs/2612.17583"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "On finite sections of power series and infinite non-negative matrices (https://arxiv.cnoctave.top/pdf/2612.17583#page=9)",
+        "urls": [
+          "https://arxiv.cnoctave.top/pdf/2612.17583#page=9"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "On finite sections of power series and infinite non-negative matrices (https://zga-arxiv.unionpdf.com/pdf/2612.17583#page=6)",
+        "urls": [
+          "https://zga-arxiv.unionpdf.com/pdf/2612.17583#page=6"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "On finite sections of power series and infinite non-negative matrices (https://zga-arxiv.unionpdf.com/pdf/2612.17583#page=1)",
+        "urls": [
+          "https://zga-arxiv.unionpdf.com/pdf/2612.17583#page=1"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "On finite sections of power series and infinite non-negative matrices (https://zga-arxiv.unionpdf.com/pdf/2612.17583#page=22)",
+        "urls": [
+          "https://zga-arxiv.unionpdf.com/pdf/2612.17583#page=22"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "On finite sections of power series and infinite non-negative matrices (https://zga-arxiv.unionpdf.com/pdf/2612.17583#page=21)",
+        "urls": [
+          "https://zga-arxiv.unionpdf.com/pdf/2612.17583#page=21"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "On finite sections of power series and infinite non-negative matrices (https://arxiv.cnoctave.top/pdf/2612.17583#page=5)",
+        "urls": [
+          "https://arxiv.cnoctave.top/pdf/2612.17583#page=5"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "Savchenko on finite sections of power series - trureturing — Discovering truth (https://the-omega-institute.github.io/trureturing-mdbook/Library/Analysis/savchenko2026finitesections.html)",
+        "urls": [
+          "https://the-omega-institute.github.io/trureturing-mdbook/Library/Analysis/savchenko2026finitesections.html"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "Power Series (https://mathworld.wolfram.com/PowerSeries.html)",
+        "urls": [
+          "https://mathworld.wolfram.com/PowerSeries.html"
+        ],
+        "failed": false
+      }
+    ]
+  },
+  {
+    "whenUTC": "2026-12-30 05:38:24 UTC",
+    "request": {
+      "search_query": [
+        {
+          "q": "\"The rate of convergence of the spectral radii of finite principal submatrices\" Savchenko ILAS 2011 pdf Braunschweig abstracts"
+        },
+        {
+          "q": "\"Strongly transient non-negative matrices\" Savchenko conference MMMA 2011 abstracts Markov"
+        },
+        {
+          "q": "\"Сильно транзиентные\" Савченко матрицы МММА 2011 или \"скорости сходимости спектральных радиусов\" Савченко"
+        }
+      ]
+    },
+    "items": [
+      {
+        "entry": "ILAS 2011 CHAPTER 4. CONTRIBUTED SESSIONS **Ser (https://solnaschack.org/ernst/ilas2011_prelimprog-1.pdf#page=184)",
+        "urls": [
+          "https://solnaschack.org/ernst/ilas2011_prelimprog-1.pdf#page=184"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "ILAS 2011 CHAPTER 4. CONTRIBUTED SESSIONS ## CS (https://solnaschack.org/ernst/ilas2011_prelimprog-1.pdf#page=176)",
+        "urls": [
+          "https://solnaschack.org/ernst/ilas2011_prelimprog-1.pdf#page=176"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "Sergei V. Savchenko (https://www.itp.ac.ru/en/persons/savchenko-sergei-valerevich/)",
+        "urls": [
+          "https://www.itp.ac.ru/en/persons/savchenko-sergei-valerevich/"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "Сергей Валерьевич Савченко (https://www.itp.ac.ru/ru/persons/savchenko-sergei-valerevich/)",
+        "urls": [
+          "https://www.itp.ac.ru/ru/persons/savchenko-sergei-valerevich/"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "On finite sections of power series and infinite non-negative matrices (https://zga-arxiv.unionpdf.com/pdf/2612.17583#page=1)",
+        "urls": [
+          "https://zga-arxiv.unionpdf.com/pdf/2612.17583#page=1"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "Архив семинаров 2017 года - Информационная система 'Научные семинары в Москве' (https://www.seminarium.narod.ru/arhiv/2017.html)",
+        "urls": [
+          "https://www.seminarium.narod.ru/arhiv/2017.html"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "Cone-constrained eigenvalue problems: Theory and algorithms (https://www.researchgate.net/publication/226720172_Cone-constrained_eigenvalue_problems_Theory_and_algorithms)",
+        "urls": [
+          "https://www.researchgate.net/publication/226720172_Cone-constrained_eigenvalue_problems_Theory_and_algorithms"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "Table of Contents (https://skoge.folk.ntnu.no/prost/proceedings/ecc-2013/data/boa.htm)",
+        "urls": [
+          "https://skoge.folk.ntnu.no/prost/proceedings/ecc-2013/data/boa.htm"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "Zapiski Nauchnykh Seminarov POMI: Archive (https://www.mathnet.ru/php/archive.phtml?jrnid=znsl&option_lang=eng&viewarchiveID=12&wshow=contents)",
+        "urls": [
+          "https://www.mathnet.ru/php/archive.phtml?jrnid=znsl&option_lang=eng&viewarchiveID=12&wshow=contents"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "Applied Combinatorics | ThetaWave (https://thetawave.ai/it/knowledge-hub/applied-combinatorics?id=cmkf28cit003a8ed82gre3cdh)",
+        "urls": [
+          "https://thetawave.ai/it/knowledge-hub/applied-combinatorics?id=cmkf28cit003a8ed82gre3cdh"
+        ],
+        "failed": false
+      }
+    ]
+  },
+  {
+    "whenUTC": "2026-12-30 05:38:32 UTC",
+    "request": {
+      "search_query": [
+        {
+          "q": "MMMA 2011 \"Savchenko\" \"transient\" book abstracts 2011 Moscow matrix methods pdf Marchuk INM"
+        },
+        {
+          "q": "MMMA 2011 \"матричные методы в математике и приложениях\" тезисы докладов Савченко pdf 2011 \"матрицы\""
+        },
+        {
+          "q": "D Vere-Jones \"Ergodic properties of nonnegative matrices\" parameter convergence 1967 pdf transient irreducible spectral roots"
+        },
+        {
+          "q": "Seneta \"Finite approximations to infinite non-negative matrices\" Perron roots rate recurrent transient approximations abstract"
+        }
+      ]
+    },
+    "items": [
+      {
+        "entry": "Pacific Journal of (https://msp.org/pjm/1967/22-2/pjm-v22-n2-p19-p.pdf#page=16)",
+        "urls": [
+          "https://msp.org/pjm/1967/22-2/pjm-v22-n2-p19-p.pdf#page=16"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "Pacific Journal of (https://msp.org/pjm/1967/22-2/pjm-v22-n2-p19-p.pdf#page=6)",
+        "urls": [
+          "https://msp.org/pjm/1967/22-2/pjm-v22-n2-p19-p.pdf#page=6"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "Ergodic properties of nonnegative matrices. II (https://msp.org/pjm/1968/26-3/pjm-v26-n3-p18-s.pdf#page=13)",
+        "urls": [
+          "https://msp.org/pjm/1968/26-3/pjm-v26-n3-p18-s.pdf#page=13"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "Ergodic properties of nonnegative matrices. II (https://msp.org/pjm/1968/26-3/pjm-v26-n3-p18-s.pdf#page=2)",
+        "urls": [
+          "https://msp.org/pjm/1968/26-3/pjm-v26-n3-p18-s.pdf#page=2"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "Pacific Journal of (https://msp.org/pjm/1967/22-2/pjm-v22-n2-p19-p.pdf#page=12)",
+        "urls": [
+          "https://msp.org/pjm/1967/22-2/pjm-v22-n2-p19-p.pdf#page=12"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "Finite approximations to infinite non-negative matrices (https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/article/abs/finite-approximations-to-infinite-nonnegative-matrices/7AE93EF02C0F4C620CDAB8CA4F7C7E26)",
+        "urls": [
+          "https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/article/abs/finite-approximations-to-infinite-nonnegative-matrices/7AE93EF02C0F4C620CDAB8CA4F7C7E26"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "Pacific Journal of Mathematics IN THIS ISSUE— Leon (https://msp.org/pjm/1968/26-3/pjm-v26-n3-p.pdf#page=187)",
+        "urls": [
+          "https://msp.org/pjm/1968/26-3/pjm-v26-n3-p.pdf#page=187"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "Ergodic properties of nonnegative matrices. I (https://cir.nii.ac.jp/crid/1363951793326005248)",
+        "urls": [
+          "https://cir.nii.ac.jp/crid/1363951793326005248"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "Ergodic properties of nonnegative matrices. I (https://oamonitor.ireland.openaire.eu/rfo/irish-research-council3/search/publication?pid=10.2140%2Fpjm.1967.22.361)",
+        "urls": [
+          "https://oamonitor.ireland.openaire.eu/rfo/irish-research-council3/search/publication?pid=10.2140%2Fpjm.1967.22.361"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "Ergodic properties of nonnegative matrices-II (https://www.mendeley.com/catalogue/20f836e2-2d97-31fb-afea-08732f0c241a/)",
+        "urls": [
+          "https://www.mendeley.com/catalogue/20f836e2-2d97-31fb-afea-08732f0c241a/"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "A New Truncation Algorithm for Markov Chain Equilibrium Distributions with Computable Error Bounds (https://www.researchgate.net/publication/363129146_A_New_Truncation_Algorithm_for_Markov_Chain_Equilibrium_Distributions_with_Computable_Error_Bounds)",
+        "urls": [
+          "https://www.researchgate.net/publication/363129146_A_New_Truncation_Algorithm_for_Markov_Chain_Equilibrium_Distributions_with_Computable_Error_Bounds"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "Constant slope models for finitely generated maps (https://www.researchgate.net/publication/318460946_Constant_slope_models_for_finitely_generated_maps)",
+        "urls": [
+          "https://www.researchgate.net/publication/318460946_Constant_slope_models_for_finitely_generated_maps"
+        ],
+        "failed": false
+      }
+    ]
+  },
+  {
+    "whenUTC": "2026-12-30 05:38:39 UTC",
+    "request": {
+      "search_query": [
+        {
+          "q": "\"cycle-passage domain\" \"spectral radii\" nonnegative matrix recurrent convergence Savchenko digraph"
+        },
+        {
+          "q": "\"cycle-passage\" \"transient\" Savchenko theorem n \"irreducible\" matrix spectral finite approximations"
+        },
+        {
+          "q": "\"собственных\" \"Савченко\" конечные главные подматрицы бесконечной неотрицательной матрицы возвратность сходимость спектральных радиусов орграфов"
+        },
+        {
+          "q": "МММА-2011 тезисы \"матричные методы\" ИВМ РАН MMMA Savchenko matrix methods applications 2011 Moscow abstracts PDF"
+        }
+      ]
+    },
+    "items": [
+      {
+        "entry": "ILAS 2011 CHAPTER 4. CONTRIBUTED SESSIONS **Ser (https://solnaschack.org/ernst/ilas2011_prelimprog-1.pdf#page=184)",
+        "urls": [
+          "https://solnaschack.org/ernst/ilas2011_prelimprog-1.pdf#page=184"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "42 **С. В. Савченко** Пусть \\(G_k\\) — конечный с (https://www.mathnet.ru/links/b19f88af307388d06f472c4f5770a759/dm385.pdf#page=14)",
+        "urls": [
+          "https://www.mathnet.ru/links/b19f88af307388d06f472c4f5770a759/dm385.pdf#page=14"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "30 <center>С. В. Савченко</center> вершин графа (https://www.mathnet.ru/links/b19f88af307388d06f472c4f5770a759/dm385.pdf#page=2)",
+        "urls": [
+          "https://www.mathnet.ru/links/b19f88af307388d06f472c4f5770a759/dm385.pdf#page=2"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "ФЕДЕРАЛЬНОЕ ГОСУДАРСТВЕННОЕ БЮДЖЕТНОЕ УЧРЕЖДЕНИЕ НАУКИ (https://icmmg.nsc.ru/sites/default/files/pages/files/otchet_2011.pdf#page=68)",
+        "urls": [
+          "https://icmmg.nsc.ru/sites/default/files/pages/files/otchet_2011.pdf#page=68"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "36 С. В. Савченко (https://www.mathnet.ru/links/b19f88af307388d06f472c4f5770a759/dm385.pdf#page=8)",
+        "urls": [
+          "https://www.mathnet.ru/links/b19f88af307388d06f472c4f5770a759/dm385.pdf#page=8"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "УМН, 1997, том 52, выпуск 3(315) (https://www.mathnet.ru/php/archive.phtml?issue=3&issue_alt=315&jrnid=rm&option_lang=rus&volume=52&volume_alt=&wshow=issue&year=1997)",
+        "urls": [
+          "https://www.mathnet.ru/php/archive.phtml?issue=3&issue_alt=315&jrnid=rm&option_lang=rus&volume=52&volume_alt=&wshow=issue&year=1997"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "Об изменении спектральных свойств матрицы (https://m.mathnet.ru/links/1e18c0b0a31d59b9c7a6b7aa94e65ebf/faa100.pdf#page=1)",
+        "urls": [
+          "https://m.mathnet.ru/links/1e18c0b0a31d59b9c7a6b7aa94e65ebf/faa100.pdf#page=1"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "Семинар – ИВМ РАН (https://www.inm.ras.ru/seminars/matrix-methods/)",
+        "urls": [
+          "https://www.inm.ras.ru/seminars/matrix-methods/"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "Поиск по базе данных литературных ссылок (https://www.mathnet.ru/php/searchrefs.phtml?option_lang=rus&refid=4945&wshow=refcitedin)",
+        "urls": [
+          "https://www.mathnet.ru/php/searchrefs.phtml?option_lang=rus&refid=4945&wshow=refcitedin"
+        ],
+        "failed": false
+      }
+    ]
+  },
+  {
+    "whenUTC": "2026-12-30 05:38:49 UTC",
+    "request": {
+      "find": [
+        {
+          "ref_id": "https://msp.org/pjm/1967/22-2/pjm-v22-n2-p19-p.pdf",
+          "pattern": "convergence parameter"
+        },
+        {
+          "ref_id": "https://solnaschack.org/ernst/ilas2011_prelimprog-1.pdf",
+          "pattern": "cycle-passage domain"
+        }
+      ],
+      "open": [
+        {
+          "ref_id": "https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/article/abs/finite-approximations-to-infinite-nonnegative-matrices/7AE93EF02C0F4C620CDAB8CA4F7C7E26"
+        }
+      ]
+    },
+    "items": [
+      {
+        "entry": "Finite approximations to infinite non-negative matrices | Mathematical Proceedings of the Cambridge Philosophical Society | Cambridge Core (https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/article/abs/finite-approximations-to-infinite-nonnegative-matrices/7AE93EF02C0F4C620CDAB8CA4F7C7E26)",
+        "urls": [
+          "https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/article/abs/finite-approximations-to-infinite-nonnegative-matrices/7AE93EF02C0F4C620CDAB8CA4F7C7E26"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "Ergodic properties of nonnegative matrices. I (https://msp.org/pjm/1967/22-2/pjm-v22-n2-p19-p.pdf)",
+        "urls": [
+          "https://msp.org/pjm/1967/22-2/pjm-v22-n2-p19-p.pdf"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "(https://solnaschack.org/ernst/ilas2011_prelimprog-1.pdf)",
+        "urls": [
+          "https://solnaschack.org/ernst/ilas2011_prelimprog-1.pdf"
+        ],
+        "failed": false
+      }
+    ]
+  },
+  {
+    "whenUTC": "2026-12-30 05:38:58 UTC",
+    "request": {
+      "search_query": [
+        {
+          "q": "\"savch@itp.ac.ru\" github.com Savchenko homepage pdf publications matrix digraph"
+        },
+        {
+          "q": "site:github.com \"Savchenko\" \"quasi-nilpotent\" \"transient\" spectral radius finite sections proof"
+        },
+        {
+          "q": "site:github.com \"2311.13340\" Savchenko weighting Spectral solution digraphs"
+        },
+        {
+          "q": "\"Savchenko\" \"transient\" \"finite cycle\" principal submatrices \"Section 7\" 2612.17583 finite order approximation theorem arxiv github"
+        }
+      ]
+    },
+    "items": [
+      {
+        "entry": "The Hoﬀman program for the Laplacian matrix of a graph (https://pagine.dm.unipi.it/bini/Varie/Ilas/SC/ILAS-abstract/Savchenko.pdf#page=1)",
+        "urls": [
+          "https://pagine.dm.unipi.it/bini/Varie/Ilas/SC/ILAS-abstract/Savchenko.pdf#page=1"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "On finite sections of power series and infinite non-negative matrices (https://zga-arxiv.unionpdf.com/pdf/2612.17583#page=1)",
+        "urls": [
+          "https://zga-arxiv.unionpdf.com/pdf/2612.17583#page=1"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "Non-Critical Vertices and Long Circuits in Strong Tournaments of Order n and Diameter d (https://onlinelibrary.wiley.com/doi/10.1002/jgt.20615)",
+        "urls": [
+          "https://onlinelibrary.wiley.com/doi/10.1002/jgt.20615"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "International Conference (https://citeseerx.ist.psu.edu/document?doi=d4716efafba892bb89f4d36bd10c51ae3b976781&repid=rep1&type=pdf#page=50)",
+        "urls": [
+          "https://citeseerx.ist.psu.edu/document?doi=d4716efafba892bb89f4d36bd10c51ae3b976781&repid=rep1&type=pdf#page=50"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "On 5-Cycles and 6-Cycles in Regular n-Tournaments (https://onlinelibrary.wiley.com/doi/abs/10.1002/jgt.21914)",
+        "urls": [
+          "https://onlinelibrary.wiley.com/doi/abs/10.1002/jgt.21914"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "1 Plenary Lectures constructing potentially stable (https://citeseerx.ist.psu.edu/document?doi=2d4d2518857a4dc86850b429041a03a44acec06d&repid=rep1&type=pdf#page=66)",
+        "urls": [
+          "https://citeseerx.ist.psu.edu/document?doi=2d4d2518857a4dc86850b429041a03a44acec06d&repid=rep1&type=pdf#page=66"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "66 [1] H.R. Afshin, M.A. Mehrjoofard and A. Salem (https://people.dm.unipi.it/ilas2010/pdf/abstracts-all.pdf#page=66)",
+        "urls": [
+          "https://people.dm.unipi.it/ilas2010/pdf/abstracts-all.pdf#page=66"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "International Conference (https://citeseerx.ist.psu.edu/document?doi=d4716efafba892bb89f4d36bd10c51ae3b976781&repid=rep1&type=pdf#page=63)",
+        "urls": [
+          "https://citeseerx.ist.psu.edu/document?doi=d4716efafba892bb89f4d36bd10c51ae3b976781&repid=rep1&type=pdf#page=63"
+        ],
+        "failed": false
+      },
+      {
+        "entry": "Linear Algebra Conference Program: Matrices & Applications (https://studylib.net/doc/18485654/abstracts---dipartimento-di-matematica)",
+        "urls": [
+          "https://studylib.net/doc/18485654/abstracts---dipartimento-di-matematica"
+        ],
+        "failed": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+../logs/SHA256SUMS 5 original checksums matched and private input copies agree
+inputs.sha256 17 original checksums matched and private input copies agree
+move_symmetric propext, Quot.sound
+graph_triangulated propext, Quot.sound
+class_enumeration propext, Classical.choice, Quot.sound
+all_exchanges propext, Classical.choice, Quot.sound
+seed_properties propext, Classical.choice, Quot.sound
+exact_counts propext, Classical.choice, Quot.sound
+counterexample propext, Classical.choice, Quot.sound
+Checked public list, dependency reports, forbidden declarations, import and options.
+../paper/charge.log warnings/errors/bad boxes 0 package descriptions 1
+../paper/tectonic.log warnings/errors/bad boxes 0 package descriptions 0
+replay/paper/charge.log warnings/errors/bad boxes 0 package descriptions 1
+replay/paper/tectonic.log warnings/errors/bad boxes 0 package descriptions 0
+PDF raster match, 100 dpi 1 92e89d36bf47eaf027b71dde57b69462e139ce689286512ed5fcf10d7ed5acab
+PDF raster match, 100 dpi 2 11b836ebc39edfef4bd49328a76649d9759f2e1057f97902f087c840dd5ff623
+PDF raster match, 100 dpi 3 2124848239b39f5816b798572a7c0d6cc85de8ab680eac7f9fcb867eff09ff91
+PDF raster match, 100 dpi 4 0c19e60e1cb92ee2db81009667f3a2a9fbd4c0c0fdb5e61d316a9386776a5960
+arxiv 76 pp., target matches p. 53
+ueno-boundary 76 pp., target matches p. 53
+states.tsv 87baaaf8258289b2eaf9af890476b267f7cf2f6d1f0b57ebb799acdda840ddf4
+coordinates.tsv e99d27eacbf8d42d00f7b43e3ec9ef1edb706d62e1b424c1ae61070421827e87

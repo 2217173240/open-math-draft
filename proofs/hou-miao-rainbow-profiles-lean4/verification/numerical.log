@@ -1,0 +1,11 @@
+cubic pairs (maximum rainbow, demands, anchor vertices missing first triple) [(4, 0, 1), (6, 2, 3)]
+two-biclique and cyclic lifts checked
+(3, 1, 1, 1) obstruction False {}
+(3, 2, 2, 2) obstruction True {'cores': 1, 'sums': 14, 'merged': 6}
+(3, 2, 2, 3) obstruction False {'cores': 35, 'sums': 1207, 'merged': 852}
+(3, 3, 2, 2) obstruction True {'cores': 1, 'sums': 164, 'merged': 196}
+(3, 3, 2, 3) obstruction False {}
+(3, 4, 2, 2) obstruction False {}
+seed 35791 {'rank comparisons': 761, 'bad hosts': 131, 'extension tests': 480, 'external demand tests': 480}
+three vertices, all nonsingleton demand systems and budgets 1728 accepted 334
+All checks passed

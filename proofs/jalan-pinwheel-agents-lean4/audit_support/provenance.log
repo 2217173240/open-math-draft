@@ -1,0 +1,23 @@
+checked 19 path/SHA256/git blob entries, including 16 Lean paths cross-referenced to untruncated live Tcs
+original and pinned match PinwheelCoverThresholdUpperBound.lean
+original and pinned match PinwheelCoverThresholdDistinctPeriods.lean
+original and pinned match PinwheelCoverIntegerFoldingPotential.lean
+original and pinned match PinwheelNoTwoCoverAtSixTypeDensity.lean
+original and pinned match PinwheelDistinctPeriodUpperBoundReducesToNoTwo.lean
+verbatim MIT notice 3d6b4d744a2492c09da6033ff4d5e5c245711ad02c8ca0857783e8d5261976ed and appendix verifier match
+Pinned AFTD slice and generated directives match
+70 public theorem directives
+checked retained module PinwheelCoverSchedulable.lean
+checked retained module PinwheelCoverIntegerFoldingPotential.lean
+checked retained module PinwheelSevenCalendarsForSixPeriodReduction.lean
+checked retained module PinwheelScaleNineCalendarCapacities.lean
+checked retained module PinwheelScaleNineCoverBoxCheck.lean
+checked retained module PinwheelScaleNineCoverBoxAritiesOneThrough10.lean
+checked retained module PinwheelScaleNineCoverBoxAritiesOneThrough11.lean
+checked retained module PinwheelScaleNineCoverBoxAritiesOneThrough12.lean
+checked retained module PinwheelScaleNineCoverBoxAritiesOneThrough13.lean
+checked retained module PinwheelScaleNineCoverBoxAritiesOneThrough17.lean
+checked retained module PinwheelNoTwoCoverAtSixTypeDensity.lean
+balanced lookup order, masks and words 910 84627 slots with multiple candidate labels 0
+all ordinal, threshold and word parameters and tree structure match Counter({'cut': 17706, 'low': 10084, 'word': 7639})
+provenance PASS

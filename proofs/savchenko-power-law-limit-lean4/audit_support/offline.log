@@ -1,0 +1,83 @@
+Package hashes, identical copies, 14 public reports, source, four TeX logs and pixel comparisons PASS
+Private, public and definitions plus external positive-root sequence bridge 63 PASS
+Independent rational arithmetic reproduced
+Solver catalogue member checksums 114 PASS, independent arXiv TeX copies equal
+1411.3515  ] [v1] Thu, 13 Nov 2014 12:17:14 UTC (134 KB) [v2] Wed, 3 Feb 2016 14:27:42 UTC (142 KB)
+1508.05634  ] [v1] Sun, 23 Aug 2015 18:14:03 UTC (73 KB)
+2311.13340  ] [v1] Wed, 22 Nov 2023 12:07:40 UTC (12 KB)
+2601.15908  ] [v1] Thu, 22 Jan 2026 12:37:01 UTC (18 KB) [v2] Sun, 25 Jan 2026 20:11:05 UTC (18 KB) [v3] Fri, 14 Aug 2026 11:06:57 UTC (18 KB)
+2612.17583  ] [v1] Thu, 10 Dec 2026 19:27:11 UTC (21 KB)
+bar-abs  ] [v1] Wed, 20 Jan 2016 21:24:07 UTC (99 KB)
+Savchenko tracked citations 0 0 0
+code0 16 {'the-omega-institute': 4, 'ehijano': 1, 'pragyaangaur': 1, 'lean4human': 4, 'tinyThyssen': 1, 'ejbshp': 2, 'CaptiveSchemer': 1, 'random-streak': 1, 'cjoyy': 1}
+code1 7 {'the-omega-institute': 2, 'lean4human': 2, 'wwd29': 1, 'ehijano': 2}
+code10 0 {}
+code2 0 {}
+code3 0 {}
+code4 0 {}
+code5 4 {'the-omega-institute': 1, 'lean4human': 2, 'HeinrichHartmann': 1}
+code6 1 {'NeruDev': 1}
+code7 1 {'AlexenderSokolov': 1}
+code8 5 {'TauCetiProject': 1, 'royvanrijn': 1, 'eldernos': 1, 'princeanand099': 1, 'litlfred': 1}
+code9 6 {'lean4human': 4, 'tatashbar': 1, 'AlexenderSokolov': 1}
+repos*.json [('repos0', 0), ('repos1', 0), ('repos2', 0), ('repos3', 0), ('repos4', 0), ('repos5', 0), ('repos6', 0)]
+readme-*.json [('readme-0', 1), ('readme-1', 0), ('readme-2', 1), ('readme-3', 0)]
+open-math-agentspr*.json [('open-math-agentspr0', 0), ('open-math-agentspr1', 0), ('open-math-agentspr2', 0), ('open-math-agentspr3', 0)]
+trureturingissue*.json [('trureturingissue0', 0), ('trureturingissue1', 1), ('trureturingissue2', 0), ('trureturingissue3', 0)]
+trureturingpr*.json [('trureturingpr0', 0), ('trureturingpr1', 1), ('trureturingpr2', 0), ('trureturingpr3', 0)]
+OEIS no assigned A-number, ancillary queries null
+Luminary URLs, linked entries, Hexagon children, unique URLs 1732 855 7 13796
+title or sitemap candidates []
+query 0 Hexagon 0, Luminary [] LTS rows 153 candidates []
+query 1 Hexagon 0, Luminary [] LTS rows 0 candidates []
+query 2 Hexagon 0, Luminary [] LTS rows 2635 candidates [('mo-371661', 'How to apply Newton polygon to discuss about the roots of a multi-variate p-adic power series?'), ('mo-307081', 'power series and roots of unity')]
+query 3 Hexagon 0, Luminary [] LTS rows 28 candidates []
+query 4 Hexagon 0, Luminary [] LTS rows 230 candidates []
+query 5 Hexagon 0, Luminary [] LTS rows 2047 candidates [('mo-307081', 'power series and roots of unity'), ('mo-371661', 'How to apply Newton polygon to discuss about the roots of a multi-variate p-adic power series?')]
+query 6 Hexagon 0, Luminary [] LTS rows 50 candidates []
+query 7 Hexagon 0, Luminary ['LO-2026-0262v3', 'Optimal Voting Weights Can Deny a Veto to a Voter with Nearly All Target Power', 'LO-2026-0197v2', 'Sharp inference rates at a power-law degenerate Darcy minimum', 'LO-2026-0037v2', 'Geometric Blind Modes in the Weyl Asymptotics of Twisted Tubes'] LTS rows 6 candidates []
+query 8 Hexagon 0, Luminary [] LTS rows 940 candidates []
+AN-09ef548b-Forty_Conjectures_README.md 40 numbered closure rows
+AN-09ef548b-README.md 0 numbered closure rows
+AN-0ee13056-README.md 0 numbered closure rows
+AN-25e47a9c-README.md 0 numbered closure rows
+AN-Forty_Conjectures_README.md 32 numbered closure rows
+AN-README.md 0 numbered closure rows
+AN-a3d9bac3-Forty_Conjectures_README.md 32 numbered closure rows
+AN-a3d9bac3-README.md 0 numbered closure rows
+AN-ebc5d0c6-Fifty_Conjectures_README.md 27 numbered closure rows
+AN-ebc5d0c6-README.md 0 numbered closure rows
+Anaxia PRs [(4, 'MERGED', 'a3d9bac3af2534f67de19792c213267d749f8d3b'), (3, 'MERGED', 'ebc5d0c667df063cff8aa76ddeaf54e9ddf9696f'), (2, 'MERGED', '25e47a9c882e18a40601f1412a55f3b8bd5a8a1d'), (1, 'MERGED', '0ee13056299d293b367f3b17265116606f972e66')]
+AN 4489536cfd2b861c784489a49f5b81e938f0051b 213 paths, 26 tree objects verified, 0 candidate paths
+AN-09ef548b 09ef548b00863f9a714d99cd4a54a1349fb84476 213 paths, 26 tree objects verified, 0 candidate paths
+AN-0ee13056 0ee13056299d293b367f3b17265116606f972e66 211 paths, 25 tree objects verified, 0 candidate paths
+AN-25e47a9c 25e47a9c882e18a40601f1412a55f3b8bd5a8a1d 211 paths, 25 tree objects verified, 0 candidate paths
+AN-a3d9bac3 a3d9bac3af2534f67de19792c213267d749f8d3b 213 paths, 26 tree objects verified, 0 candidate paths
+AN-ebc5d0c6 ebc5d0c667df063cff8aa76ddeaf54e9ddf9696f 213 paths, 26 tree objects verified, 0 candidate paths
+BK 2bd2f57222bb8b4f60604440146018a5534cdc54 78338 paths, 10275 tree objects verified, 117 candidate paths
+JR 344ffb66e19a27eca5ea1bb35bc1cc1ab9ee75b1 12784 paths, 4260 tree objects verified, 9 candidate paths
+LH a11c59cd764581cbe7d3fb243bf3247ffb402d18 682 paths, 125 tree objects verified, 0 candidate paths
+LR 6923c6a007ced06c223a46aab54a821712c59ce8 26979 paths, 2307 tree objects verified, 6 candidate paths
+OMA 98cbbc522a56d771ac6a362436e9bc335f9493dc 268633 paths, 285 tree objects verified, 12 candidate paths
+  {'proofs': 127149, 'reductions': 77268, 'statements': 60199, 'content': 1700, 'research': 9}
+OMA-then 7c603de08236506efbab9295c6a85fb24bdb3120 268298 paths, 285 tree objects verified, 12 candidate paths
+  {'proofs': 127064, 'reductions': 77020, 'statements': 60197, 'content': 1700, 'research': 9}
+ verified exact API prefix of 100000 and recovered 27064 more
+SV 48ce0670ad5dcd2b556fb46231b17b1cdd61aaa8 26124 paths, 2312 tree objects verified, 21 candidate paths
+TT 544095fddc41fdf123457695b140aa75c2e96e97 136122 paths, 9921 tree objects verified, 242 candidate paths
+OMA new head 266b4ed76028c78a3642b4857d8cef4649afe3ec commits 212 files 183 matches []
+   statements/arxiv-1801.02370-c2.lean # arXiv 1801.02370: can the cat localize the mouse up to distance O(log n)?
+   statements/arxiv-1912.06302-c2.lean # arXiv 1912.06302: Turán bound for coloured unavoidable patterns
+   statements/arxiv-2302.06824-c2.lean # The total least squares solution with row and column constraints is strongly consistent (Aishima)
+   statements/arxiv-2608.30571-c2.lean # When two quadratic (in)equalities have no common solution (Wang, Sheu, Nguyen)
+   statements/arxiv-2609.27761-c2.lean # Uniform fourth-order accuracy for a compact two-stage two-derivative IMEX method (Huo)
+   statements/arxiv-2610.23504-c2.lean # Weighted spatial averages with missing observations: when the delta-method variances converge, and with what error (Seshadri, Pal Majumder)
+   statements/mo-336543-c2.lean # Linear independence of the functions `φ(wᵀ x_i)`: exactly the non-polynomial `φ`
+AN head unchanged 4489536cfd2b861c784489a49f5b81e938f0051b
+BK new head d806fe5049892abead94a99399704200ea03f8c6 commits 5 files 63 matches []
+SV new head b79480ade1b32fc493ed27b7c8106722e3b63f78 commits 3 files 2 matches []
+JR head unchanged 344ffb66e19a27eca5ea1bb35bc1cc1ab9ee75b1
+LR head unchanged 6923c6a007ced06c223a46aab54a821712c59ce8
+TT new head 0c518fcb092096867257466ce7721839651cc42b commits 2 files 4 matches []
+LH head unchanged a11c59cd764581cbe7d3fb243bf3247ffb402d18
+Checked all new statement files, index files and Anaxia heads

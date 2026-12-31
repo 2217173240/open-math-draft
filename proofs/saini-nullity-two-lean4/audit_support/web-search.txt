@@ -1,0 +1,113 @@
+[
+  {
+    "time_window_UTC": "2026-12-30 06:47–06:48",
+    "queries": [
+      "\"2611.19228\" Saini \"Question 6.1\" solution matrix power coefficient nullity",
+      "\"matrix power maps\" \"nullity two\" surjectivity powers Saini sharp classification \"3k\"",
+      "\"Sum of Powers with Matrix Coefficients\" Saini solution surjectivity nullity proof preprint",
+      "\"nullity two\" \"surjective\" matrices \"Saini\" site:github.com OR site:zenodo.org OR site:worldresearchstate.com"
+    ],
+    "results": [
+      "Sum of Powers with Matrix Coefficients (https://arxiv.org/abs/2611.19228)",
+      "Sum of Powers with Matrix Coefficients (https://arxiv.cnoctave.top/pdf/2611.19228#page=6)",
+      "Sum of Powers with Matrix Coefficients (https://arxiv.cnoctave.top/pdf/2611.19228#page=8)",
+      "Sum of Powers with Matrix Coefficients (https://arxiv.cnoctave.top/pdf/2611.19228#page=2)",
+      "Sum of Powers with Matrix Coefficients (https://arxiv.cnoctave.top/pdf/2611.19228#page=11)",
+      "Sum of Powers with Matrix Coefficients (https://arxiv.cnoctave.top/abs/2611.19228)",
+      "Sum of Powers with Matrix Coefficients (https://arxiv.cnoctave.top/pdf/2611.19228#page=3)",
+      "Sum of Powers with Matrix Coefficients (https://arxiv.cnoctave.top/pdf/2611.19228#page=10)",
+      "Sum of Powers with Matrix Coefficients (https://scixplorer.org/abs/2026arXiv261119228S/abstract?ads_compat=1&fromADS=true)",
+      "[Literature Review] Sum of Powers with Matrix Coefficients (https://www.themoonlight.io/en/review/sum-of-powers-with-matrix-coefficients)",
+      "Sum of Powers with Matrix Coefficients (https://papers.cool/arxiv/2611.19228)",
+      "Rings and Algebras · Papers · Peer Revenue (https://peerrevenue.com/papers/math.RA?before=2026-11-15_2611.20056)",
+      "Rings and Algebras · Papers · Peer Revenue (https://peerrevenue.com/papers/math.RA?before=2026-11-14_2611.19449)",
+      "Rings and Algebras · Papers · Peer Revenue (https://peerrevenue.com/papers/math.RA?before=2026-11-15_2611.20135)",
+      "Rings and Algebras · Papers · Peer Revenue (https://peerrevenue.com/papers/math.RA?before=2026-11-17_2611.22213)",
+      "Rings and Algebras · Papers · Peer Revenue (https://peerrevenue.com/papers/math.RA?before=2026-11-16_2611.28086)",
+      "Rings and Algebras · Papers · Peer Revenue (https://peerrevenue.com/papers/math.RA?before=2026-11-16_2611.20370)",
+      "Rings and Algebras · Papers · Peer Revenue (https://peerrevenue.com/papers/math.RA?before=2026-11-14_2611.19249)",
+      "Rings and Algebras · Papers · Peer Revenue (https://peerrevenue.com/papers/math.RA?before=2026-11-16_2611.21589)"
+    ]
+  },
+  {
+    "time_window_UTC": "2026-12-30 06:47–06:48",
+    "queries": [
+      "\"Prachi Saini\" algebra mathematician IISER Mohali GitHub preprints publications homepage",
+      "\"Prachi Saini\" math \"github.io\" matrices polynomial maps site:github.com OR site:github.io",
+      "\"Polynomial Maps with Constants on Matrix Algebra\" counterexamples general surjectivity Saini Singh nullity",
+      "Zweiman \"Counterexamples to a nullity criterion for matrix power maps\" problem classification extension"
+    ],
+    "results": [
+      "Polynomial Maps with Constants on Matrix Algebra (https://arxiv.org/abs/2604.27592)",
+      "Postdocs – Department of Mathematical Sciences (https://web.iisermohali.ac.in/dept/math/members/postdoc/)",
+      "Polynomial maps with constants on matrix algebra (https://www.sciencedirect.com/science/article/abs/pii/S0024379526003356)",
+      "[Literature Review] Polynomial Maps with Constants on Matrix Algebra (https://www.themoonlight.io/en/review/polynomial-maps-with-constants-on-matrix-algebra)",
+      "Anupam Singh (https://sites.google.com/view/anupamsingh/home)",
+      "Lie Groups and Lie Algebras (2023) | National Centre for Mathematics (https://www.atmschools.org/node/1269)",
+      "Polynomial Maps with Constants on Matrix Algebra (https://www.researchgate.net/publication/412242338_Polynomial_Maps_with_Constants_on_Matrix_Algebra)",
+      "Polynomial Maps on Matrix Algebra (https://www.emergentmind.com/papers/2604.27592)",
+      "Students in Mathematics (https://www.iiserpune.ac.in/research/department/mathematics/students?alumni=False&degree=PhD)",
+      "Anupam Singh - Group Members (https://sites.google.com/site/anupamk182/home/students)",
+      "Vidwan | Profile (https://vidwan.inflibnet.ac.in/profile/12284)",
+      "Sum of Powers with Matrix Coefficients (https://arxiv.org/abs/2611.19228)",
+      "[Revisión de artículo] Polynomial Maps with Constants on Matrix Algebra (https://www.themoonlight.io/es/review/polynomial-maps-with-constants-on-matrix-algebra)",
+      "Participants | Infosys Random Geometry Centre (https://randomgeometry.in/ic2024-participants)",
+      "Sum of Powers with Matrix Coefficients (https://arxiv.cnoctave.top/pdf/2611.19228#page=1)",
+      "Workshop on Group Theory and Around (https://www.hri.res.in/~math/GTA-2023/GT-HRI-2023.pdf#page=4)"
+    ]
+  },
+  {
+    "time_window_UTC": "2026-12-30 06:49–06:50",
+    "queries": [
+      "\"Prachi Saini\" \"IISER\" site:github.io OR site:github.com",
+      "\"Prachi Saini\" \"Prachi\" polynomial maps \"sites.google.com\" algebra researcher preprints",
+      "\"prachi2608saini\" site:github.com OR site:github.io OR site:sites.google.com"
+    ],
+    "results": [
+      "Algebraic and Complex Geometry (https://www.academia.edu/1413458/Algebraic_and_Complex_Geometry)"
+    ]
+  },
+  {
+    "time_window_UTC": "2026-12-30 06:49–06:50",
+    "queries": [
+      "\"nullity two\" \"power maps\" matrices surjectivity arbitrary coefficients B Saini matrix Waring higher orders",
+      "\"X^k+BY^k\" matrix surjectivity question coefficient two",
+      "\"Surjectivity\" \"nullity\" \"matrix coefficients\" powers n k arxiv solutions Saini after:2026-11-14",
+      "\"Saini\" \"matrix power maps\" \"Zweiman\" or \"nullity\" site:github.com OR site:zenodo.org OR site:hexagonmath.org"
+    ],
+    "results": [
+      "Sum of Powers with Matrix Coefficients (https://arxiv.cnoctave.top/pdf/2611.19228#page=6)",
+      "Sum of Powers with Matrix Coefficients (https://arxiv.cnoctave.top/pdf/2611.19228#page=8)",
+      "Sum of Powers with Matrix Coefficients (https://arxiv.cnoctave.top/pdf/2611.19228#page=2)",
+      "Sum of Powers with Matrix Coefficients (https://arxiv.cnoctave.top/pdf/2611.19228#page=14)",
+      "Matrix Waring Problem in finite fields with coefficients from GL(2, 𝔽_p) (https://slimjectvitamins.com/accel-vitamin-b-complex-capsules/?_=%2Fpdf%2F2611.16651%23CD3DgejCa2b3OIySVEszRQc%3D#page=2)",
+      "Matrix Waring Problem in finite fields with coefficients from GL(2, 𝔽_p) (https://accelresearching.com/accel-zinc-picolinate-50mg/?_=%2Fpdf%2F2611.16651%23nLw79nwZb1b3uPkZUsgpm5M%3D#page=2)",
+      "[Literature Review] Sum of Powers with Matrix Coefficients (https://www.themoonlight.io/en/review/sum-of-powers-with-matrix-coefficients)",
+      "au:Prachi in:math - SciRate Search (https://scirate.com/search?q=au%3APrachi+in%3Amath)"
+    ]
+  },
+  {
+    "time_window_UTC": "2026-12-30 06:49–06:50",
+    "queries": [
+      "\"2611.19228\" proof site:github.com OR site:worldresearchstate.com OR site:research.luminaryoddities.org OR site:zenodo.org",
+      "\"For which matrices\" \"of nullity two\" power map surjectivity Saini \"Question 6.1\" -site:cnoctave.top",
+      "\"Prachi Saini\" IISER Mohali personal website research matrix maps thesis preprints math algebra publications \"Prachi\""
+    ],
+    "results": [
+      "Prachi SAINI | PostDoc Position | Master of Science | Indian Institute of Science Education and Research Mohali, Mohali | IISER | Department of Mathematical Sciences | Research profile (https://www.researchgate.net/profile/Prachi-Saini-2)",
+      "Postdocs – Department of Mathematical Sciences (https://web.iisermohali.ac.in/dept/math/members/postdoc/)",
+      "Surjectivity of polynomial maps on Matrices (https://www.researchgate.net/publication/371176161_Surjectivity_of_polynomial_maps_on_Matrices)",
+      "Polynomial maps with constants on split octonion algebras (https://www.researchgate.net/publication/389714539_Polynomial_maps_with_constants_on_split_octonion_algebras)",
+      "Polynomial maps with constants on split octonion algebras (https://www.tandfonline.com/doi/full/10.1080/00927872.2025.2531559)",
+      "Polynomial Maps with Constants on Matrix Algebra (https://www.researchgate.net/publication/412242338_Polynomial_Maps_with_Constants_on_Matrix_Algebra)",
+      "Surjectivity of polynomial maps on matrices (https://www.researchgate.net/publication/395177765_Surjectivity_of_polynomial_maps_on_matrices)",
+      "Arxiver (https://arxiver.lazybrains.com/author/1579418)",
+      "Images of polynomial maps with constants (https://www.researchgate.net/publication/376722021_Images_of_polynomial_maps_with_constants)",
+      "Anupam Singh - Research Publications (https://sites.google.com/site/anupamk182/publications)",
+      "Anupam Singh - Group Members (https://sites.google.com/site/anupamk182/home/students)",
+      "Anupam Singh (https://sites.google.com/view/anupamsingh/home)",
+      "Sum of Powers with Matrix Coefficients (https://arxiv.cnoctave.top/pdf/2611.19228#page=1)",
+      "Trauma and Memory in Childhood Sexual Abuse Survivors: A Review of Empirical Studies (https://crimsonpublishers.com/pprs/pdf/PPRS.000702.pdf#page=1)"
+    ]
+  }
+]

@@ -1,0 +1,18 @@
+k=1, m=0, y=1: 0<T<1 and all signs 1..8 positive
+k=2, m=0, y=2: 0<T<1 and all signs 1..8 positive
+k=3, m=0, y=3: 0<T<1 and all signs 1..8 positive
+k=3, m=1, y=3: 0<T<1 and all signs 1..8 positive
+k=20, m=0, y=20: 0<T<1 and all signs 1..8 positive
+k=30, m=1, y=30: 0<T<1 and all signs 1..8 positive
+k=100 m=0 y=100, T = [982932723357, 982932723358] / 10^12
+scaled signed derivative 32 [31087327639, 31087327640] / 10^12
+scaled signed derivative 33 [-9532120778, -9532120777] / 10^12
+scaled signed derivative 34 [-24256935928, -24256935927] / 10^12
+scaled signed derivative 35 [-12584355420, -12584355419] / 10^12
+scaled signed derivative 36 [25288763229, 25288763230] / 10^12
+scaled sign for log Phi at s=1/10000, n=34 [307161, 307166] / 10^51
+All square-variable log signs 1..36 positive, unlike the original variable.
+x=1, scaled signed derivative 34 of -log H [-272392864492, -272392864491] / 10^12
+x=1/100000, strict integer lower bound on three-point product 362873
+m=11 supplementary lower bound on -E[w(Z)] [803612, 803613] / 10^17
+PASS. Two non-Lean calculations. No floating-point sign decisions.

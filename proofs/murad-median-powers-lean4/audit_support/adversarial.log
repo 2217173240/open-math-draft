@@ -1,0 +1,9 @@
+Direct inverse-matrix reconstruction {'ellipse': 154, 'extension': 218, 'off-diagonal': 265, 'reflection changes U': 166, 'reflection U<0': 74, 'hyperbola': 111, 'singular-excluded': 14, 'asymptotic-excluded': 1}
+Separate right-triangle incircle and rejected asymptote passed.
+Hermite trace derivative and boundary leading trace n=1..100, strict matrix comparisons through n=47 passed.
+Simple pole s,q,p (1,2) (2,-3) (0,0) orders 0 1 residue (-2,-4)
+Simple pole s,q,p (2,1) (0,0) (0,0) orders 1 2 residue (-6,-3)
+Simple pole s,q,p (0,0) (-9/4,0) (3/2,0) orders 0 1 residue (-585/64,0)
+Double limit (1,1,i), four adjacent finite-contact triples, vanishing split factor, isolated and full equilateral controls passed.
+Disjoint certified J_p intervals on one fixed hyperbola at p=1/2, 1, 3, 6, 2 +/- 2^-12, sqrt(2). J_2 constant.
+PASS

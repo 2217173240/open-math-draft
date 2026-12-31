@@ -1,0 +1,7 @@
+2026-12-30T05:56:48+00:00 user-0.json 0 56 gh api -X GET search/users -f 'q="Sergey Savchenko" in:fullname location:Moscow' -F per_page=100 --jq '{total_count,incomplete_results,users:[.items[].login]}'
+2026-12-30T05:56:53+00:00 user-1.json 0 56 gh api -X GET search/users -f 'q="Sergei Savchenko" in:fullname location:Moscow' -F per_page=100 --jq '{total_count,incomplete_results,users:[.items[].login]}'
+2026-12-30T05:56:58+00:00 user-2.json 0 56 gh api -X GET search/users -f 'q="Savchenko" "Landau" in:fullname,bio' -F per_page=100 --jq '{total_count,incomplete_results,users:[.items[].login]}'
+2026-12-30T05:57:02+00:00 readme-0.json 0 326 gh search repos '"On finite sections of power series" in:readme' --limit 100 --json fullName,description,url,pushedAt
+2026-12-30T05:57:07+00:00 readme-1.json 0 3 gh search repos '"2612.17583" in:readme' --limit 100 --json fullName,description,url,pushedAt
+2026-12-30T05:57:13+00:00 readme-2.json 0 326 gh search repos '"Savchenko" "power series" in:readme' --limit 100 --json fullName,description,url,pushedAt
+2026-12-30T05:57:17+00:00 readme-3.json 0 3 gh search repos '"Sergey Savchenko" "Landau" in:readme' --limit 100 --json fullName,description,url,pushedAt

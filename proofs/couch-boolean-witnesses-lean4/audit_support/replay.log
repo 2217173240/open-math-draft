@@ -1,0 +1,40 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'BooleanWitness.split_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanWitness.nested_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanWitness.ideal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanWitness.tree_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanWitness.tight_split_realizable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanWitness.witness_structure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanWitness.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanWitness.recognition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanWitness.exact_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanWitness.exists_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanWitness.root_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanWitness.exists_generated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanWitness.product_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanWitness.product_witness_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanWitness.product_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BooleanWitness.product_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Validated 16 public theorems. No warnings or unexpected dependencies.
+n=0 families=2 ideal_pairs=4
+  profile [0, 1]
+  witnesses [1, 1]
+  products [0, 1]
+n=1 families=4 ideal_pairs=9
+  profile [0, 2, 2]
+  witnesses [1, 2, 1]
+  products [0, 2, 1]
+n=2 families=16 ideal_pairs=36
+  profile [0, 3, 4, 4, 4]
+  witnesses [1, 2, 6, 4, 1]
+  products [0, 2, 4, 2, 1]
+n=3 families=256 ideal_pairs=400
+  profile [0, 5, 6, 7, 8, 8, 8, 8, 8]
+  witnesses [1, 6, 6, 6, 70, 56, 28, 8, 1]
+  products [0, 6, 6, 6, 8, 6, 6, 2, 1]
+n=4 families=65536 ideal_pairs=28224
+  profile [0, 7, 10, 11, 12, 13, 14, 15, 15, 15, 16, 16, 16, 16, 16, 16, 16]
+  witnesses [1, 6, 36, 24, 20, 24, 36, 224, 54, 6, 8008, 4368, 1820, 560, 120, 16, 1]
+  products [0, 6, 24, 24, 20, 24, 24, 8, 0, 6, 36, 26, 20, 12, 8, 2, 1]
+n=6 m=8 cost=38 discriminant=68 roots [(22, 40), (24, 42)]
+All checks passed.

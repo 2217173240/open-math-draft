@@ -1,0 +1,62 @@
+1:import Mathlib.Combinatorics.SimpleGraph.Acyclic
+2:import Mathlib.Tactic.Choose
+3:import Mathlib.Algebra.BigOperators.Pi
+4:import Mathlib.Algebra.Group.Pointwise.Set.BigOperators
+22:def load (S : Finset V) (p : V → V) (v : V) : ℕ :=
+25:private theorem total_load (S : Finset V) (p : V → V) :
+32:private theorem load_insert {S : Finset V} {u : V} (hu : u ∉ S) (p : V → V) (v : V) :
+37:private theorem load_congr {S : Finset V} {p q : V → V} (h : ∀ x ∈ S, p x = q x)
+41:private theorem load_split (S : Finset V) (p : V → V) (v : V) :
+46:structure Rooted (r : V) (p : V → V) (h : V → ℕ) : Prop where
+51:def parentGraph (p : V → V) : SimpleGraph V where
+59:private theorem Rooted.ne (t : Rooted r p h) {x : V} (hx : x ≠ r) : p x ≠ x :=
+63:private theorem Rooted.connected (t : Rooted r p h) : (parentGraph p).Connected := by
+74:private theorem Rooted.degree (t : Rooted r p h) (v : V) :
+107:private theorem Rooted.tree (t : Rooted r p h) : (parentGraph p).IsTree := by
+116:def Through (G : SimpleGraph V) (r s : V) : Prop :=
+120:private theorem rooted_of_tree (T : SimpleGraph V) (ht : T.IsTree) (r : V) :
+149:private theorem load_positive {S : Finset V} (f : V → V) {x : V} (hx : x ∈ S) :
+157:private theorem place (b : V → V) (F : Finset V) (q : V → ℕ)
+218:private def sink (p : V → V) (h : V → ℕ) (x : V) : V :=
+223:private theorem sink_le (p : V → V) (h : V → ℕ) (x : V) :
+233:private theorem sink_fixed (p : V → V) (h : V → ℕ) {x : V} (hx : p x = x) :
+241:structure Skeleton (G : SimpleGraph V) (D : Finset V) (r s : V)
+259:structure Budget (D F : Finset V) (p b : V → V) (q : V → ℕ) : Prop where
+267:def need (F : Finset V) (p : V → V) (v : V) : ℕ :=
+272:theorem budget_iff (D F : Finset V) (p b : V → V) :
+337:def Viable (G : SimpleGraph V) (D : Finset V) (r s : V) : Prop :=
+340:private theorem extract {G : SimpleGraph V} {D : Finset V} {s : V}
+397:private theorem complete {G : SimpleGraph V} {D : Finset V} {s : V}
+442:theorem through_iff_viable {G : SimpleGraph V} (D : Finset V) (r s : V)
+451:def extension (H : SimpleGraph V) (D : Finset V) (A : V → V → Prop) :
+459:def AllEdges (H : SimpleGraph V) (D : Finset V) : Prop :=
+465:def choices (D : Finset V) (r s x : V) : Set V :=
+469:def single (H : SimpleGraph V) (D : Finset V) (f : V → V) :=
+472:def potential (H : SimpleGraph V) (D : Finset V) (r s : V) : Prop :=
+475:private theorem reduce (H : SimpleGraph V) (D : Finset V) :
+508:structure Plan (V : Type*) where
+518:def arrow (H : SimpleGraph V) (D : Finset V) (r s : V) (P : Plan V) (x y : V) : Prop :=
+525:structure Static (H : SimpleGraph V) (D : Finset V) (r s : V) (P : Plan V) : Prop where
+540:structure Profile (V : Type*) where
+545:def profile (H : SimpleGraph V) (D : Finset V) (r s : V) (P : Plan V) : Profile V where
+551:def Accept (B : Profile V) (f : V → V) : Prop :=
+554:def Catalogue (H : SimpleGraph V) (D : Finset V) (r s : V) : Set (Profile V) :=
+559:private theorem profile_parity {P : Plan V} (st : Static H D r s P)
+577:private def level (h : V → ℕ) (x : V) := (univ.filter (fun v => h v < h x)).card
+579:private theorem level_bound (h : V → ℕ) (x : V) : level h x < Fintype.card V := by
+584:private theorem level_lt {h : V → ℕ} {x y : V} (e : h x < h y) :
+593:private theorem from_tree {f : V → V} (good : Through (single H D f) r s) :
+634:private theorem sink_stays {C : Finset V} (t : ∀ x ∈ C, p x ∈ C)
+643:private theorem to_tree {f : V → V} {B : Profile V}
+691:theorem through_iff_profile (H : SimpleGraph V) (D : Finset V) (r s : V)
+702:def entry (B : Profile V) (j : V ⊕ V) (x d : V) : ZMod 2 :=
+707:def wanted (B : Profile V) (j : V ⊕ V) : ZMod 2 :=
+712:private theorem bad_row (B : Profile V) (f : V → V) :
+740:def Excludes (C : Set (Profile V)) (L : V → Set V) : Prop :=
+746:private theorem excludes_iff (C : Set (Profile V)) (L : V → Set V) :
+777:def Criterion (H : SimpleGraph V) (D : Finset V) : Prop :=
+783:theorem problem_6_3 (H : SimpleGraph V) (D : Finset V) :
+792:#print axioms budget_iff
+793:#print axioms through_iff_viable
+794:#print axioms through_iff_profile
+795:#print axioms problem_6_3

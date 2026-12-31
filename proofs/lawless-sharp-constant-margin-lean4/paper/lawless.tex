@@ -1,0 +1,319 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1.05in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs}
+\usepackage{microtype}
+\setlength{\emergencystretch}{3em}
+\setlength{\parindent}{1em}
+\raggedbottom
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\newcommand{\pos}[1]{[#1]_+}
+\newcommand{\dd}{\delta}
+\title{\vspace{-2.5em}Sharp comparison and exact radial margins\\for two critical points}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\vspace{-3em}
+\begin{abstract}
+We answer both parts of Lawless's fourth open problem. The sharp
+comparison constant for an ordered pair is determined by the second
+coefficient at the origin. We prove that this local bound holds on
+the whole disk using a probability distribution on powers of the
+boundary point. We also express the radial minimum for every degree
+by a finite list of real polynomial roots. The list includes the
+endpoint cases and handles a possible constant branch.
+\end{abstract}
+
+\section{Normalization and answers}
+Write $m,k\ge1$, $N=m+k$, $n=N+1$, $q=k/N$ and
+\[
+ p_l(w)=\sum_{j=0}^l\frac{\binom lj}{\binom Nj}w^j,\qquad
+ F(z)=p_k(z/q),\qquad \dd=\frac{m}{k(N-1)} .
+\]
+Place the critical points at $0,1$, respectively, with
+$P'(v)=C v^m(1-v)^k$, $C\ne0$. For $\lambda\ne0,1$, put
+$w=1/\lambda$, $w'=w/(w-1)=1/(1-\lambda)$. The quotients in
+Lawless~[1, Theorem 2.1] are
+\[
+ X=\frac{n(P(\lambda)-P(0))}{\lambda P'(\lambda)}=p_k(w'),\qquad
+ Y=\frac{n(P(1)-P(\lambda))}{(1-\lambda)P'(\lambda)}=p_m(w).
+\]
+Indeed, substituting $v=t\lambda$ in the first integral gives
+$n\int_0^1 t^m(t+(1-t)w')^k\,dt$. Expand and use
+$\int_0^1t^{N-j}(1-t)^j\,dt=j!(N-j)!/n!$, obtained by integration
+by parts. The substitution $v=1-t(1-\lambda)$ gives the second
+identity with the multiplicities exchanged. Thus $X=F(qw')$.
+The half-plane $\re\lambda\le m/N$ corresponds to
+$\re z\ge |z|^2$ under $z=q/(1-\lambda)$, with the limiting
+point $z=0$ adjoined.
+
+\begin{theorem}\label{sharp}
+The largest real $c$ for which $\abs{1+cz}\le\abs{F(z)}$ throughout
+$\abs{z-1/2}\le1/2$ is
+\[
+ \boxed{\displaystyle c_{m,k}=\sqrt{\,2+\frac{2m}{k(N-1)}\,}-1 .}
+\]
+The exchanged comparison for $Y$ uses $c_{k,m}$. A common
+constant for both orientations is the smaller of the two.
+\end{theorem}
+
+For the second answer fix $N\ge2$, $\rho\ge0$ and let $m$ run from
+$1$ to $N-1$, with $k=N-m$. Put $x=\re w$ and define
+\[
+ L(w)=\sum_{j=0}^k\frac{\binom kj}{\binom Nj} w^j(w-1)^{k-j},
+ \qquad R(w)=p_m(w),\qquad D(x)=1+\rho^2-2x .
+\]
+For $H(w)=\sum_i h_i w^i$ with real coefficients let
+\[
+ U_0=1,\quad U_1=x,\quad U_{j+2}=2xU_{j+1}-\rho^2U_j,\qquad
+ \mathcal N(H)=\sum_{i,j}h_i h_j \rho^{2\min(i,j)} U_{|i-j|}.
+\]
+Set $A=\mathcal N(L)$, $B=\mathcal N(R)$. Form $Z_m$ from
+$-\rho,\rho$ and the roots in $[-\rho,\rho]$ of the nonzero members of
+\begin{equation}\label{roots}
+ B',\qquad A'D-kAD',\qquad A-BD^k .
+\end{equation}
+Delete points with $D=0$.
+
+\begin{theorem}\label{margin}
+For every $\rho>0$ the exact extremal margin in Problem 4 is
+\[
+ \boxed{\displaystyle
+ \min_{\substack{1\le m<N\\ x\in Z_m}}
+ \sqrt{\max\{B(x),A(x)/D(x)^k\}}-1 .}
+\]
+Each list has at most $2N$ points. Every minimizing entry yields
+an extremizer $w=x\pm i\sqrt{\rho^2-x^2}$ with its indicated $m$.
+At $\rho=0$ the same formula gives the continuous extension zero.
+\end{theorem}
+
+This is a real-root formula for arbitrary real input. At algebraic
+radii one may isolate roots over the real algebraic numbers and
+compare values exactly. No minimization over a continuum remains.
+
+\section{Reduction of the disk problem}
+Write $F(z)=\sum_{j=0}^k u_jz^j$, with
+$u_j=q^{-j}\binom kj/\binom Nj$ and $u_{k+1}=0$. Following the Abel
+reduction of~[1, Section 10], let $p_j^*=u_j-u_{j+1}$ for $0\le j\le k$.
+For convenience write $a_j=p_j^*$ and extend by zero beyond $k$.
+Then $u_0=u_1=1$, $a_0=0$, $a_1=\dd$ and
+\begin{equation}\label{mass}
+ a_j=\frac{j m u_j}{k(N-j)},\qquad
+ (1-z)F(z)=1-\sum_{j=0}^k a_j z^{j+1}.
+\end{equation}
+These follow by taking consecutive binomial ratios and subtracting
+the shifted sum. In particular $0\le u_j\le1$, $a_j\ge0$ and
+$\sum a_j=1$. The sum on the right has modulus at most $\abs z$
+in the unit disk, so $F$ has no zero in $\abs z<1$. At $1$ its
+value is positive. The maximum modulus principle applied to
+$(1+cz)/F(z)$ therefore reduces the comparison to the circle.
+
+On the circle let $r=\abs z$, $x=r^2=\re z$, $s=\abs{1-z}$,
+so $x+s^2=1$. The squared comparator is $1+(2c+c^2)x$.
+The sum in~\eqref{mass} has modulus at most $(\dd+r)r^2$.
+Consequently any admissible $c$ satisfies
+\[
+ (1+(2c+c^2)r^2)(1-r^2)\le (1+(\dd+r)r^2)^2 .
+\]
+Every $0<r\le1$ occurs, by taking $z=r^2+ir\sqrt{1-r^2}$.
+Subtract $1$, divide by $r^2$ and let $r\downarrow0$ to obtain
+$2c+c^2\le1+2\dd$. This proves the upper bound already suggested
+by the expansion in~[1, Theorem 10.3]. It remains to prove
+\begin{equation}\label{goal}
+ |F(z)|^2\ge1+(1+2\dd)x.
+\end{equation}
+
+For $k\le3$ put $b=u_2=1-\dd$, $c=u_3$, with missing terms zero.
+Using $z^2=2xz-x$, the difference in~\eqref{goal} is
+\[
+ x^2\{b^2+6b-8c+x(12c+2bc+c^2)\}.
+\]
+For $k=3$, $c/b=N/(3(N-2))\le2/3$, and for $k<3$ we have
+$c=0$. Henceforth $k\ge4$. The ratios of consecutive coefficients
+give
+\[
+ \frac{1}{k^2}\le\dd\le\frac1k,\quad
+ u_{j+1}\ge u_j(1-j/k),\quad
+ \frac{a_{j+1}}{j+1}\le(1+1/k)\frac{a_j}{j}\quad(1\le j<k).
+\]
+The last inequality reduces to $(k-j)N\le(k+1)(N-j-1)$, whose
+slack is $(j+1)(m-1)$. In particular
+\begin{equation}\label{early}
+ a_2\ge\dd,\quad a_3\le2a_2,\quad a_j\le j(5/4)^{j-1}\dd\quad(j\ge1).
+\end{equation}
+Indeed $a_2/\dd=2u_2(N-1)/(N-2)\ge 3/2$.
+
+When $s^2\le\dd$, the estimate $\abs{1-z^j}\le js$ gives
+$\re(z^j-z^{j+1})\le (j+1)s^2$, since $\re(1-z)=s^2$.
+Summing yields $\re z^j\ge 1-j(j+1)s^2/2$. Also
+$j u_j\dd\le a_j$ and $\sum(j+1)a_j=\sum u_j$ by telescoping.
+Thus
+\[
+ \re F\ge\tfrac12\sum u_j
+ \ge\tfrac12(2+3/4+3/8+3/32)=103/64>\sqrt{5/2}.
+\]
+This proves~\eqref{goal} in this range. For the other ranges write
+$P_l=\re z^l$, $E_l=1-P_l$. Equation~\eqref{mass} gives
+\begin{equation}\label{abel}
+ s\abs F\ge \sum_j a_j E_{j+1}.
+\end{equation}
+
+\section{The range $x\le3/4$}
+The recurrence $P_{l+2}=2xP_{l+1}-xP_l$, with $P_0=1,P_1=x$,
+gives $P_l\le x^2/2$ for $l\ge5$ in this range.
+For $l\ge9$ use $\abs{P_l}\le r^l$ and $(3/4)^5<1/4$.
+For completeness the following short rational certificate handles
+$5\le l\le8$. Write $f_l=1/2-P_l/x^2$ as a polynomial and let
+$d=l-2$. The table gives the smallest coefficient of
+$(1+t)^d f_l((a+bt)/(1+t))$ for each listed interval $[a,b]$.
+\[
+\begin{array}{c|ccc}
+l &[0,3/16]&[3/16,3/8]&[3/8,3/4]\\ \hline
+5 &41/256&41/256&19/32\\
+\end{array}
+\qquad
+\begin{array}{c|cc}
+l &[0,3/8]&[3/8,3/4]\\ \hline
+6&31/128&31/128\\
+7&139/512&139/512\\
+8&871/2048&871/2048
+\end{array}
+\]
+One can reproduce every entry by replacing each $x^i$ by
+$(a+bt)^i(1+t)^{d-i}$, after using
+$P_l=\sum_h(-1)^h\binom l{2h}x^{l-h}(1-x)^h$.
+Nonnegativity extends to the right endpoints by continuity.
+
+Relative to $x^2/2$, powers three and four save
+\[
+ x^2\bigl(a_2(7/2-4x)+a_3(-1/2+8x-8x^2)\bigr)
+ \ge \dd x^2/2 .
+\]
+For $1/4\le x\le3/4$ the second bracket is nonnegative and the
+first is at least $1/2$. Below $1/4$ they are at least $-1/2$
+and $5/2$, respectively, so~\eqref{early} suffices. Since
+$P_2=2x^2-x$, this gives
+\[
+ \sum_j a_jP_{j+1}\le-\dd x+(1/2+\dd)x^2 .
+\]
+By~\eqref{abel} and $v^2\ge2v-1$ with $v=s\abs F$, we get
+$v^2\ge(1-x)(1+(1+2\dd)x)$. This proves~\eqref{goal}.
+
+\section{The remaining range}
+Assume $\dd\le s^2$ and $0<s\le1/2$. We prove
+$\sum a_j E_{j+1}\ge1.46s$, which suffices since
+\[
+ 1+(1+2\dd)x\le 1+3x-2x^2\le17/8<1.46^2 .
+\]
+All terminating decimals below are exact rationals.
+
+\begin{lemma}
+For $l\ge1$,
+$E_l\ge\min\{(2/5)l^2s^2,1-e^{-3s}\}$.
+\end{lemma}
+\begin{proof}
+Let $\theta=\abs{\arg z}$, so $r=\cos\theta$, $s=\sin\theta$,
+$s\le\theta\le\pi/6$, and $P_l=r^l\cos v$ with $v=l\theta$.
+For $v\le\pi/2$ use concavity of sine on $[0,\pi/4]$ to get
+$1-\cos v=2\sin^2(v/2)\ge4v^2/\pi^2$. If $\cos v\le0$ the
+claim follows at once. Otherwise in the remaining range $v\ge3\pi/2$.
+The bound $\cos t\le e^{-t^2/2}$ for $0\le t\le\pi/2$
+follows by differentiating $e^{t^2/2}\cos t$ and using $\tan t\ge t$.
+For $v\ge2\pi$ it gives $P_l\le e^{-v\theta/2}\le e^{-3s}$.
+For $3\pi/2\le v\le2\pi$ use the bound a second time, obtaining
+\[
+ P_l\le \exp\bigl(-(v\theta+(2\pi-v)^2)/2\bigr)\le e^{-3s}.
+\]
+Indeed the positive exponent magnitude is
+$\pi\theta-\theta^2/8+(2\pi-v-\theta/2)^2/2\ge3\theta$.
+\end{proof}
+
+By convexity of $e^{-3s}$ on $[0,h]$ we may replace
+$1-e^{-3s}$ by $C s$ for the pairs
+$(h,C)=(1/4,2),(2/5,1.74),(1/2,1.55)$. To verify the endpoint
+bounds multiply $1-Ch$ by $\sum_{i=0}^6(3h)^i/i!$ and check
+that the product is at least $1$ in each case.
+
+For $s\le1/10$ use $C=2$ and $b_j=\pos{2-(2/5)j^2s}$,
+where $\pos{u}=\max(u,0)$. A positive deficit at index $j\ge1$
+requires $(j+1)^2s<5$. Then
+$(j-1)s\le\sqrt{5s}-2s\le13/25$, by squaring.
+Since $1/(N-1)\le1/k\le s$, equation~\eqref{mass} gives
+$a_j\le j\dd/(1-(j-1)/(N-1))\le(21/10)js^2$. Thus
+\[
+ a_j(2s-E_{j+1})\le\frac{21}{16}s^2(b_j^2-b_{j+1}^2).
+\]
+Indeed where $b_{j+1}>0$, the difference of squares is at least
+$(8/5)js b_{j+1}$, and the other terms have nonpositive deficit.
+Summing from $j=0$ costs at most $(21/4)s^2\le0.525s$.
+
+For the three remaining intervals the table bounds
+$a_j(Cs-E_{j+1})/s$ by the entries in its last six columns.
+\[
+\begin{array}{c|cc|rrrrrr}
+s & C & B_2 & j=1 &2&3&4&5&6\\ \hline
+{}[.1,.25]&2&5&.086&.118&.136&.093&.069&.008\\
+{}[.25,.4]&1.74&4.5&.119&.097&.042&0&0&0\\
+{}[.4,.5]&1.55&4&.089&0&0&0&0&0
+\end{array}
+\]
+Here $B_1=5/2$ and $B_j=(2/5)(j+1)^2$ for $j\ge3$.
+The lower bound $E_{j+1}\ge\min\{B_js^2,Cs\}$ follows from
+the lemma and the identities $E_2=s^2(3-2s^2)$,
+$E_3=s^2(6-9s^2+4s^4)$. There is no deficit for $j\ge7$.
+To verify each entry take $u$ equal to $2C/(3B_j)$ clipped to
+the displayed interval. By~\eqref{early} it suffices to round up
+$j(5/4)^{j-1}u^2\pos{C-B_ju}$ to the next thousandth,
+since $u$ maximizes $s^2(C-B_js)$ there.
+Subtracting the row sum from $C$ always leaves at least $1.46$.
+This proves~\eqref{goal} and completes Theorem~\ref{sharp}.
+
+\section{Proof of the radial formula}
+For $|w|=\rho$ the relation $w^2=2xw-\rho^2$ gives
+$U_j=\re w^j$. Pair the terms with indices $(i,j)$ and $(j,i)$
+in $H(w)\overline{H(w)}$ to obtain $\mathcal N(H)=|H(w)|^2$.
+Every $x\in[-\rho,\rho]$ occurs. Since $D=|w-1|^2$, away from
+the pole the squared moduli of $X,Y$ are exactly $A/D^k,B$.
+
+Write $f=\max(A/D^k,B)$ and $M=f(-\rho)$. The only possible
+pole is $\rho=x=1$. There $L(1)=1/\binom Nk\ne0$, so the compact
+set
+\[
+ S=\{x\in[-\rho,\rho]: A(x)\le M D(x)^k\}
+\]
+contains $-\rho$ and excludes the pole. The function $f$ is
+continuous on $S$ and larger than $M$ outside it wherever defined.
+Consequently there is a leftmost global minimizer. At an interior
+point of strict branch dominance, that branch has zero derivative.
+Its derivative numerator cannot vanish identically, since otherwise
+$f$ would be constant near that point, contradicting leftmost
+minimality. At a tie either the last polynomial in~\eqref{roots}
+has a root there or it vanishes identically and one can use $B$
+alone. This proves the list rule even in the degenerate cases.
+Using $(A'(D^k)-A(D^k)')$ gives exactly the same admissible roots
+as the middle polynomial, since the extra factor is $D^{k-1}$.
+
+The degrees of $A,B$ are at most $k,m$, respectively. The
+degree-$k$ term of $A'D-kAD'$ cancels, giving the bound
+$2+(m-1)+(k-1)+N=2N$ on list size. At zero both quotients are
+$1$ and continuity follows from the finite number of splits and
+continuity of the quotients at $w=0$. This proves Theorem~\ref{margin}.
+
+\paragraph{Source and verification.}
+[1] Patrick Lawless, \emph{The mean value problems of Smale and
+Dubinin--Sugawa for polynomials with two critical points},
+arXiv:2612.43618v1 (2026), especially Sections 2, 10 and 17,
+Open Problem 4. The fixed-pair formula, the separation of the first
+Abel mass at large angles and the finite root prescription were
+suggested by the internal Wave 9e note on this problem. The proof
+above replaces its small-degree and angular computations.
+The accompanying Lean file proves the two optimization statements
+using the binomial quotient definitions. Its polynomial arithmetic
+uses real and imaginary parts with $(\Im w)^2=\rho^2-x^2$.
+\end{document}

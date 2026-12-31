@@ -1,0 +1,41 @@
+Wed Dec 30 08:14:40 UTC 2026
+N=2 k=2 X=0 trees=1 H=1 patterns=1 singleton=1 passing=1
+N=3 k=2 X=1 trees=0 H=1 patterns=3 singleton=2 passing=0
+N=3 k=3 X=0 trees=0 H=1 patterns=1 singleton=1 passing=0
+N=4 k=2 X=2 trees=4 H=2 patterns=9 singleton=4 passing=0
+N=4 k=3 X=1 trees=4 H=1 patterns=7 singleton=3 passing=0
+N=4 k=4 X=0 trees=4 H=1 patterns=1 singleton=1 passing=1
+N=5 k=2 X=3 trees=0 H=8 patterns=27 singleton=8 passing=0
+N=5 k=3 X=2 trees=0 H=2 patterns=49 singleton=9 passing=0
+N=5 k=4 X=1 trees=0 H=1 patterns=15 singleton=4 passing=0
+N=5 k=5 X=0 trees=0 H=1 patterns=1 singleton=1 passing=0
+Table diamond clique=0 crossing=0 internal=1 w=0
+Table P4 clique=0 crossing=4 internal=3 w=0
+Table K4 clique=0 crossing=0 internal=0 w=0
+N=6 k=2 X=4 trees=96 H=64 patterns=81 singleton=16 passing=1
+N=6 k=3 X=3 trees=96 H=8 patterns=343 singleton=27 passing=0
+N=6 k=4 X=2 trees=96 H=2 patterns=225 singleton=16 passing=0
+N=6 k=5 X=1 trees=96 H=1 patterns=31 singleton=5 passing=1
+N=6 k=6 X=0 trees=96 H=1 patterns=1 singleton=1 passing=1
+N=7 k=2 X=5 trees=0 H=1024 patterns=243 singleton=32 passing=0
+N=7 k=3 X=4 trees=0 H=64 patterns=2401 singleton=81 passing=0
+N=7 k=4 X=3 trees=0 H=8 patterns=3375 singleton=64 passing=0
+N=7 k=5 X=2 trees=0 H=2 patterns=961 singleton=25 passing=0
+N=7 k=6 X=1 trees=0 H=1 patterns=63 singleton=6 passing=0
+N=7 k=7 X=0 trees=0 H=1 patterns=1 singleton=1 passing=0
+N=8 k=2 X=6 trees=5888 H=32768 patterns=729 singleton=64 passing=10788
+N=8 k=3 X=5 trees=5888 H=1024 patterns=16807 singleton=243 passing=0
+N=8 k=4 X=4 trees=5888 H=64 patterns=50625 singleton=256 passing=34
+N=8 k=5 X=3 trees=5888 H=8 patterns=29791 singleton=125 passing=4
+N=8 k=6 X=2 trees=5888 H=2 patterns=3969 singleton=36 passing=1
+N=8 k=7 X=1 trees=5888 H=1 patterns=127 singleton=7 passing=1
+N=8 k=8 X=0 trees=5888 H=1 patterns=1 singleton=1 passing=1
+Pairs=35063 passing=10834 failing=24229 family graphs=45024887 singletons=2403350 exact-J comparisons=2403350
+H concrete marks yes=274289154 no=2770075 universal marks yes=196497 no=60132
+crossing concrete marks yes=367659668 no=3443244 universal marks yes=258555 no=163008
+clique concrete marks yes=97276977 no=1096157 universal marks yes=25037 no=12837
+Price tests one block yes=56995 no=38620 saturated yes=124054 slack yes=3633
+Rejected repeated labels=1588004 portless=136520 cyclic=562585 attaining label bound=33696
+Sufficiency: crossing=3523 internal oriented paths=9288 second pairs with centre in triple=17760 large-clique pairs=7
+PASS
+Wed Dec 30 08:14:41 UTC 2026

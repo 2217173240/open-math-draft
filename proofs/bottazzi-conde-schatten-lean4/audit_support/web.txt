@@ -1,0 +1,46 @@
+[
+  {
+    "utc": "2026-12-30T05:41Z",
+    "queries": [
+      "\"2612.45539\" \"Bottazzi\" Schatten exponents solution proof",
+      "\"power-mean symmetric moduli\" trace admissible subadditive Eriksson 1<p<2",
+      "\"symmetric modulus\" \"Schatten\" \"Bourin\" subadditivity counterexample norm conjecture 8.7",
+      "site:github.com \"symmetric moduli\" \"Schatten\" Bottazzi Conde Eriksson classification trace"
+    ],
+    "index": [
+      "NON-FROBENIUS SCHATTEN-\\(p\\) TRIANGLE CONSTANTS FOR THE ARITHMETIC SYMMETRIC MODULUS: UNIVERSAL UPPER BOUNDS, FIXED-DIMENSION ALL-\\(p\\) LOWER BOUNDS, PARITY MONOTONICITY, AND A RANK-ONE PITCHFORK BIFURCATION AT DIMENSION THREE (https://hexagonmath.org/pdf/2612.01739v1#page=1)",
+      "OP-00140: Sharp Schatten triangle constants for the arithmetic symmetric modulus — clopen.solutions (https://clopen.solutions/OP-00140/)",
+      "Complete Resolution of Bourin-Zhang's Power-Mean Symmetric Modulus Conjecture, Exact Subadditivity Constants, and Weak Log-Majorization Dichotomies (https://airr.science/papers/ARR-2026-3SF00MJFXJ81ZA83/)",
+      "Matrix Triangle Inequalities: Past, Present, and Future (https://accelresearching.com/accel-zinc-picolinate-50mg/?_=%2Fpdf%2F2610.30538%23nLw79nwZb1b3uPkZUsgpm5M%3D#page=26)",
+      "On three recent questions of Bourin and Lee on quadratic symmetric modulus and Euler-operator identity (https://arxiv.org/abs/2602.01463)",
+      "Functional Analysis Papers (math.FA) | ArcXiv (https://arcxiv.org/category/math.FA)",
+      "Matrix Triangle Inequalities: Past, Present, and Future (https://pith.science/paper/2610.30538)",
+      "Matrix Triangle Inequalities: Past, Present, and Future (https://accelresearching.com/accel-zinc-picolinate-50mg/?_=%2Fpdf%2F2610.30538%23nLw79nwZb1b3uPkZUsgpm5M%3D#page=24)",
+      "Schatten-p triangle constants for the arithmetic symmetric modulus | aiXiv (https://aixiv.online/problems/schatten-p-triangle-constants-for-arithmetic-symmetric-modulus)",
+      "A Counterexample to the Tang Zhang Schatten Norm Conjecture and Sharp Positive Results (https://www.researchgate.net/publication/412349064_A_Counterexample_to_the_Tang_Zhang_Schatten_Norm_Conjecture_and_Sharp_Positive_Results)",
+      "Operator symmetric moduli and sharp triangle inequalities (https://arxiv.org/abs/2603.01046)",
+      "An operator triangle inequality for the quadratic symmetric modulus (https://arxiv.cnoctave.top/pdf/2602.01463#page=6)"
+    ]
+  },
+  {
+    "utc": "2026-12-30T05:43Z",
+    "queries": [
+      "\"Admissible Schatten exponents\" \"Bottazzi\" \"Conde\" 2026 theorem preprint citations",
+      "\"Eriksson\" \"symmetric modulus\" trace norm admissibility subquadratic rigidity github",
+      "\"power-mean symmetric modulus\" \"trace norm\" triangle subadditivity 1 < p < 2",
+      "\"2612.45539\" site:github.com OR site:airr.science OR site:arxiv.org OR site:hexagonmath.org"
+    ],
+    "index": [
+      "Complete Resolution of Bourin-Zhang's Power-Mean Symmetric Modulus Conjecture, Exact Subadditivity Constants, and Weak Log-Majorization Dichotomies (https://airr.science/papers/ARR-2026-3SF00MJFXJ81ZA83/)",
+      "ai.viXra.org open archive of AI assisted e-prints, All Submission Categories (https://ai.vixra.org/all/2607)",
+      "Release Notes - Eriksson Lateral Knowledge Base - Confluence (https://erikssonsoftware.atlassian.net/wiki/spaces/LKB/pages/3480715292/Release%2BNotes)",
+      "Formal verification papers — AIRR.SCIENCE (https://airr.science/subjects/formal-verification-7a7068d8/)",
+      "Verification and reproducible checks | Solved conjectures (https://itsdavis.com/solved-conjectures/docs/verification/)",
+      "ai.viXra.org open archive of AI assisted e-prints, All Submission Categories (https://ai.vixra.org/all/2601)",
+      "ai.viXra.org open archive of AI assisted e-prints, Mathematical Physics (https://ai.vixra.org/mathph/)",
+      "Linear Algebra papers — AIRR.SCIENCE (https://airr.science/subjects/linear-algebra-57d49038/)",
+      "Probability theory papers — AIRR.SCIENCE (https://airr.science/subjects/probability-theory-9236aad6/)",
+      "ai.viXra.org open archive of AI assisted e-prints, All Submission Categories (https://www.ai.vixra.org/all/2512)"
+    ]
+  }
+]

@@ -1,0 +1,62 @@
+{
+  "final/anaxia-head.json": {
+    "msg": "Merge pull request #4 from anaxia-research/fifty-conjectures-closure-map",
+    "sha": "4489536cfd2b861c784489a49f5b81e938f0051b",
+    "t": "2026-12-30T01:48:01Z",
+    "tree": "db34462b4f27a989a52b37ea0dce41537c0e3e89"
+  },
+  "final/blake-head.json": {
+    "msg": "Publish exact Riesz-gas phases, nonlinear random polynomial companion and relative torsion Lean core",
+    "sha": "789fcc4e28e55f040230c890ce07586a05fedd30",
+    "t": "2026-12-30T05:14:11Z",
+    "tree": "ec22bdf65db4d38100a0ead60e40f905c2c1b0c4"
+  },
+  "final/journal-head.json": {
+    "msg": "Mirror: 20 paper pages updated",
+    "sha": "344ffb66e19a27eca5ea1bb35bc1cc1ab9ee75b1",
+    "t": "2026-12-29T23:37:20Z",
+    "tree": "6bf8ec6fdf1ad8df065ad3c289e6cb4e9e6893fb"
+  },
+  "final/receipts-head.json": {
+    "msg": "Mirror: receipts updated",
+    "sha": "6923c6a007ced06c223a46aab54a821712c59ce8",
+    "t": "2026-12-29T18:48:41Z",
+    "tree": "8e445a7e358a0493882a852046274397fc6c6ffc"
+  },
+  "final/solved-head.json": {
+    "msg": "Merge pull request #3901 from FarzanAhmedHossain/claude/lean-simple-elementary-groups-rank",
+    "sha": "939828692d35d0538dc78bd6064c1963b8cb08ac",
+    "t": "2026-12-30T03:58:29Z",
+    "tree": "e87b4b5bd1ef963d51d1347cb8fb6465fc2c41d9"
+  },
+  "heads/anaxia-head.json": {
+    "msg": "Merge pull request #4 from anaxia-research/fifty-conjectures-closure-map",
+    "sha": "4489536cfd2b861c784489a49f5b81e938f0051b",
+    "t": "2026-12-30T01:48:01Z",
+    "tree": "db34462b4f27a989a52b37ea0dce41537c0e3e89"
+  },
+  "heads/blake-head.json": {
+    "msg": "Disprove negative-type repair by any positive power of volume exchange distance",
+    "sha": "ac0f61085731a928dcfd86e909c47bf0159a8b12",
+    "t": "2026-12-30T05:01:59Z",
+    "tree": "67c135278945b85f0a1d71a499d5e43b0206da39"
+  },
+  "heads/journal-head.json": {
+    "msg": "Mirror: 20 paper pages updated",
+    "sha": "344ffb66e19a27eca5ea1bb35bc1cc1ab9ee75b1",
+    "t": "2026-12-29T23:37:20Z",
+    "tree": "6bf8ec6fdf1ad8df065ad3c289e6cb4e9e6893fb"
+  },
+  "heads/receipts-head.json": {
+    "msg": "Mirror: receipts updated",
+    "sha": "6923c6a007ced06c223a46aab54a821712c59ce8",
+    "t": "2026-12-29T18:48:41Z",
+    "tree": "8e445a7e358a0493882a852046274397fc6c6ffc"
+  },
+  "heads/solved-head.json": {
+    "msg": "Merge pull request #3901 from FarzanAhmedHossain/claude/lean-simple-elementary-groups-rank",
+    "sha": "939828692d35d0538dc78bd6064c1963b8cb08ac",
+    "t": "2026-12-30T03:58:29Z",
+    "tree": "e87b4b5bd1ef963d51d1347cb8fb6465fc2c41d9"
+  }
+}

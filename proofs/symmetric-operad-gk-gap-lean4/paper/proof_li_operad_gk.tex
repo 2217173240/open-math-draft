@@ -1,0 +1,544 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.07in,headheight=15pt]{geometry}
+\usepackage{amsfonts,amssymb,amsmath,amsthm}
+\usepackage{xcolor,fancyhdr}
+\definecolor{navy}{RGB}{20,52,74}
+\definecolor{teal}{RGB}{13,95,101}
+\usepackage[colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal]{hyperref}
+\hypersetup{pdftitle={The gap from two to three for prime symmetric operads}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{navy}\textsc{Growth of symmetric operads}}
+\fancyhead[R]{\small\color{navy}\textsc{Research manuscript}}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\setlength{\parindent}{1.2em}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\allowdisplaybreaks
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\kk}{\mathbb F}
+\newcommand{\sa}{\mathrm{A}}
+\newcommand{\ssy}{\mathrm{S}}
+\newcommand{\op}{\mathcal P}
+\newcommand{\jj}{\mathcal J}
+\newcommand{\Ar}{\operatorname{ar}}
+\newcommand{\GK}{\operatorname{GKdim}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\wt}[1]{\lvert #1\rvert}
+\newcommand{\Ev}{\mathcal E}
+\newcommand{\dd}{\Delta}
+\newcommand{\lin}{\operatorname{span}}
+\newcommand{\sumdim}[2]{\sum_{n\le #2}\dim #1(n)}
+\begin{document}
+\thispagestyle{plain}
+\noindent{\small\color{teal}\textsc{Symmetric operads}\hfill 30 December 2026}\par
+\vspace{8pt}
+\noindent{\LARGE\bfseries\color{navy}The gap from two to three\\[3pt]for prime symmetric operads\par}
+\vspace{10pt}
+\noindent\rule{\linewidth}{0.65pt}
+\begin{abstract}
+Over any field, a finitely generated prime symmetric operad of subcubic cumulative arity growth has at most quadratic cumulative arity growth. The same conclusion holds for just-infinite operads. The key observation is that two disjoint alternating-group differences on one operation would force quadratic dimension in a set of arities with bounded gaps. After excluding them, we test operations by inserting a three-cycle difference in a distinguished input. Insertion at a second input either vanishes on these tests or gives an injective degree shift. This yields a negative answer to the symmetric question of Li, Qi, Xu, Zhang, Zhang and Zhao.
+\end{abstract}
+
+\section{Statement and conventions}
+
+Let $\op$ be a symmetric operad over a field $\kk$, with $\op(0)=0$,
+$\op(1)=\kk\id$ and each $\op(n)$ finite dimensional. Set
+\[
+        H(N)=\sumdim{\op}{N},\qquad
+        \GK(\op)=\limsup_{N\to\infty}\frac{\log H(N)}{\log N}.
+\]
+Hereafter $M\ge2$ bounds the arities of a fixed finite generating set.
+By connectedness and reduction we may discard generators of arity below two.
+We use precisely the arity convention of \cite{Li}, without factorial weights.
+Ideals are equivariant subcollections closed under composition on either side.
+The product $I\circ J$ is the symmetric subcollection spanned by $x\circ_i y$
+with $x\in I$ and $y\in J$. Primeness means that this product is nonzero
+for every ordered pair of nonzero ideals.
+
+\begin{theorem}\label{main}
+Suppose $\op$ is finitely generated and prime. If $H(N)=o(N^3)$,
+then $H(N)=O(N^2)$.
+\end{theorem}
+
+\begin{corollary}\label{cor}
+Neither a prime nor a just-infinite finitely generated symmetric operad has
+GK-dimension strictly between $2$ and $3$.
+\end{corollary}
+\begin{proof}
+For a just-infinite operad any two nonzero ideals contain all components of
+arity at least some common $w\ge2$. Use a finite set of generators of arities
+$2$ through $M$, allowing their permutations. An arbitrarily large nonzero
+generator tree has a full rooted subtree with between $w$ and $M(w-1)$
+leaves. Indeed, descend into a child of size at least $w$ until there is
+no such child. Contracting this subtree leaves at least $w$ inputs for a
+sufficiently large original tree. Its nonzero value therefore belongs to
+the product of the two ideals, up to permutation. This proves primeness.
+Finally $\GK(\op)<3$ implies $H(N)=o(N^3)$, and the theorem applies.
+\end{proof}
+
+We write $|x|$ for the arity of a homogeneous operation and
+$\dd_s x=x-x\cdot s$ for a permutation $s$. Tree formulas can use distinct
+names for the input leaves. Relabelling a whole tree is invertible, and
+an internal relabelling is transferred to a permutation of the corresponding
+blocks by equivariance. We specify the marked input whenever one is used.
+In particular, statements about a zero composition are independent of the
+final enumeration of its leaves. In formulas with numbered inputs, the first
+leaf of an inserted operation inherits the graft position and its remaining
+leaves are appended in order. This is the usual consecutive-block convention
+followed by a specified output permutation. In particular an outer
+permutation acts on the old labels and fixes the appended ones.
+
+\section{Preliminaries}
+
+\begin{lemma}\label{prime}
+For nonzero $a,b$ in a prime operad, one of the following trees has
+nonzero value for some $h$ and choices of inputs.
+\begin{enumerate}
+\item A chain $a\circ_i(h\circ_j b)$.
+\item A tree with $a$ and $b$ inserted in distinct inputs of $h$.
+\end{enumerate}
+Moreover, an operation of arbitrarily large arity can be placed immediately
+above any fixed nonzero $b$ with nonzero result if $\op$ is infinite
+dimensional and prime.
+\end{lemma}
+\begin{proof}
+Apply primeness to the ideals generated by $a,b$ in this order. Expand a
+nonzero product into trees containing marked vertices $a,b$. In a nonzero
+summand $b$ is a descendant of $a$ or the two are incomparable. Contract
+the intervening path or the common exterior and remove the operations on
+the remaining input leaves. The resulting tree is nonzero, since zero
+remains zero under all these later compositions. In the incomparable case
+the exterior can include paths down to both marked vertices. This proves
+the assertion, also used in \cite{Li}. Taking $a$ of arbitrarily large
+arity and contracting everything except $b$ proves the last statement.
+\end{proof}
+
+We will use a slightly finer form of the last observation. Suppose a
+nonzero $b$ has been inserted into a large operation. Expand that operation
+as a tree of generators and choose a nonzero summand. Starting at $b$,
+adjoin the ancestors of its output one at a time, then fill in the other
+branches, with every vertex added after its parent on those branches.
+Every intermediate result is nonzero. Each step raises arity by a number in
+$[1,M-1]$, and no step substitutes inside $b$. In particular any nonzero $b$ can be inserted with nonzero result into
+some operation of arity between $2$ and $M$, by taking the first step.
+Thus any specified differences
+on the leaves of $b$ persist on this sequence of arities.
+
+\begin{lemma}[Associative growth]\label{berg}
+Let $B$ be an associative algebra graded by nonnegative integers, generated
+by finitely many homogeneous elements of positive degrees and its identity.
+If its cumulative graded dimension is $o(N^2)$, it is $O(N)$.
+\end{lemma}
+\begin{proof}
+Order words by length and then lexicographically. Keep each word whose
+value is outside the span of earlier words. The kept words form a basis
+and are closed under taking factors, by compatibility of the order with
+concatenation. Their count through length $n$ is $o(n^2)$ since the
+generator degrees are bounded. Choose $k$ for which there
+are fewer than $k$ kept words of length $k$, or the cumulative count would
+be at least quadratic. For $0\le j\le k$ count the length-$j$ prefixes of
+these length-$k$ words. The counts are nondecreasing, so for some $j<k$
+two consecutive counts are equal. Each such prefix of length $j$ then
+determines the next letter. Applied in consecutive length-$k$ windows,
+this says a kept word is determined by its length and its first and last
+$k$ letters (taking the whole word for shorter lengths). Thus the count
+per length is bounded. Positivity of the generator degrees finishes the
+argument. This is the elementary word proof of the associative gap
+theorem, cf.\ \cite{KL}.
+\end{proof}
+
+\section{Two disjoint differences}
+
+Let $S_{ab}$ act by transposing $a,b$ in a representation of a symmetric
+group, and write $D_{abc}=S_{ab}-S_{bc}$ for distinct $a,b,c$.
+This is a translated three-cycle difference. We use the left action
+obtained by inverting the right action. Operators with disjoint supports
+commute, and the braid relation gives $D_{abc}^3=3D_{abc}$.
+
+\begin{lemma}\label{blocks}
+Let $V$ be an $\kk\ssy_n$-module. If a product of two differences on
+disjoint triples is nonzero, then $\dim V\ge r^2$ whenever $6+4r\le n$.
+\end{lemma}
+\begin{proof}
+After relabelling, put $A=D_{123}$, $B=D_{456}$ and choose $v$ with
+$ABv\ne0$. On $4r$ further letters take $2r$ disjoint transpositions
+$U_i$. We can arrange that $v$ is an eigenvector of all these $U_i$,
+still with $ABv\ne0$. For one more transposition $U$ try $v+Uv$ and
+$v-Uv$. Both retain all earlier eigenvalue equations. If both fail the
+nonvanishing test, put $w=ABv$. Then $Uw=w$, $2w=0$ and
+$(AB)^2 w=9w=w$ by the cubic identities. Thus $w$ is an eligible
+replacement in this case as well. This includes characteristic two.
+
+Write $U_i v=c_i v$. For $1\le i\le r<j\le2r$ consider
+$F_{ij}=(U_i-c_i)(U_j-c_j)$. Since $ABv\ne0$, one can choose
+$S\in\{S_{12},S_{23}\}$ and $T\in\{S_{45},S_{56}\}$ with
+$(S-c_i)(T-c_j)v\ne0$, by expanding the two differences. Interchange
+the two letters of $S$ with the two of $U_i$, and those of $T$ with the
+two of $U_j$. The permuted vector $v_{ij}$ satisfies
+$F_{ij}v_{ij}\ne0$ and $F_{kl}v_{ij}=0$ for every other pair in the
+specified ranges. Applying these operators to a linear relation proves
+independence of the $r^2$ vectors.
+\end{proof}
+
+From now on assume the hypotheses of Theorem~\ref{main} and infinite
+dimension. In every arity we have
+\begin{equation}\label{zero}
+            D_{abc}D_{def}\op(n)=0\qquad
+            \text{if the six letters are distinct}.
+\end{equation}
+Otherwise propagate a nonzero double difference as after
+Lemma~\ref{prime}. For every sufficiently large $N$ this gives at least
+a constant times $N$ arities in $[N/2,N]$, each of dimension at least a
+constant times $N^2$ by Lemma~\ref{blocks}. This contradicts subcubic
+growth.
+
+\section{If all alternating groups act trivially}\label{atriv}
+
+Suppose first that $\dd_s\op=0$ for every three-cycle $s$. Even
+permutations then act trivially. With grading $n-1$ on $\op(n)$ form the
+associative algebra $B=\bigoplus_{n\ge1}\op(n)$ under $x*y=x\circ_1 y$.
+It is generated by the symmetric translates of our finite set of
+generators. In fact, in a tree with at least two vertices remove a
+terminal generator $y$. In the remaining operation $x$ we can move its
+attachment to the first input by an even permutation if $|x|\ge3$.
+If $|x|=2$, allow a permutation of $x$. Any final permutation of $x*y$
+acts as either the identity or a transposition inside $y$, which can
+be absorbed into $y$. Induction proves the claim.
+
+Choose a nonzero $t$ of arity at least five and put $d=|t|-1$. For
+$|x|\ge5$, the map $x\mapsto x*t$ is injective. Indeed, if $x*t=0$,
+then $x\circ_i t=0$ in every input. In a chain $x\circ_i(h\circ_j t)$,
+the operation $x\circ_i h$ is invariant under even permutations, so $t$
+can be moved to an unused input of $x$. In a parallel composition of $h$
+with $x,t$, move $t$ to an input of $x$ in $h\circ_i x$. Both trees
+vanish and Lemma~\ref{prime} forces $x=0$.
+
+The graded subspace $I=\bigoplus_{m\ge5}\op(m)*t$ is a two-sided ideal of
+$B$. Left closure follows from associativity. For right closure, insert
+$y$ in $x*t$. Move it by an even permutation to an unused input of $x$,
+then compose with $t$ last, using the parallel axiom. Move the attachment
+of $t$ to the first input of the new outer operation. The resulting
+output permutation can be absorbed by a transposition of two outer inputs
+away from $t$, or omitted if it is even. Thus the result belongs to $I$.
+
+Write $C(N)$ for cumulative dimension through arity $N$ of $B/I$.
+Injectivity gives $C(N)=H(N)-H(N-d)+O(1)$, with a constant accounting
+for the omitted arities below five. By telescoping,
+$N C(N)\le\sum_{k=N}^{2N} C(k)\le d H(2N)+O(N)=o(N^3)$.
+Lemma~\ref{berg} gives $C(N)=O(N)$, so summing the difference formula
+gives $H(N)=O(N^2)$.
+
+\section{Testing a distinguished input}
+
+Suppose now that some three-cycle acts nontrivially. A \emph{test} is
+an operation $y=D_{abc}v$ with $|v|\ge5$. We retain its moving triple
+when useful. Nonzero tests exist by propagation. A relabelling of a test
+is again a test, and $x\circ_i y$ is a test whenever $y$ is one. Indeed
+the two transpositions act on the corresponding three input labels in
+the composite by equivariance.
+
+Two consequences of \eqref{zero} will be used repeatedly. First,
+\begin{equation}\label{ext}
+  (D_{abc}x)\circ_i y=0
+       \qquad\text{for a test $y$ and $i\notin\{a,b,c\}$}.
+\end{equation}
+This follows by applying the two differences before any further
+substitutions. In particular $x\circ_i y$ is invariant under even
+permutations of the inputs exterior to $y$, fixing $y$ pointwise.
+Second, inserting two tests into distinct inputs of an operation gives
+zero. These observations remain true if other insertions are done
+afterwards.
+
+For $x\in\op(m)$ call input $i$ \emph{inactive} when $x\circ_i y=0$ for
+every test $y$, and let $K_i(m)$ be the subspace of such operations.
+Set
+\[
+     A(m)=\op(m)/K_1(m),\qquad \pi=\pi_m:\op(m)\longrightarrow A(m),
+     \qquad a_m=\dim A(m).
+\]
+Equivalently $\pi x$ records all values of the tests in input one. We call
+this input the mark. Even permutations fixing the mark act trivially
+on $A(m)$ by \eqref{ext}. Thus for $m\ge3$ all odd permutations fixing
+the mark act by the same involution. No diagonalization of it will be
+needed. The product $[x][u]=[x\circ_1 u]$ gives $\bigoplus_m A(m)$
+the structure of a graded associative algebra in degree $m-1$. To verify
+this, apply a test in the marked input of $u$. If the class of $u$ was
+zero this gives zero, and otherwise the result of applying the test is
+itself a test for $x$.
+
+\subsection{Classes with a spare inactive input}
+
+Write $E(m)=\pi_m K_2(m)$ and $e_m=\dim E(m)$ for $m\ge2$, and set
+$e_0=e_1=0$. When $m\ge4$ a class with a representative having \emph{any}
+inactive unmarked input belongs to $E(m)$, since we can move that input
+to position two by an even permutation fixing the mark.
+
+\begin{lemma}\label{esize}
+For $m\ge3$, $\lfloor m/3\rfloor e_m\le\dim\op(m)$.
+Consequently $\sum_{m\le N}e_m=o(N^2)$.
+\end{lemma}
+\begin{proof}
+If $x\in K_2(m)$, subtract a three-cycle translate on the first three
+letters which moves the old input two into position one. The difference
+represents $\pi x$, and by \eqref{ext} every input outside these three
+is inactive. Take such representatives of a basis of $E(m)$ and copy
+them by permutations to $\lfloor m/3\rfloor$ disjoint triples. Mark the
+copy of input one in each triple. Testing at a given mark kills every
+other copy, and undoing its relabelling recovers the original independent
+classes. This proves the dimension bound. Summing over $N/2<m\le N$
+gives $O(H(N)/N)=o(N^2)$, and dyadic summation gives the result since
+the squared endpoints form a geometric progression.
+\end{proof}
+
+\subsection{Putting an operation next to a test}
+
+Say that an operation $g$ of arity at least two \emph{can occur beside
+a test} if some $u$ with a test $v$ and $g$ inserted in distinct inputs
+has nonzero value. For $m\ge5$ define
+\[
+        T_g:A(m)\longrightarrow A(m+|g|-1),\qquad
+        T_g(\pi x)=\pi(x\circ_2 g).
+\]
+A test can be done before attaching $g$, so this map is well defined.
+With our labelling convention any unmarked input gives the same map.
+Indeed choose an even permutation fixing the mark and taking the first
+chosen input to the second. It fixes the tested class both before and
+after insertion, because it acts on the old labels and fixes fresh ones.
+
+\begin{lemma}\label{inject}
+If $g$ can occur beside a test, then $T_g$ is injective for every $m\ge5$.
+Otherwise all these maps vanish.
+\end{lemma}
+\begin{proof}
+The vanishing statement follows by testing the composite. Suppose
+$\pi x\ne0$ and $T_g(\pi x)=0$. Choose a test $y$ such that
+$b=x\circ_1 y\ne0$. Attaching $g$ at the original second input of $x$
+in $b$ gives zero. Choose a nonzero tree $a$ with a test $v$ and $g$ in
+different inputs of $u$.
+
+Apply Lemma~\ref{prime} to $b,a$ in that order. Postponing the attachment
+of $g$ in $a$ leaves a test, since $u$ contains $v$. As $b$ is also a
+test, the parallel case is impossible. In a nonzero chain
+$b\circ_i(h\circ_j a)$ the attachment to $b$ must be inside $y$.
+An exterior attachment would give two parallel tests before $g$ was
+inserted. Postponing $g$ in this chain leaves a tree $F\circ_\ell v$.
+The original second input of $x$ and the input of $u$ reserved for $g$
+are both exterior to $v$, and another exterior input is available.
+An even permutation of the exterior inputs can therefore move the
+attachment of $g$ from $u$ to $x$. By \eqref{ext} and equivariance the
+result is equal up to relabelling to the original chain. It now contains
+the zero insertion in $b$, a contradiction.
+\end{proof}
+
+\begin{lemma}\label{markbound}
+The full marked quotient has subquadratic cumulative growth,
+$\sum_{m\le N}a_m=o(N^2)$.
+\end{lemma}
+\begin{proof}
+Fix an operation $w$ of arity $b\ge5$ with $\pi w\ne0$ and an inactive
+unmarked input. To find one, start with a nonzero test and apply
+Lemma~\ref{prime} to it twice. Parallel insertion is impossible, so some
+input accepts a nonzero test, after contracting the intervening operation.
+Move this input to position one. All inputs outside the original moving
+triple are inactive by \eqref{ext}.
+
+For $n\ge5$ consider the linear map
+\[
+           F:\op(n)\longrightarrow A(b+n-1),\qquad
+           g\longmapsto T_g(\pi w).
+\]
+Its image lies in $E(b+n-1)$. An inactive input of $w$ remains
+inactive or, if expanded, all the inputs replacing it are inactive
+by the closure of tests under insertion from above. Every $g\in\ker F$
+cannot occur beside a test by Lemma~\ref{inject}.
+
+For $2\le k\le M$ and $u$ in a basis of $\op(k)$, consider the maps
+\[
+               g\longmapsto \pi(u\circ_1 g)\qquad(g\in\ker F).
+\]
+Their images are in $E(k+n-1)$ since each input of $u$ other than the
+first is inactive in that composite. Their common kernel is contained
+in $K_1(n)$. Indeed, if $g\circ_1 y\ne0$ for a test $y$, place above
+it a generator of arity between two and $M$ giving a nonzero value, as
+after Lemma~\ref{prime}. Move its attachment to the first slot by
+permuting that outer generator, and expand in the chosen basis.
+Some displayed class is detected by $y$. Rank and nullity now give
+\[
+       a_n\le e_{b+n-1}
+            +\sum_{k=2}^M(\dim\op(k))e_{k+n-1}.
+\]
+The result follows from Lemma~\ref{esize}.
+\end{proof}
+
+\section{From marked growth to operadic growth}
+
+First suppose no operation of arity at least two can occur beside a test.
+Then the $n$ projections testing the different inputs separate $\op(n)$
+for $n\ge2$. Indeed, use Lemma~\ref{prime} with a nonzero $f\in\op(n)$
+first and a nonzero test second. The parallel case is excluded, and the
+inner operation of a chain is a test.
+
+The algebra $\bigoplus A(m)$ is finitely generated. In a tree tested
+at a marked leaf, a nontrivial branch off the path to that leaf is
+parallel to a test and gives zero. On the remaining paths move each
+marked input to position one by permuting the vertex labels. This
+leaves only a final permutation fixing the mark. Group the last two
+vertices nearest the marked leaf into one operation. It has two unmarked
+inputs available, so a possible odd relabelling can be absorbed there
+by a transposition. Thus generators and two-vertex products with their
+permutations suffice. Lemmas~\ref{markbound} and \ref{berg} give
+$\sum_{m\le N}a_m=O(N)$, so $H(N)\le1+N\sum_{m\le N}a_m=O(N^2)$.
+
+Now fix $g$ which can occur beside a test and put $d=|g|-1>0$.
+By Lemma~\ref{inject}, $a_m\le a_{m+d}$ for $m\ge5$.
+We show that equality holds eventually.
+
+\begin{lemma}\label{shift}
+For all sufficiently large $m$ one has $A(m+d)=T_g A(m)$.
+\end{lemma}
+\begin{proof}
+There is an interval of $M+1$ consecutive indices $m\ge5$ where
+$a_{m+d}=a_m$. Otherwise the nondecreasing sums
+$W(m)=\sum_{i=m}^{m+d-1}a_i$ increase by at least one every $M+1$
+steps, since $W(m+1)-W(m)=a_{m+d}-a_m$. Summing disjoint windows would
+contradict Lemma~\ref{markbound}. On this interval injectivity gives
+the asserted equality.
+
+For clarity we check how the equality propagates. For a large product
+$x\circ_i y$ with $|x|\ge5$, after any relabelling and application of
+$\pi$, we need only consider
+\[
+               \pi(x'\circ_1 y')\quad\text{or}\quad
+               \pi(x'\circ_2 y')
+\]
+with $x',y'$ permuted versions of the factors. If the mark is inside
+$y$, move the relevant input of $y$ and the attachment in $x$ to their
+first positions. Otherwise put the marked input of $x$ first and the
+attachment second. A remaining permutation fixing the mark acts as
+the identity or as a transposition on two other inputs of $x$.
+
+Both displayed operations depend only on $\pi x'$ for fixed $y'$.
+If $\pi x'=T_g(\pi u)$ with $|u|\ge5$, both outputs lie in the image
+of $T_g$ in their arity. In the first case place $y'$ in the first
+slot of $u\circ_2 g$. In the second case place it in the original third
+slot of $u$ instead of the second, which gives the same tested class.
+In either case interchange the two attachments by the parallel axiom.
+The output relabelling fixes the mark and its possible odd action can be
+absorbed by a swap of two old unmarked inputs away from the reserved
+position for $g$. This proves the assertion about images.
+
+Remove a terminal generator $y$ from a tree of arity $m+d$ immediately
+beyond the interval. The remaining arity is $(m-|y|+1)+d$ and
+$m-|y|+1$ lies in the interval since $2\le |y|\le M$. The preceding
+argument gives equality at $m$. Induction finishes the proof.
+\end{proof}
+
+In particular $a_m$ is bounded, say by $C$. For $f\in\op(n)$ choose
+$f_i$ by moving its input $i$ to the first position. Consider
+\[
+     F(f)=T_f(\pi w),\qquad
+     L_{f_i}: A(m)\longrightarrow A(n+m-1),\quad
+     \pi u\longmapsto\pi(f_i\circ_1 u),
+\]
+where $w$ was fixed in Lemma~\ref{markbound}. The maps $L_{f_i}$ are
+well defined by associativity. They commute with $T_g$ in arities
+$m\ge5$, since inserting $g$ in the second input of $u$ puts it in
+an unmarked input of $f_i\circ_1 u$. By Lemma~\ref{shift} it suffices
+to know each $L_{f_i}$ on a fixed finite range $5\le m\le B$.
+
+These data separate the operations $f$ of each arity $n\ge2$.
+Indeed, if all $L_{f_i}$ vanish and $b=f_i\circ_1 y\ne0$ for some
+test $y$, then $b$ is itself a test. Applying Lemma~\ref{prime} to $b$
+and a nonzero test supplies a further nonzero test in some input of $b$.
+That input is inside $y$ by the prohibition on parallel tests.
+Renumber $y$ with this input first. We get a nonzero value of $L_{f_i}$,
+a contradiction. Thus every input of $f$ is inactive. If $F(f)=0$ as
+well, Lemma~\ref{inject} excludes a parallel occurrence of $f$ with
+a test, and Lemma~\ref{prime} gives $f=0$.
+
+Consequently $\dim\op(n)\le C+nBC^2$, and summing completes the proof of
+Theorem~\ref{main}. \hfill$\square$
+
+\section{Formal statement and coordinates}
+
+The accompanying Lean file proves the result over an arbitrary field.
+Its final theorem is
+\texttt{OperadGrowth.Symmetric.no\_intermediate\_GKdim}.
+Here is the correspondence of the input data with the usual operad
+conventions.
+
+\paragraph{Ambient space.}
+Take the direct sum, over all finite nonempty subsets $S$ of the natural
+numbers, of a copy of $\op(|S|)$ with its inputs named by $S$ in
+increasing order. Transport of names acts linearly on this sum.
+Explicitly, for a permutation $\sigma$ the map from the $S$-summand to
+the $\sigma S$-summand uses the inverse right action of the permutation
+taking each rank in $S$ to its new rank in $\sigma S$. Composition of
+these bijections gives a left group action. Use the summands for
+$S=\{0,\ldots,n-1\}$ as the canonical spaces. They are independent.
+Permutations fixing all labels from $n$ onwards preserve the canonical
+space of arity $n$.
+
+\paragraph{Composition.}
+On canonical summands the insertion with zero-based index $i$ into
+an $m$-ary operation keeps the old labels. The new input $j=0$ takes
+label $i$, and $j>0$ takes label $m+j-1$. Extend these bilinear maps
+by zero on pairs involving noncanonical summands. An outer permutation
+therefore fixes the appended labels, and an inner transposition exchanges
+the two indicated new labels. Nested grafts append the new labels in the
+same order under both associations. Grafts at distinct inputs exchange
+the two appended blocks, fixing all old labels. These are the laws of
+the structure \texttt{Symmetric}. Thus every symmetric operad in the
+question gives such data. No extra identity on its operations is required.
+
+\paragraph{Finiteness and primeness.}
+The statement uses a finite set of homogeneous generators and quantifies
+over all suboperads containing them. The proof derives the terminal
+generator decomposition. The definition \texttt{IdealPrime} quantifies
+over pairs of nonzero equivariant ideals and asks for a nonzero
+insertion, exactly the nonvanishing of their symmetric product.
+The chain criterion is proved from it. Local finiteness converts
+just-infiniteness to unbounded support and containment of an arity tail
+by every nonzero ideal.
+
+The formal proof of the just-infinite implication has an equivalent
+counting argument. If all products of two operations of arities at least
+$w$ vanished, every operation of arity $w$ through $w+M$ would admit
+the bound $c_i=w$ on the arity of a possible nonzero insertion at
+each slot $i$. An insertion of arity $2\le k\le M$ at slot $i$ leaves
+the other bounds unchanged and gives each of the $k$ replacement
+slots bound $c_i+1-k$, by the two composition laws. For a nonzero
+product $k\le c_i$. Thus the sum $\sum_i(M+1)^{c_i}$ never increases
+and bounds the number of leaves. Induction by removing terminal
+generators bounds the arities of all nonzero trees, contradicting
+unbounded support.
+
+\paragraph{Growth.}
+The formal cumulative sum \texttt{total} uses a half-open interval.
+The function \texttt{logRate} uses \texttt{total} at $n+1$, hence includes
+arity $n$. The limsup is taken in the extended reals.
+The proof checks both passages from the exponent to the subcubic
+hypothesis and from the quadratic bound back to the exponent.
+
+\medskip
+\noindent\textit{Scope.} The argument answers the symmetric question.
+The use of arbitrary relabellings does not extend to shuffle operads.
+
+\begin{thebibliography}{9}
+\bibitem{Li} Y. Li, Z. Qi, Y. Xu, J. J. Zhang, Z. Zhang and X. Zhao,
+\emph{Just-infinite operads and Bergman's gap theorem for symmetric
+operads}, arXiv:2612.43387v1 (2026),
+\href{https://arxiv.org/abs/2612.43387v1}{arXiv record}.
+\bibitem{KL} G. R. Krause and T. H. Lenagan, \emph{Growth of Algebras and
+Gelfand--Kirillov Dimension}, Graduate Studies in Mathematics 22,
+American Mathematical Society, 2000.
+\end{thebibliography}
+\end{document}
+

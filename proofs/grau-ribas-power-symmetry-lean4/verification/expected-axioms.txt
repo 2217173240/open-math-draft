@@ -1,0 +1,7 @@
+'GrauRibas.KSymmetric' does not depend on any axioms
+'GrauRibas.PowerSymmetric' does not depend on any axioms
+'GrauRibas.reversible_of_kSymmetric' does not depend on any axioms
+'GrauRibas.kSymmetric_add' does not depend on any axioms
+'GrauRibas.two_inter_three_iff' depends on axioms: [propext]
+'GrauRibas.two_inter_three_iff_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GrauRibas.finite_prime_basis' depends on axioms: [propext, Classical.choice, Quot.sound]

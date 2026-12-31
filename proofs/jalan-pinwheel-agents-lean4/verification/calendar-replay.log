@@ -1,0 +1,20 @@
+arity   score leaves   calendar leaves
+    1              1                 0
+    2              1                 0
+    3              1                 0
+    4              3                 2
+    5             14                 8
+    6             69                49
+    7            217               178
+    8            389               290
+    9            712               550
+   10           1519              1271
+   11           1543              1208
+   12           2153              1641
+   13           1695              1256
+   14           1140               795
+   15            543               342
+   16             75                42
+   17              9                 7
+total 10084 7639
+All calendars and partitions verified.

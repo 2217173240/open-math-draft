@@ -1,0 +1,49 @@
+{
+  "queriedUTC": "2026-12-30T08:23Z",
+  "engine": "web.run, search_query",
+  "groups": [
+    {
+      "queries": [
+        "\"2612.37252\" Okada conjecture 8.2 proof counterexample Hankel",
+        "\"rational connected colored\" \"Hankel\" Okada positivity proof strict minors",
+        "\"29702342619483\" \"1711451612\" Hankel determinant counterexample",
+        "\"RatCtdColCount\" OR \"RatCtdColHankel\" Okada disproof"
+      ],
+      "results": [
+        "On Córdova-Shao algebraicity conjecture for m-Kronecker quivers and coprime dimensions (https://zga-arxiv.unionpdf.com/pdf/2612.37252#page=112)",
+        "On Córdova-Shao algebraicity conjecture for m-Kronecker quivers and coprime dimensions (https://zga-arxiv.unionpdf.com/pdf/2612.37252#page=1)",
+        "On C\\'ordova-Shao algebraicity conjecture for $m$-Kronecker quivers and coprime dimensions (https://zga-arxiv.unionpdf.com/abs/2612.37252)",
+        "On Córdova-Shao algebraicity conjecture for m-Kronecker quivers and coprime dimensions (https://zga-arxiv.unionpdf.com/pdf/2612.37252#page=111)",
+        "Top arXiv papers (https://scirate.com/?date=2026-12-23&page=39&range=31)",
+        "Top arXiv papers (https://scirate.com/?date=2026-12-25&page=130&range=56)",
+        "Representation Theory (https://borowiecki.dev/list/math.RT/recent)",
+        "On Córdova-Shao algebraicity conjecture for m-Kronecker quivers and coprime dimensions (https://zga-arxiv.unionpdf.com/pdf/2612.37252#page=102)",
+        "On Córdova-Shao algebraicity conjecture for m-Kronecker quivers and coprime dimensions (https://zga-arxiv.unionpdf.com/pdf/2612.37252#page=104)",
+        "Top arXiv papers (https://scirate.com/?date=2026-12-23&page=58&range=56)",
+        "On Douglas' conjecture for m-Kronecker quivers (https://zga-arxiv.unionpdf.com/pdf/2611.04862#page=80)"
+      ]
+    },
+    {
+      "queries": [
+        "\"Okada\" \"Hankel positivity\" Kronecker quiver colored gradings proof counterexample 2026",
+        "site:github.com \"2612.37252\" OR \"kronecker-algebraic-sources\" Hankel positivity",
+        "site:worldresearchstate.com \"Kronecker\" \"Hankel\" colored quiver",
+        "\"ENENN\" \"Stieltjes\" colored gradings connected Kronecker strict total positivity"
+      ],
+      "results": [
+        "On C\\'ordova-Shao algebraicity conjecture for $m$-Kronecker quivers and coprime dimensions (https://zga-arxiv.unionpdf.com/abs/2612.37252)",
+        "Number Theory (https://zga-arxiv.unionpdf.com/list/math.NT/new)",
+        "Top arXiv papers (https://scirate.com/?date=2026-12-23&page=57&range=56)",
+        "Top arXiv papers (https://scirate.com/?date=2027-01-11&page=118&range=56)",
+        "Top arXiv papers (https://scirate.com/?date=2027-02-24&page=188&range=182)",
+        "arXiv Troller (https://arxiv-troller.com/?q=paper%3A+2611.17155)",
+        "arXiv Troller (https://arxiv-troller.com/?q=paper%3A+2611.02389)",
+        "arXiv Troller (https://arxiv-troller.com/?q=paper%3A+2610.25063)",
+        "arXiv Troller (https://arxiv-troller.com/?q=paper%3A+2610.39051)",
+        "arXiv Troller (https://arxiv-troller.com/?q=paper%3A+2610.13014)",
+        "arXiv Troller (https://arxiv-troller.com/?q=paper%3A+2610.08914)",
+        "arXiv Troller (https://arxiv-troller.com/?q=paper%3A+2611.24826)"
+      ]
+    }
+  ]
+}

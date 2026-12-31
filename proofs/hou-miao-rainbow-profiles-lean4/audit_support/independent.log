@@ -1,0 +1,47 @@
+CNF (3, 1, 1, 0) 1 incidence classes {'bad': 1, 'repeated': 0, 'nonidentical-overlap': 0} {'DPLL': 1}
+CNF (3, 1, 1, 1) 1 incidence classes {} {'empty-clause': 1}
+CNF (3, 1, 1, 2) 2 incidence classes {} {'empty-clause': 2}
+CNF (3, 1, 1, 3) 5 incidence classes {} {'empty-clause': 5}
+CNF (3, 3, 1, 0) 1 incidence classes {'bad': 1, 'repeated': 0, 'nonidentical-overlap': 0} {'DPLL': 1}
+CNF (3, 3, 1, 1) 1 incidence classes {} {'empty-clause': 1}
+CNF (3, 3, 1, 2) 4 incidence classes {} {'empty-clause': 4}
+CNF (3, 2, 2, 0) 1 incidence classes {'bad': 1, 'repeated': 0, 'nonidentical-overlap': 0} {'DPLL': 1}
+CNF (3, 2, 2, 1) 1 incidence classes {'bad': 1, 'repeated': 0, 'nonidentical-overlap': 0} {'DPLL': 1}
+CNF (3, 2, 2, 2) 3 incidence classes {'bad': 1, 'repeated': 0, 'nonidentical-overlap': 0} {'DPLL': 2, 'empty-clause': 2}
+CNF (3, 2, 2, 3) 16 incidence classes {} {'DPLL': 2, 'empty-clause': 15}
+CNF (3, 2, 2, 4) 139 incidence classes {} {'DPLL': 2, 'empty-clause': 138}
+CNF (3, 3, 2, 0) 1 incidence classes {'bad': 1, 'repeated': 0, 'nonidentical-overlap': 0} {'DPLL': 1}
+CNF (3, 3, 2, 1) 1 incidence classes {'bad': 1, 'repeated': 0, 'nonidentical-overlap': 0} {'DPLL': 1}
+CNF (3, 3, 2, 2) 4 incidence classes {'bad': 1, 'repeated': 0, 'nonidentical-overlap': 0} {'DPLL': 2, 'empty-clause': 3}
+CNF (3, 3, 2, 3) 39 incidence classes {} {'DPLL': 2, 'empty-clause': 38}
+CNF (3, 4, 2, 0) 1 incidence classes {'bad': 1, 'repeated': 0, 'nonidentical-overlap': 0} {'DPLL': 1}
+CNF (3, 4, 2, 1) 1 incidence classes {'bad': 1, 'repeated': 0, 'nonidentical-overlap': 0} {'DPLL': 1}
+CNF (3, 4, 2, 2) 5 incidence classes {} {'DPLL': 2, 'empty-clause': 4}
+CNF (3, 4, 2, 3) 81 incidence classes {} {'DPLL': 2, 'empty-clause': 80}
+CNF (4, 2, 2, 0) 1 incidence classes {'bad': 1, 'repeated': 0, 'nonidentical-overlap': 0} {'DPLL': 1}
+CNF (4, 2, 2, 1) 1 incidence classes {'bad': 1, 'repeated': 0, 'nonidentical-overlap': 0} {'DPLL': 1}
+CNF (4, 2, 2, 2) 3 incidence classes {'bad': 1, 'repeated': 0, 'nonidentical-overlap': 0} {'DPLL': 2, 'empty-clause': 2}
+CNF (4, 2, 2, 3) 16 incidence classes {'bad': 1, 'repeated': 0, 'nonidentical-overlap': 0} {'DPLL': 2, 'empty-clause': 15}
+CNF (4, 2, 2, 4) 139 incidence classes {} {'DPLL': 2, 'empty-clause': 138}
+CNF (3, 3, 3, 0) 1 incidence classes {'bad': 1, 'repeated': 0, 'nonidentical-overlap': 0} {'DPLL': 1}
+CNF (3, 3, 3, 1) 1 incidence classes {'bad': 1, 'repeated': 0, 'nonidentical-overlap': 0} {'DPLL': 1}
+CNF (3, 3, 3, 2) 4 incidence classes {'bad': 4, 'repeated': 1, 'nonidentical-overlap': 2} {'DPLL': 4}
+CNF (3, 3, 3, 3) 39 incidence classes {'bad': 10, 'repeated': 3, 'nonidentical-overlap': 6} {'DPLL': 127, 'empty-clause': 28}
+CNF (3, 3, 3, 4) 862 incidence classes {'bad': 13, 'repeated': 9, 'nonidentical-overlap': 9} {'DPLL': 1607, 'empty-clause': 811, 'edge-count': 3}
+CNF (3, 3, 3, 5) 35775 incidence classes {} {'DPLL': 2961, 'edge-count': 335, 'empty-clause': 35563}
+All splits <=4 vertices with three labels k=3 {'ranks-on-extensions': 64159, 'inversions': 13879, 'lifted-rank-vs-every-demand': 86205, 'joint-realizability': 41637, 'empty-demand': 19266, 'singleton-demand': 25209, 'profiles': 13879, 'repeated-columns': 2099, 'empty-row': 4102, 'empty-membership': 8209, 'identical-rows': 4282}
+common graph stress case cross edge False hosts 512 min rank 2 demand pairs 9
+common graph stress case cross edge True hosts 448 min rank 3 demand pairs 9
+proper Hall cut on matched-support size 3, all 3 labels touch, rank 2
+drop vertex injection: 2 -> 3, indexed rows ({0, 1, 2}, {0, 3, 4}, {5, 6, 7})
+drop label injection: 2 -> 3, two copies per shore of K3,3
+Hou-Miao example k=3, n=6: rank 3, repeat any row once: rank 4
+regular control False rank 4 demands 0
+regular control True rank 6 demands 2
+distinct populated multisets coincide after optional pruning, full tables differ
+ordered example d 3 columns 2 stable full traces 2
+ordered example d 4 columns 3 stable full traces 3
+ordered example d 5 columns 3 stable full traces 3
+ordered example d 6 columns 4 stable full traces 4
+ordered example d 7 columns 4 stable full traces 4
+All independent assertions passed.

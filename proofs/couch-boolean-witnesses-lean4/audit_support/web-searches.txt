@@ -1,0 +1,154 @@
+{
+  "retrieval": "2026-12-30 05:13–05:22 UTC (batch window)",
+  "batches": [
+    {
+      "engine": "search_query",
+      "queries": [
+        "\"2612.41817\" Couch comparable sets witness families Boolean lattice solution question 6.2",
+        "\"An explicit order minimising the number of comparable sets\" Kalinowski pdf github",
+        "\"witness families\" \"Mammoliti\" \"comparable\" classification all cross-Sperner comparable sets Boolean minimizers",
+        "site:github.com \"comparable sets\" \"Kalinowski\" witness questions comparable closure"
+      ],
+      "links": [
+        "https://arxiv.org/abs/2612.41817",
+        "https://borowiecki.dev/abs/2612.41817",
+        "https://borowiecki.dev/pdf/2612.41817#page=1",
+        "https://borowiecki.dev/pdf/2612.41817#page=3",
+        "https://borowiecki.dev/pdf/2612.41817#page=2",
+        "https://borowiecki.dev/pdf/2612.41817#page=12",
+        "https://kolkom26.zib.de/",
+        "https://scirate.com/?date=2027-01-13&page=193&range=182",
+        "https://scirate.com/?date=2027-01-14&page=192&range=182",
+        "https://borowiecki.dev/pdf/2612.41817#page=24",
+        "https://borowiecki.dev/pdf/2612.41817#page=6",
+        "https://www.arxiv.symmetricfunctions.com/category/cs.DM",
+        "https://www.arxiv.symmetricfunctions.com/?page=10",
+        "https://borowiecki.dev/list/math.CO/new"
+      ],
+      "status": "returned"
+    },
+    {
+      "engine": "search_query",
+      "queries": [
+        "\"Thomas Kalinowski\" github Rostock combinatorics publication source PDF filter ideal Couch",
+        "\"Uwe Leck\" \"comparable sets\" publications preprints pdf mathematics",
+        "\"Adam Mammoliti\" combinatorics publications github website arxiv cross-Sperner",
+        "\"PJ Couch\" \"Jason Montgomery\" \"Ian\" combinatorics pdf github comparable sets preprint"
+      ],
+      "links": [
+        "https://borowiecki.dev/abs/2612.41817",
+        "https://www.combinatorics.org/ojs/plugins/generic/pdfJsViewer/pdf.js/web/viewer.html?file=https%3A%2F%2Fwww.combinatorics.org%2Fojs%2Findex.php%2Feljc%2Farticle%2Fdownload%2Fv20i2p3%2Fpdf%2F",
+        "https://rankdblp.com/authors/__name__adam_mammoliti.html",
+        "https://citeseerx.ist.psu.edu/document?doi=55edbb7417ab3515f79d7fbf22795006216d5d66&repid=rep1&type=pdf#page=1",
+        "https://arxiv.science/authors/Adam%20Mammoliti",
+        "https://orcid.org/0000-0002-8444-6848",
+        "https://www.math.uni-rostock.de/math/pub/romako/pdf_romako/Rahmen58.pdf#page=30",
+        "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v27i3p7/pdf/#page=1",
+        "https://orcid.org/0000-0001-9971-7148",
+        "https://dblp.org/pid/214/9125.html",
+        "https://www.combinatorics.org/ojs/index.php/eljc/citationstylelanguage/get/chicago-author-date?submissionId=7187",
+        "https://www.maths.unsw.edu.au/sites/default/files/abstractbooklet-pgconference-2016.pdf#page=16",
+        "https://dblp.uni-trier.de/pid/60/6727.html",
+        "https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=202602204658983618"
+      ],
+      "status": "returned"
+    },
+    {
+      "engine": "search_query",
+      "queries": [
+        "\"comparable closure\" \"witness\" Boolean lattice all witnesses proof product \"Couch\" -site:borowiecki.dev",
+        "\"witness families\" \"Gowty\" supersets classify minimum boolean lattice all conjecture -site:borowiecki.dev",
+        "\"minimising the total number of subsets and supersets\" extremal all minimizers Boolean lattice structure cross-Sperner families",
+        "\"Daykin\" \"Kleitman\" \"West\" two downsets equality cases minimum intersection binary lattices compressed segments"
+      ],
+      "links": [
+        "https://arxiv.org/abs/2212.13112",
+        "https://www.dwest.web.illinois.edu/pubs/meets.pdf#page=1",
+        "https://dwest.web.illinois.edu/pubs/meets.pdf#page=1",
+        "https://arxiv.science/abs/2212.13112",
+        "https://noah.nrw/ubbihs/download/pdf/5106483#page=21",
+        "https://dwest.web.illinois.edu/pubs/ordsets.pdf#page=26",
+        "https://borowiecki.dev/pdf/2612.41817#page=3",
+        "https://nzdr.ru/data/media/biblio/kolxoz/M/MA/MAc/Ahlswede%20R.%2C%20Blinovsky%20V.%20Lectures%20on%20advances%20in%20combinatorics%20%28Springer%2C%202008%29%28ISBN%203540786015%29%28O%29%28332s%29_MAc_.pdf#page=177",
+        "https://www.academia.edu/123137718/The_number_of_meets_between_two_subsets_of_a_lattice"
+      ],
+      "status": "returned"
+    },
+    {
+      "engine": "search_query",
+      "queries": [
+        "site:github.com \"2612.41817\" OR \"q:all_witnesses\" OR \"filter_ideal_arxiv\"",
+        "site:github.com \"Thomas Kalinowski\" Rostock combinatorics OR \"Adam Mammoliti\" combinatorics OR \"PJ Couch\" Math Lamar",
+        "\"2612.41817\" -site:borowiecki.dev -site:arxiv.org \"proof\" Boolean product family minimisers questions 6.1 6.2",
+        "\"comparable sets\" \"cross-Sperner\" 2026 \"all\" witness minimizers -site:borowiecki.dev -site:arxiv.org"
+      ],
+      "links": [
+        "https://kolkom26.zib.de/",
+        "https://scirate.com/?date=2027-01-13&page=193&range=182",
+        "https://scirate.com/?date=2027-01-14&page=192&range=182",
+        "https://arxiv-troller.com/?q=paper%3A+2605.22077",
+        "https://arxiv-troller.com/?q=paper%3A+2606.09221",
+        "https://www.wasilzafar.com/pages/series/combinatorics/extremal-set-theory.html",
+        "https://academ.us/list/math/"
+      ],
+      "status": "returned"
+    },
+    {
+      "engine": "literature_search_query",
+      "queries": [
+        "\"An explicit order minimising the number of comparable sets\" citations",
+        "\"comparable sets\" optimal subsets supersets extremal witnesses minimising Boolean lattice classification",
+        "\"Couch\" \"Mammoliti\" \"witness families\" products Boolean lattice",
+        "\"minimum intersection\" \"ideals\" Daykin Kleitman West equality structure downsets Cartesian powers"
+      ],
+      "links": [],
+      "status": "403 Literature search unavailable"
+    },
+    {
+      "engine": "search_query",
+      "queries": [
+        "\"Thomas Kalinowski\" \"Rostock\" site:github.com OR site:github.io Rostock optimisation math preprints",
+        "\"Adam Mammoliti\" OR \"Uwe Leck\" site:github.com OR site:github.io code papers \"combinatorics\" subsets",
+        "\"comparable sets\" \"Kalinowski\" \"Couch\" PDF site:uni-rostock.de OR site:unsw.edu.au OR site:uni-flensburg.de OR site:lamar.edu OR site:cdu.edu.au",
+        "\"An explicit order minimising\" \"Couch\" GitHub arXiv 2612.41817 all product witnesses -site:borowiecki.dev"
+      ],
+      "links": [
+        "https://academ.us/list/math/",
+        "https://scirate.com/?date=2027-01-13&page=193&range=182",
+        "https://www.arxiv.symmetricfunctions.com/category/cs.DM",
+        "https://46acc.github.io/46ACC_Abstracts_Booklet-2.pdf#page=51",
+        "https://www.arxiv.symmetricfunctions.com/?page=10",
+        "https://arxiv-troller.com/?q=paper%3A+2609.27673",
+        "https://the-omega-institute.github.io/trureturing-mdbook/Blueprint/D5/S3/Combinatorics/CayleyTables/EvansMammolitiWanless.html",
+        "https://45acc.github.io/participants/",
+        "https://arxiv-troller.com/?q=paper%3A+2611.06860",
+        "https://arxiv-troller.com/?q=paper%3A+2610.22021",
+        "https://46acc.github.io/46ACC_Abstracts_Booklet-2.pdf#page=22"
+      ],
+      "status": "returned"
+    },
+    {
+      "engine": "search_query",
+      "queries": [
+        "\"Frankl\" \"Hilton\" \"comparable\" \"Kleitman\" number of sets comparable to a collection Boolean lattice extremal",
+        "\"comparable to a collection\" \"West\" \"Frankl\" subsets supersets comparable union extremal all families",
+        "\"number of meets between two subsets of a lattice\" characterization of minimizers ideals equality subsets Daykin Kleitman West",
+        "\"Gowty\" \"Mammoliti\" cross-Sperner pair classification families equality minimising number of subsets supersets"
+      ],
+      "links": [
+        "https://www.dwest.web.illinois.edu/pubs/meets.pdf#page=1",
+        "https://www.sciencedirect.com/science/article/pii/0097316579900633",
+        "https://arxiv.org/abs/2212.13112",
+        "https://46acc.github.io/46ACC_Abstracts_Booklet-2.pdf#page=51",
+        "https://dwest.web.illinois.edu/pubs/ordsets.pdf#page=26",
+        "https://web.math.pmf.unizg.hr/acco/ccc/abstract-Horsley.pdf#page=1",
+        "https://www.dwest.web.illinois.edu/pubs/ordsets.pdf#page=26",
+        "https://borowiecki.dev/pdf/2612.41817#page=1",
+        "https://research.monash.edu/en/publications/minimising-the-total-number-of-subsets-and-supersets/",
+        "https://www.academia.edu/123137718/The_number_of_meets_between_two_subsets_of_a_lattice",
+        "https://seminars.zib.de/fub-combinatorics-seminar"
+      ],
+      "status": "returned"
+    }
+  ]
+}

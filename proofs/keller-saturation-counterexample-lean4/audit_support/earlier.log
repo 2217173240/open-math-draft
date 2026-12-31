@@ -1,0 +1,18 @@
+2026-12-30T06:37:37+00:00 House of Graphs 11 1 all checked for size, triangles, degree
+2026-12-30T06:37:37+00:00 House of Graphs 12 2 all checked for size, triangles, degree
+2026-12-30T06:37:37+00:00 House of Graphs 13 13 all checked for size, triangles, degree
+2026-12-30T06:37:37+00:00 House of Graphs 14 208 all checked for size, triangles, degree
+2026-12-30T06:37:37+00:00 House of Graphs 15 5039 all checked for size, triangles, degree
+2026-12-30T06:37:37+00:00 cross edge 0 8 support multiplicities by (order,1-based HOG row) {(13, 12): 4, (12, 2): 3, (14, 190): 4, (11, 1): 1, (14, 193): 4}
+2026-12-30T06:37:37+00:00 cross edge 0 9 support multiplicities by (order,1-based HOG row) {(13, 12): 4, (12, 2): 3, (14, 190): 4, (11, 1): 1, (14, 193): 4}
+2026-12-30T06:37:38+00:00 cross edge 0 10 support multiplicities by (order,1-based HOG row) {(12, 2): 3, (14, 190): 4, (11, 1): 1, (13, 12): 4, (14, 193): 4}
+2026-12-30T06:37:38+00:00 cross edge 1 8 support multiplicities by (order,1-based HOG row) {(13, 12): 4, (12, 2): 3, (14, 190): 4, (11, 1): 1, (14, 193): 4}
+2026-12-30T06:37:38+00:00 cross edge 1 9 support multiplicities by (order,1-based HOG row) {(13, 12): 4, (12, 2): 3, (14, 190): 4, (11, 1): 1, (14, 193): 4}
+2026-12-30T06:37:38+00:00 cross edge 1 10 support multiplicities by (order,1-based HOG row) {(12, 2): 3, (14, 190): 4, (11, 1): 1, (13, 12): 4, (14, 193): 4}
+2026-12-30T06:37:38+00:00 cross edge 2 8 support multiplicities by (order,1-based HOG row) {(13, 12): 4, (12, 2): 3, (14, 190): 4, (11, 1): 1, (14, 193): 4}
+2026-12-30T06:37:38+00:00 cross edge 2 9 support multiplicities by (order,1-based HOG row) {(13, 12): 4, (12, 2): 3, (14, 190): 4, (11, 1): 1, (14, 193): 4}
+2026-12-30T06:37:38+00:00 cross edge 2 10 support multiplicities by (order,1-based HOG row) {(12, 2): 3, (14, 190): 4, (11, 1): 1, (13, 12): 4, (14, 193): 4}
+2026-12-30T06:37:38+00:00 Chvatal, deletions still uncolourable [(0, 9), (1, 4), (7, 10), (8, 11)]
+2026-12-30T06:37:38+00:00 Chvatal minus one edge, MPGC cases (edge, colourings, positive certificate) [((0, 7), 6, (0, 7, 4, 22, 12, [])), ((1, 11), 6, (1, 11, 4, 22, 12, [])), ((4, 8), 6, (4, 8, 4, 22, 12, [])), ((9, 10), 6, (9, 10, 4, 22, 12, []))]
+2026-12-30T06:37:38+00:00 Tripling the two endpoints in each case gives 16 vertices, 35 edges and 18 obstructed orientations.
+2026-12-30T06:37:38+00:00 MathOverflow edges, labelled colours, admissible, far, positive K 23 6 [(5, 10), (7, 11)] [(5, 10), (7, 11), (10, 5), (11, 7)] (5, 10, 3, 20, 11, [])

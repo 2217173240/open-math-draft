@@ -1,0 +1,78 @@
+{
+ "LICENSE": {
+  "sha256": "3d6b4d744a2492c09da6033ff4d5e5c245711ad02c8ca0857783e8d5261976ed",
+  "git_blob": "c6862c3d93f80aefc32f58b1a885b49c5ab543f2"
+ },
+ "README.md": {
+  "sha256": "e1f8931ef2c08be0df3043d8c2eda3df91014cf4037091c7e4b0a37097397a05",
+  "git_blob": "89c9158f3108a114fd242a2ac6fb3511db8641f2"
+ },
+ "lean/lean-toolchain": {
+  "sha256": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+  "git_blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473"
+ },
+ "lean/AFTD/Kb/Tcs/PinwheelCoverSchedulable.lean": {
+  "sha256": "3ef110e60450173926ac0390dd4bef018cc8dbd0d5ff260d8157ae4eb014f474",
+  "git_blob": "9b09aeb011de89affc9d73c9271736318d0cf7c1"
+ },
+ "lean/AFTD/Kb/Tcs/PinwheelCoverIntegerFoldingPotential.lean": {
+  "sha256": "e83a9cced472543b1f701bbe23afba8c57b82eb927f044cbdfdfd58ff6c7c682",
+  "git_blob": "391175dc1c9f406183ba9e1a74b84673b1fb83bb"
+ },
+ "lean/AFTD/Kb/Tcs/PinwheelSevenCalendarsForSixPeriodReduction.lean": {
+  "sha256": "c081f1f4e639d19121475fed63653a6d4f169294b3441f37b3c09244874ffde8",
+  "git_blob": "71475fc49ed995a0d0c4a2709f684d7ee727a8df"
+ },
+ "lean/AFTD/Kb/Tcs/PinwheelScaleNineCalendarCapacities.lean": {
+  "sha256": "c5c649e3db1473a578d8a049572a84a5e4a829c1b409b8ed42dea3bb1727d262",
+  "git_blob": "3c7100ead4cf3cd66b7aa7ec05fd0c057219d987"
+ },
+ "lean/AFTD/Kb/Tcs/PinwheelScaleNineCoverBoxCheck.lean": {
+  "sha256": "e1ca8c4c0c21f28a209f29a41cc342442d68277bedb4229b2095df64a3287e03",
+  "git_blob": "261110874f2c1f35d686efb411d17569e71b51e6"
+ },
+ "lean/AFTD/Kb/Tcs/PinwheelScaleNineCoverBoxAritiesOneThrough10.lean": {
+  "sha256": "fe18a694a27e9915c3d910c727e9d7c5ab5cbd8ab71a56b319aefb42396163ed",
+  "git_blob": "39d046ca8e91f8e81004c26879b0c690bf8c3d5b"
+ },
+ "lean/AFTD/Kb/Tcs/PinwheelScaleNineCoverBoxAritiesOneThrough11.lean": {
+  "sha256": "068ccc751f33bcbcc7340c9cc3b55fae08dfc207dfcf52e617e58177533056f4",
+  "git_blob": "0f0dde552df2c84c4e32498285387c944e496baa"
+ },
+ "lean/AFTD/Kb/Tcs/PinwheelScaleNineCoverBoxAritiesOneThrough12.lean": {
+  "sha256": "cce947ed632949300848e6a602f1783c3fd2dfb8a8eb06135cac1305341e0797",
+  "git_blob": "0bebb9fb4b3ec1ae31c1dab3a07573148e74a77c"
+ },
+ "lean/AFTD/Kb/Tcs/PinwheelScaleNineCoverBoxAritiesOneThrough13.lean": {
+  "sha256": "075dc35bfaf0a825b1a8fac63e99b340d6d2122af7f0e5500b3a9c1440aeee7b",
+  "git_blob": "ced196e3408a35641812484b8c51c5c963ac08e6"
+ },
+ "lean/AFTD/Kb/Tcs/PinwheelScaleNineCoverBoxAritiesOneThrough17.lean": {
+  "sha256": "895c42b8a2955e5194ffc556216d800667c9b5b40c078f3c9c0caa3730a8fbc7",
+  "git_blob": "6eb07d77a92648c208fc22830a1616a1a17d8e69"
+ },
+ "lean/AFTD/Kb/Tcs/PinwheelNoTwoCoverAtSixTypeDensity.lean": {
+  "sha256": "3abf336289edf6cf7e19765ae5007a2518bd30f78fd991367a14097fb613dc77",
+  "git_blob": "092e5b5d0d53941f3b112af592401861c34bbab1"
+ },
+ "lean/AFTD/Kb/Tcs/PinwheelCoverThresholdUpperBound.lean": {
+  "sha256": "f4059050d65050a556ca3002f47052e0e7d6cee08d07eb8993180ca5536c3837",
+  "git_blob": "24d8b34bf0c0f395cfbf68b903f1590e5e1f6698"
+ },
+ "lean/AFTD/Kb/Tcs/PinwheelCoverThresholdDistinctPeriods.lean": {
+  "sha256": "690d34bf759c76630b8309561a6382b5c30010d371b593550671c804786da02c",
+  "git_blob": "cb4e34d4a12c1146de89cbcf8ccdf21dca0ecb59"
+ },
+ "lean/AFTD/Kb/Tcs/PinwheelCoverThresholdLowerBound.lean": {
+  "sha256": "c58a689217c38444503e9f2118ecc3376afd2e5ee7214b23ffc35fc0a5771453",
+  "git_blob": "15c327cc53610368a0c25f4e6d36a5a8720066eb"
+ },
+ "lean/AFTD/Kb/Tcs/PinwheelCoverThreshold.lean": {
+  "sha256": "7773411c21df4c0a69522ec21d6425234766d794ba4e62a6d55d202b26e8d9d0",
+  "git_blob": "266653abbb01e6db11c2b4d08a8dffc93e387d5e"
+ },
+ "lean/AFTD/Kb/Tcs/PinwheelNoTwoFiveTypeDensityFailsWithoutArityLimit.lean": {
+  "sha256": "be21ca25765ef197e6a3fd0bbdb52df550b795902420230c38073418a51cf51f",
+  "git_blob": "fb54f21523780db9c8a2f3783f000352dfcc2552"
+ }
+}

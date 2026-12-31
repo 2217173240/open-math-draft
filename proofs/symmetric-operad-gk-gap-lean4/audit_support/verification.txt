@@ -1,0 +1,93 @@
+Reference checks on 2026-12-30 UTC
+
+SHA-256 of the byte-for-byte reviewed snapshot
+febe3da8bf0bbe27967251e69128799eaa3983fa12662e4fa0a022371ce6c47f  .gitignore
+ac0d13b9afc0cdd438a6a8de53a3589f5648009cf10c95d9d3eacb306e50a192  ENDSTATE_DELIVERY.md
+5bb5137f527306de54f7612ab1b0a05978317821609c3ac972a0f01c1ed3d784  SPEC.md
+3acaeaa4a298e64ceccaacf6dc82c624db4a52002a35c771ff2626dec286259b  Solution_Full.lean
+067a8f7e489f5a9176ff3e3850bcb40aadaafdb5edf4060ea394cb6510334e3e  WORKLOG.md
+2a51143c8a093220854bf13bd05865031c64035990c7f10a0c7214613bbb812a  paper/proof_li_operad_gk.pdf
+5cade20d5e0dbb636df95ea09a660ebb1ee2e241b840010580d69489268fa9b9  paper/proof_li_operad_gk.tex
+df7dab19690ce81bf5c207cccf81961002a856e91db90c5119340c51d7de0288  verification.log
+c542020d52dbe261689aeddcf41d57fc88d235f5be996c6806c04c3d8fe2019b  verify.sh
+
+Wrapper in private copy, exit 0, 04:49:00-04:49:26 UTC
+Temporary directory abbreviated to CHECK.
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'OperadGrowth.Symmetric.symmetric_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OperadGrowth.Symmetric.ideal_prime_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OperadGrowth.Symmetric.just_infinite_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OperadGrowth.Symmetric.no_intermediate_GKdim' depends on axioms: [propext, Classical.choice, Quot.sound]
+Tectonic 0.17.0
+note: Running TeX ...
+note: Rerunning TeX because "proof_li_operad_gk.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `CHECK/proof_li_operad_gk.log` (12.0634765625 KiB)
+note: Writing `CHECK/proof_li_operad_gk.pdf` (96.96484375 KiB)
+note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)
+Verified all four Lean theorems and rebuilt the paper without warnings.
+
+Direct lean --deps, prefixes stripped
+Init.olean
+Init.olean
+Mathlib/Analysis/SpecialFunctions/Log/Basic.olean
+Mathlib/Order/LiminfLimsup.olean
+Mathlib/Tactic/Linarith.olean
+Mathlib/Tactic/Ring.olean
+Mathlib/Data/EReal/Basic.olean
+Mathlib/Data/List/Shortlex.olean
+Mathlib/Data/Set/Finite/List.olean
+Mathlib/Data/Finset/Prod.olean
+Mathlib/Data/Finset/Card.olean
+Mathlib/LinearAlgebra/Dimension/Constructions.olean
+Mathlib/LinearAlgebra/FiniteDimensional/Lemmas.olean
+Mathlib/Data/Fin/VecNotation.olean
+Mathlib/Tactic/FinCases.olean
+Mathlib/Tactic/Abel.olean
+Mathlib/Logic/Equiv/Fintype.olean
+
+Separate offline Tectonic console, exit 0
+note: using only cached resource files
+note: Running TeX ...
+note: Rerunning TeX because "proof_li_operad_gk.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `pdf/proof_li_operad_gk.log` (12.0634765625 KiB)
+note: Writing `pdf/proof_li_operad_gk.pdf` (96.96484375 KiB)
+note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)
+
+Final TeX log SHA-256 21ce5a1fe385fde52ac77012b5ddf1ae9de3e5f2a81f762cc17faf780f8e3ad9
+Output written on proof_li_operad_gk.xdv (8 pages, 227468 bytes).
+No warnings, errors, missing glyphs or bad boxes in either output.
+
+Poppler 26.11.0, pdftoppm -scale-to 1060 -png
+Original, wrapper rebuild and offline rebuild produced identical PNGs.
+a49671aa6d2bea48af0ddac583935a1a88226dccb0ba26097e3a96c69bff69ef  page 1
+f19bfee61d12add5b323f8730d52096d4e957598f42e463fb709bd40b7537078  page 2
+5392776a3b6c4098510c4442cc30b34401e7a96ee14cb8980edfbd4969ff47a3  page 3
+67ae230214f5ef4913b2f36a13d65dd7bb478aab1d7006a3eddfa8ad28594407  page 4
+c7bbfa84d43bfda981a7b1c3d89feea35c7a9607f955faabd1c96c9eead55299  page 5
+26dc2c68786907cf07cca4e51bcba313b02f988c0039f5d60e29d683d1aa1aba  page 6
+def1f1a08101af57f77268407d9863d8f38b40f0453c80ce90b402b31c81f201  page 7
+e333b53e97518b8432bcaa7c2a939a1d4c863ab7e53541c2db2f347381cf3768  page 8
+
+Independent script SHA-256 3ba39034dd1c1c020cf056f600a74ffb7ea51d1cf464d1245b182abe947c523e
+python3 audit_support/check.py
+All exact checks passed.
+char2_fallbacks = 60
+cumulative_cutoffs = 4096
+injective_shifts = 712
+inner = 2295
+marked_vectors = 41476
+missing_block_swap = 640
+missing_reblock = 2672
+nested = 1125
+nonzero_ordered_pairs = 49042
+ordered_criterion = 1193
+outer = 3595
+parallel = 1000
+separation_entries = 7832
+spikes = 9
+transport = 14880
+tree_sizes = 288
+wrong_inverse = 2660
+zero_shifts = 1128

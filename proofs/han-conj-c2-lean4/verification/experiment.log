@@ -1,0 +1,27 @@
+First 48 binary cross moments 100111111001100110011111100111111001111110011001
+degree  0, low coefficients first 1
+degree  1, low coefficients first 01
+degree  3, low coefficients first 1011
+degree  4, low coefficients first 00011
+degree  6, low coefficients first 1011101
+degree  7, low coefficients first 01000101
+degree  9, low coefficients first 1000100111
+degree 10, low coefficients first 00000001111
+degree 12, low coefficients first 1000100101001
+degree 13, low coefficients first 01000101010001
+V(z^0 T^k) mod 4 10202000200000002000000000000000200000000000
+V(z^1 T^k) mod 4 03030203020200030202000200000003020200020000
+V(z^2 T^k) mod 4 21010201020200010202000200000001020200020000
+V(z^3 T^k) mod 4 21010201020200010202000200000001020200020000
+degree  2, n=1..48, coefficients through 95 passed
+degree  5, n=1..48, coefficients through 95 passed
+degree  9, n=1..48, coefficients through 95 passed
+degree 13, n=1..48, coefficients through 95 passed
+degree 17, n=1..48, coefficients through 95 passed
+degree 19, n=1..48, coefficients through 95 passed
+degree 21, n=1..48, coefficients through 95 passed
+degree 23, n=1..48, coefficients through 95 passed
+degree 24, n=1..48, coefficients through 95 passed
+degree 25, n=1..48, coefficients through 95 passed
+degree 25, n=1..48, coefficients through 95 passed
+Outside the class, rho+8x^9, H_5 = 122560

@@ -1,0 +1,307 @@
+% Standalone source, compiled with Tectonic.
+\documentclass[12pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[a4paper,hmargin=30mm,vmargin=29mm,headheight=14pt]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={A sign theorem for paired Fourier harmonics of standardized Laplacians}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\e}{\mathrm e}
+\newcommand{\ts}{\tau_m^*}
+\newcommand{\Impart}{\operatorname{Im}}
+\newcommand{\Repart}{\operatorname{Re}}
+\newcommand{\eqn}[1]{\eqref{#1}}
+\allowdisplaybreaks[1]
+\raggedbottom
+\begin{document}
+\title[Paired Fourier harmonics]{A sign theorem for paired Fourier harmonics\\ of standardized Laplacians}
+\begin{abstract}
+We prove Chebotarev's conjecture on paired second-order coefficients along
+an edge of the standardized Laplacian eigenvalue polygon. After a rotation,
+the two real parts have a common displacement at the threshold.
+Completing a square in the paired numerator reduces the sign question to
+a quadratic bound and a comparison of finite sine sums. The resulting
+equality criterion also explains six exceptional endpoint zeros.
+\end{abstract}
+\maketitle
+
+\section{The assertion and the change of variables}
+Let $n,m,j$ be integers with
+\[
+ n\ge5,\qquad m\ge1,\qquad 2(m+1)<n,\qquad 2\le j\le n/2.
+\]
+Write $p=m+1$, $\mu=\e^{-2\pi\ii/n}$ and $F(k)=\sum_{r=0}^m\mu^{rk}$.
+Following Chebotarev \cite[Theorem~7]{C}, put
+\begin{align*}
+ D_k&=F(k)-F(1)+\tau(\mu^{pk}-\mu^p),\\
+ c_\ell(\tau)&=\frac2n\sin\frac{\pi p}n\,
+        \Impart\frac{1-\mu^{p(\ell+1)}}{D_{\ell+1}},\\
+ \ts&=\frac{\sin(\pi m/n)}{2\cos(\pi/n)\sin(\pi p/n)}
+     =\frac{\sin(\pi m/n)}{\sin(\pi m/n)+\sin(\pi(m+2)/n)} .
+\end{align*}
+The last identity follows by sine addition. Both terms in the final
+denominator are positive, so $0<\ts<1$.
+
+\begin{theorem}[Chebotarev's Conjecture 1]\label{thm}
+For $\ts\le\tau\le1$, both $D_{j+1}$ and $D_{n-j+1}$ are nonzero, and
+\[
+                         c_j(\tau)+c_{n-j}(\tau)\le0.
+\]
+\end{theorem}
+
+Throughout the proof let
+\[
+ x=\pi/n,\qquad \beta=px,\qquad u=jx,\qquad v=j\beta=pu.
+\]
+Thus $0<x\le\pi/5$, $2x\le\beta<\pi/2$ and $2x\le u\le\pi/2$.
+Use the notation
+\[
+ A=\sin x,\quad C=\cos x,\quad B=\sin\beta,\quad E=\cos\beta,
+ \qquad s=A^2,\; S=B^2,\; L=1-2s.
+\]
+In particular $0<s<S<1$. The two frequencies $1+j$ and $1-j$
+are interchanged by $(u,v)\mapsto(-u,-v)$. To exploit this symmetry set
+\begin{equation}\label{coordinates}
+ h=\frac{A\cos u}{C\sin u},\qquad
+ y=B\cos v,\qquad z=E\sin v,\qquad t=y-hz.
+\end{equation}
+The displacement $t$ is unchanged by reflection. The rotation used below
+also appears in the auxiliary reduction in \cite{T}. Our normalization
+makes both real parts proportional to $t$ at the threshold and permits
+a square completion for the entire interval.
+
+\newpage
+\section{Rotation and the common numerator}
+Define $k=s/S$, $d=1-h^2$, and
+\begin{align}
+ g&=s+(2\tau-1)ACB/E=2(\tau-\ts)ACB/E,\notag\\
+ H&=C^2 B/E+(2\tau-1)AC,\qquad
+ R=\frac{S(1-k)^2}{1-S},\qquad M=H^2+g^2. \label{gH}
+\end{align}
+Here $g\ge0$ and $BEH=S-s+(1-S)g>0$. Expanding gives
+\begin{align}
+ M&=R+2(1-k)g+g^2/S,\label{M}\\
+ E^2(sM-g^2)&=s(1-s)(S-s)\bigl(1-(2\tau-1)^2\bigr)\ge0.\label{Mbound}
+\end{align}
+Since $L=\cos(2x)\ge\cos(2\pi/5)>1/4$, monotonicity of sine and
+$\sin(u-2x)\ge0$ give
+\begin{equation}\label{bounds}
+ S\ge 1-L^2,\qquad 2(1+L)k\le1,\qquad
+ 0\le h\le \frac{L}{1+L}\le\frac12.
+\end{equation}
+Indeed, $1-L^2=2s(1+L)$ and
+$\sin(u-2x)=\sin u\,[L-(1+L)h]$.
+
+For $\varepsilon=\pm1$ let $a_\varepsilon=1+\varepsilon h$,
+$\theta=x+\varepsilon u$ and $\phi=\beta+\varepsilon v$.
+The frequency $r=1+\varepsilon j$ can be read modulo $n$. Since
+$\sin\theta=\varepsilon C\sin u\,a_\varepsilon\ne0$, the geometric sum yields
+\[
+ \e^{\ii\phi}F(r)=\e^{\ii\theta}\frac{\sin\phi}{\sin\theta},
+ \qquad \e^{\ii\phi}(1-\mu^{pr})=2\ii\sin\phi .
+\]
+Consequently $D'_r=\e^{\ii\phi}D_r$ satisfies
+\[
+ D'_r=\e^{\ii\theta}\frac{\sin\phi}{\sin\theta}
+       -\e^{\ii(x+\varepsilon v)}B/A
+       -2\ii\varepsilon\tau\,\e^{-\ii\beta}\sin v.
+\]
+Using $\sin\phi=t+\varepsilon a_\varepsilon z$ and
+$ACa_\varepsilon\cot\theta=\varepsilon h C^2-A^2$ gives
+\begin{equation}\label{rot}
+ ACa_\varepsilon\Repart D'_r=-(t+\varepsilon a_\varepsilon gz),
+ \qquad AC\Impart D'_r=-\varepsilon Hz .
+\end{equation}
+In particular
+\[
+ Q_\varepsilon=(ACa_\varepsilon)^2|D_r|^2
+   =(t+\varepsilon a_\varepsilon gz)^2+(a_\varepsilon Hz)^2>0.
+\]
+For $z\ne0$ this follows from $H>0$. For $z=0$ one has $t=y=\pm B$.
+This proves both nonvanishing assertions, including at the even midpoint.
+
+By taking imaginary parts the pair sum is
+\begin{equation}\label{pair}
+ -\frac{4BAC}{n}\sum_{\varepsilon=\pm1}
+ \frac{(t+\varepsilon a_\varepsilon z)a_\varepsilon
+             (t+\varepsilon a_\varepsilon gz)}{Q_\varepsilon}.
+\end{equation}
+Let $P$ denote half the numerator of this sum of fractions over
+$Q_+Q_-$. In this notation the original inequality is equivalent to
+$P\ge0$, with no division by $z$ or $t$.
+
+\newpage
+\section{A square and a quadratic bound}
+Multiplying out the two cross terms in \eqn{pair} yields
+\begin{align*}
+ P={}&(t^2+2hgzt-dg^2z^2)(t^2+2hzt-dgz^2)\\
+    &+dH^2 z^2(t^2+dgz^2).
+\end{align*}
+The useful rearrangement is
+\begin{align}
+ P&=t^2 W+gz^2\bigl(d^2Mz^2-4dhgzt+4h^2st^2\bigr),\label{cert}\\
+ W&=(y+hgz)^2+Jz^2,\notag\\
+ J&=d(M-g-2g^2)-h^2\bigl((1-g)^2+4sg\bigr).\notag
+\end{align}
+These identities follow by substitution of $t=y-hz$ and $M=H^2+g^2$.
+Multiplying the parenthesis in \eqn{cert} by $s>0$ gives
+\[
+       (dgz-2hst)^2+d^2z^2(sM-g^2)\ge0
+\]
+by \eqn{Mbound}. Thus it suffices to show $W\ge0$. We first give a
+bound independent of $v$.
+
+\begin{lemma}\label{large}
+If $L\le3/4$ or $S\ge1/2$, then $J>0$.
+\end{lemma}
+\begin{proof}
+By \eqn{bounds}, $h^2/d\le L^2/(1+2L)\le L/3$. Also $M-2g^2\ge LM$
+by \eqn{Mbound}. Using \eqn{M} and $g\ge0$ we obtain
+\begin{align*}
+ J/d &\ge LM-g-\tfrac L3(1-2Lg+g^2)\\
+     &\ge L(R-\tfrac13)+\bigl(2L(1-k)-1\bigr)g+\tfrac{2L}{3}g^2.
+\end{align*}
+If $L>3/4$, then $S\ge1/2$ and $1-k\ge2/3$. Hence $R\ge4/9$
+and the coefficient of $g$ is nonnegative.
+
+Suppose now that $1/4\le L\le3/4$. We have
+\[
+ 2L(1-k)-1\ge-\frac{1-2L^2}{1+L},
+ \qquad R\ge\frac{(1-L^2)(1+2L)^2}{4L^2(1+L)^2}
+\]
+by \eqn{bounds}. In particular
+\begin{align*}
+ &\tfrac83 L^2(1+L)^2(R-\tfrac13)-(1-2L^2)^2\\
+ &\hspace{15mm}\ge \tfrac19(-68L^4-40L^3+46L^2+24L-3)>0.
+\end{align*}
+Indeed the polynomial in parentheses is at least
+$-\tfrac{89}{4}L^2+24L-3$, using $L^4\le(9/16)L^2$ and
+$L^3\le(3/4)L^2$. This concave quadratic is positive at both ends.
+The quadratic lower bound for $J/d$ with linear coefficient
+$-(1-2L^2)/(1+L)$ therefore has negative discriminant and positive
+leading coefficient. This proves the lemma.
+\end{proof}
+
+\newpage
+\section{The remaining angles}
+Suppose $L>3/4$ and $S<1/2$. Then $B<E$ and $g\le s+AC\le1$.
+By \eqn{M}, $M\ge R+2(1-k)g+2g^2$. Hence
+\begin{equation}\label{small}
+ J\ge dR-h^2+d(1-2k)g+h^2g(2L-g)\ge dR-h^2 .
+\end{equation}
+We must now use the relation $v=j\beta$.
+
+\subsection*{\texorpdfstring{When $v\le\pi/2$}{Up to the first maximum}}
+Here $yz\ge0$, so $W\ge K:=y^2+(dR-h^2)z^2$. Write
+$U=\sin^2u$ and $V=\sin^2v$. We claim
+\begin{equation}\label{comparison}
+             V s(1-s)\le S U(1-U).
+\end{equation}
+For $0<a\le b$ and $jb\le\pi/2$, one has
+$\sin(jb)\sin a\le\sin(ja)\sin b$. This follows by induction in steps
+of two from the cases $0,1$, since
+\[
+ \sin((r+2)b)-\sin(rb)=2\sin b\cos((r+1)b)
+\]
+and $\cos((r+1)b)\le\cos((r+1)a)$ for $r+2\le j$.
+Taking $a=2x$ and $b=\beta$ yields
+\[
+ 0\le\sin v\sin(2x)\le \sin(2u)\sin\beta.
+\]
+Squaring and applying the double-angle formula gives \eqn{comparison}.
+Using $h^2(1-s)U=s(1-U)$ and $R(1-S)S=(S-s)^2$, we obtain
+\begin{align*}
+ (1-s)^2USK={}&[S(1-s)+(U-s)(S-s)]\\
+ &\qquad{}\cdot[SU(1-U)-Vs(1-s)]\\
+ &+SU(U-s)[S(U-s)+s(1-U)].
+\end{align*}
+The first product is nonnegative and the last is positive since $U>s$.
+Thus $W\ge K>0$.
+
+\subsection*{\texorpdfstring{When $v\ge\pi/2$}{From the first maximum onwards}}
+We show $dR>h^2$. First $jh\le1$. For $u<\pi/2$ this is
+$\tan(jx)\ge j\tan x$, by repeated tangent addition with positive
+denominators. At $u=\pi/2$ it follows from $h=0$. Hence $h\le2\beta/\pi$.
+Next, $\tan(\beta/2)\ge\beta/2$ gives $2B\ge\beta(1+E)$.
+Since $E\le L$, \eqn{bounds} gives $2(1+E)(1-k)\ge1+2E\ge3E$.
+It follows that
+\[
+       \sqrt R=\frac{B(1-k)}{E}\ge\frac{3\beta}{4},
+       \qquad dR\ge\frac{27}{64}\beta^2>\frac{4\beta^2}{\pi^2}\ge h^2,
+\]
+where $\pi>3.1$ suffices. Thus $J>0$ by \eqn{small}.
+
+\begin{proof}[Conclusion of the proof of Theorem~\ref{thm}]
+In every case $W>0$, since $J>0$ suffices when $z\ne0$, and
+$W=y^2=B^2$ when $z=0$. Formula \eqn{cert} now gives $P\ge0$,
+which proves the claim by \eqn{pair}.
+\end{proof}
+
+\newpage
+\section{Equality and the endpoint derivative}
+The argument gives a precise description of the zeros. If $t\ne0$,
+then \eqn{cert} gives $P>0$. If $t=0$, necessarily $z\ne0$, and
+\eqn{pair} simplifies to
+\begin{equation}\label{endpoint}
+              c_j(\tau)+c_{n-j}(\tau)=-\frac{8BAC}{n}\frac{g}{M}.
+\end{equation}
+Thus equality holds precisely at $\tau=\ts$ with
+\begin{equation}\label{zero}
+ C\sin\beta\,\sin u\cos v=A\cos\beta\,\cos u\sin v .
+\end{equation}
+At such a point both coefficients vanish individually, and
+$g'=2ACB/E$, $M(\ts)=R$. The exact derivative of the pair is
+\[
+                 -\frac{16S\,s(1-s)}{n E R}<0.
+\]
+In particular the alternating harmonic with $n,m$ even and $j=n/2$
+has $h=y=0$, in agreement with \cite[Theorem~7]{C}.
+
+\subsection*{Six further examples}
+The following table gives values of $(m,j)$ satisfying \eqn{zero}.
+For reproducibility the last column gives the polynomial used to check
+each row exactly, with $X=\exp(\pi\ii/n)$.
+\begin{center}
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{ccl}
+\hline
+$n$ & $(m,j)$ & $\Phi_{2n}(X)$\\
+\hline
+$24$ & $(4,7),\ (6,5)$ & $X^{16}-X^8+1$\\
+$30$ & $(3,11),\ (10,4)$ & $X^{16}+X^{14}-X^{10}-X^8-X^6+X^2+1$\\
+$40$ & $(8,11),\ (10,9)$ & $X^{32}-X^{24}+X^{16}-X^8+1$\\
+\hline
+\end{tabular}
+\end{center}
+Indeed, put $C_r=X^r+X^{-r}$ and $S_r=X^r-X^{-r}$.
+In each case
+\[
+             C_1 S_p S_j C_{pj}-S_1 C_p C_j S_{pj}
+                 \equiv0\pmod{\Phi_{2n}(X)}.
+\]
+This is checked by reducing the exponents modulo $2n$ and using the
+monic relation in the table to eliminate the highest powers. The
+identity is exactly \eqn{zero} multiplied by $-16$.
+The accompanying script \texttt{endpoint.py} performs these integer
+reductions and independently evaluates the derivatives from the original
+quotients. These checks are illustrations of the equality criterion.
+
+\subsection*{Formal verification}
+The accompanying file \texttt{Solution\_Full.lean} proves
+Theorem~\ref{thm} in Lean 4.33.1 with Mathlib, starting from the finite
+sum $F$ and the original complex quotients. The formal proof uses the
+weak inequalities sufficient for the theorem. The strict refinements
+and the examples in this section are separate consequences of the
+displayed identities.
+
+\begin{thebibliography}{9}
+\bibitem{C} P. Chebotarev, \emph{How the eigenvalue region of standardized
+Laplacians leaves the 2005 polygon}, arXiv:2611.02249v1 (2026),
+\href{https://arxiv.org/abs/2611.02249v1}{arxiv.org/abs/2611.02249v1}.
+\bibitem{T} The Omega Institute, \emph{trureturing}, issue
+\href{https://github.com/the-omega-institute/trureturing/issues/26086#issuecomment-6604804987}{\#26086},
+comment on the rotated denominators and the common numerator.
+\end{thebibliography}
+\end{document}

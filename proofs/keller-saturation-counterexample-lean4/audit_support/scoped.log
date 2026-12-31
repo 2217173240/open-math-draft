@@ -1,0 +1,10 @@
+2026-12-30T06:25:00+00:00 rc 0 gh search code "2612.46338" --limit 100 --json repository,path,url --jq [.[]|{repo:.repository.nameWithOwner,path,url}] bytes 263 sha256 11197523f431ddd997978896125b6833b81bab2d0281f53d94202f587445331d
+2026-12-30T06:25:00+00:00 CLI results "2612.46338" [{'path': 'math/daily/arxiv-trending-math-daily-2026-12-30.signals.json', 'repo': 'yizhuan/research-radar', 'url': 'https://github.com/yizhuan/research-radar/blob/c8db0e1e806fb756035ebe63fb0127ceab6d7561/math/daily/arxiv-trending-math-daily-2026-12-30.signals.json'}]
+2026-12-30T06:25:20+00:00 rc 0 gh search code "minimal prime graph" repo:blakestone-x/math --limit 100 --json repository,path,url --jq [.[]|{repo:.repository.nameWithOwner,path,url}] bytes 3 sha256 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570
+2026-12-30T06:25:20+00:00 CLI results "minimal prime graph" repo:blakestone-x/math []
+2026-12-30T06:25:40+00:00 rc 0 gh search code "prime graph complements" repo:isitsolved/journal repo:isitsolved/lean-receipts --limit 100 --json repository,path,url --jq [.[]|{repo:.repository.nameWithOwner,path,url}] bytes 3 sha256 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570
+2026-12-30T06:25:40+00:00 CLI results "prime graph complements" repo:isitsolved/journal repo:isitsolved/lean-receipts []
+2026-12-30T06:25:59+00:00 rc 0 gh search code "MPGC" "saturation" "Keller" --limit 100 --json repository,path,url --jq [.[]|{repo:.repository.nameWithOwner,path,url}] bytes 3 sha256 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570
+2026-12-30T06:25:59+00:00 CLI results "MPGC" "saturation" "Keller" []
+2026-12-30T06:26:19+00:00 rc 0 gh search code "degree3.tex" "MPGC" --limit 100 --json repository,path,url --jq [.[]|{repo:.repository.nameWithOwner,path,url}] bytes 3 sha256 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570
+2026-12-30T06:26:19+00:00 CLI results "degree3.tex" "MPGC" []

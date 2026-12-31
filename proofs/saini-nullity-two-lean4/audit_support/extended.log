@@ -1,0 +1,15 @@
+2026-12-30T06:56:50+00:00 oeis-id.json 0 4
+id b'null'
+2026-12-30T06:56:52+00:00 oeis-title.json 0 4
+title b'null'
+2026-12-30T06:56:53+00:00 oeis-author.json 0 4
+author b'null'
+2026-12-30T06:56:54+00:00 oa-cite-check.json 56 0 curl: (56) The requested URL returned error: 429
+
+2026-12-30T06:56:55+00:00 oa-actual-work.json 0 12526
+2026-12-30T06:56:55+00:00 sem-scholar.json 56 0 curl: (56) The requested URL returned error: 429
+
+2026-12-30T06:56:56+00:00 arxiv-id.xml 0 1823
+2026-12-30T06:56:57+00:00 repos-author.json 0 3
+2026-12-30T06:57:10+00:00 search-blake.json 0 3
+2026-12-30T06:57:30+00:00 search-iis.json 0 3

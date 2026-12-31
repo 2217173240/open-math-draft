@@ -1,0 +1,7 @@
+'Keller84.family_critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Keller84.family_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Keller84.infinite_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Keller84.certificate_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Keller84.which_graphs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Keller84.finite_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Keller84.small_host' depends on axioms: [propext, Classical.choice, Quot.sound]

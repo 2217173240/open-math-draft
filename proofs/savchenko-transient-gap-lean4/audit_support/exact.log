@@ -1,0 +1,27 @@
+coupled L 2/5 n 1 lambda in 16383/327680 1/20 tail 52/27
+coupled L 2/5 n 4 lambda in 41743/327680 2609/20480 tail 397/432
+coupled L 2/5 n 12 lambda in 36943/163840 73887/327680 tail 706508016536810503/1952824133733580800
+one-way L 7/3 n 1 lambda in 30583/131072 22939/98304 tail 31/24
+one-way L 7/3 n 4 lambda in 90195/131072 1057/1536 tail 59888/128625
+one-way L 7/3 n 12 lambda in 505547/393216 84259/65536 tail 9414198696047556493381/58726604267100000000000
+periodic L 5/2 n 1 lambda in 0 5/262144 tail 67/23
+periodic L 5/2 n 4 lambda in 62685/65536 250745/262144 tail 3701/1610
+periodic L 5/2 n 12 lambda in 95405/65536 381625/262144 tail 15218039/11833500
+small mass L 1/19 n 1 lambda in 117/1245184 235/2490368 tail 2329356/193714877
+small mass L 1/19 n 4 lambda in 12799/2490368 25/4864 tail 23817169526603359444723/7860266916545396817408000
+small mass L 1/19 n 12 lambda in 12701/622592 50805/2490368 tail 22942976214082420213035734822791048304375152676463995234449500249619/22717949517764197780415222391288371091009969957724467127910400000000000
+48 exact all-order checks, each with 17 dyadic bisections and an upper endpoint test
+renewal 4 transient gap*n in (1,2] critical gap*n <= 1
+renewal 8 transient gap*n in (2,3] critical gap*n <= 1
+renewal 16 transient gap*n in (2,3] critical gap*n <= 1
+renewal 32 transient gap*n in (3,4] critical gap*n <= 1
+renewal 64 transient gap*n in (4,5] critical gap*n <= 1
+renewal 128 transient gap*n in (4,5] critical gap*n <= 1
+renewal 256 transient gap*n in (5,6] critical gap*n <= 1
+renewal 512 transient gap*n in (5,6] critical gap*n <= 1
+renewal 1024 transient gap*n in (6,7] critical gap*n <= 1
+renewal 2048 transient gap*n in (6,7] critical gap*n <= 1
+renewal 4096 transient gap*n in (7,8] critical gap*n <= 1
+n=4096: G(n)*exp(4)<55 G(n)<1, certified by rationals
+controls: unattained diagonal sup, inverse(0), infinite M^2 entry, left endpoint
+PASS

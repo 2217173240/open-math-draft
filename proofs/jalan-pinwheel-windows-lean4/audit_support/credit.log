@@ -1,0 +1,18 @@
+2026-12-30T07:04:57.855986+00:00
+Original 18 inputs matched using the preserved pre-credit paper.
+Current manifest verified, including the unchanged Lean proof and verifier.
+paper/article.in changed lines [110, 464]
+paper/windows.tex changed lines [110, 545]
+priority/SEARCH.md joint authorship verified
+ENDSTATE_DELIVERY.md joint authorship verified
+Payload identical. Decoded JSON sha256 fa329d4b9d35b407041b57da659e82e078d083c59a190fe795e685f84baa2011
+unchanged short.log
+unchanged boxes.log
+unchanged boxes.py
+unchanged short.py
+unchanged embed.py
+unchanged build.sh
+windows.log no diagnostics 0acd88d919dd744bbcaed39a446879ca9f7c2ab0570b3bef0cd44c46346d23a0
+tectonic.log no diagnostics 58ac5560f194df46de514729ae988261e1e78e3fdea579694fc971e69c54c4f2
+Only rendered pages 2 and 9 changed, both contain the joint credit. DOI correct.
+PASS

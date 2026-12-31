@@ -1,0 +1,107 @@
+'SavchenkoPower.normalizer_eq_zeta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SavchenkoPower.normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SavchenkoPower.full_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SavchenkoPower.ratio_as_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SavchenkoPower.root_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SavchenkoPower.theta_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SavchenkoPower.ratio_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SavchenkoPower.kernel_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SavchenkoPower.kernel_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SavchenkoPower.root_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SavchenkoPower.corrected_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SavchenkoPower.strict_limsup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SavchenkoPower.not_proposed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SavchenkoPower.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SavchenkoPower.referee_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+@normalizer_eq_zeta : ∀ {d : ℝ}, 0 < d → ↑(normalizer d) = riemannZeta ↑(1 + d)
+@normalization : ∀ {d : ℝ},
+  0 < d → coeff d 0 = 0 ∧ (∀ (k : ℕ), 0 < k → 0 < coeff d k) ∧ HasSum (fun i => coeff d (i + 1)) 1
+@root_spec : ∀ {d : ℝ} {n : ℕ},
+  0 < d →
+    0 < n → 1 < root d n ∧ sectionValue d n (root d n) = 1 ∧ ∀ (z : ℝ), 0 < z → sectionValue d n z = 1 → z = root d n
+@theta_spec : ∀ {d : ℝ} {n : ℕ},
+  0 < d →
+    0 < n →
+      0 < theta d n ∧
+        sectionValue d n (1 + theta d n) = 1 ∧ ∀ (t : ℝ), 0 ≤ t → sectionValue d n (1 + t) = 1 → t = theta d n
+@root_limit : ∀ {d : ℝ}, 0 < d → d < 1 → Tendsto (root d) atTop (𝓝 1)
+@ratio_limit : ∀ {d : ℝ}, 0 < d → d < 1 → Tendsto (fun n => ↑n * ratio d n) atTop (𝓝 (proposed d))
+@kernel_root : ∀ {d : ℝ}, 0 < d → d < 1 → ∃! u, 0 < u ∧ kernel d u = 1 / d
+@kernel_integral : ∀ {d : ℝ},
+  d < 1 → ∀ {u : ℝ}, 0 ≤ u → kernel d u = ∫ (x : ℝ) in 0..1, x ^ (-1 - d) * (Real.exp (u * x) - 1)
+@corrected_limit : ∀ {d : ℝ},
+  0 < d →
+    d < 1 →
+      ∃ u,
+        0 < u ∧
+          u < proposed d ∧
+            ∫ (x : ℝ) in 0..1, x ^ (-1 - d) * (Real.exp (u * x) - 1) = 1 / d ∧
+              (∀ (v : ℝ), 0 < v → ∫ (x : ℝ) in 0..1, x ^ (-1 - d) * (Real.exp (v * x) - 1) = 1 / d → v = u) ∧
+                Tendsto (fun n => ↑n * theta d n) atTop (𝓝 u)
+@strict_limsup : ∀ {d : ℝ}, 0 < d → d < 1 → limsup (fun n => ↑n * theta d n) atTop < (1 - d) / d
+@not_proposed : ∀ {d : ℝ}, 0 < d → d < 1 → ¬Tendsto (fun n => ↑n * theta d n) atTop (𝓝 ((1 - d) / d))
+@disproof : ∀ {d : ℝ},
+  0 < d → d < 1 → ¬∃ L, Tendsto (fun n => ↑n * theta d n) atTop (𝓝 L) ∧ Tendsto (fun n => ↑n * ratio d n) atTop (𝓝 L)
+@referee_bridge : ∀ {d : ℝ},
+  0 < d →
+    d < 1 →
+      ∀ (a : ℕ → ℝ),
+        (∀ (n : ℕ),
+            0 < n →
+              0 < a n ∧ ∑ i ∈ range n, (↑(i + 1) ^ (-1 - d) / ∑' (k : ℕ), ↑(k + 1) ^ (-1 - d)) * a n ^ (i + 1) = 1) →
+          Tendsto a atTop (𝓝 1) ∧
+            Tendsto (fun n => ↑n * ((1 - ∑ i ∈ range n, coeff d (i + 1)) / ∑ i ∈ range n, ↑(i + 1) * coeff d (i + 1)))
+                atTop (𝓝 ((1 - d) / d)) ∧
+              ∃ u,
+                0 < u ∧
+                  u < (1 - d) / d ∧
+                    ∫ (x : ℝ) in 0..1, x ^ (-1 - d) * (Real.exp (u * x) - 1) = 1 / d ∧
+                      Tendsto (fun n => ↑n * (a n - 1)) atTop (𝓝 u)
+'SavchenkoPower.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SavchenkoPower.normalizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SavchenkoPower.coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SavchenkoPower.sectionValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SavchenkoPower.root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SavchenkoPower.theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SavchenkoPower.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SavchenkoPower.proposed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.weight_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.weight_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.shift_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.normalizer_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.split_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.tail_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.section_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.root_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.scaled_tail_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.scaled_tail_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.powerSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.powerSum_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.powerSum_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.moment_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.moment_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.moment_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.moment_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.scaled_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.ep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.exp_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SavchenkoPower.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.ep_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.factor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.term_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.kernel_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.kernel_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.kernel_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.kernel_gt_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.rise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.rise_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.rise_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.scaledLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.rise_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.rise_at_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.log_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.root_limit_of_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.SavchenkoPower.theta_limit_of_log' depends on axioms: [propext, Classical.choice, Quot.sound]

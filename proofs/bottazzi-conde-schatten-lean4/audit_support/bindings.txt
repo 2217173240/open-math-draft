@@ -1,0 +1,50 @@
+-- Append to the byte-identical audited source to typecheck these 15 propositions.
+namespace Independent
+open Matrix SymmetricModulus
+open scoped MatrixOrder ComplexOrder Matrix.Norms.L2Operator
+variable {n : ℕ}
+private abbrev M (n : ℕ) := Matrix (Fin n) (Fin n) ℂ
+private def abs0 (A : M n) := CFC.sqrt (Aᴴ * A)
+private def P (p : ℝ) (A : M n) :=
+  ((1/2 : ℝ) • (abs0 A ^ p + abs0 Aᴴ ^ p)) ^ (1/p : ℝ)
+private def T (p : ℝ) (A : M n) := (abs0 (P p A)).trace.re
+private def V (p q : ℝ) (A : M n) := (abs0 (P p A) ^ q).trace.re ^ (1/q : ℝ)
+private def O (p : ℝ) (A : M n) := ‖Matrix.toEuclideanCLM (𝕜 := ℂ) (n := Fin n) (P p A)‖
+private def sub (f : M n → ℝ) := ∀ A B : M n, f (A+B) ≤ f A + f B
+private def set0 (n : ℕ) (p : ℝ) : Set (WithTop ℝ) :=
+  {e | (∃ q : ℝ, 1 ≤ q ∧ e = (q : WithTop ℝ) ∧ sub (n := n) (V p q)) ∨
+       (e = ⊤ ∧ sub (n := n) (O p))}
+private def A (z : ℝ) : M 3 := !![0,1,0;0,0,1024;1,(z : ℂ),0]
+private def f : M 3 → ℝ := T (3/2)
+private lemma fixed (z : ℝ) : A z = X 0 z 1024 := by
+  simp [A,X]
+example (z : ℝ) (hz : z = 15/4 ∨ z = -15/4) : f (A z) + 193/2550 < f (A 0) := by
+  rw [fixed, fixed]
+  exact endpoint_gap z hz
+example : f (A (15/4)) + f (A (-15/4)) + 3/20 < f (A (15/4) + A (-15/4)) := by
+  simp only [fixed]
+  exact exact_violation
+example : ¬ sub f := trace_not_admissible
+example : ¬ ∀ m : ℕ, 2 ≤ m → ∀ p : ℝ, 1 < p → p < 2 → sub (n := m) (T p) :=
+  not_universally_admissible
+example {p q : ℝ} (hn : 3 ≤ n) (hp : 0 < p) (h : p < 2) (hq : 0 < q)
+    (hsub : sub (n := n) (V p q)) : q = p := necessary hn hp h hq hsub
+example {p : ℝ} (hn : 3 ≤ n) (hp : 1 < p) (h : p < 2) :
+    ¬ sub (n := n) (T p) := trace_failure hn hp h
+example {p : ℝ} (hn : 3 ≤ n) (hp : 0 < p) (h : p < 2) :
+    ¬ sub (n := n) (O p) := operator_failure hn hp h
+example {p : ℝ} (hp : 1 ≤ p) : sub (n := n) (V p p) := self_admissible hp
+example {p q : ℝ} (hn : 3 ≤ n) (hp : 1 ≤ p) (h : p < 2) (hq : 1 ≤ q) :
+    sub (n := n) (V p q) ↔ q = p := finite_classification hn hp h hq
+example {p q : ℝ} (hn : 3 ≤ n) (hp : 1 ≤ p) (h : p ≠ 2) (hq : 1 ≤ q) :
+    sub (n := n) (V p q) ↔ q = p := classification hn hp h hq
+example {p : ℝ} (hn : 3 ≤ n) (hp : 1 ≤ p) (h : p ≠ 2) :
+    ¬ sub (n := n) (O p) := classification_infty hn hp h
+example (Y : M n) : ((abs0 Y).trace.re : ℂ) = (abs0 Y).trace := traceNorm_coe Y
+example {p : ℝ} (hn : 3 ≤ n) (hp : 1 ≤ p) (h : p ≠ 2) :
+    set0 n p = {(p : WithTop ℝ)} := Q_eq_singleton hn hp h
+example {p : ℝ} (hn : 3 ≤ n) (hp : 1 ≤ p) (h : p ≠ 2) :
+    (set0 n p).OrdConnected := Q_interval hn hp h
+example : ¬ ∃ p : ℝ, 1 < p ∧ p < 2 ∧ ∃ q ∈ set0 3 p, ∃ r ∈ set0 3 p, q < r :=
+  no_nondegenerate_Q_three
+end Independent

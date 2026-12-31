@@ -1,0 +1,10 @@
+Public theorems ['admissible_pairs', 'built_seed', 'counterexample', 'counts', 'disproof', 'example_mpgc', 'far_pairs', 'minimum_three', 'no_construction', 'no_generation', 'no_pair', 'obstructed', 'prescribed_disproof', 'self_seed', 'without_criticality']
+SHA-256 manifest matches. PDF 81db3d93a852faef0f26505c60c66b8639413dd61f7a4665a66c47cd879c8b41
+Public dependencies 15 full allowed set except ['far_pairs']
+TeX, Tectonic, Lean diagnostics clear
+Lean and graph output match original
+SHA-256 manifest matches. PDF 0aeb863538f899955c866db71947d3425957cc4b3b9e31fa89e37c49cd8133db
+Public dependencies 15 full allowed set except ['far_pairs']
+TeX, Tectonic, Lean diagnostics clear
+Lean and graph output match original
+The four Poppler renders match pixel for pixel at -scale-to 1230

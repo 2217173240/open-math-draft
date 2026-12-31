@@ -1,0 +1,22 @@
+2026-12-30T05:54:00+00:00 repos0.json 0 3 gh search repos 2612.17583 --limit 100 --json fullName,description,url,pushedAt
+2026-12-30T05:54:04+00:00 open-math-agentspr0.json 0 3 gh pr list -R lefttosolve2/open-math-agents --state all --search 2612.17583 --json number,title,url,state,updatedAt --limit 100
+2026-12-30T05:54:07+00:00 trureturingissue0.json 0 3 gh issue list -R the-omega-institute/trureturing --state all --search 2612.17583 --json number,title,url,state,updatedAt --limit 100
+2026-12-30T05:54:11+00:00 trureturingpr0.json 0 3 gh pr list -R the-omega-institute/trureturing --state all --search 2612.17583 --json number,title,url,state,updatedAt --limit 100
+2026-12-30T05:54:15+00:00 repos1.json 0 3 gh search repos '"Savchenko" "finite sections"' --limit 100 --json fullName,description,url,pushedAt
+2026-12-30T05:54:19+00:00 open-math-agentspr1.json 0 3 gh pr list -R lefttosolve2/open-math-agents --state all --search '"Savchenko" "finite sections"' --json number,title,url,state,updatedAt --limit 100
+2026-12-30T05:54:23+00:00 trureturingissue1.json 0 217 gh issue list -R the-omega-institute/trureturing --state all --search '"Savchenko" "finite sections"' --json number,title,url,state,updatedAt --limit 100
+2026-12-30T05:54:27+00:00 trureturingpr1.json 0 236 gh pr list -R the-omega-institute/trureturing --state all --search '"Savchenko" "finite sections"' --json number,title,url,state,updatedAt --limit 100
+2026-12-30T05:54:31+00:00 repos2.json 0 3 gh search repos '"power series" "truncation roots"' --limit 100 --json fullName,description,url,pushedAt
+2026-12-30T05:54:35+00:00 open-math-agentspr2.json 0 3 gh pr list -R lefttosolve2/open-math-agents --state all --search '"power series" "truncation roots"' --json number,title,url,state,updatedAt --limit 100
+2026-12-30T05:54:40+00:00 trureturingissue2.json 0 3 gh issue list -R the-omega-institute/trureturing --state all --search '"power series" "truncation roots"' --json number,title,url,state,updatedAt --limit 100
+2026-12-30T05:54:44+00:00 trureturingpr2.json 0 3 gh pr list -R the-omega-institute/trureturing --state all --search '"power series" "truncation roots"' --json number,title,url,state,updatedAt --limit 100
+2026-12-30T05:54:48+00:00 repos3.json 0 3 gh search repos '"Savchenko" "power law"' --limit 100 --json fullName,description,url,pushedAt
+2026-12-30T05:54:52+00:00 open-math-agentspr3.json 0 3 gh pr list -R lefttosolve2/open-math-agents --state all --search '"Savchenko" "power law"' --json number,title,url,state,updatedAt --limit 100
+2026-12-30T05:54:56+00:00 trureturingissue3.json 0 3 gh issue list -R the-omega-institute/trureturing --state all --search '"Savchenko" "power law"' --json number,title,url,state,updatedAt --limit 100
+2026-12-30T05:55:00+00:00 trureturingpr3.json 0 3 gh pr list -R the-omega-institute/trureturing --state all --search '"Savchenko" "power law"' --json number,title,url,state,updatedAt --limit 100
+2026-12-30T05:55:04+00:00 repos4.json 0 3 gh search repos '"S. V. Savchenko" "Landau" in:readme' --limit 100 --json fullName,description,url,pushedAt
+2026-12-30T05:55:07+00:00 repos5.json 0 3 gh search repos SavchenkoWeightedSummability --limit 100 --json fullName,description,url,pushedAt
+2026-12-30T05:55:11+00:00 repos6.json 0 3 gh search repos '"Darling-Mandelbrot"' --limit 100 --json fullName,description,url,pushedAt
+2026-12-30T05:55:15+00:00 TT44801.json 0 3590 gh issue view 44801 -R the-omega-institute/trureturing --json number,title,body,state,comments,updatedAt,url
+2026-12-30T05:55:16+00:00 TT44830.json 0 6719 gh pr view 44830 -R the-omega-institute/trureturing --json number,title,body,state,comments,updatedAt,url,files,mergedAt
+2026-12-30T05:55:17+00:00 ANprs.json 0 19224 gh pr list -R anaxia-research/ten-conjectures-combinatorics --state all --limit 100 --json number,title,body,state,createdAt,mergedAt,updatedAt,url,headRefOid,comments,files

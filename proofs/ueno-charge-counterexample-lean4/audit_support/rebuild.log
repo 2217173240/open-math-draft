@@ -1,0 +1,11 @@
+32 representatives. Checked every printed move by edge-scan union-find and compared all 6720 labelled moves.
+Self-contained paper agrees with certificate.
+TeX-only replay confirms 129 triangles, 32 complete orbit rows, 6720 directed labelled moves and slack -576.
+note: Running TeX ...
+note: Rerunning TeX because "charge.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `charge.pdf` (60.1806640625 KiB)
+note: Writing `charge.log` (18.271484375 KiB)
+note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)
+Pages:           4
+No compiler warnings or bad boxes.

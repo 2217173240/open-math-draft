@@ -1,0 +1,14 @@
+../../ref/audits/wave9d/src/2612.46338/degree3.tex: OK
+../../ref/audits/wave9d/src/2612.46338/paper.pdf: OK
+../../ref/audits/wave9d/src/2612.46338/source.tgz: OK
+Solution_Full.lean: OK
+verify.sh: OK
+finite.py: OK
+check_paper.py: OK
+lean.log: OK
+verify.log: OK
+paper/build.sh: OK
+paper/certificates.tex: OK
+paper/certificates.pdf: OK
+paper/certificates.log: OK
+paper/tectonic.log: OK

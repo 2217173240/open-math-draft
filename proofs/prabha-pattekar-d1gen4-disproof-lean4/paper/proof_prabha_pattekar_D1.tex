@@ -1,0 +1,136 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.04in,headheight=14pt,headsep=16pt,footskip=28pt]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\definecolor{ink}{HTML}{183951}
+\definecolor{teal}{HTML}{006961}
+\hypersetup{pdftitle={A counterexample to the unrestricted four-block directional inequality},
+  pdfsubject={The Fischer inner product and the D1gen(4) question of Prabha and Pattekar}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\setlength{\abovedisplayshortskip}{4pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\pagestyle{empty}
+\raggedbottom
+\newcommand{\per}{\operatorname{per}}
+\newcommand{\Gram}{\operatorname{Gram}}
+\newcommand{\dg}{\mathrm{D1}^{\mathrm{gen}}(4)}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\head}[1]{\par\vspace{5pt}{\large\bfseries\color{ink}#1}\par}
+\newcommand{\running}[1]{%
+  {\small\sffamily\color{teal}\textbf{PERMANENTS}\hfill #1}\par
+  \vspace{4pt}{\color{teal}\hrule height .65pt}\vspace{8pt}}
+\begin{document}
+\running{Fischer inner products \enspace / \enspace 1 of 2}
+{\LARGE\bfseries\color{ink}A counterexample to the unrestricted\\[3pt]
+four-block directional inequality\par}
+\vspace{3pt}
+Prabha and Pattekar prove a directional inequality for three quadrics when
+at least one has rank at most two [1, Corollary~6.2]. After Conjecture~5.1
+they ask whether the inequality survives without this restriction.
+\textbf{The answer is no.} We exhibit three integer quadrics of rank
+\(100\,002\) in dimension \(100\,003\) with strictly negative gap.
+
+\head{1.\quad A direction independent of all three forms}
+For complex polynomials write
+\[
+ \langle f,g\rangle=\sum_\alpha \alpha!\,f_\alpha\overline{g_\alpha},
+ \qquad \norm{f}^2=\langle f,f\rangle,\qquad
+ \Gram(f_1,\ldots,f_k)=[\langle f_i,f_j\rangle]_{i,j=1}^k .
+\]
+Equivalently, \(\langle f,g\rangle=\mathbb E[f(Z)\overline{g(Z)}]\) for a
+standard complex Gaussian vector \(Z\), since
+\(\mathbb E[Z^\alpha\overline{Z^\beta}]=\alpha!\,\delta_{\alpha\beta}\).
+For a unit vector \(e\), put \(\ell_e(z)=\sum_i e_i z_i\). The assertion
+\(\dg\) requires \(D\ge0\) for all quadrics \(a,b,c\), where
+\[
+ D=\norm{\ell_e abc}^{2}+\per\Gram(a,b,c)-\per\Gram(\ell_e^2,a,b,c).
+\]
+Use coordinates \(u,x,y,z_1,\ldots,z_r\) and take \(\ell_e=u\).
+For \(a,b,c\) independent of \(u\), multiplication by \(u\) preserves the
+norm, and \(u^2\) has squared norm \(2\) and is orthogonal to all three
+forms. The enlarged Gram matrix is \([2]\oplus G\), where \(G=\Gram(a,b,c)\).
+Thus
+\begin{equation}
+ D=\norm{abc}^{2}-\per G .
+\end{equation}
+\head{2.\quad Cancelling a term of the product}
+Let \(R=\sum_{i=1}^r z_i^2\). For a real parameter \(t\), set
+\[
+ \boxed{\quad a=R-txy,\qquad b=R+tx(x+y),\qquad c=R+ty(x+y).\quad}
+\]
+If \(A=-xy,\ B=x(x+y),\ C=y(x+y)\), then
+\(AB+AC+BC=-xy(x+y)^2+xy(x+y)^2=0\).
+The term linear in \(R\) cancels, giving
+\begin{equation}
+ abc=R^3+tR^2 S-t^3 T,\qquad
+ S=x^2+xy+y^2,\quad T=x^2y^2(x+y)^2.
+\end{equation}
+The three terms have different total degrees in the \(z_i\) and hence are
+orthogonal. The factorial weights multiply on disjoint variables. In
+particular,
+\[
+ \norm{S}^2=2+1+2=5,\qquad
+ \norm{T}^2=4!\,2!+4(3!)^2+2!\,4!=240 .
+\]
+
+\newpage
+\running{Fischer inner products \enspace / \enspace 2 of 2}
+\head{3.\quad Exact norm and permanent}
+Multiplication by \(z_i\) has adjoint \(\partial_{z_i}\), directly by
+the monomial weights. The adjoint of multiplication by \(R\) is therefore
+\(\Delta=\sum_i\partial_{z_i}^2\). Differentiation gives
+\(\Delta R^k=2k(r+2k-2)R^{k-1}\) for \(k\ge1\). Starting with
+\(\norm{1}^2=1\), we obtain
+\[
+ \norm{R}^2=2r,\qquad \norm{R^2}^2=8r(r+2),\qquad
+ \norm{R^3}^2=48r(r+2)(r+4).
+\]
+It follows from (2) that
+\begin{equation}
+ \norm{abc}^2=48r(r+2)(r+4)+40t^2r(r+2)+240t^6.
+\end{equation}
+Write \(J\) for the \(3\times3\) matrix of ones. The weights of
+\(x^2,xy,y^2\) are \(2,1,2\), respectively. They give
+\[
+ G=2rJ+t^2\begin{pmatrix}1&-1&-1\\-1&3&1\\-1&1&3\end{pmatrix}.
+\]
+Expanding its six permanent terms yields
+\begin{equation}
+ \per G=48r^3+40r^2t^2+12rt^4+18t^6.
+\end{equation}
+The \(12rt^4\) term in (4) has no counterpart in (3) because the term
+linear in \(R\) cancelled. By (1),
+\[
+ D=288r^2+384r+80rt^2-12rt^4+222t^6 .
+\]
+For \(t\ne0\), writing \(\lambda=2r/t^2\) gives
+\[
+ \frac{D}{t^6}=222-6\lambda+
+ \frac{20\lambda^2+36\lambda^3}{r}+\frac{48\lambda^3}{r^2}.
+\]
+Thus any fixed \(\lambda>37\) works for sufficiently large \(r\).
+For an integer example, take \(r=100\,000\) and \(t=60\). Equations
+(3) and (4) give
+\[
+ \norm{abc}^2=49\,454\,106\,278\,400\,000,\qquad
+ \per G=49\,456\,391\,808\,000\,000 .
+\]
+\centerline{\color{teal}\(\displaystyle\boxed{\ D=-2\,285\,529\,600\,000<0\ }\)}
+\par\vspace{3pt}
+Each quadratic matrix contains \(I_r\) and a binary block of determinant
+\(-t^2/4\), with zero row and column for \(u\). This proves the stated ranks.
+The example disproves \(\dg\). Its high ranks leave the product-restricted
+directional inequality and Marcus's block-permanent conjecture open.
+
+\vfill
+{\small\textbf{Verification.} The Lean 4 file \texttt{Solution\_Full.lean} proves
+\texttt{PrabhaPattekar.not\_D1gen4} from the coefficient definition above and
+Mathlib's permutation-sum permanent.\par}
+{\small [1] A. Prabha and Y. Pattekar, \emph{A sharp cut inequality and four-block bounds for
+Marcus's block-permanent conjecture with \(2\times2\) blocks},
+\href{https://arxiv.org/abs/2612.27459v1}{arXiv:2612.27459v1} (2026), \S5.\par}
+\end{document}

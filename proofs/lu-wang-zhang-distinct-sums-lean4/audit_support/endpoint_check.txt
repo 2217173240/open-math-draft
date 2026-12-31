@@ -1,0 +1,10 @@
+-- Type ascription only. No new proposition, proof or simplification.
+#print DistinctSums.Ordering
+#print DistinctSums.Conjecture
+#check (DistinctSums.lu_wang_zhang :
+  ∀ e : ℝ, 0 < e → ∃ N : ℕ, ∀ n : ℕ, N ≤ n → ∀ k : ℕ, 1 ≤ k → k < n →
+  ∀ x : Fin k → ZMod n,
+    ((1 : ℝ) / 2 + e) * (n : ℝ) ≤ ((Finset.univ.image x).card : ℝ) →
+  ∀ Y : Finset (ZMod n), Y.card = k →
+  ∃ y : Fin k → ZMod n, Function.Injective y ∧ Finset.univ.image y = Y ∧
+    Function.Injective (fun j => x j + y j))

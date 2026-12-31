@@ -1,0 +1,19 @@
+d9d52fa91f86b40843bf02f37156a7012fa54f08c70676cf0cf2c63f5c9ec8bb 421822 Solution_Full.lean
+6fcfd3cd6973b3d37864da6e47eed051a33a4abe3d49bdcc98f2b700ab1e0c44 48016 distinct_sums.tex
+8a20f0afe6e8b21e97e22df9e7e952b117af259b13d71ab5d95fff16e99d87ca 2201 audit.py
+0731a9fe04b357e0769423de42ce7d986dd8b453ea9b84c77c069c76a65c0b95 2190 assemble.py
+4f60912b9f5a8b688aa3147bd329acdccf3dd777ee39c2177f5a24b4643597b2 500 build.sh
+a27d6d9c126a6a73cd022b9a1e275e05d461c05218051667fa41856dae505fa5 883 verify.sh
+b904babcdbde50c9c4dc163f08fa08d3ba604e4376bee1ad434eef603cc8f834 9333 lean.log
+bf48bb7bae9ffe1ae8abd610c4d6575ec6c0347b3c2789836558d75875c30c38 131038 distinct_sums.pdf
+da75ca9e2c986dff9e069c3ed705fffb801a85b9842ac1614402b4acd0aa8aff 131038 distinct_sums.pdf
+5bec62e8a1807ba7df4557b4ab8c375672771d22e995e4c7395b37ef652c982b 734650 original.pdf
+335318f236dbb2deeb5510642c4a1eb11a561346cb622d8da4bd0e1c5d07aa04 158743 A_dense_Hall-paige_conjecture.tex
+distinct_sums.log clean. Metadata lines excluded: 1
+tectonic.log clean. Metadata lines excluded: 0
+distinct_sums.log clean. Metadata lines excluded: 1
+tectonic.log clean. Metadata lines excluded: 0
+Top-level commands {'import': 28, 'open': 52, 'namespace': 36, 'def': 75, 'variable': 72, 'theorem': 109, 'private': 403, '#print': 109, 'section': 16, 'end': 79, 'noncomputable': 27, 'omit': 112, 'structure': 12, 'include': 2, 'abbrev': 26, 'instance': 1, 'inductive': 1}
+All reports in directive order, with no other output Counter({('Classical.choice', 'Quot.sound', 'propext'): 98, ('Quot.sound', 'propext'): 10, ('propext',): 1})
+Endpoint DistinctSums.lu_wang_zhang 9387
+PASS

@@ -1,0 +1,3 @@
+p,k,N 5 22 528 local group sizes [3072, 24, 1320] total divisible by p 97320960
+p,k,N 7 29 696 local group sizes [384, 24, 24360] total divisible by p 224501760
+p,k,N 11 23 552 local group sizes [384, 24, 12144] total divisible by p 111919104

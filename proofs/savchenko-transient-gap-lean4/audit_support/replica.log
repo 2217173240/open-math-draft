@@ -1,0 +1,14 @@
+{"invalid_counterchecks": 2207, "positive_radius": 1417, "reducible": 1206, "sections": 530, "strict_overcounts": 1408, "supports": 530, "valid_deletions": 1631}
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'Savchenko.transient_iff_reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Savchenko.almost_iff_sup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Savchenko.power_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Savchenko.transient_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+note: Running TeX ...
+note: Rerunning TeX because "main.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `main.log` (9.99609375 KiB)
+note: Writing `main.pdf` (53.5302734375 KiB)
+note: Skipped writing 1 intermediate files (use --keep-intermediates to keep them)
+Pages:           3
+Verified Lean dependencies, walk tests and warning-free paper.

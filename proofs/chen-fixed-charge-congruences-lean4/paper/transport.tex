@@ -1,0 +1,560 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.98in,headheight=15pt,headsep=17pt,footskip=30pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,xcolor,fancyhdr}
+\usepackage[colorlinks=true,urlcolor=teal!58!black,linkcolor=teal!58!black,citecolor=teal!58!black]{hyperref}
+\hypersetup{pdftitle={Transport of mixed weights at tame level for Chen's Conjecture 4.3}}
+\definecolor{ink}{RGB}{31,54,83}
+\definecolor{accent}{RGB}{0,101,100}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textcolor{ink}{Frobenius partitions}}
+\fancyhead[R]{\small\textcolor{ink}{Mixed weights at tame level}}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{2pt}
+\setlength{\abovedisplayskip}{6pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{6pt plus 2pt minus 2pt}
+\newcommand{\sect}[2]{\par\noindent{\Large\bfseries\color{ink}#1\quad #2}\par\medskip}
+\newcommand{\subh}[1]{\par\medskip\noindent{\bfseries\color{accent}#1}\enspace}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\C}{\mathbb C}
+\newcommand{\B}{\mathfrak B}
+\newcommand{\SL}{\mathrm{SL}_2}
+\newcommand{\cp}{c\psi}
+\newcommand{\smat}[4]{\left(\begin{smallmatrix}#1&#2\\#3&#4\end{smallmatrix}\right)}
+\newcommand{\e}{\mathrm e}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\red}{\operatorname{red}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\noindent{\small\bfseries\color{accent} RESEARCH NOTE \hfill 30 DECEMBER 2026}
+\par\vspace{12pt}
+\noindent{\LARGE\bfseries\color{ink}Transport of mixed weights at tame level\\[3pt]
+for Chen's Conjecture 4.3\par}
+\vspace{7pt}
+\noindent\rule{\linewidth}{0.5pt}
+
+\noindent
+We prove the uniqueness of the canonical progression for each
+admissible charge in Chen's eight families. A polynomial in the weight
+variable allows us to test a nonzero residue using holomorphic forms
+at a level prime to the modulus. We isolate a subgroup by multiplying
+the surviving translates. Discriminant twists control the tame
+coordinates, and one rational function field controls the square
+classes. We include the canonical direction for completeness.
+
+\bigskip
+\sect{1}{The statement and the coefficient convention}
+Let \(p\) be prime, \(k\ge1\), and
+\(\beta\in\B_k=(k/2+\Z)\cap[0,k/2]\). Put \(j=k/2-\beta\).
+For \(q=\e(\tau)\), where \(\e(z)=\exp(2\pi\ii z)\) and
+\(\operatorname{Im}\tau>0\), put
+\[
+ F(x,q)=(1+x)\prod_{m\ge1}(1+xq^m)(1+x^{-1}q^m),\qquad
+ C_j=[x^j]F^k=\sum_{n\ge0}c_j(n)q^n .
+\]
+With \(x=\zeta^{-1}\), the coefficient of \(\zeta^\beta\) in
+\(\zeta^{k/2}F^k\) is \(C_j\), so \(c_j(n)=\cp_{k,\beta}(n)\)
+in Chen's convention~\cite{Chen}. All finite calculations below use
+this product. Factors of degree greater than the requested degree
+do not affect the answer.
+
+\begin{theorem}
+Suppose
+\[
+\begin{array}{c|ccc}
+p & 5&7&11\\ \hline
+k\bmod p&1,2&1,4,5&1,5,7.
+\end{array}
+\]
+For each such \(j\) and \(0\le\delta<p\),
+\[
+ \bigl(\forall n\ge0,\ p\mid c_j(pn+\delta)\bigr)
+ \quad\Longleftrightarrow\quad
+ 24k\delta\equiv 12\beta^2-2k^2\pmod p.
+\]
+\end{theorem}
+\noindent
+Indeed \(N=24k\) is prime to \(p\), so the right side specifies exactly
+one residue. In \(Q=q^{1/N}\) the shifted series and their indices are
+\begin{equation}\label{shift}
+ f_j=q^{-k/24+D_j}C_j,\quad D_j=\frac{j(k-j)}{2k},\qquad
+ R_j(n)=-k^2+12j(k-j)+Nn .
+\end{equation}
+The canonical condition is \(R_j(\delta)=0\) in \(\F_p\).
+We first derive the transformation formulas and a level-one order
+test. Section 4 proves sufficiency. Sections 5--9 prove necessity.
+
+\newpage
+\sect{2}{Theta series and a scalar kernel}
+Write \(\eta=q^{1/24}\prod_{m\ge1}(1-q^m)\). We recall briefly the
+product identities used here. From \(F(qx,q)=x^{-1}F(x,q)\), the
+\(x^r\)-coefficient is \(q^{r(r-1)/2}\) times the constant coefficient.
+Selecting \(h\) distinct indices from \(0,1,\ldots\) contributes
+\(q^{h(h-1)/2}/\prod_{a=1}^h(1-q^a)\) by subtracting the staircase.
+For \(h\) positive indices the numerator becomes \(q^{h(h+1)/2}\).
+Thus the constant coefficient is
+\(\sum_{h\ge0}q^{h^2}/\prod_{a=1}^h(1-q^a)^2
+=\prod_{a\ge1}(1-q^a)^{-1}\), by splitting a partition at its largest
+square. This proves the triple product in the required convention.
+
+Let \(L=\{z\in\Z^k:\sum z_i=0\}\), \(\alpha_j=j(e_1-\mathbf1/k)\).
+The expression just obtained gives
+\[
+ f_j=\eta^{-k}\sum_{v\in L+\alpha_j}q^{\|v\|^2/2}.
+\]
+The vectors \(e_i-e_k\), \(1\le i<k\), have Gram determinant \(k\).
+The dual quotient is cyclic of order \(k\) with generator \(\alpha_1\)
+for \(k>1\), since its pairings are integral and its order is \(k\).
+For \(k=1\) the lattice is zero. Extend \(j\) modulo \(k\), so \(f_{-j}=f_j\).
+
+\subh{The two generators.}
+Use \(S=\smat{0}{-1}{1}{0}\), \(T=\smat{1}{1}{0}{1}\), and
+\(h|_w\gamma=(c\tau+d)^{-w}h(\gamma\tau)\), with the principal
+square root for each half-integral generator. The odd theta function
+\[
+ \vartheta(z,\tau)=\sum_{r\in\Z+1/2}\e(r^2\tau/2+r(z+1/2))
+\]
+acquires the factor \(\e(1/8)\) under \(T\).
+Poisson summation of the shifted Gaussian gives
+\[
+ \vartheta(z/\tau,-1/\tau)=-\ii\sqrt{-\ii\tau}\,
+ \e(z^2/(2\tau))\vartheta(z,\tau).
+\]
+The triple product gives \(\vartheta_z(0,\tau)=-2\pi\eta^3\).
+Differentiation gives \(\eta(-1/\tau)=\sqrt{-\ii\tau}\eta(\tau)\),
+with the cube root fixed at \(\tau=\ii\). Also
+\(\eta(\tau+1)=\e(1/24)\eta(\tau)\).
+
+On \(L\) the Fourier transform of \(\exp(-\pi\ii\|x\|^2/\tau)\)
+is \((-\ii\tau)^{(k-1)/2}\exp(\pi\ii\tau\|y\|^2)\).
+Summing over the dual cosets uses
+\(\alpha_j\cdot\alpha_b\equiv-jb/k\bmod1\). Replacing \(b\) by \(-b\)
+if necessary gives, with \(\xi=\e(1/k)\),
+\begin{equation}\label{ST}
+ f_j|_{-1/2}S=\frac{\e(1/8)}{\sqrt{k}}\sum_{b\bmod k}\xi^{jb}f_b,
+ \qquad f_j|_{-1/2}T=\e(-k/24+D_j)f_j .
+\end{equation}
+These are the unfolded transformations of Chen--Zhu~\cite{CZ}. In
+particular every folded row has first entry \(\e(1/8)/\sqrt{k}\),
+a unit at every prime over \(p\). All other entries are integral there.
+
+\newpage
+\sect{3}{Finite orbits and orders after reduction}
+Let \(Ue_j=e_{j+1}\), \(Ve_j=\xi^j e_j\) on \(\C^k\), with subscripts
+modulo \(k\). Define
+\[
+ W(a,b)=(-1)^{a+b}\e(ab/(2k))U^aV^b\qquad(a,b\in\Z).
+\]
+Conjugation by the two matrices in~\eqref{ST} takes \((a,b)\)
+to \((-b,a)\) and \((a,b-a)\), respectively. Indeed the Fourier
+matrix sends \(U,V\) to \(V,U^{-1}\), while the diagonal matrix
+sends them to \(-\e(-1/(2k))UV^{-1},V\).
+Consequently a word representing \(\gamma\) acts on the labels
+by \(\gamma^{-{\rm t}}\). These labels are periodic modulo \(2k\).
+Every word above \(\Gamma(2k)\) commutes with \(U,V\), and hence is
+scalar by the distinct eigenvalues of \(V\) and cyclic action of \(U\).
+The Fourier matrix with its phase has eighth power 1, and the diagonal
+matrix has \(24k\)-th power 1. Taking determinants shows that a scalar
+word has scalar of order dividing \(24k^2\). This proves finiteness
+of the image, including any common sign from changing a lift.
+In particular a product of \(24k^2\) of the \(f_j\)'s is invariant
+in its integral weight on \(\Gamma(N)\).
+
+\subh{Reduction convention.}
+Use a number field containing the finitely many transformation
+constants and roots of unity in use. Fix a prime over \(p\) and
+reduce coefficients in its valuation ring. Extension of this field
+and prime preserves zero and nonzero reductions. All orders below
+are exponents of \(q\), possibly rational. The slash orbit at a
+finite level is indexed with multiplicities by a finite group quotient.
+We call an expansion surviving if it is integral and its reduction
+is nonzero.
+
+\begin{lemma}\label{order}
+Suppose \(H\) has integral weight \(w\), is holomorphic on the
+upper half-plane and meromorphic at the cusps, and has finite slash
+orbit with integral expansions. If \(s>0\) of its indexed expansions
+survive, their reduced orders have sum at most \(ws/12\).
+\end{lemma}
+\begin{proof}
+The elementary symmetric function \(P_s\) of degree \(s\) in all the
+translates has level one and weight \(ws\), by permutation of the
+factors. Its reduction is exactly the product of the survivors.
+Put \(\Delta=\eta^{24}\) and \(j_*=E_4^3/\Delta=q^{-1}+O(1)\).
+Here \(E_4=1+240\sum_{n\ge1}\sigma_3(n)q^n\) is the normalized
+Eisenstein series. The function \(P_s^{12}/\Delta^{ws}\) has
+weight zero with no interior pole. Subtracting multiples of powers
+of \(j_*\) removes its entire principal part and then its constant
+term. The remainder is zero by the maximum principle on the compactified
+level-one fundamental domain. All subtractions are integral because
+the leading coefficients are 1. A nonzero reduced polynomial in
+\(j_*\) has order at most zero. This proves the bound.
+\end{proof}
+
+\subh{The triangular identity.}
+If the translates are holomorphic at the cusps, the pole order of
+\(P_s^{12}/\Delta^{ws}\) is at most \(ws\), so the same argument gives
+\[
+ P_s^{12}=\sum_{a=0}^{ws} c_a\Delta^a(E_4^3)^{ws-a}
+\]
+with integral \(c_a\) at the chosen prime. If the weight is already a
+multiple of 12 one can divide directly by the corresponding power of
+\(\Delta\) and omit the twelfth power.
+
+\newpage
+\sect{4}{The canonical direction from eighteen coefficients}
+First take \(k<p\). Then \(h_j=f_j\eta^p\) has weight \(r=(p-1)/2\),
+with every cusp expansion holomorphic by~\eqref{ST} since its
+lowest possible order is \((p-k)/24>0\). All expansions are integral.
+Write \(\theta=q\,d/dq\), \(E_2=24\theta\eta/\eta\), and set
+\[
+ A=E_{p-1},\qquad
+ \mathcal D_b H=A(\theta H-bE_2H/12)+(b/12)E_{p+1}H .
+\]
+For clarity, the normalized even Eisenstein series of weight \(m\ge4\)
+is the lattice sum \(\sum_{(c,d)\ne0}(c\tau+d)^{-m}/(2\zeta(m))\).
+Changing the summation basis proves modularity. Summing first over
+\(d\), or differentiating the cotangent expansion \(m-1\) times,
+gives \(E_m=1-(2m/B_m)\sum_{n\ge1}\sigma_{m-1}(n)q^n\).
+For \(m=4,6,8,10,12\) the multipliers are
+\(240,-504,480,-264,65520/691\).
+Thus \(A\equiv1\) and \(E_{p+1}\equiv E_2\), by \(d^p\equiv d\).
+
+The operator \(\mathcal D_b\) intertwines slashes of weights \(b\)
+and \(b+p+1\). For the expression in parentheses this follows by
+writing \(\eta^{2b}\theta(H/\eta^{2b})\) and using the chain rule.
+It reduces to \(\theta\) at every cusp, since \(p\nmid N\).
+With weights adjusted at each iteration, the form
+\[
+ H=A^{p+1}h_j-\mathcal D^{\,p-1}h_j
+ \qquad\text{has weight }w=p^2-1+(p-1)/2<12p.
+\]
+Its reductions retain precisely the exponents of \(h_j\) equal to
+zero modulo \(p\). At any cusp they are linear combinations of the
+corresponding projections of all \(h_i\). Modulo \(p\), the factor
+\(\eta^p\) is \(q^{p/24}\) times a unit in \(q^p\).
+
+\begin{center}
+\begin{tabular}{rrll}
+\toprule
+\(p\)&\(k\)&canonical \(\delta_i\) in order of \(i\)&\(c_i(\delta_i)/p\)\\
+\midrule
+5&1&4&1\\
+5&2&3, 4&4, 10\\
+7&1&5&1\\
+7&4&6, 3, 2&780, 56, 20\\
+7&5&4, 5, 2&350, 1740, 55\\
+11&1&6&1\\
+11&5&8, 1, 3&14175, 5, 135\\
+11&7&9, 7, 2, 5&713685, 129962, 189, 19845\\
+\bottomrule
+\end{tabular}
+\end{center}
+\noindent
+These are direct product coefficients through degree 9. Thus every
+surviving order is at least \(p+(p-k)/24>w/12\), contradicting
+Lemma~\ref{order}. All projections vanish, proving sufficiency for
+these bases. For arbitrary \(k\), the identities
+\([x^z]F^k=[x^{k-z}]F^k\) and
+\([x^z]F^k=q^{-z}[x^{-z}]F^k\)
+extend the condition to every signed charge, by reflection and descent
+in degree. Both preserve \(R_z(n)\) with the corresponding degree shift.
+Now \(F^{k+p}\equiv F^k F(x^p,q^p)\), and the discriminant modulo
+\(p\) is unchanged by both added indices and the change in \(k\).
+This proves the assertion for every \(k\) in the list.
+
+\newpage
+\sect{5}{A weight variable and its support}
+Use the image \(G\) of \(\SL(\Z)\) modulo \(N\). For each nonnegative even
+weight \(w\), let \(F_{w,g}\) be a family of holomorphic modular forms
+on \(\Gamma(N)\) such that \(F_{w,g}|_w\gamma=F_{w,g\gamma}\).
+Suppose all width-\(N\) expansions are integral at the chosen prime.
+Write bars for reductions and regard \(\F_p\) as a subfield of the
+residue field. Take a polynomial \(P_g(t)=\sum_w F_{w,g} t^w\)
+with finitely many weights. Products use ordinary multiplication of
+forms, so these families are closed under sums and products.
+\begin{lemma}\label{transport}
+For \(p=5,7,11\) and \(p\nmid N\), if \(\overline P_1(1)=0\) then
+\(\overline P_g(u)=0\) for every \(g\in G\), \(u\in\F_p^\times\).
+\end{lemma}
+
+\subh{Isolate a subgroup by a product.}
+Put \(B=G\times\F_p^\times\) and
+\(Y=\{(s,v)\in B:\overline P_s(v)\ne0\}\).
+Here nonvanishing refers to the whole Fourier series.
+For an integer representative \([v]\), define
+\[
+ X_g(t)=\prod_{(s,v)\in Y} P_{sg}([v]t),\qquad
+ K=\{b\in B:Yb=Y\}.
+\]
+The families defining \(X\) have the same transformation properties.
+In the power series domain, \(\overline X_g(u)\ne0\) holds exactly
+when \(Y(g,u)\subseteq Y\), hence exactly when \((g,u)\in K\)
+by finiteness. This includes \(Y=\varnothing\).
+In particular \(\overline X_1(1)\ne0\).
+Right translation by \(T^n\) multiplies the coefficient of \(Q^m\)
+by \(\e(nm/N)\), independent of weight. This is a unit, so
+\((T^n,1)\in K\) for every integer \(n\).
+
+\subh{Keep one weight class.}
+For \(a=0,\ldots,p-2\), the sum
+\(-\sum_u u^a\overline X_g(u)\) is exactly the sum of the terms
+of weights \(w\) with \(p-1\mid w+a\). Indeed the sum of \(u^r\)
+over the multiplicative group equals \(-1\) when \(p-1\mid r\),
+and zero otherwise. At \(g=1\) some class survives, since all these
+classes add to \(\overline X_1(1)\). Fix this \(a\), and choose
+\(W\equiv-a\bmod p-1\) at least every occurring weight. Multiply
+each retained coefficient of weight \(w\) by
+\(E_{p-1}^{(W-w)/(p-1)}\) and add. We obtain a weight \(W\)
+family \(H_g\) such that
+\[
+ \overline H_1\ne0,\qquad
+ \overline H_g\ne0\quad\Longrightarrow\quad
+ \exists u\in\F_p^\times,\ (g,u)\in K .
+\]
+Only powers with nonnegative integer exponents were used.
+
+\subh{Why the tame condition matters.}
+At level \(5\), take \(P(t)=5^{12}\Delta(5\tau)t^{12}\).
+The identity expansion vanishes modulo \(5\). At \(S\) the coefficient
+of \(t^{12}\) becomes \(\Delta(\tau/5)\), with leading coefficient one,
+by the formula of Section 6. All cusp expansions are integral.
+This gives a counterexample to Lemma~\ref{transport} if \(p\mid N\)
+is allowed. In the proof below, every \(\ell\mid N\) must be a unit in
+the residue field.
+
+\newpage
+\sect{6}{Recovering the tame action}
+Fix a prime \(\ell\mid N\). Put \(D_\ell=\ell^{12}\Delta(\ell\tau)\).
+For \(\gamma=\smat{a}{b}{c}{d}\) we have
+\[
+ D_\ell|_{12}\gamma=
+ \begin{cases}
+    D_\ell,&\ell\mid c,\\
+    \Delta((\tau+t)/\ell),&\ell\nmid c,\quad ct\equiv d\bmod\ell .
+ \end{cases}
+\]
+In the first case apply the transformation of \(\Delta\) at
+\(\ell\tau\) with matrix \(\smat{a}{\ell b}{c/\ell}{d}\).
+In the second use the argument \((\tau+t)/\ell\) and matrix
+\(\smat{\ell a}{b-at}{c}{(d-ct)/\ell}\).
+Each matrix has determinant one. Their denominators are
+\(c\tau+d\) and \((c\tau+d)/\ell\), respectively.
+Thus the family is well defined on \(G\). In the second case the term
+of index \(n\) in \(\Delta\) acquires a phase \(\e(nt/\ell)\)
+and index \(Nn/\ell\) in \(Q\).
+All expansions are integral. In the first case the reduced order in
+\(Q\) is exactly \(N\ell\) since \(p\nmid\ell\).
+
+Suppose \(c_g\equiv0\bmod\ell\) whenever \((g,u)\in K\).
+Then every surviving expansion in the family
+\(H_g(D_\ell|_{12}g)^{W+1}\) has reduced order in \(q\)
+at least \(2(W+1)\). The identity expansion survives.
+Since \(2(W+1)>(W+12(W+1))/12\), Lemma~\ref{order} gives a
+contradiction. Hence at each \(\ell\) some member of \(K\) has
+\(c_g\) a unit modulo \(\ell\).
+
+\subh{Separate one prime power.}
+Write \(R=\Z/\ell^e\Z\), where \(\ell^e\Vert N\). By the Chinese
+remainder theorem we have in \(K\) all upper translations on this
+factor with every other coordinate trivial. Choose \(g\) as above.
+Multiplication on the left and right by these translations turns
+its indicated factor into \(\smat{0}{-c_g^{-1}}{c_g}{0}\).
+Conjugating the isolated upper translations by this element gives
+all isolated lower translations since the parameter is multiplied
+by \(-c_g^2\). The other coordinates cancel, including the orientation.
+
+These elementary matrices generate \(\SL(R)\).
+Indeed, writing them as \(U(x),L(x)\), the matrix
+\(L(c)U(-c^{-1})L(c)\) is the indicated signed interchange.
+A primitive first column has at least one unit entry over the local
+ring. A signed interchange if needed puts the unit at the bottom,
+then two upper operations give this same anti-diagonal form.
+Combining the isolated factors now gives \(G\times\{1\}\subseteq K\).
+
+\newpage
+\sect{7}{Weight scaling at level one}
+Consider \(Y_*(t)=\prod_{g\in G}X_g(t)\).
+Its coefficient of every weight is holomorphic at level one, since
+the action permutes the factors. Moreover \(\overline Y_*(1)\ne0\).
+We show \(\overline Y_*(u)\ne0\) for every unit \(u\).
+
+Let \(A_4,A_6\) denote the reduced level-one Eisenstein series.
+The following identities hold in the residue power series ring.
+\[
+\begin{array}{c|c|c|c}
+p&\text{relation}&B&[q]B\\ \hline
+5&A_4=1&A_6&-504\\
+7&A_6=1&A_4&240\\
+11&A_4 A_6=1&A_4&240
+\end{array}
+\]
+Indeed \(E_{10}=E_4E_6\), by subtracting the two constant terms
+and applying the weight-ten order bound, and \(E_{p-1}\equiv1\).
+Each listed first coefficient survives. A nonconstant power series
+over a field is transcendental over the field. In a polynomial
+relation of smallest degree the constant term of the series must
+be a root, so we could cancel the corresponding linear factor.
+
+At any \(u\in\F_p^\times\) substitution of \(u^{\operatorname{wt}(B)}B\)
+for \(B\) is an automorphism of the rational function field in \(B\).
+It sends \(A_4,A_6\) to \(u^4A_4,u^6A_6\) respectively, by the table
+and \(u^{p-1}=1\). Since \(1728\Delta=E_4^3-E_6^2\)
+by the weight-twelve order bound, it scales \(\overline\Delta\) by
+\(u^{12}\). If \(f\) has even weight \(w\) and integral expansion,
+multiply by \(E_4^{2w}E_6^{w/2}\) to reach weight \(12w\).
+The triangular identity in Section 3 supplies an integral polynomial
+in \(\Delta,E_4^3\) for this product. The extra factor has
+constant term one. Canceling it shows that \(\bar f\) lies in the
+same rational function field and is scaled by \(u^w\).
+
+Apply this substitution to \(\overline Y_*(1)\). We obtain
+\(\overline Y_*(u)\ne0\). Every \(\overline X_g(u)\) therefore
+survives, so \(K=G\times\F_p^\times\). Its invariant set
+\(Y\) is empty or all of \(G\times\F_p^\times\).
+The initial zero excludes the latter. This proves Lemma~\ref{transport}.
+
+\subh{Level-one order facts.}
+The order bounds in characteristic zero follow by raising to the
+twelfth power and dividing by the corresponding power of \(\Delta\).
+A positive order would give a holomorphic modular function vanishing
+at the cusp. Compactness forces it to vanish identically.
+
+\newpage
+\sect{8}{An integral lift of the nonzero projections}
+Choose \(b>0\) with \(p b+1\) a multiple of \(24k^2\), possible
+since \((24k,p)=1\). Put \(m=pb\), \(d=(m+1)k^2\), and take
+\(L=d+(m+1)/24\). Form
+\[
+ Z=\Delta^{pL} f_j f_0^m,\qquad
+ w=12pL-(m+1)/2,\qquad e=NpL-d .
+\]
+The weight \(w\) is nonnegative and even. Section 3 gives invariance
+on \(\Gamma(N)\). Every uncorrected translate of the product has
+\(Q\)-order at least \(-d\), by the generator laws, so \(e\ge0\)
+clears every pole. Its coefficients are integral at the chosen prime.
+
+For \(a\in\F_p^\times\) form the following polynomial, using
+any integer lift of \(a^{-1}\),
+\[
+ P_g(t)=\sum_{i=1}^{p-1}[a^{-1}]^i
+       N^i\bigl(\mathcal D^i(Z|_w g)\bigr)t^{w+(p+1)i}.
+\]
+Each coefficient is a family as in Section 5. The corrected operators
+of Section 4 are applied at the successively raised weights.
+For \(n\ge0\) and \(u\ne0\), reduction gives
+\[
+ [Q^n]\overline P_g(u)
+ =u^w [Q^n]\overline{Z|_w g}\,
+     \sum_{i=1}^{p-1}(a^{-1}nu^2)^i .
+\]
+The last sum is \(-1\) exactly when \(nu^2=a\), and zero otherwise.
+Thus vanishing at the initial cusp in class \(a\) implies vanishing
+at \(S\) in each class \(au^2\), by applying Lemma~\ref{transport}
+at \(u^{-1}\). One may clear \(691\) from every derivative by
+simultaneously replacing \(N\) by \(691N\) and \(a\) by \(691a\)
+in the polynomial. These two replacements cancel on reduction.
+
+Write \(P_a\) now for selection of Laurent indices modulo \(p\).
+Every \(p\)-th power in the reduced Laurent series field is supported
+on multiples of \(p\). At infinity the factors other than \(f_j\)
+in \(Z\) are \(p\)-th powers. The same assertion holds for the
+slashed factors at \(S\). Here the leading coefficient of
+\(f_0|_{-1/2}S\) is \(\e(1/8)/\sqrt k\), a unit. Canceling the
+nonzero auxiliary series therefore gives
+\[
+ P_a\overline{f_j}=0\quad\Longrightarrow\quad
+ P_{au^2}\overline{(f_j|_{-1/2}S)}=0\qquad(u\in\F_p^\times).
+\]
+The pole shift is consistent because \(e\equiv-k^2\bmod p\).
+No projection of period \(p\) is slashed at a level divisible by \(p\).
+
+\subh{A check on the order of operations.}
+For \(N=24\), \(p=5\), consider the characteristic-zero projection
+\(P_1\Delta=5^{-1}\sum_{x=0}^4\e(-x/5)\Delta(\tau+24x/5)\).
+For \(x\ne0\) write \(24xd\equiv1\bmod5\). The matrix
+\(\smat{24x}{(24xd-1)/5}{5}{d}\) transforms
+\((\tau-5d)/25\) to \(-1/\tau+24x/5\). Thus the \(q^{1/25}\)
+coefficient after applying \(S\) to the projection is
+\(5^{-13}(2+\e(1/5)+\e(-1/5))\ne0\).
+Projecting \(\Delta|_{12}S=\Delta\) has no such term.
+
+\newpage
+\sect{9}{Two coefficients and all collisions}
+The first column in~\eqref{ST} survives. The table below gives a
+second index in the opposite square class. Each row lists
+\((p,k\bmod p,t,R_0(0),R_0(t),c_0(t))\) with the last three entries
+reduced modulo \(p\).
+\[
+\begin{array}{rrrrrr@{\qquad\qquad}rrrrrr}
+5&1&1&4&3&1 & 5&2&2&1&2&4\\
+7&1&1&6&2&1 & 7&4&2&5&1&5\\
+7&5&1&3&4&4 &11&1&1&10&1&1\\
+11&5&3&8&5&4 &11&7&1&6&9&5
+\end{array}
+\]
+
+\subh{Collision analysis.}
+With \(B_i=\binom{k}{i}\), extended by zero outside its natural range,
+direct multiplication through the first three degrees gives
+\begin{align*}
+ c_i(0)&=B_i,& c_i(1)&=k(B_{i-1}+B_{i+1}),\\
+ c_0(2)&=2k^2+B_2^2,& c_0(3)&=3k^2+2k^2 B_2+B_3^2.
+\end{align*}
+For example, the three partitions of 3 contribute \(k^2\),
+\(k^2(2+B_2)\) and \(k^2B_2+B_3^2\). Since \(p>3\), the table's
+entries depend only on \(k\bmod p\).
+
+For an extra term at \(R_0(t)\) after folding~\eqref{ST}, one needs
+\(D_i=h\in\{1,\ldots,t\}\) with \(0<2i\le k\). Since
+\(i/4\le D_i<i/2\), writing \(d=i-2h\) gives
+\[
+ 1\le d\le 2h,\qquad d\mid4h^2,\qquad k=d+4h+4h^2/d.
+\]
+The respective possible values of \(d\) are \(1,2\) for \(h=1\),
+\(1,2,4\) for \(h=2\), and \(1,2,3,4,6\) for \(h=3\). Retaining the
+eligible residues and \(t\ge h\) leaves exactly the following terms.
+\begin{center}
+\begin{tabular}{rrrrrl}
+\toprule
+\(p\)&\(k\)&\(i\)&\(h\)&\(t-h\)&\(c_i(t-h)\)\\
+\midrule
+7&8&4&1&0&\(B_4\)\\
+7&25&5&2&0&\(B_5\)\\
+7&18&6&2&0&\(B_6\)\\
+11&16&8&2&1&\(16(B_7+B_9)\)\\
+11&49&7&3&0&\(B_7\)\\
+11&27&9&3&0&\(B_9\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+\noindent
+Each binomial index is strictly between \(k\bmod p\) and \(p\).
+Expansion of \((1+x)^k\) in characteristic \(p\) therefore kills all
+these terms. At \(R_0(0)\) and \(R_0(t)\) the transformed coefficients
+are consequently \(\e(1/8)/\sqrt{k}\) times \(1\) and \(c_0(t)\)
+modulo the chosen prime. Both are nonzero.
+
+A congruence for \(pn+\delta\) would annihilate the projection
+\(P_a f_j\) for \(a=R_j(\delta)\bmod p\), since \(p\nmid N\).
+If \(a\ne0\) one of the two surviving indices belongs to \(a\) times
+a nonzero square, contrary to Section 8. Hence \(a=0\). Together
+with Section 4 this proves the stated equivalence.\hfill\(\square\)
+
+\begingroup\small
+\begin{thebibliography}{9}\raggedright
+\bibitem{Chen} R. Chen, \emph{Canonical Ramanujan-type congruences for generalized
+Frobenius partitions}, \href{https://arxiv.org/abs/2612.44033v1}{arXiv:2612.44033v1} (2026).
+\bibitem{CZ} R. Chen and X.-J. Zhu, \emph{Correspondence among congruence families for
+generalized Frobenius partitions via modular permutations},
+\href{https://arxiv.org/abs/2506.16823v2}{arXiv:2506.16823v2} (2026).
+\end{thebibliography}
+\endgroup
+\end{document}

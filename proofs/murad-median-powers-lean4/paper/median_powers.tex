@@ -1,0 +1,375 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=28mm,headheight=14pt,headsep=8mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{xcolor}
+\usepackage{microtype}
+\definecolor{ink}{RGB}{21,62,78}
+\definecolor{dim}{RGB}{72,87,94}
+\newcommand{\C}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\T}{\mathbb T}
+\newcommand{\Rea}{\operatorname{Re}}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\con}[1]{\overline{#1}}
+\newcommand{\sect}[1]{\section*{\color{ink}#1}}
+\newcommand{\subhead}[1]{\par\smallskip\noindent\textbf{\color{ink}#1}\enspace}
+\newtheorem*{theorem}{Theorem}
+\newtheorem*{lemma}{Lemma}
+\setlength{\parskip}{3pt}
+\setlength{\parindent}{1em}
+\setlength{\emergencystretch}{1em}
+\pagestyle{myheadings}
+\markboth{Median power sums of Poncelet triangles}{\small\color{dim}Median power sums of Poncelet triangles}
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\noindent{\sffamily\small\bfseries\color{ink} EUCLIDEAN GEOMETRY \quad / \quad RESEARCH NOTE}\par
+\vspace{4mm}
+\noindent{\LARGE\bfseries Median power sums of Poncelet triangles}\par
+\vspace{3mm}
+\noindent{\small\color{dim}A negative answer to the question after Corollary 12.1 of Murad [1]}\par
+\vspace{3mm}
+\noindent\textbf{Abstract.}
+A fixed circle and central conic support infinitely many triangles with
+one common positive-exponent median power sum. We prove that the exponent
+must be two or four, with the sole exception of the concentric half-radius
+circle. A marked vertex makes one squared median rational. Positivity
+forces a single-valued holomorphic summand, whose modulus near a simple
+pole determines the exponent. For higher even powers, a quadratic relation
+would violate a sharp elementary inequality for a single real triangle.
+
+\sect{1. The geometric input}
+Write $m_A=\abs{A-(B+C)/2}$ and define $m_B,m_C$ cyclically. Fix a
+circle of radius $R>0$ and a nondegenerate real central conic $\mathcal D$.
+A family consists of infinitely many distinct unordered triples of distinct
+points on the circle. Each sideline is tangent to $\mathcal D$ at a finite
+point, possibly on an extension. We impose no regularity or maximality
+on this collection.
+\begin{theorem}
+If $J_p=m_A^p+m_B^p+m_C^p$ is constant on such a family for $p>0$,
+then $p\in\{2,4\}$ or $\mathcal D$ is the concentric circle of radius $R/2$.
+\end{theorem}
+Use the outer centre as origin, $R$ as length unit, and a major or
+transverse axis direction of $\mathcal D$ as real direction. The inverse
+coordinate map is $z\mapsto O+R\,e\,z$ with $\abs e=1$. It multiplies
+each median by $R$. The outer circle is now $\T=\{z\in\C:\abs z=1\}$,
+and in coordinates relative to its own centre $m$ the conic is
+\[
+ X^2/A+Y^2/B=1,\qquad A>0,\quad B\ne0,\quad B\le A .
+\]
+Here $B<0$ covers hyperbolas. Put
+$s=2m$, $q=m^2-(A-B)$ and $T_0=2\abs m^2-2(A+B)$.
+
+\subhead{Finite tangency.}
+At a contact $(X,Y)$ put $x=X/A$, $y=Y/B$, $r=x-iy$, $t=x+iy$.
+Then $Ax^2+By^2=1$ and the tangent equation is
+$r w+t\bar w=2+rm+t\bar m$. For endpoints $u,v\in\T$, multiply
+the equation by $w$ at each endpoint. Subtraction and $u\ne v$
+give $r(u+v)=2+rm+t\bar m$ and $ruv=t$. In particular $r\ne0$.
+For $d=u+v$ and $b=uv$, squaring $r(d-m-b\bar m)=2$ and using
+$(A-B)(r+t)^2+4Brt=4$ gives
+\begin{equation}
+ d^2-sd-\bar s bd+q+T_0 b+\bar q b^2=0.                    \tag{1}
+\end{equation}
+This derivation uses the complete line and the actual contact.
+For the converse, choose $\omega\in\T$ with $\omega^2=b$. The chord
+$w+b\bar w=d$ has unit normal $\omega=(n_1,n_2)$ and signed offset
+$h=(d-m-b\bar m)/(2\omega)$ from $m$. Equation (1) is equivalent
+to $h^2=An_1^2+Bn_2^2$. If $h\ne0$ the contact relative to $m$ is
+$(An_1/h,Bn_2/h)$. The case $h=0$ gives only asymptotes and is
+excluded.
+
+\newpage
+\sect{2. Marking one vertex}
+Let $z,u,v$ be a triangle and $\lambda=zuv$. Write $e_1=z+u+v$ and
+$e_2=uv+vz+zu$. In the notation of (1),
+$d^2=e_1d-e_2+b$, $bd=e_1b-\lambda$ and $b^2=e_2b-\lambda d$.
+Thus the left side of (1) is
+\[
+ (e_1-s-\bar q\lambda)d+
+ (1+\bar q e_2-\bar s e_1+T_0)b+
+ q-e_2+\bar s\lambda .
+\]
+As functions of the opposite vertex $z$, the terms $1,d=e_1-z$ and
+$b=z^2-e_1z+e_2$ have distinct degrees. The expression vanishes at
+three distinct vertices, so all coefficients vanish. This recovers the
+symmetric parametrization used in [1], in the form
+\begin{equation}
+ e_1=s+\bar q\lambda,\qquad e_2=q+\bar s\lambda,\qquad
+ 1+\abs q^2-\abs s^2+T_0=0.                                \tag{2}
+\end{equation}
+The monic cubic with coefficients $1,-e_1,e_2,-\lambda$ determines the
+unordered triple. Hence the values of $\lambda$ are infinite in number.
+If $s=q=0$, (2) gives $m=0$, $A=B=1/4$, and the cubic is $Z^3-\lambda$.
+This is the excluded equilateral case. Assume henceforth $(s,q)\ne(0,0)$.
+
+\subhead{No exceptional unit vertex.}
+Put $N(z)=z^2-sz+q$ and $D(z)=1-\bar s z+\bar q z^2$.
+If $N(z)=0$ on $\T$, then $q=(s-z)z$. Substitution in (2) gives
+$\abs{z-m}^2=A+B$, while $(z-m)^2=A-B$. Squaring the first
+identity and taking squared moduli in the second gives $4AB=0$.
+Thus $N$ and $D=z^2\con{N(z)}$ are both nonzero on $\T$.
+
+By (2), $b(z)=N(z)/D(z)=uv$ and $a(z)=s+\bar qzb(z)-z=u+v$.
+Marking $z$ therefore recovers the remaining pair as the roots of
+$W^2-aW+b$. Set $Y_z=\abs{2z-u-v}^2$, four times the squared
+median. On the circle, conjugation is inversion. Direct multiplication
+gives the following rational data, writing $a=a(z)$, $b=b(z)$,
+\begin{align*}
+ F(z)&=(2z-a)(2/z-a/b),\qquad k(z)=\tfrac32(z/b-1/z),\\
+ G(z)&=9+(z+a)(1/z+a/b)-\tfrac32 a\big(1/z+a/b+(z+a)/b\big),\\
+ Y_z&=F(z),\qquad Y_u=G(z)+k(z)(u-v),\qquad
+ Y_v=G(z)-k(z)(u-v).
+\end{align*}
+In particular the last two are $G\pm\sqrt{\delta}$ with
+$\delta=k^2(a^2-4b)$.
+
+\subhead{A simple pole of $F$.}
+If $sq\ne0$, then $a(0)=s$, $b(0)=q$ and $zF(z)\to-2s$.
+If $q=0$ then $F=(3z-s)(3/z-\bar s)$, again with a simple pole
+at zero. If $s=0$, choose $p_0^2=-q\ne0$. Here $D(p_0)\ne0$,
+since otherwise $\abs q=1$ and $N$ would vanish on $\T$. We have
+$a(p_0)=-p_0$ and $b=(z-p_0)(z+p_0)/D$. It follows that
+$(z-p_0)F(z)\to3p_0D(p_0)/2\ne0$.
+
+\subhead{An example with contacts on extensions.}
+For $m=3/4$, $A=1/4$ and $B=-5/16$ we get $s=3/2$, $q=0$.
+At $\lambda=1$ the vertices are $1$ and $(1\pm i\sqrt{15})/4$.
+The three contacts in outer coordinates are $1/4$ and
+$(7\pm i\sqrt{15})/4$, the last two beyond the vertex $1$.
+These triangles persist for a small arc of unit $\lambda$. Indeed the
+three roots are simple and remain separated. The symmetry
+$w\mapsto 1/\bar w$ of the roots for unit $\lambda$ fixes each
+nearby root by local uniqueness. Equation (2) gives (1) on all three
+lines, and their offsets stay nonzero. The main proof below needs
+only the implication from actual tangencies to (2).
+
+\newpage
+\sect{3. A single-valued summand}
+The following argument adapts the positivity principle of [1, section on
+real exponents]. We use local logarithms and compare the possible
+values of one summand on overlapping disks.
+
+\begin{lemma}
+Let $F,G,\delta$ be rational functions and let $F$ have a simple pole.
+Fix $\beta>0$ and $K\in\R$. Suppose at a point $x$ there is a
+holomorphic germ $r$ with $r^2=\delta$, and $F,G$ are holomorphic there.
+Suppose $F,G+r,G-r$ are positive at $x$ and their powers on the
+positive-real branches satisfy, as germs,
+\[
+ F^\beta+(G+r)^\beta+(G-r)^\beta=K.
+\]
+Then $\beta$ is an integer.
+\end{lemma}
+
+\begin{proof}
+A local weight for a nonvanishing holomorphic function $f$ is a
+holomorphic function $w$ with $\abs w=\abs f^\beta$. Local logarithms
+give such weights. The quotient of any two has constant modulus one,
+so it is a constant phase by the maximum modulus principle.
+
+Work on the set where local holomorphic roots $r$ exist and the
+three functions $F,G+r,G-r$ are regular and nonzero. This is an open
+set containing $x$, with at most finitely many points missing from
+$\C$. Indeed $F(G^2-\delta)$ is a nonzero rational function by the
+hypothesis at $x$. Away from the poles, the only further possible
+exceptions are zeros of $\delta$ if $\delta$ is nonzero as a rational
+function. If it vanishes identically, use $r=0$. The set is connected.
+
+At each point consider all triples of weight germs whose sum equals
+$K$ as a germ. Call a first value possible if it occurs in such a
+triple. On a small disk fix a root and three weights $U,V,W$.
+Every germ of a solution at any point in that disk has the form
+\[
+ aU+bV+cW=K,\qquad |a|=|b|=|c|=1,
+\]
+after possibly swapping the last two summands. Indeed, two square
+roots agree up to sign as germs by the identity theorem. The quotient
+argument applies to each weight, and the displayed relation then
+holds throughout the disk by the same theorem. Thus between any
+points $y,z$ of the disk the set of possible first values is carried
+bijectively by multiplication by $U(z)/U(y)$.
+
+At $x$ at least one solution exists. The sum of the moduli there
+is $K$, so equality of real parts forces all three values in any
+solution to be positive real. The first value is therefore unique.
+Connectedness and the disk bijections give exactly one first value
+at every point. These values define a single holomorphic function
+$W_1$ with $\abs{W_1}=\abs F^\beta$, since locally they are given
+by a fixed phase times a holomorphic weight.
+
+At a simple pole $p_0$ put $B(z)=(z-p_0)F(z)$ and take a weight $V_0$
+for the regular nonzero function $B$ on a small disk about $p_0$.
+On a sufficiently far left half-plane the function
+\[
+ t\longmapsto
+ \frac{W_1(p_0+\exp t)}{V_0(p_0+\exp t)}\exp(\beta t)
+\]
+has modulus one. It is constant. Translation by $2\pi i$ gives
+$\exp(2\pi i\beta)=1$, as required.
+\end{proof}
+
+\newpage
+\sect{4. From an infinite family to integer moments}
+Choose a sequence of triangles with distinct $\lambda$ and take a
+subsequence on which the three ordered vertices converge. Put
+$\beta=p/2$. Then $\sum Y_z^\beta=K$ for a fixed $K>0$.
+Triple collapse is impossible by continuity. At the limit each median
+is positive, since a midpoint of two distinct unit points lies inside
+the disk, and a repeated pair gives a zero median only at triple
+collapse. Equations (2) still hold at the limit.
+
+Relabel so that the two remaining vertices have distinct limits.
+The marked sequence has distinct entries, since $\lambda=zb(z)$.
+At the limiting marked vertex, $a^2-4b$ is nonzero. Take the
+holomorphic square root agreeing there with the limiting difference
+$u-v$, and let $r$ be its product with $k$. The functions $F,G\pm r$
+are positive at the limit. At each nearby sequence point they
+reproduce the three positive numbers $Y_z,Y_u,Y_v$, possibly
+swapping the last two. Their positive-real powers are holomorphic
+near the limit and have constant sum at infinitely many distinct
+points tending to it. The identity theorem and the lemma give
+$\beta=n\in\mathbb N$, $n\ge1$. This includes sequences accumulating
+at a double collision of the vertex cubic.
+
+\subhead{Symmetric quantities.}
+For $\lambda\ne0$ write
+\[
+ H=s+\bar q\lambda,\quad H^\ast=\bar s+q/\lambda,\quad
+ S=9-HH^\ast,\quad
+ U=27-18HH^\ast-(HH^\ast)^2+4(H^3/\lambda+(H^\ast)^3\lambda).
+\]
+For a triangle set $Z_z=2Y_z$ and cyclically. The three $Z$'s have
+elementary symmetric functions
+\begin{equation}
+ 6S,\qquad 9(S^2+U),\qquad 4S^3+36U(S-6).                   \tag{3}
+\end{equation}
+For a direct check put $P=zuv$, $T=9P-e_1e_2$ and
+$V=-(z-u)^2(u-v)^2(v-z)^2$. Then $PS=T$ and $P^2U=V$ by
+expanding the discriminant in (2). On the unit circle
+$V/P^2=|z-u|^2|u-v|^2|v-z|^2$, which is $16$ times the squared
+area at unit circumradius. Also
+\[
+ P Z_z=2(2z-u-v)(2uv-zv-zu).
+\]
+Adding these three products, their pairwise products and their triple
+product gives respectively $6T$, $9(T^2+V)$ and
+$4T^3+36V(T-6P)$ by expansion. This proves (3). In particular
+$S>0$ and $(\sum Z_z)^2\le3\sum Z_z^2$ gives
+\begin{equation}
+ U\le S^2/3.                                                \tag{4}
+\end{equation}
+
+Let $M_j(S,U,h)$ be the power sum of the roots of the monic cubic
+with the three elementary symmetric functions in (3), replacing
+$S-6$ by $S-6h$. Thus $M_0=3$, $M_1=6S$, $M_2=18(S^2-U)$ and
+\begin{equation}
+ M_{j+3}=6SM_{j+2}-9(S^2+U)M_{j+1}+(4S^3+36U(S-6h))M_j.    \tag{5}
+\end{equation}
+The Laurent polynomial $M_n(S,U,1)$ equals $L=2^nK>0$ at infinitely
+many $\lambda$, hence at every $\lambda\ne0$.
+
+\newpage
+\sect{5. Reflection gives a quadratic}
+Suppose $n\ge3$. On the parameter circle $\abs\lambda=1$ take
+$t=\abs H$, so that $S=9-t^2$. Whenever $S>0$ we have $0\le t<3$ and
+\[
+ U\le 27-18t^2-t^4+8t^3=(3-t)^3(1+t)=U_*.
+\]
+This bound uses no assertion that a real triangle exists at the parameter.
+
+\subhead{Comparison at fixed $S$.}
+Write $M_j=M_j(S,U,1)$ and set
+\[
+ a=2(3-t)^2,\quad b=2(3-t)(3+2t),\quad v=9(U_*-U).
+\]
+The cubic in (3) becomes $(X-a)(X-b)^2-v(X-4S+24)$.
+Set $P_j=M_{j+1}-aM_j$ and $Q_j=P_{j+1}-bP_j$. Equation (5) gives
+\begin{align*}
+ M_0&=3, & P_0&=12t(3-t), & Q_0&=2v,\\
+ M_{j+1}&=aM_j+P_j, & P_{j+1}&=bP_j+Q_j, &
+ Q_{j+1}&=bQ_j+v(P_j+6(t-1)^2M_j).
+\end{align*}
+All coefficients are nonnegative. Hence all three sequences are
+nonnegative and nondecreasing in $v\ge0$. Since $M_2=18(S^2-U)$
+is strictly increasing in $v$ and $a>0$, so is every $M_j$ for $j\ge2$.
+Thus at two unit parameters with equal positive $S$ the values of $U$
+must coincide.
+
+If $sq=0$, then $S$ is constant and positive. For $q=0$ the varying
+term in $U$ is $8\Rea(s^3/\lambda)$, and for $s=0$ it is
+$8\Rea(\bar q^3\lambda^2)$. Each varies in its respective case since
+$(s,q)\ne(0,0)$. Thus $sq\ne0$.
+
+\subhead{Averaging the reflected pair.}
+Put $X=\con{sq}\lambda$, $k=\abs{sq}^2$ and $T=9-\abs s^2-\abs q^2$.
+Then $S=T-X-\bar X$. Reflection $X\mapsto\bar X$ preserves the
+parameter circle and $S$. If $S>0$ it also preserves $U$. On that circle,
+\[
+ \frac{H^3}{\lambda}=A X^2+B X+C+D\bar X,\qquad
+ (A,B,C,D)=\left(\frac{\bar q^3}{\con{sq}^2},
+ \frac{3s\bar q^2}{\con{sq}},3s^2\bar q,\frac{s^3}{sq}\right).
+\]
+Averaging the two expressions for $U$ gives $U=P(S)$ with
+\begin{align*}
+ P(S)={}&27-18(9-S)-(9-S)^2\\
+ &+4\big((\Rea A)((T-S)^2-2k)+\Rea(B+D)(T-S)+2\Rea C\big).
+\end{align*}
+Every original triangle has $S>0$. Each $S$ occurs for at most two
+parameters because $X+\bar X=T-S$ and $X\bar X=k$. The original
+values of $S$ are therefore infinite in number. We obtain the polynomial
+identity $M_n(S,P(S),1)=L$ for all complex $S$.
+
+\newpage
+\sect{6. The obstruction at the zero-area values}
+Write $P(S)=cS^2+bS+a$ with real coefficients. By (5),
+$M_n(rS,r^2U,rh)=r^nM_n(S,U,h)$. With $V(w)=c+bw+aw^2$ we get
+\begin{equation}
+ M_n(1,V(w),w)=Lw^n                                         \tag{6}
+\end{equation}
+first for $w\ne0$, and then identically. At $w=0$ the cubic has roots
+$4,1+3\sqrt{-c},1-3\sqrt{-c}$. Their $n$th powers must sum to zero.
+If $c\le0$ the last two real terms have nonnegative sum. For
+$0\le c\le2/3$ the two bases have modulus at most $\sqrt7<3$,
+and $2\cdot3^n<4^n$ for $n\ge3$. Consequently $c>2/3$.
+
+Put $E=4^n+2$, $B=9(n-1)$ and $D=6\cdot4^n-72n+48$.
+All are positive for $n\ge3$, as is seen for $D$ by induction from $n=3$.
+At $U=0$ the cubic for $M_n(1,U,w)$ has roots $4,1,1$. We claim
+\[
+ M_n(1,0,w)=E,\qquad \partial_U M_n(1,0,w)=-n(B+Dw).
+\]
+Indeed, writing $d_j=\partial_U M_j(1,0,w)$, differentiate (5) to get
+$d_0=d_1=0$, $d_2=-18$ and
+\[
+ d_{j+3}=6d_{j+2}-9d_{j+1}+4d_j-9(4^{j+1}+2)+36(1-6w)(4^j+2).
+\]
+Substitution of $-j[9(j-1)+(6\cdot4^j-72j+48)w]$ gives these initial
+values and this recurrence.
+
+At either root $z$ of $P$ we have $Ez^n=L$, so $z\ne0$.
+Differentiate (6) at $w=1/z$. The direct $w$-derivative of
+$M_n(1,0,w)$ vanishes, and $V'(1/z)=-P'(z)$. Thus
+\begin{equation}
+ E z^2=P'(z)(Bz+D).                                         \tag{7}
+\end{equation}
+In particular the roots are distinct. If both are real, equal absolute
+values force them to be $z,-z$. Then (7) at the two roots gives
+$4czD=0$, impossible. Thus the roots are $x\pm iy$ with real $x,y$
+and $y\ne0$. Taking real parts of (7) at $x+iy$ yields
+\[
+ E(x^2-y^2)=-2cBy^2<0.
+\]
+For the positive $S$ of any one original triangle we now have
+\[
+ U=c\big((S-x)^2+y^2\big)>c\big((S-x)^2+x^2\big)
+ \ge cS^2/2>S^2/3 .
+\]
+This contradicts (4). Hence $n=1$ or $2$, which proves the theorem.
+\hfill$\square$
+
+\smallskip
+\noindent{\small\textbf{[1]} M.~H. Murad, \emph{A Classification of Power-Sum Invariants of
+Poncelet Triangles and the Golden Ratio}, arXiv:2612.47043v1 (2026).
+See the symmetric parametrization and the question in Section 12.1.}
+\end{document}

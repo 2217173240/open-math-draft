@@ -1,0 +1,4 @@
+'AntichainClosure.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntichainClosure.antichain_reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntichainClosure.antichain_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntichainClosure.george_yeats' depends on axioms: [propext, Classical.choice, Quot.sound]

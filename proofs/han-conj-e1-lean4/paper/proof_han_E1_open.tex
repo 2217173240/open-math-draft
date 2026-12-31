@@ -1,0 +1,338 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[left=24mm,right=24mm,top=25mm,bottom=25mm,headheight=15pt,headsep=12pt,footskip=27pt]{geometry}
+\usepackage{amsmath,amssymb,booktabs,xcolor,fancyhdr}
+\definecolor{navy}{HTML}{142E43}
+\definecolor{accent}{HTML}{006F69}
+\definecolor{muted}{HTML}{465E71}
+\definecolor{wash}{HTML}{E8F4F2}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\F}{\mathbb F_2}
+\newcommand{\dd}[1]{[\,#1\,]}
+\newcommand{\topic}[2]{\par\noindent{\sffamily\color{accent}\bfseries #1}\enspace
+  {\color{navy}\sffamily\Large\bfseries #2}\par\smallskip}
+\newcommand{\lead}[1]{\par\noindent\textcolor{navy}{\textbf{#1.}}\enspace}
+\newcommand{\result}[1]{\par\smallskip\noindent\colorbox{wash}{%
+  \parbox{\dimexpr\linewidth-2\fboxsep\relax}{\centering\color{navy}#1}}\par\smallskip}
+\newcommand{\Fp}{F(p)}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.2pt}
+\setlength{\fboxsep}{8pt}
+\setlength{\abovedisplayskip}{8pt}
+\setlength{\belowdisplayskip}{8pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\color{accent}\sffamily\footnotesize\bfseries BINARY MAHLER PRODUCTS}
+\fancyhead[R]{\color{muted}\sffamily\footnotesize A period-eight valuation law}
+\fancyfoot[L]{\color{muted}\sffamily\footnotesize Han's Conjecture 2.10\enspace / \enspace arXiv:2612.42464v1}
+\fancyfoot[R]{\color{accent}\sffamily\small\bfseries\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\raggedbottom
+\begin{document}
+{\sffamily\bfseries\color{navy}\LARGE
+A period-eight law for the Hankel\\[3pt] determinants of a Mahler product\par}
+\vspace{4pt}
+Let $\rho\in\Z[x]$ have constant term $1$. For the shifted binary product put
+\[
+ G(x)=\prod_{k\ge0}\rho(x^{2^k}),\qquad
+ f(x)=xG(x),\qquad H_n(f)=\det\bigl([x^{i+j}]f\bigr)_{0\le i,j<n}.
+\]
+The first determinant is zero. We determine the exact power of two dividing
+every subsequent determinant in the following class of polynomials.
+
+\result{\textbf{Theorem.} Suppose that $\rho\equiv1-x+4x^2-2x^4-2x^5\pmod8$
+coefficientwise. For all $n\ge2$ one has $H_n(f)\ne0$ and\\[4pt]
+$\displaystyle \nu_2(H_n(f))=n-2+E(n).$\\[6pt]
+$\begin{array}{c|cccccccc}
+ n\bmod 8&0&1&2&3&4&5&6&7\\ \hline
+ E(n)&0&1&0&0&1&2&1&0
+\end{array}$}
+
+This proves Conjecture 2.10 of Han [1]. The key case is $n\equiv5\pmod8$.
+After a reciprocal transformation the matrix has a two-dimensional kernel
+modulo two. We exhibit integral representatives whose pairings, divided
+by two, form an invertible binary matrix. Consequently the congruence on
+$\rho$ modulo eight suffices even in this case.
+
+\topic{01}{The reciprocal transformation}
+Each factor of $G$ equals $1$ modulo $x^{2^k}$. Every fixed coefficient
+therefore stabilizes over the directed set of finite subproducts. Splitting off
+the first factor gives $G(x)=\rho(x)G(x^2)$. Since $G(0)=1$, the reciprocal
+$R=1/G=\sum_{j\ge0}r_jx^j$ lies in $\Z[[x]]$ and satisfies
+$\rho(x)R(x)=R(x^2)$. Reduction modulo two gives $R\equiv1+x$, either
+by the functional equation or by telescoping the product for $G$.
+
+Put $b_j=r_{j+3}/2$ and $D_m=\det(b_{i+j})_{0\le i,j<m}$, with $D_0=1$.
+Multiply the Hankel matrix on the left by the unit lower triangular Toeplitz
+matrix of $R$ and on the right by its transpose. The new bivariate series is
+\[
+ R(x)R(y)\frac{xf(x)-yf(y)}{x-y}
+ =\frac{x^2R(y)-y^2R(x)}{x-y}
+ =x+y+r_1xy-\sum_{i,j\ge0}r_{i+j+3}x^{i+2}y^{j+2}.
+\]
+Triangularity makes this calculation valid on every leading section. The
+first two coordinates have determinant $-1$, so the remaining block gives
+\[
+ \boxed{H_{m+2}(f)=-(-2)^mD_m.} \tag{1}
+\]
+
+\newpage
+\topic{02}{Two differences of the reciprocal moments}
+In the following calculation $r_j=0$ for $j<0$. The equation for $R$ gives
+\[
+ r_j-r_{j-1}+4r_{j-2}-2r_{j-4}-2r_{j-5}
+ \equiv\begin{cases}r_{j/2}&j\text{ even},\\0&j\text{ odd}\end{cases}
+ \pmod8 .
+\]
+In particular $(r_0,\ldots,r_4)\equiv(1,1,-2,2,2)$, and in $\Z/4\Z$
+\[
+ (b_0,\ldots,b_7)=(1,1,3,3,3,0,0,3).
+\]
+At indices $2k+8,2k+9$ the equation divides by two to give, for $k\ge0$,
+\begin{align*}
+ b_{2k+5}-b_{2k+4}&=b_{k+1}+2(b_{2k+1}+b_{2k}),\\
+ b_{2k+6}-b_{2k+5}&=2(b_{2k+2}+b_{2k+1}).
+\end{align*}
+The second line gives $b_{2k+6}\equiv b_{2k+5}\pmod2$. Its right side therefore
+vanishes modulo four for $k\ge2$, and the initial values cover $k=0,1$.
+Apply the first line once at $k$ and once at $k+2$ to obtain
+\[
+ b_{2k+4}=b_{2k+3},\qquad b_{2k+9}-b_{2k+8}=b_{k+3}+2b_{k+1}.\tag{2}
+\]
+
+\lead{Moment notation}Define $L(t^j)=b_j\bmod4$ on $\Z[t]$ by linearity.
+Write $M=L\bmod2$, $F(p)=p(t^2)$, and $J(p)=L((t-1)F(p))$. The value
+$2a$ for $a\in\F$ means its image in $\{0,2\}\subset\Z/4\Z$. Testing (2)
+on monomials gives
+\begin{align}
+ L((t^2-t)\Fp)&=2p(0),&
+ J(t^4p)&=L(t^3p)+2L(tp),\tag{3}\\
+ J(tp)\bmod2&=M(p)-p(0).\tag{4}
+\end{align}
+For (4), use the second identity in (3) for monomials of degree at least
+three and check $p=1,t,t^2$ from the initial values.
+
+Put $s=t+1$, $z=ts$, and $T=z^4$. Expanding in (3) yields
+\[
+ L(z\Fp)=2p(0)+2L(t\Fp),\quad
+ L(z^2\Fp)=-J(tp),\quad L(z^3\Fp)=0. \tag{5}
+\]
+Indeed, modulo four, $z^2=(t^2-t)t^2-(t-1)t^2$ and
+$z^3=(t^2-t)(t^4-t^2)$. Both multiples of $t^2-t$ give zero by (3).
+
+\lead{Binary moments}Let $A_j=L(z^j)$ and $B_j=M(tz^j)$. Then
+\[
+ M(z^j)=\dd{j=0},\quad B_0=1,\quad B_{2j+1}=0,\quad B_{2j+2}=B_j. \tag{6}
+\]
+To see this, take $p=z^j$ and use $\Fp\equiv p^2\bmod2$. By (4) and
+(5), $M(zp^2)=0$ and $M(z^2p^2)=M(p)-p(0)$. Induction proves the
+first identity. Now $tz\equiv(t-1)t^2$ and
+$t z^2\equiv(t-1)t^4+(t^2-t)t^2$ modulo two. Equations (3) and (4)
+give the remaining claims.
+
+\newpage
+\topic{03}{The quartic lift modulo four}
+For every integral polynomial $p$, the difference $p^2-F(p)$ is even.
+Squaring once more shows that $p^4\equiv F(p^2)\pmod4$. In particular,
+\[
+ L(a z^{4j})=L\bigl(a F(z^{2j})\bigr)\qquad(a\in\Z[t]). \tag{7}
+\]
+This identity lets us determine the next binary digit of the even moments.
+
+\result{For every $j\ge0$ one has
+\[
+ A_{2j+1}=0,\qquad A_2=0,\qquad
+ A_{4j+4}=2B_{2j},\qquad A_{4j+6}=2B_j. \tag{8}
+\]}
+
+\lead{Odd indices}By (6), $B_{4j}=\dd{j=0}$ and $B_{4j+2}=B_{2j}$.
+Applying (7) and (5) gives $A_{4j+1}=2\dd{j=0}+2B_{4j}=0$ and
+$A_{4j+3}=0$. Also $A_2=-J(t)=0$ by the initial values.
+
+\lead{A shifted difference}For $k\ge0$ we have
+\[
+ J(tz^{k+2})=A_{k+2}+2B_k. \tag{9}
+\]
+At $k=0$, expand $tz^2=t^5+2t^4+t^3$. Its three $J$-values before
+multiplying by the coefficients are $1,1,3$, by (3) and the initial values.
+For $k\ge1$, write $tz^{k+2}=t^4s^3z^{k-1}$. Equation (3) gives
+$A_{k+2}+2M(s^2z^k)$, and $s^2=z+t+1$ reduces the last moment to $B_k$.
+Thus $J(tz^{2j+1})=0$ by the odd identities, with $J(tz)=0$ checked
+directly for $j=0$.
+
+\lead{Multiples of four}Use $z^2=F(z)+2t^3$ in (7). By (5),
+\begin{align*}
+ A_{4j+4}
+ &=L\bigl(z^2 F(z^{2j+1})\bigr)+2M(t^3 z^{4j+2})\\
+ &=-J(tz^{2j+1})+2B_{4j+2}=2B_{2j}.
+\end{align*}
+Here $t^3=tz-z+t$, so (6) kills the other two terms of the binary moment.
+
+\lead{Indices two beyond a multiple of four}Write $V_j=A_{4j+6}$.
+Using (7) with $a=z^2$, followed by (5) and (9), gives
+\[
+ V_j=-J(tz^{2j+2})=-A_{2j+2}-2B_{2j}.
+\]
+It follows that $V_0=2$. For $j=2k+1$ the right side is
+$-2B_{2k}-2B_{4k+2}=0$. For $j=2k+2$ it is $-V_k$, since
+$B_{4k+4}=0$. These values are even, hence $-V_k=V_k$. The recurrence
+is exactly that of $2B_j$ in (6), proving (8).
+
+\newpage
+\topic{04}{Pairings in the two gaps}
+We first prove $J(z^{4j})=0$. The case $j=0$ follows from $b_1=b_0$.
+At $j+1$ we use (3) directly to obtain
+\[
+ J(z^{4j+4})=L(s z^{4j+3})+2M(s^3 z^{4j+1}).
+\]
+The first term equals $A_{4j+4}$ because $z-s=t^2-1$ and (5), (7)
+annihilate $(t^2-1)z^{4j+3}$. The second is $2B_{4j+2}$ by
+$s^3=tz+2z+t+1$. Equation (8) makes their sum zero.
+
+For $a=s^2,ts^2,z^2,z^6$ the moments $M(aT^k)$ all vanish by (6).
+The following table gives the corresponding even powers in $\Z/4\Z$.
+\begin{center}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+$a$ & $s^2$ & $ts^2$ & $z^2$ & $z^6$\\
+\midrule
+$L(aT^{2k})$ & $2\dd{k=0}$ & $2\dd{k=0}$ & $0$ & $2B_{2k}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The last two entries follow from (8), including $A_2=0$. For the first
+two take $p=z^{4k}$ so $T^{2k}\equiv\Fp\bmod4$. Expansion gives
+\[
+ L(s^2\Fp)=2p(0)-J(p),\qquad
+ L(ts^2\Fp)=-L(z^2\Fp)-2p(0).
+\]
+Indeed $s^2\equiv(t^2-t)-(t-1)$ and
+$ts^2+z^2\equiv(t^2-t)(t^2-1)$ modulo four.
+
+\lead{Continuants}Set $U=tz^2$ and define $C(p)=M(Up)$ for $p\in\Z[T]$.
+Then $C(T^k)=B_{4k+2}=B_{2k}$. By (6), first on monomials and then by
+additivity modulo two,
+\[
+ C(p^2)=M(p),\qquad C(Tp^2)=C(p).
+\]
+Let $S_0=0$, $S_1=1$, $S_{i+2}=T S_{i+1}+S_i$ and $F_i=S_{i+1}+S_i$.
+We have $M(F_i)=1$, since $M(Tp)=0$ for all $p\in\Z[T]$. The recurrence
+gives, by induction,
+\[
+ S_{2j+1}=S_{j+1}^2+S_j^2,\qquad
+ S_{2j+2}=T S_{j+1}^2+2S_{j+1}S_j .
+\]
+Consequently $C(S_{2j+1})=M(F_j)=1$ and
+$C(S_{2j+2})=C(S_{j+1})$. Thus $C(S_{i+1})=1$ for every $i$.
+
+\lead{Lifted values}Because $M(aT^k)=0$ for every column of the table,
+the cross terms disappear from $L(ap^2)$ modulo four for $p\in\Z[T]$.
+Its four entries become $2M(p),2M(p),0,2C(p)$. With $P_i=sF_i$ and
+$Q_i=z^3 S_{i+1}$ we obtain
+\[
+ \boxed{\bigl(L(P_i^2),L(tP_i^2),L(t^2P_i^2)\bigr)=(2,2,0),
+ \qquad L(Q_i^2)=2.} \tag{10}
+\]
+
+\newpage
+\topic{05}{The first nonzero pairings}
+For a polynomial $V$ write $d(V)$ for the least $k\ge0$ such that
+$M(t^kV)=1$, when such an index exists. The four families below will
+supply consecutive monic blocks. In the table $i\ge0$.
+\begin{center}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+$V$ & $\deg V$ & $d(V)$ & $d(V)+1-\deg V$\\
+\midrule
+$R_i=F_i+U S_i$       & $8i$   & $8i$   & $1$\\
+$P_i=sF_i$             & $8i+1$ & $8i+4$ & $4$\\
+$W_i=F_i+U S_{i+1}$   & $8i+5$ & $8i+5$ & $1$\\
+$Q_i=z^3 S_{i+1}$     & $8i+6$ & $8i+7$ & $2$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Indeed, $S_{i+1}$ and $F_i$ are monic of degree $8i$ in $t$, so
+monicity and the degree column follow at once. We prove the third column.
+
+\lead{Tests of degrees below eight}Use the monic tests $z^j,tz^j$ for
+$0\le j<4$. In this ordered list of eight tests, the pairings with $p\in\Z[T]$
+and with $Uq$, $q\in\Z[T]$, respectively, are
+\begin{align*}
+ p  &\longmapsto \bigl(M(p),M(p),0,0,0,C(p),0,0\bigr),\\
+ Uq &\longmapsto \bigl(C(q),C(q),0,0,0,0,0,0\bigr).
+\end{align*}
+These follow from (6) using $t^2=z-t$ and $B_{4j}=\dd{j=0}$.
+Since $C(F_i)=\dd{i=0}$ and $C(S_i)=\dd{i>0}$, for $i>0$ all tests
+vanish on $R_i,W_i$. At $i=0$ their first hits occur at degrees zero
+and five. On $P_i$ the only possible hit is at degree four, with value
+$C(F_i)$, since $ts=z$. On $Q_i$ it is at degree seven, with value
+$C(T S_{i+1})=C(S_{i+2})+C(S_i)=\dd{i=0}$.
+
+\lead{Propagation}Each family $V_i$ has the recurrence
+$V_{i+2}=TV_{i+1}+V_i$. Write $d_i=8i+r$ for its claimed first index.
+For the tests $t^e z^j$ with $e=0,1$ and $2j+e\le d_i$, we claim
+\[
+ M(t^e z^j V_i)=\dd{2j+e=d_i}.
+\]
+The low tests give the start. When $j\ge4$ the bound forces $i\ge1$.
+Replace $z^4 V_i$ by $V_{i+1}-V_{i-1}$ and apply induction at $j-4$.
+The first term vanishes and the second hits precisely at equality, as
+$d_{i-1}=d_i-8$. The sign disappears in $\F$.
+
+Finally $t^{k+2}z^j=t^kz^{j+1}-t^{k+1}z^j$. Induction on $k$ extends
+the claim to every $t^kz^j$ of degree at most $d_i$, because the second
+term has smaller degree. Taking $j=0$ proves the table.
+
+\newpage
+\topic{06}{Reading the valuation from the blocks}
+Let $V$ be any polynomial in the table, $n=\deg V$, $d=d(V)$, and
+$g=d+1-n$. Assume $D_n$ is odd. For $1\le r\le g$ use the basis
+\[
+ 1,t,\ldots,t^{n-1},\qquad V,tV,\ldots,t^{r-1}V
+\]
+of the polynomials of degree below $n+r$. Its change of basis matrix is
+unit triangular. The integral Gram matrix for the functional
+$t^j\mapsto b_j$ therefore has determinant $D_{n+r}$.
+
+Both off-diagonal rectangles are even, since the largest test exponent
+there is $(n-1)+(r-1)<d$. The lower right block has entries reducing
+modulo four to $L(t^{a+b}V^2)$ for $0\le a,b<r$. By monicity,
+\[
+ M(t^k V^2)=\begin{cases}
+ 0 & k<g-1,\\ 1 & k=g-1.
+ \end{cases}\tag{11}
+\]
+Indeed, expand one copy of $V$ and use the first nonzero pairing at $d$.
+When $r=g$, reversing the columns of the binary block makes it triangular
+with diagonal ones. Thus $D_{n+g}$ is odd. Starting with $D_0=1$ and
+taking $R_i,P_i,W_i,Q_i$ in order proves oddness at all block boundaries.
+
+\lead{Truncating a block}For a proper truncation, divide the indicated
+rows of the lower block by two, including their entries in the left rectangle.
+These divisions are integral by (11). The upper right rectangle stays even,
+so the parity of the new determinant is just that of the displayed corner.
+Equations (10) and (11) give the following list, with rows numbered from zero.
+\begin{center}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{@{}ccccc@{}}
+\toprule
+$V$ & $r$ & Rows divided & New corner over $\F$ & $\nu_2(D_{n+r})$\\
+\midrule
+$P_i$ or $Q_i$ & $1$ & $0$ & $(1)$ & $1$\\[3pt]
+$P_i$ & $2$ & $0,1$ & $\left(\begin{smallmatrix}1&1\\1&0\end{smallmatrix}\right)$ & $2$\\[4pt]
+$P_i$ & $3$ & $0$ & $\left(\begin{smallmatrix}1&1&0\\0&0&1\\0&1&*\end{smallmatrix}\right)$ & $1$\\[4pt]
+\bottomrule
+\end{tabular}
+\end{center}
+Each corner has determinant one, independently of the unspecified entry.
+Thus $\nu_2(D_m)$ has the values $0,0,1,2,1,0,0,1$ for the successive
+residues of $m$ modulo eight. Substituting $m=n-2$ into (1) proves the
+theorem, including nonvanishing. \hfill$\square$
+
+\smallskip
+{\small\color{muted}\raggedright
+\textbf{Reference.} [1] Guo-Niu Han, \emph{Nonvanishing of the Hankel
+determinants of Mahler products}, arXiv:2612.42464v1 (2026), Part E and
+Conjecture 2.10.\par
+\textbf{Formal verification.} The file \texttt{Solution\_Full.lean} proves\\
+\texttt{HanE1.mahler\_convergence} and \texttt{HanE1.han\_E1} in Lean 4.33.1.\par}
+\end{document}

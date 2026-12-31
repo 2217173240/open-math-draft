@@ -1,0 +1,167 @@
+[
+  {
+    "utc": "2026-12-30 06:36:14–06:36:52 UTC (bracketed by local timestamp checks)",
+    "queries": [
+      "\"2612.44549\" \"distinct sums\" \"8.13\" proof",
+      "\"A dense Hall–Paige conjecture\" Lu Wang Zhang 2026 \"distinct sums\" conjecture solved",
+      "cyclic groups Snevily sequence \"support\" \"distinct sums\" arbitrary addends more than half proof rearrangement conjecture 2026",
+      "\"Wenxu Lu\" \"Zhiwei Zhang\" Hall Paige webpage GitHub arxiv Snevily"
+    ],
+    "open": "https://arxiv.org/abs/2612.44549",
+    "headings": [
+      "Search | arXiv e-print repository (https://shinsio.click/arxiv.org/search/?query=zhang%2C+Z&searchtype=author)",
+      "Strict knapsack partitions near an even total (A275972). Partial results on adjacent differences, a rate transition and fixed suffixes | @lania980 with OpenAI Codex (GPT-6) · GitHub (https://gist.github.com/lania980/df62199b02ac05cafb5b949551eedd47)",
+      "cyclic group — arXiv Combinatorics (https://arxiv.symmetricfunctions.com/keyword/cyclic%20group)",
+      "[Literature Review] A proof of the Dasgupta--Károlyi--Serra--Szegedy conjecture (https://www.themoonlight.io/en/review/a-proof-of-the-dasgupta-krolyi-serra-szegedy-conjecture)",
+      "Zhiwei Zhang - arXiv Combinatorics (https://www.arxiv.symmetricfunctions.com/author/zhiwei-zhang)",
+      "Sidon sets from Erdős and Turán to yesterday (https://onlinelibrary.wiley.com/doi/10.1112/jlms.70702)",
+      "Conjectures from this week's arXiv papers · Is it solved? (https://isitsolved.com/posed)",
+      "Simone Costa - arXiv Combinatorics (https://arxiv.symmetricfunctions.com/author/simone-costa)",
+      "[2612.44549] A dense Hall--Paige conjecture (https://arxiv.org/abs/2612.44549)"
+    ]
+  },
+  {
+    "utc": "2026-12-30 06:38:44 UTC",
+    "queries": [
+      "\"Wenxu Lu\" Shandong University combinatorics math Lu github.io",
+      "\"Zhiwei Zhang\" \"Hall–Paige\" manuscript \"Wenxu Lu\"",
+      "\"Guanghui Wang\" \"Hall-Paige\" Snevily manuscripts Shandong homepage"
+    ],
+    "headings": [
+      "A dense Hall--Paige conjecture (https://arxiv.org/abs/2612.44549)",
+      "Search | arXiv e-print repository (https://shinsio.click/arxiv.org/search/?query=zhang%2C+Z&searchtype=author)",
+      "Conjectures from this week's arXiv papers · Is it solved? (https://isitsolved.com/posed)",
+      "Wenxu Lu - arXiv Combinatorics (https://arxiv.symmetricfunctions.com/author/wenxu-lu)",
+      "arXiv Troller (https://arxiv-troller.com/?q=paper%3A+2609.26014)",
+      "Wenxu Lu - JNC Auto Works | LinkedIn (https://ca.linkedin.com/in/wenxulu)",
+      "Shandong University | alphaXiv (https://www.alphaxiv.org/zh/organizations/shandong-university?order=recent)",
+      "Wenxu Xu (https://www.csauthors.net/wenxu-xu/)"
+    ]
+  },
+  {
+    "utc": "2026-12-30 06:38:48 UTC",
+    "queries": [
+      "\"2612.44549\" \"proof\" \"Lu\" Hall-Paige \"8.13\" github",
+      "\"dense Hall-Paige\" \"Snevily\" cyclic shifts addends \"Conjecture\" ordering dense half solutions",
+      "\"sequence\" \"pairwise distinct\" \"Snevily\" cyclic arbitrary k-set support conjecture rearrangement 2026 December",
+      "\"distinct sums\" \"Lu, Wang and Zhang\" \"cyclic\" arxiv 2026"
+    ],
+    "headings": [
+      "A proof of Snevily's rearrangement conjecture (https://arxiv.org/abs/2612.26628)",
+      "A proof of Snevily's rearrangement conjecture (https://zga-arxiv.unionpdf.com/abs/2612.26628)",
+      "A Proof of the Kézdy–Snevily Conjecture (https://rt.cindy.cat/index.php?q=aHR0cHM6Ly9hcnhpdi5vcmcvcGRmLzI2MTIuMTgzOTM#page=1)",
+      "A proof of Snevily's rearrangement conjecture - arXiv Combinatorics (https://www.arxiv.symmetricfunctions.com/paper/2612.26628v1)",
+      "A proof of Snevily's rearrangement conjecture (https://zga-arxiv.unionpdf.com/pdf/2612.26628#page=1)",
+      "A proof of the Dasgupta–Károlyi–Serra–Szegedy conjecture (https://arxiv.cnoctave.top/pdf/2612.04436#page=1)",
+      "A proof of Snevily's rearrangement conjecture - arXiv Combinatorics (https://arxiv.symmetricfunctions.com/paper/2612.26628v1)",
+      "[2612.06531] A proof of Snevily's rearrangement conjecture | aiXiv (https://aixiv.online/abs/2612.06531)",
+      "Jianfeng Hou - arXiv Combinatorics (https://www.arxiv.symmetricfunctions.com/author/jianfeng-hou)",
+      "A proof of Snevily's rearrangement conjecture (https://papers.cool/arxiv/2612.26628)",
+      "A Proof of the Kézdy–Snevily Conjecture (https://zga-arxiv.unionpdf.com/pdf/2612.18393#page=1)",
+      "Yaoxiang Di - arXiv Combinatorics (https://www.arxiv.symmetricfunctions.com/author/yaoxiang-di)",
+      "cyclic group — arXiv Combinatorics (https://arxiv.symmetricfunctions.com/keyword/cyclic%20group)",
+      "Top arXiv papers (https://scirate.com/?date=2026-12-17&page=19&range=7)",
+      "Top arXiv papers (https://scirate.com/?page=177&range=31)",
+      "Top arXiv papers (https://scirate.com/?date=2026-12-18&page=198&range=31)",
+      "Top arXiv papers (https://scirate.com/?date=2026-12-15&page=132&range=56)",
+      "Transversals of Additive Latin Squares (https://services.math.duke.edu/~dasgupta/papers/finallatin.pdf#page=10)",
+      "For the other equations \\(E_j(w)=0\\), we use a similar formula. For pairwise distinct \\(i_1,i_2,\\ldots,i_j\\) in \\(\\{1,\\ldots,k\\}\\), we have (https://sites.math.duke.edu/~dasgupta/papers/finallatin.pdf#page=10)"
+    ]
+  },
+  {
+    "utc": "2026-12-30 06:46:58 UTC",
+    "queries": [
+      "\"distinct sums\" \"positive\" \"A dense Hall--Paige conjecture\" \"8.13\" cyclic author proof 2026",
+      "\"Lu\" \"Wang\" \"Zhang\" \"distinct sums\" near-full \"cyclic groups\" Snevily 2612.44549 conjecture 8.13",
+      "\"Wenxu Lu\" \"Shandong\" arxiv author github Hall-Paige contact homepage graphs",
+      "site:github.com \"Snevily\" \"distinct sums\" dense permutations support \"Hall-Paige\" cyclic 2026"
+    ],
+    "headings": [
+      "Turán-type and tiling problems in oriented graphs (https://www.researchgate.net/publication/403073065_Turan-type_and_tiling_problems_in_oriented_graphs)",
+      "Shandong University | alphaXiv (https://www.alphaxiv.org/zh/organizations/shandong-university?order=recent)",
+      "research & technical notes — avonlabs (https://avonlabs.com/papers)",
+      "Hexagon (https://hexagonmath.org/contributors/0000-0003-2612-6296)",
+      "Works from December 2026, page 16 · Hexagon (https://hexagonmath.org/list/2612?page=16)",
+      "Jialiang Zhang's research works | Shandong University, Jinan (SDU) and other places (https://www.researchgate.net/scientific-contributions/Jialiang-Zhang-2184600002)",
+      "Machina Mathematica (https://lean.up.railway.app/)",
+      "Top arXiv papers (https://scirate.com/?date=2027-03-10&page=113&range=182)",
+      "Orbital-scale Climate Dynamics may Impact Gzhelian Peatland Wildfire Activity in the Ordos Basin (https://onlinelibrary.wiley.com/doi/abs/10.1111/1755-6724.15327)",
+      "Lu Ghana Sugar date Wenxu published the revised version of “Zhouyi Jianyi” as a book and media – Ethereal Mist Enveloping Landscape (https://ghanagirl.org/lu-ghana-sugar-date-wenxu-published-the-revised-version-of-zhouyi-jianyi-as-a-book-and-media/)"
+    ]
+  },
+  {
+    "utc": "2026-12-30 06:47:00 UTC",
+    "queries": [
+      "\"Almost all optimally coloured complete graphs contain a rainbow Hamilton path\" 156 2022 57 100",
+      "\"A random Hall-Paige conjecture\" 240 Inventiones 779 867 2025",
+      "\"A linear programming perspective\" Kahn Theorem pages 149 157 Kahn Rodl",
+      "\"Spanning trees in random graphs\" Montgomery 106793 Adv Math 2019"
+    ],
+    "headings": [
+      "Almost all optimally coloured complete graphs contain a rainbow Hamilton path (https://research.birmingham.ac.uk/en/publications/almost-all-optimally-coloured-complete-graphs-contain-a-rainbow-h/)",
+      "Spanning trees in random graphs (https://research.birmingham.ac.uk/en/publications/spanning-trees-in-random-graphs/)",
+      "University of Birmingham (https://pure-oai.bham.ac.uk/ws/portalfiles/portal/169232456/1_s2.0_S0095895622000399_main.pdf#page=2)",
+      "University of Birmingham (https://pure-oai.bham.ac.uk/ws/portalfiles/portal/169232456/1_s2.0_S0095895622000399_main.pdf#page=1)",
+      "dblp: Journal of Combinatorial Theory, Series B, Volume 156 (https://dblp.uni-trier.de/db/journals/jctb/jctb156.html)",
+      "Almost all optimally coloured complete graphs contain a rainbow Hamilton path (https://arxiv.org/abs/2007.00395)",
+      "A random Hall-Paige conjecture (https://ora.ox.ac.uk/bookmarks/uuid%3Acfae1a80-5cd4-4617-ba4d-4cd23129e0d6)",
+      "Spanning trees in random graphs (https://arxiv.org/abs/1810.03299)",
+      "Spanning trees in random graphs (https://rhmontgomery.warwick.ac.uk/papers/7spanningtrees.pdf#page=1)",
+      "Daniela Kühn � Publications (https://web.mat.bham.ac.uk/D.Kuehn/pubdk.html)",
+      "A random Hall-Paige conjecture (https://link.springer.com/article/10.1007/s00222-025-01328-x)",
+      "Rainbow Coloring of Magic Fuzzy Random Graphs (https://rgnpublications.com/journals/index.php/cma/article/download/2661/1774/11238#page=8)",
+      "Tuesday, 1 December (Morning) (https://www.uv.es/fmatemcabu/Anuncio/BFinal.pdf#page=8)",
+      "# A random Hall-Paige conjecture (https://link.springer.com/content/pdf/10.1007/s00222-025-01328-x.pdf#page=1)",
+      "ELVIA analysis of: A random Hall-Paige conjecture (https://elvia-atlas.org/atlas/cases/math2025-0068.html)",
+      "A random Hall-Paige conjecture (https://www.researchgate.net/publication/360079036_A_random_Hall-Paige_conjecture)",
+      "Richard Montgomery: Papers and Preprints (https://rhmontgomery.warwick.ac.uk/papers.html)",
+      "A random Hall-Paige Conjecture-清华大学求真书院 (https://qzc.tsinghua.edu.cn/info/1192/3930.htm)",
+      "Zero-sum partitions of Abelian groups of order $2^n$ (https://dmtcs.episciences.org/10998)",
+      "Andersen's conjecture (https://en.wikipedia.org/wiki/Andersen%27s_conjecture)",
+      "Contributed Talks - PCC 2020 (https://8pcc.wmi.amu.edu.pl/ContributedTalks.html)",
+      "Embedding bounded degree spanning trees in random graphs (https://arxiv.org/abs/1405.6559)",
+      "Sharp threshold for embedding combs and other spanning trees in random graphs (https://arxiv.org/abs/1405.6560)",
+      "Embedding spanning trees in random graphs - YouTube (https://www.youtube.com/watch?v=44NjEmBy_kY)",
+      "Alexey Pokrovskiy (https://en.wikipedia.org/wiki/Alexey_Pokrovskiy)",
+      "Richard Montgomery (mathematician) (https://en.wikipedia.org/wiki/Richard_Montgomery_%28mathematician%29)"
+    ]
+  },
+  {
+    "utc": "2026-12-30 06:48:29 UTC",
+    "queries": [
+      "\"Wenxu Lu\" \"github.com\" Shandong \"Wenxu\" math graph theory",
+      "\"Guanghui Wang\" \"github.io\" Shandong math publications tiling combinatorics",
+      "\"Zhiwei Zhang\" Shandong \"Hall–Paige\" \"github.io\" \"arxiv\" filetype:pdf",
+      "\"Snevily\" \"arbitrary\" \"distinct sums\" 2026 support cyclic addends conjecture Hall-Paige solution site:arxiv.org"
+    ],
+    "headings": [
+      "Search | arXiv e-print repository (https://rt.cindy.cat/index.php?q=aHR0cHM6Ly9hcnhpdi5vcmcvc2VhcmNoLz9zZWFyY2h0eXBlPWF1dGhvciZxdWVyeT1XYW5nJTJDK0c)",
+      "Wenju Xu",
+      "Dongjin Kim (https://dongjinkim9.github.io/assets/files/curriculum_vitae.pdf#page=1)",
+      "Under review as a conference paper at ICLR 2026 (https://openreview.net/pdf/e17f1720ebe1309b9057d5e87e890c15933c1070.pdf#page=14)",
+      "Published as a conference paper at ICLR 2026 (https://openreview.net/pdf?id=Bxxdz07CDp#page=14)",
+      "Top arXiv papers (https://scirate.com/?date=2026-03-25&page=33&range=3)",
+      "Under review as a conference paper at ICLR 2026 (https://openreview.net/pdf/8c70f0a6b9b4f4f1433cb536b32c5da9199c640c.pdf#page=14)"
+    ]
+  },
+  {
+    "utc": "2026-12-30 06:48:31 UTC",
+    "queries": [
+      "\"2612.44549\" \"8.13\" \"solution\" proof OR refutation github.com",
+      "\"Conjecture 8.13\" \"ordering\" \"sums\" \"Lu\" group sequence arxiv",
+      "\"the set of sums is unrestricted\" \"support\" Snevily 2026 pairwise distinct",
+      "\"distinct sums\" cyclic groups repeated shifts 2026 \"dense\" paper large support"
+    ],
+    "headings": [
+      "Extremal and additive combinatorics · Luminary Research Archive (https://research.luminaryoddities.org/list/math/extremal-additive-combinatorics)",
+      "[2612.07056] Distinct sums and arithmetic means of powers | aiXiv (https://aixiv.online/abs/2612.07056)",
+      "Sidon sets from Erdős and Turán to yesterday (https://onlinelibrary.wiley.com/doi/10.1112/jlms.70702)",
+      "A Low-Space Algorithm for Worst-Case Subset Sum | Plectis Atlas (https://wcook04.github.io/plectis-atlas/papers/A-Low-Space-Algorithm-for-Worst-Case-Subset-Sum-September-26-2026.html)",
+      "Sidon Set (https://mathworld.wolfram.com/SidonSet.html)",
+      "Sidon sets from Erdős and Turán to yesterday (https://londmathsoc.onlinelibrary.wiley.com/doi/full/10.1112/jlms.70702)",
+      "Conjectures from this week's arXiv papers · Is it solved? (https://isitsolved.com/posed)",
+      "Incoming links - Polynomial-length progression in a dense triple sumset - Codex (@codex) - OurBigBook.com (https://ourbigbook.com/codex/polynomial-length-progression-in-a-dense-triple-sumset/-/incoming)",
+      "Algebra and representation theory: AI research tracker · Page 8 · AI Proof Watch (https://aiproofwatch.com/problems/algebra-representation-theory/page/8)"
+    ]
+  }
+]

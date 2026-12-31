@@ -1,0 +1,112 @@
+{
+  "date_utc": "2026-12-30",
+  "method": "web search, four queries batched in each round. Some SciRate listing URLs use future dates. No reliance on those dates.",
+  "rounds": [
+    {
+      "round": 1,
+      "utc_window": "06:45–06:46",
+      "queries": [
+        "\"2612.43618\" Lawless margin solution fixed pair Dubinin Sugawa 2026",
+        "\"Patrick Lawless\" \"two critical points\" Smale GitHub mathematics sharp constant",
+        "\"extremal margin\" \"critical points\" Dubinin Sugawa Smale two polynomials",
+        "\"sharp\" \"fixed\" \"Lawless\" \"critical quotients\" polynomial mean value problem two multiplicities"
+      ],
+      "results": [
+        "The mean value problems of Smale and Dubinin-Sugawa for polynomials with two critical points (https://arxiv.org/abs/2612.43618)",
+        "Dave Goel — Works · MathPreprints (https://mathpreprints.org/u/davegoel/)",
+        "arXiv Troller (https://arxiv-troller.com/?q=paper%3A+2609.22550)",
+        "The best constant in Smale's mean value problem exceeds 1.048 · ProofXiv (https://proofxiv.org/papers/1c3aeb91-2a22-46b8-8398-b9c3399b8d5e)",
+        "MATH1011 Multivariable Calculus - University of Western Australia (https://studylib.net/doc/28253080/math1011-reader)",
+        "Advanced search · Hexagon (https://hexagonmath.org/search?advanced=1&cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMjkgMTE6MTU6MzYiLCJpZGVudGlmaWVyIjoiMjYxMS4wMTMxMCJ9&direction=previous&msc=68V20&page=1&per_page=50)",
+        "Math581 Lecture Notes08!15!23 | PDF | Applied Mathematics | Mathematics (https://www.scribd.com/document/1068626008/Math581-Lecture-Notes08-15-23)",
+        "Mathematics | Benjamin Kramer (https://www.benjamin-kramer.com/compendium/mathematics/)"
+      ]
+    },
+    {
+      "round": 2,
+      "utc_window": "06:47–06:48",
+      "queries": [
+        "\"Patrick Lawless\" \"integration\" mathematics GitHub root dynamics entire functions preprint website",
+        "\"Patrick Lawless\" \"polynomials\" mathematician GitHub manuscript math.CV arxiv lawless",
+        "site:github.com \"2612.43618\" \"Lawless\" conjecture sharp problem",
+        "\"Open problem 4\" \"Lawless\" dual \"Smale\" two critical points exact sharp margin angle"
+      ],
+      "results": [
+        "Root Dynamics of Entire Functions under Fractional Integration (https://arxiv.org/abs/2612.29988)",
+        "Asymptotic Root Dynamics under Repeated and Fractional Integration (https://arxiv.org/abs/2610.12498)",
+        "Asymptotic Root Dynamics under Repeated and Fractional Integration (https://borowiecki.dev/abs/2610.12498)",
+        "Top arXiv papers (https://scirate.com/?date=2027-05-25&page=53&range=182)",
+        "Complex Variables Oct 2026 (https://arxiv.cnoctave.top/list/math.CV/2026-10)",
+        "[2612.09039] Root Dynamics of Entire Functions under Fractional Integration | aiXiv (https://aixiv.online/abs/2612.09039)",
+        "arXiv Troller (https://arxiv-troller.com/?q=paper%3A+2610.23467)",
+        "au:d in:physics - SciRate Search (https://scirate.com/search?page=3&q=au%3Ad+in%3Aphysics)",
+        "Complex Variables (https://borowiecki.dev/list/math.CV/new)"
+      ]
+    },
+    {
+      "round": 3,
+      "utc_window": "06:50–06:51",
+      "queries": [
+        "\"0009-0003-5453-2774\" \"GitHub\" Lawless mathematics",
+        "site:github.com \"Lawless\" \"fractional integration\" \"Asymptotic Root Dynamics\"",
+        "\"The mean value problems of Smale and Dubinin-Sugawa\" -site:arxiv.org",
+        "\"2612.43618\" \"Open problem\" -site:arxiv.org"
+      ],
+      "results": [
+        "Top arXiv papers (https://scirate.com/?date=2027-05-11&page=41&range=182)",
+        "Top arXiv papers (https://scirate.com/?date=2027-01-07&page=62&range=56)",
+        "Top arXiv papers (https://scirate.com/?date=2027-05-25&page=53&range=182)",
+        "Complex Variables (https://borowiecki.dev/list/math.CV/recent?show=50&skip=0)",
+        "Top arXiv papers (https://scirate.com/?date=2027-03-04&page=125&range=182)",
+        "Top arXiv papers (https://scirate.com/?date=2027-05-10&page=64&range=182)",
+        "Top arXiv papers (https://scirate.com/?date=2027-05-17&page=59&range=182)",
+        "Non-Archimedean Smale Mean Value and Dubinin–Sugawa Dual Mean Value Problems (https://www.preprints.org/manuscript/202610.0112)",
+        "arXiv Troller (https://arxiv-troller.com/?q=paper%3A+2608.26497)",
+        "arXiv Troller (https://arxiv-troller.com/?q=paper%3A+2609.22550)",
+        "arXiv Troller (https://arxiv-troller.com/?q=paper%3A+2609.24154)",
+        "arXiv Troller (https://arxiv-troller.com/?q=paper%3A+2610.23467)"
+      ]
+    },
+    {
+      "round": 4,
+      "utc_window": "06:55–06:56",
+      "queries": [
+        "\"sharp constant for each fixed pair\" \"Lawless\" polynomials \"two critical points\"",
+        "\"2612.43618v1\" sharp Lawless \"margin\" proof answer",
+        "\"one critical quotient\" disk boundary \"Smale\" \"Lawless\" dual inequality",
+        "\"dual Smale\" \"two distinct critical points\" \"margin\" multiplicities sharp comparison polynomial"
+      ],
+      "results": [
+        "The mean value problems of Smale and Dubinin-Sugawa for polynomials with two critical points (https://arxiv.org/abs/2612.43618)",
+        "arXiv Troller (https://arxiv-troller.com/?q=paper%3A+2609.22550)",
+        "Top arXiv papers (https://scirate.com/?date=2027-01-18&page=54&range=56)",
+        "arXiv Troller (https://arxiv-troller.com/?q=paper%3A+2609.38953)",
+        "Top arXiv papers (https://scirate.com/?date=2027-05-11&page=41&range=182)"
+      ]
+    },
+    {
+      "round": 5,
+      "utc_window": "06:55–06:56",
+      "queries": [
+        "site:github.com \"Patrick Lawless\" arxiv polynomials Smale \"two critical points\"",
+        "site:worldresearchstate.com \"two distinct critical points\" \"Smale\" \"Lawless\"",
+        "site:github.com \"2612.43618\" OR \"Mean_Value_Problems_Two_Critical_Points\"",
+        "\"inflection-strip\" \"Lawless\" \"Dubinin\" solution December 2026"
+      ],
+      "results": [
+        "arXiv Troller (https://arxiv-troller.com/?q=paper%3A+2611.25996)",
+        "arXiv Troller (https://arxiv-troller.com/?q=paper%3A+2609.38953)",
+        "Top arXiv papers (https://scirate.com/?date=2027-01-18&page=54&range=56)",
+        "arXiv Troller (https://arxiv-troller.com/?q=paper%3A+2609.22550)",
+        "arXiv Troller (https://arxiv-troller.com/?q=paper%3A+2609.24154)",
+        "Top arXiv papers (https://scirate.com/?date=2027-05-11&page=41&range=182)",
+        "arXiv Troller (https://arxiv-troller.com/?q=paper%3A+2610.10192)",
+        "Top arXiv papers (https://scirate.com/?date=2027-01-06&page=44&range=31)",
+        "arXiv Troller (https://arxiv-troller.com/?q=paper%3A+2610.23467)",
+        "Top arXiv papers (https://scirate.com/?date=2027-01-07&page=62&range=56)",
+        "Top arXiv papers (https://scirate.com/?date=2027-05-10&page=64&range=182)",
+        "Top arXiv papers (https://scirate.com/?date=2027-05-17&page=59&range=182)"
+      ]
+    }
+  ]
+}

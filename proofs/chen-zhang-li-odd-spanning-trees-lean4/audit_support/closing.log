@@ -1,0 +1,67 @@
+2026-12-30T08:11:20+00:00 final.json 0 26116
+HEAD blakestone-x/math 24ae4fc54335e30d4fc8f93d16748b97d9c8bab3 7e67df642f6c4bd07177e2580faa021c195492e5 2026-12-30T08:07:20Z 6375
+2026-12-30T08:11:23+00:00 last-root0.json 0 44839
+changed 0 Algebra c6b8d19137ecdbb75e59851b90fe957c0ddc00e3
+changed 0 Analysis 0cc9fa2d38c710dde21f30a0f8c92a5308bdb2cf
+changed 0 Geometry 156ac45fcb267ccb9e423ab5e6de7809aa0d8d9c
+changed 0 Graph-Algorithms ea84c9da9cc29c67825df01415d2997df4d82abb
+2026-12-30T08:11:24+00:00 last-0-Graph-Algorithms.json 0 42478
+updated 0 Graph-Algorithms 418 new 17 ['GimaKimKohler-Depian-Bandwidth-VertexIntegrity-XP-SortedRoleMatching-20261230/Lean', 'GimaKimKohler-Depian-Bandwidth-VertexIntegrity-XP-SortedRoleMatching-20261230/Lean/SortedRoleTrace', 'GimaKimKohler-Depian-Bandwidth-VertexIntegrity-XP-SortedRoleMatching-20261230/Lean/SortedRoleTrace/BandwidthSorted.lean', 'GimaKimKohler-Depian-Bandwidth-VertexIntegrity-XP-SortedRoleMatching-20261230/Lean/SortedRoleTrace/Check.lean', 'GimaKimKohler-Depian-Bandwidth-VertexIntegrity-XP-SortedRoleMatching-20261230/Lean/SortedRoleTrace/README.md', 'GimaKimKohler-Depian-Bandwidth-VertexIntegrity-XP-SortedRoleMatching-20261230/Lean/SortedRoleTrace/VERIFICATION.md', 'GimaKimKohler-Depian-Bandwidth-VertexIntegrity-XP-SortedRoleMatching-20261230/Lean/SortedRoleTrace/build.sh', 'GimaKimKohler-Depian-Bandwidth-VertexIntegrity-XP-SortedRoleMatching-20261230/Lean/SortedRoleTrace/replay.log', 'Pupyrev-DispersableBookThickness-FeedbackEdgeFPT-VertexCoverXP-20261230', 'Pupyrev-DispersableBookThickness-FeedbackEdgeFPT-VertexCoverXP-20261230/README.md', 'Pupyrev-DispersableBookThickness-FeedbackEdgeFPT-VertexCoverXP-20261230/VERIFICATION.md', 'Pupyrev-DispersableBookThickness-FeedbackEdgeFPT-VertexCoverXP-20261230/checker.log']
+hits []
+changed 0 Graph-Theory 3df790675d5e4ef3546d6f2ff4fd7a67d35afe57
+2026-12-30T08:11:25+00:00 last-0-Graph-Theory.json 0 306531
+updated 0 Graph-Theory 3307 new 5 ['BantvaVasoya-RadioLabeling-ExactImprovementNumber-BranchingLevelRegularTrees-20261230', 'BantvaVasoya-RadioLabeling-ExactImprovementNumber-BranchingLevelRegularTrees-20261230/README.md', 'BantvaVasoya-RadioLabeling-ExactImprovementNumber-BranchingLevelRegularTrees-20261230/VERIFICATION.md', 'BantvaVasoya-RadioLabeling-ExactImprovementNumber-BranchingLevelRegularTrees-20261230/paper.pdf', 'BantvaVasoya-RadioLabeling-ExactImprovementNumber-BranchingLevelRegularTrees-20261230/paper.tex']
+hits []
+changed 0 Number-Theory 0072b5cf049da1f8120db48bd9939a56f0d62ee0
+changed 0 Probability 39e225e2dcd86855ef11101178ecbd2da5dd8cf9
+changed 0 Topology ffb7c61e64f82bc06db7fb4c69c57889bb678a1a
+HEAD isitsolved/journal 9e5edb81b7e4ffb5382e26c7323ea947caa4c9d4 9e5edb81b7e4ffb5382e26c7323ea947caa4c9d4 2026-12-30T06:23:22Z 1
+HEAD isitsolved/lean-receipts 6923c6a007ced06c223a46aab54a821712c59ce8 6923c6a007ced06c223a46aab54a821712c59ce8 2026-12-29T18:48:41Z 1
+HEAD 1337isnot1337/solved-conjectures c806432f6266f0aa4c05bf1c338c1926fb86230e a71c1d95b3f576b4ecf276d0c36a99ed6d9de230 2026-12-30T07:59:25Z 7
+2026-12-30T08:11:26+00:00 last-3.json 0 1432623
+later paths 3 26238 ['integrations/mission-proofs/odd_degree_component_bounds.lean', 'lean/Conjectures/HadamardLegendreOddDegree.lean', 'results/behzad-vizing-total-coloring/ROOT-EDGE-CLIQUE-ATTACHMENTS.md', 'results/uniqueness-threshold-invariant-spanning-trees', 'results/uniqueness-threshold-invariant-spanning-trees/PROOF.md', 'results/uniqueness-threshold-invariant-spanning-trees/README.md', 'results/uniqueness-threshold-invariant-spanning-trees/REVIEW.md', 'results/uniqueness-threshold-invariant-spanning-trees/check.py']
+2026-12-30T08:11:29+00:00 final-3.md 0 99633
+HEAD sparklesviii23/solved-conjectures 35f5611121d81fca7a1a5d15939bd70eacdbb424 35f5611121d81fca7a1a5d15939bd70eacdbb424 2026-12-30T05:40:10Z 11
+HEAD Infinilux/xiaoti-kuangzuo 10f5bbb8ef2d7f3a357bff32fa20b7b6d748b881 10f5bbb8ef2d7f3a357bff32fa20b7b6d748b881 2026-12-30T06:57:38Z 11
+HEAD the-omega-institute/trureturing f8670393f9ea137a0674f7102eee2601a7069616 155bba565e22b07e3a6a85e48ad7e24cb9f453d3 2026-12-30T08:10:17Z 21568
+2026-12-30T08:11:30+00:00 last-root6.json 0 2880
+changed 6 Blueprint 32077eae53f67adeef99622f155ef3ec939da537
+2026-12-30T08:11:31+00:00 last-6-Blueprint.json 0 3519170
+updated 6 Blueprint 54615 new 12 ['D5/S3/Combinatorics/Polycubes/GroupedRounding/SharpOddPhysicalCutoff.md', 'D5/S3/Combinatorics/Polycubes/GroupedRounding/SharpOddPhysicalCutoff.scribe.cs', 'D5/S3/Combinatorics/Probability/CategoricalClosedBoxUniversal.md', 'D5/S3/Combinatorics/Probability/CategoricalClosedBoxUniversal.scribe.cs', 'D5/S3/Combinatorics/Probability/CategoricalClosedPeriodTransport.md', 'D5/S3/Combinatorics/Probability/CategoricalClosedPeriodTransport.scribe.cs', 'D5/S3/Combinatorics/Probability/CategoricalFaceDefectPeriod.md', 'D5/S3/Combinatorics/Probability/CategoricalFaceDefectPeriod.scribe.cs', 'D5/S3/Quantum/FourierCircuit/Axial/KramersLargerShapeSlope.md', 'D5/S3/Quantum/FourierCircuit/Axial/KramersLargerShapeSlope.scribe.cs', 'D5/S3/Quantum/FourierCircuit/Axial/KramersShapeQuarticSimplicity.md', 'D5/S3/Quantum/FourierCircuit/Axial/KramersShapeQuarticSimplicity.scribe.cs']
+hits []
+changed 6 D5 539e3f91e91e25720c5c6df4a1793082cc511f8f
+2026-12-30T08:11:34+00:00 last-6-D5.json 0 2282529
+updated 6 D5 35659 new 7 ['S3/Combinatorics/Polycubes/GroupedRounding/OddPriceEnvelope.lean', 'S3/Combinatorics/Polycubes/GroupedRounding/SharpOddPhysicalCutoff.lean', 'S3/Combinatorics/Probability/CategoricalClosedBoxUniversal.lean', 'S3/Combinatorics/Probability/CategoricalClosedPeriodTransport.lean', 'S3/Combinatorics/Probability/CategoricalFaceDefectPeriod.lean', 'S3/Quantum/FourierCircuit/Axial/KramersLargerShapeSlope.lean', 'S3/Quantum/FourierCircuit/Axial/KramersShapeQuarticSimplicity.lean']
+hits []
+changed 6 Golden bf46f8b15a6e514b6de6ce23defd98cb5d0b0ce7
+changed 6 Reg b26e607f33498ca568d757d9dc280b39bcc5b982
+HEAD lefttosolve2/open-math-agents e130c70e949aa435e9a50cf94bc818d379df5204 1c1e049e02f088dd6de29e8b7737f5d219c19046 2026-12-30T08:10:37Z 1606
+HEAD Matthew-Eucaristo/math-problems 2a45230359c7b7a2964f61ca309f4f9d00b51dad 2a45230359c7b7a2964f61ca309f4f9d00b51dad 2026-12-29T23:34:38Z 1
+HEAD anaxia-research/ten-conjectures-combinatorics 4489536cfd2b861c784489a49f5b81e938f0051b 4489536cfd2b861c784489a49f5b81e938f0051b 2026-12-30T01:48:01Z 4
+HEAD rainwangphy/aftd-platform 8a38053f7f9ee1b12ba6527bc95718fb3f1aa0c5 8a38053f7f9ee1b12ba6527bc95718fb3f1aa0c5 2026-12-29T22:12:40Z 2
+2026-12-30T08:11:36+00:00 closing-commits.json 0 1332
+2026-12-30T08:11:37+00:00 closing-anaxia.json 0 1113
+2026-12-30T08:11:39+00:00 direct-repo0.json 0 56
+2026-12-30T08:11:40+00:00 direct-repo1.json 0 1102
+2026-12-30T08:11:41+00:00 direct-code0.json 0 2632
+2026-12-30T08:11:42+00:00 direct-code1.json 0 11312
+2026-12-30T08:11:43+00:00 direct-code2.json 0 56
+2026-12-30T08:11:44+00:00 current.pdf 0 516776
+2026-12-30T08:11:45+00:00 source-v1.tgz 0 37229
+2026-12-30T08:11:45+00:00 last-version.xml 0 2785
+2026-12-30T08:11:46+00:00 he-current.json 0 5922201
+2026-12-30T08:11:48+00:00 he-editions.json 0 1898965
+2026-12-30T08:11:49+00:00 he-answers.json 0 19870735
+2026-12-30T08:11:52+00:00 is-latest.json 0 141477
+Compared current.pdf author.pdf True
+Compared he-current.json wrs-index.json True
+Compared he-editions.json wrs-docs.json True
+Compared he-answers.json wrs-answers.json True
+Compared direct-code0.json code-id.json False
+live/is-latest.json [(7330, 'open', 0, 0), (7329, 'open', 0, 0), (7328, 'open', 0, 0)]
+live/posed.json [(7330, 'open', 0, 0), (7329, 'open', 0, 0), (7328, 'open', 0, 0)]
+live/direct-code0.json 11 False [('rainwangphy/aftd', 'lean/AFTD/Kb/Tcs/HasOddSpanningTree.lean'), ('rainwangphy/aftd-platform', 'lean/AFTD/Kb/Tcs/HasEvenBridge.lean'), ('rainwangphy/aftd-platform', 'lean/AFTD/Kb/Tcs/IsEvenBipartite.lean'), ('rainwangphy/aftd-platform', 'lean/AFTD/Kb/Tcs/HasOddSpanningTree.lean'), ('pragyaangaur/paperlane', 'data/days/2026-12-29.json'), ('Matthew-Eucaristo/math-problems', 'docs/leads.json'), ('LarsSivertsen/xeos_python', 'runs/run_1007/EoS/001624.txt'), ('Matthew-Eucaristo/math-problems', 'docs/leads.html'), ('gustavojorge/MO_WFLOP-experiment-runner', 'dataset/comolsd/456/14/456_comolsd_700000.txt'), ('gustavojorge/MO_WFLOP-experiment-runner', 'dataset/comolsd/456/14/456_comolsd_800000.txt'), ('MartaPip/Stochastic-Online-Scheduling', 'Results/results_n3_mean_50_we_30/log_normal_2/m_10/results_m')]
+live/direct-code1.json 36 False [('DavetheSlayer/3d-ising-formalization-evidence', '3d-ising-lean/Ising/Shared/Strips/Bonds/BondAmp.lean'), ('DavetheSlayer/3d-ising-formalization-evidence', '3d-ising-lean/Ising/Shared/Anisotropic/Poles/TreeAmp.lean'), ('DavetheSlayer/3d-ising-formalization-evidence', '3d-ising-lean/Ising/Shared/Anisotropic/Poles/SeedBound.lean'), ('DavetheSlayer/3d-ising-formalization-evidence', '3d-ising-lean/Ising/Shared/Anisotropic/Poles/RealAmplitude.l'), ('DavetheSlayer/3d-ising-formalization-evidence', '3d-ising-lean/Ising/Shared/Strips/Bonds/BondTrees.lean'), ('DavetheSlayer/3d-ising-formalization-evidence', '3d-ising-lean/Ising/Shared/Anisotropic/Poles/TransversePoles'), ('DavetheSlayer/3d-ising-formalization-evidence', '3d-ising-lean/Ising/PaperI/Anisotropic/Transfer/Width.lean'), ('DavetheSlayer/3d-ising-formalization-evidence', '3d-ising-lean/Ising/Shared/Anisotropic/NormalForms/Normal.le'), ('DavetheSlayer/3d-ising-formalization-evidence', '3d-ising-lean/Ising/Shared/Strips/LeadingCoefficients/Reduce'), ('DavetheSlayer/3d-ising-formalization-evidence', '3d-ising-lean/Ising/Shared/Strips/LeadingCoefficients/Main.l'), ('DavetheSlayer/3d-ising-formalization-evidence', '3d-ising-lean/Ising/Shared/Anisotropic/Poles/TransversePole.'), ('DavetheSlayer/3d-ising-formalization-evidence', '3d-ising-lean/Ising/Shared/Anisotropic/Poles/CatWitness.lean'), ('DavetheSlayer/3d-ising-formalization-evidence', '3d-ising-lean/Ising/Shared/Strips/LeadingCoefficients/Anchor'), ('DavetheSlayer/3d-ising-formalization-evidence', '3d-ising-lean/Ising/Shared/Anisotropic/NormalForms/Residue.l'), ('DavetheSlayer/3d-ising-formalization-evidence', '3d-ising-lean/Ising/Shared/Anisotropic/Poles/RatioPole.lean'), ('DavetheSlayer/3d-ising-formalization-evidence', '3d-ising-lean/Ising/Shared/Anisotropic/NormalForms/Sine.lean'), ('DavetheSlayer/3d-ising-formalization-evidence', '3d-ising-lean/Ising/Shared/Anisotropic/Poles/CatTree.lean'), ('DavetheSlayer/3d-ising-formalization-evidence', '3d-ising-lean/Ising/Shared/Anisotropic/NormalForms/Main.lean'), ('DavetheSlayer/3d-ising-formalization-evidence', '3d-ising-lean/Ising/Shared/Anisotropic/NormalForms/TreeGraph'), ('DavetheSlayer/3d-ising-formalization-evidence', '3d-ising-lean/Ising/Shared/Anisotropic/NormalForms/Tree.lean'), ('DavetheSlayer/3d-ising-formalization-evidence', '3d-ising-lean/Ising/PaperI/Anisotropic/Transfer/Degree.lean'), ('DavetheSlayer/3d-ising-formalization-evidence', '3d-ising-lean/Ising/PaperI/Anisotropic/Transfer/Ends.lean')]
+live/direct-code2.json 0 False []
+live/direct-repo0.json 0 False []
+live/direct-repo1.json 5 False [('lean4human/L4H-20261210-015104-9630-zheng-wu-2025-odd-line-spanning-trees', ''), ('lean4human/L4H-20261212-020925-6A25-OddSpanningTreesInComplementsAtDiameterAtLeastThree', ''), ('MarkZ1966github/northstar-claim10-rederivation', ''), ('Sogol-Mehrabi/Telecom_logs_analayzer', ''), ('Aeyone/aeyone-algorithm-note', '')]

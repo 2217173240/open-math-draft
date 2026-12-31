@@ -1,0 +1,226 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.98in,headheight=15pt,headsep=18pt,footskip=28pt]{geometry}
+\usepackage{amsmath,amssymb,color}
+\definecolor{ink}{rgb}{0.06,0.17,0.29}
+\definecolor{accent}{rgb}{0.0,0.36,0.39}
+\definecolor{muted}{rgb}{0.29,0.35,0.42}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\setlength{\abovedisplayshortskip}{4pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\F}{\mathbb F_2}
+\newcommand{\T}{^{\mathsf T}}
+\DeclareMathOperator{\adj}{adj}
+\DeclareMathOperator{\tr}{tr}
+\newcommand{\heading}[1]{\par\vspace{7pt}{\large\bfseries\color{ink}#1}\par\nobreak}
+\newcommand{\lead}[1]{\textcolor{accent}{\textbf{#1}}\enspace}
+\newcommand{\pgtop}[1]{{\Large\bfseries\color{ink}#1}\par\nobreak\vspace{2pt}}
+\makeatletter
+\def\ps@note{%
+  \def\@oddhead{\small\sffamily\color{muted}HANKEL DETERMINANTS\hfil
+                 HAN'S CONJECTURE 2.7\quad\textcolor{accent}{\bfseries C3}}%
+  \let\@evenhead\@oddhead
+  \def\@oddfoot{\small\sffamily\color{muted}30 DECEMBER 2026\hfil
+                 \textcolor{ink}{\bfseries\thepage}}%
+  \let\@evenfoot\@oddfoot}
+\makeatother
+\pagestyle{note}
+\raggedbottom
+\begin{document}
+{\LARGE\bfseries\color{ink}A parity proof of Han's valuation formula\\[2pt]
+for a shifted Mahler product\par}
+\vspace{3pt}
+{\color{accent}\hrule height 1pt}
+\vspace{7pt}
+A single cofactor accounts for the exceptional constant term. A trace
+identity over $\F$ determines when the normalized determinant gains a
+second factor of two.
+
+\heading{1.\quad The statement and the exceptional corner}
+Let $\rho\in\Z[x]$, with $\rho(0)=1$, and define
+\[
+ G(x)=\prod_{k\ge0}\rho(x^{2^k})=\sum_{j\ge0}g_jx^j,\qquad
+ f(x)=\frac{G(x)-1}{x},\qquad H_n(f)=\det(g_{i+j+1})_{0\le i,j<n}.
+\]
+\lead{Theorem.} If $\rho\equiv1-4x-4x^2\pmod{64}$ coefficientwise, then for all
+$n\ge1$ the determinant $H_n(f)$ is nonzero and
+\[
+ \nu_2(H_n(f))=3n-1+E(n),\qquad
+ \begin{array}{c|rrrr}
+ n\bmod 4 &0&1&2&3\\ \hline
+ E(n)&1&0&2&0
+ \end{array}
+\]
+This is Conjecture 2.7 of Han~[1]. We use zero-based indices throughout,
+and the determinant of the empty matrix is $1$.
+
+\lead{Coefficient reduction.}
+The $k$th factor is $1$ modulo $x^{2^k}$. Each coefficient stabilizes,
+so the product exists in $\Z[[x]]$, with $g_0=1$ and $G(x)=\rho(x)G(x^2)$.
+Comparing coefficients gives, for $k\ge0$,
+\begin{equation}
+ g_{2k+1}\equiv-4g_k,\qquad
+ g_{2k+2}\equiv g_{k+1}-4g_k\pmod{64}.
+ \tag{1}
+\end{equation}
+In particular $g_1\equiv-4$ and $g_2\equiv-8$ modulo $64$.
+Induction in (1) gives $8\mid g_j$ for $j\ge2$. Indeed, in the odd
+recurrence $g_k$ is divisible by $4$ for $k\ge1$, and in the even
+recurrence $8\mid g_{k+1}$ for $k\ge1$.
+
+\lead{Normalization.}
+Put $a_j=(g_{j+1}+4[\,j=0\,])/8$, and write $M_n=(a_{i+j})_{i,j<n}$,
+$d_n=\det M_n$ and $c_n=(\adj M_n)_{00}$. Then
+\begin{equation}
+ H_n(f)=2^{3n-1}D_n,\qquad D_n=2d_n-c_n.
+ \tag{2}
+\end{equation}
+Indeed, the original matrix is $8M_n-4e_0e_0\T$. Pull $4$ out of row
+zero and $8$ out of each other row. The new row zero is twice that
+of $M_n$ minus $e_0\T$. Linearity in this row gives (2), including $n=1$.
+
+\lead{Relation to the graft.}
+Han's method C5 removes a rational reduction by a continued-fraction
+step. To see the obstruction directly, write
+$U_k=x^{2^k}+x^{2^{k+1}}$. Expanding the product through pairs gives
+\[
+ \frac{f(x)}4\equiv -1-2\sum_{k\ge1}x^{2^k-1}
+       +\frac4x\sum_{i<j}U_iU_j\pmod{16}.
+\]
+Indeed each power of two after the first appears twice in $\sum_k U_k$.
+Thus $f/4$ reduces to a constant modulo two. Formula (2) isolates this
+constant while keeping the next three binary digits of the adjusted moments
+available for the cofactor calculation.
+
+\newpage
+\pgtop{2.\quad Two binary Hankel matrices}
+Write $t_k=a_{2k+1}\bmod 2$. We first record all the information required
+from the coefficients. For $k\ge0$,
+\begin{align}
+ &t_0=1,\qquad t_{2k+1}=t_k,\qquad t_{2k+2}=0, \tag{3}\\
+ &2\mid a_{2k},\qquad 4\mid a_{2k}\ \ (k\ge2),\qquad
+ a_{4k+2}\equiv 2[\,k=0\,]\pmod 8. \tag{4}
+\end{align}
+For (3), use $g_2\equiv-8$ and
+$g_{4k+4}\equiv g_{2k+2}-4g_{2k+1}\equiv g_{2k+2}\pmod{16}$.
+Also $g_{4k+6}\equiv g_{2k+3}-4g_{2k+2}\equiv0\pmod{16}$, since
+$16\mid g_{2k+3}$ by (1). For (4), $8\mid a_0$, and for $k\ge1$
+we have $a_{2k}\equiv-g_k/2\pmod8$. Use $g_1\equiv-4\pmod{64}$,
+$8\mid g_j$ for $j\ge2$, and $16\mid g_{2k+1}$ for $k\ge1$.
+
+Over $\F$, define the two matrices
+\[
+ K_m=(t_{i+j})_{i,j<m},\qquad S_m=(t_{i+j+1})_{i,j<m}.
+\]
+\lead{Lemma.} For every $m\ge0$, $\det K_m=\det S_m=1$.
+For $m\ge1$, $(K_m^{-1})_{00}=m\bmod2$.
+
+\lead{Trace identity.}
+By (3) the diagonal of $K_m$ is $(1,0,\ldots,0)$. Both $K_m$ and its
+adjugate are symmetric. Thus the two terms indexed by $(i,j)$ and $(j,i)$
+in the trace below cancel when $i\ne j$. For $m\ge1$ this gives
+\begin{equation}
+ m\det K_m=\tr(K_m\adj K_m)=(\adj K_m)_{00}.
+ \tag{5}
+\end{equation}
+This argument does not require invertibility.
+
+\lead{Induction.}
+The empty matrices give the base case. At each positive size compute
+$\det K$ first. At size $2r$, ordering even indices before odd ones gives
+\[
+ K_{2r}\ \sim\ \begin{pmatrix} A&K_r\\ K_r&0\end{pmatrix},
+ \qquad \det K_{2r}=(\det K_r)^2 .
+\]
+Here $\sim$ means simultaneous reordering. Interchanging column blocks
+has no sign effect in $\F$. At size $2r+1$, (5) identifies $\det K_{2r+1}$
+with its trailing principal minor of size $2r$. That minor has entries
+$t_{i+j+2}$, so its parity blocks are $\left(\begin{smallmatrix}0&S_r\\
+ S_r&0\end{smallmatrix}\right)$ and its determinant is $(\det S_r)^2$.
+
+Finally, with $p=\lceil m/2\rceil$ and $q=\lfloor m/2\rfloor$, (3) gives
+$S_m\sim\operatorname{diag}(K_p,S_q)$. Here $q<m$ and $p\le m$.
+Induction proves both determinant assertions, and (5) gives the inverse
+entry. \hfill$\square$
+
+\lead{An explicit triangular factorization.}
+For $s=0,1$, the matrix $(t_{i+j+s})_{i,j<m}$ is $L_sL_s\T$ over $\F$,
+where the unit lower triangular factor has entries
+\[
+ (L_s)_{ij}=\binom{2i+1+s}{i-j}\bmod2
+ \quad\text{with negative lower index interpreted as zero.}
+\]
+Indeed, the first-return decomposition of Dyck paths gives the Catalan
+series $P=1+xP^2$, so its coefficients modulo two satisfy (3).
+Cut a path of length $2(i+j+s)$ after $2i+s$ steps and reverse the
+remaining steps. At height $2r+s$ the two pieces are nonnegative paths.
+Reflection at the first visit to $-1$ counts the first pieces by
+$\binom{2i+s}{i-r}-\binom{2i+s}{i-r-1}$, of parity $(L_s)_{ir}$.
+The same count with $j$ applies to the second pieces. Summing over $r$
+proves the factorization. In binary the entry is $1$ precisely when
+every set bit of $i-j\ge0$ occurs in $2i+1+s$, by factoring
+$(1+x)^N$ into the factors $1+x^{2^k}$ for the set bits of $N$ over $\F$.
+
+\newpage
+\pgtop{3.\quad The correction modulo eight}
+For $n=2m+1$ the cofactor $c_n$ is the determinant of
+$(a_{i+j+2})_{i,j<2m}$. Modulo two its diagonal blocks vanish by (4)
+and both cross blocks are $S_m$. Thus $c_n$ is odd by the lemma.
+Equation (2) gives $E(n)=0$ at every odd order.
+
+Now let $n=2m$ with $m\ge1$. Reorder $M_n$ by parity and write
+\[
+ M=\begin{pmatrix}A&B\\B&C\end{pmatrix},\qquad
+ A_{ij}=a_{2(i+j)},\quad B_{ij}=a_{2(i+j)+1},\quad C_{ij}=a_{2(i+j+1)} .
+\]
+All three blocks are symmetric. Modulo two, $A=C=0$ and $B=K_m$,
+so $d=d_n$ is odd. Write $(y\T,z\T)\T$ for the first column of
+$\adj M$. Since index zero stays first, $y_0=c_n$. The adjugate identity gives
+\begin{equation}
+ Ay+Bz=d e_0,\qquad By+Cz=0 . \tag{6}
+\end{equation}
+Reducing (6) modulo two yields $K_my=0$ and $K_mz=e_0$.
+The lemma therefore gives
+\[
+ y\equiv0\pmod2,\qquad z_0\equiv (K_m^{-1})_{00}\equiv m\pmod2 .
+\]
+
+\lead{Cancellation.} Multiply the equations in (6) by $y\T$ and $z\T$,
+respectively, and subtract. The mixed terms cancel over $\Z$, giving
+\[
+ c_n d=y\T Ay-z\T Cz\equiv-2z_0^2\pmod8 .
+\]
+Indeed $A$ and $y$ are even. Each off-diagonal entry of $C$ is a multiple
+of four by (4) and occurs twice in the quadratic form. Its diagonal entries
+are $a_{4i+2}\equiv2[\,i=0\,]\pmod8$.
+
+Every odd square is $1$ modulo eight. The square of an even integer
+is divisible by four. Applying these facts to $d$ and $z_0$ gives
+\[
+ D_nd=2d^2-c_nd\equiv2+2z_0^2\equiv
+ \begin{cases}2\pmod8& m\ \text{even},\\
+               4\pmod8& m\ \text{odd}.
+ \end{cases}
+\]
+Since $d$ is odd, the excess is $1$ for $4\mid n$ and $2$ for
+$n\equiv2\pmod4$. Together with (2) and the odd case this proves the
+theorem. \hfill$\square$
+
+\lead{Sharpness.} Adding $32x^3$ to $1-4x-4x^2$ gives
+$(g_1,g_2,g_3)=(-4,-8,48)$. Then $H_2=-256$ has valuation $8$, whereas
+the formula gives $7$. Congruence modulo $32$ does not suffice.
+
+\vspace{3pt}
+{\color{accent}\hrule}
+\vspace{4pt}
+{\small
+\textbf{Formal verification.} The theorem \texttt{HanC3.han\_C3} in
+\texttt{Solution\_Full.lean} is checked in Lean 4.33.1 with mathlib.
+The file also proves convergence and the shift identity.\\[3pt]
+[1] G.-N. Han, \emph{Nonvanishing of the Hankel determinants of Mahler products},
+arXiv:2612.42464v1 (2026), Part C and Conjecture 2.7.
+}
+\end{document}

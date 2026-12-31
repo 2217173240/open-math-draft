@@ -1,0 +1,112 @@
+Package and source match
+Solution_Full.lean d3b220aaa96dcffc11d8748fc233e4e593380e0c785f9f3b2de7c78326ef3d91
+paper/main.tex 9ce1b146585c531fc6bd59c960021dffd8a4f8f04886289ba4590a61cd042f10
+paper/main.pdf 10b19e38f7ddd60efe069539b21f94fe0364d265e7cf690c4871722f2ac8cea5
+walk_test.py e58c40d5f59a06463fb8de9350a96c592de9e1be4c23a3060be18291ad14f5a2
+verify.sh ab5d6e1c56502f2404808e5b3169637d337046637a17f20ee4130ef892d71544
+identical render 1 e420222d6254ace837db398ca255653be6049942803a615c9195f5d45c05775b
+identical render 2 52291b0149486fea5150ba9614677a48acf703e68802608bf6e60a07c052e28a
+identical render 3 8944bdbdc4dc26f00f01d688d3c64dcb3de6a8333d1d9fc4e0a2e410ce44512f
+rebuild pdf d46ba124cd3096d438c6da2bbaa14e2a13c42e346003187a7252867ca3cd001f
+2612.17583 pdf 1544592974b40f79b43068e02cfbead03cdc5cfb4de91345c24004ef056fc63e
+2612.17583 tgz 52d9dd2bcfaaf981de82b4622f22ffa5a6438740154c4f1dd24baa8186faf5d9
+2612.17583 TeX a6052e8d5cd3237b0856d3f64470d7b143c63f9a4252a9566c9486a9feabc8a7 OEIS numbers []
+  history [b'v1'] OpenAlex citations 0 DataCite citations 0
+2311.13340 pdf 763bac712c5fef084ed75c39117e3f3d03ca37da7a18e11a06623a2f9e558970
+2311.13340 tgz 8c573eb5ab62bc950691798b6991a9a85661af4cdf383e625df4f0c70cc10b25
+2311.13340 TeX 5d51b40235d209118b05187bc79a5244fec329ee03c377fa49f92e10b32794b1 OEIS numbers []
+  history [b'v1'] OpenAlex citations 1 DataCite citations 0
+
+Full read-only Git trees, including all changed and unchanged subtrees
+OpenProblemsInNLA 42134995e24e736d5a6bfd916736e9b0e09b1779 70235 paths 10534 tree objects 2 candidate paths
+journal 344ffb66e19a27eca5ea1bb35bc1cc1ab9ee75b1 12784 paths 4260 tree objects 0 candidate paths
+lean-receipts 6923c6a007ced06c223a46aab54a821712c59ce8 26979 paths 2307 tree objects 0 candidate paths
+math-final 4e60076f0ba1be6f3f37f2a719740aa39d6a7905 78237 paths 10257 tree objects 0 candidate paths
+  {'Analysis': 3340, 'Linear-Algebra': 224, 'Spectral-Theory': 42, 'Numerical-Analysis': 57, 'Graph-Theory': 3240, 'Dynamical-Systems': 76, 'Probability': 11147, 'Combinatorics': 1808, 'Random-Matrices': 9}
+math c9555c6ab5d3178c3961ef2da2d5b0d643fa812b 78134 paths 10237 tree objects 0 candidate paths
+open-math-agents-final dc2849aa761f2bffbf8cc36b9c208840955dc8d5 268540 paths 285 tree objects 33 candidate paths
+  proofs 127105 statements 60199 content 1700 research 9
+open-math-agents-previous a4f2a49f8499efd5d2cf6c226c770ba4514f976a 267997 paths 285 tree objects 33 candidate paths
+  proofs 126994 statements 60193 content 1700 research 9
+  previously truncated 100000 recovered additional 26994
+open-math-agents 7d709b97729f3f5bf60cfbd928182950da53a48d 268404 paths 285 tree objects 33 candidate paths
+  proofs 127065 statements 60197 content 1700 research 9
+solved-conjectures-final 58a9a930614c041d340e9e71333da964cc3fb245 26100 paths 2311 tree objects 0 candidate paths
+solved-conjectures f696f2571625ecf10d8b6735fdd91850f8edfae7 26082 paths 2310 tree objects 0 candidate paths
+ten-conjectures-combinatorics 4489536cfd2b861c784489a49f5b81e938f0051b 213 paths 26 tree objects 0 candidate paths
+trureturing-final df91f93277f79284622952815410dfa59c7b9294 136114 paths 9921 tree objects 21 candidate paths
+  {'D5': 35620, 'Blueprint': 54541, 'Library': 4811, 'Problems': 3242, 'Golden': 26071, 'Reg': 10781}
+trureturing 17ac19750704ea7b7c431d05e38572c9895468af 136110 paths 9921 tree objects 21 candidate paths
+Anaxia PRs 4 commits 16 unique root/map files 13 closure row counts [27, 28, 32, 34, 35, 37, 38, 39, 40]
+Changed entries at second head check math-changes.json 116 including directories
+Changed entries at second head check open-math-agents-changes.json 170 including directories
+Changed entries at second head check solved-conjectures-changes.json 35 including directories
+Changed entries at second head check trureturing-changes.json 23 including directories
+
+Queries, sites and content matches
+versions.xml 2026-12-30T05:12:58Z 2 ['http://arxiv.org/abs/2311.13340v1', 'http://arxiv.org/abs/2612.17583v1']
+author-api.xml 2026-12-30T05:13:31Z 4 ['http://arxiv.org/abs/2612.17583v1', 'http://arxiv.org/abs/2311.13340v1', 'http://arxiv.org/abs/gr-qc/0204071v1', 'http://arxiv.org/abs/gr-qc/9809048v2']
+topic-api.xml 2026-12-30T05:15:51Z 1 ['http://arxiv.org/abs/2311.13340v1']
+health-refs.xml 2026-12-30T05:40:34Z 0 []
+incidental OEIS 396695 Decimal expansion of the spectral radius of the matrix L[p_i, p_j] = 1/lcm(p_i, p_j), indexed over all primes p_i, p_j. 3 comments 4 links
+Hexagon 13789 Luminary 1732 Luminary papers 855 new Hexagon titles checked 15
+Left to Solve 0 153 matches []
+  lum 0 []
+  hex 0 []
+Left to Solve 1 0 matches []
+  lum 1 []
+  hex 1 []
+Left to Solve 2 2 matches []
+  lum 2 []
+  hex 2 []
+Left to Solve 3 17 matches []
+  lum 3 []
+  hex 3 []
+Left to Solve 4 19 matches ['opg-odd-cycle-transversal-in-triangle-free-graphs']
+  lum 4 ['The Bermond–Thomassen conjecture for vertex-transitive digraphs: two-cycles, dense digraphs and disjoint translates']
+  hex 4 ['Subexponential Parameterized Algorithms and Polynomial Kernels for Graph Deletion Problems', 'Subexponential Parameterized Algorithms for Pseudoforest Deletion and Almost Forest Deletion', 'A Polynomial Half-Integral Erdős–Pósa Theorem for Directed Odd Cycles']
+Left to Solve 5 2035 matches ['mo-105627', 'mo-242103', 'mo-269036', 'mo-326392', 'oeis-a396695']
+  lum 5 []
+  hex 5 []
+repos-0.json []
+repos-1.json []
+repos-2.json []
+repos-3.json []
+open-math-agents-pr-0.json []
+open-math-agents-pr-1.json []
+open-math-agents-pr-2.json []
+open-math-agents-pr-3.json []
+trureturing-pr-0.json []
+trureturing-pr-1.json ['math(power series): freeze Savchenko’s finite-section summability theorem (#44801)']
+trureturing-pr-2.json []
+trureturing-pr-3.json []
+trureturing-issue-0.json []
+trureturing-issue-1.json ['Preregister Savchenko’s finite-section summability conjecture']
+trureturing-issue-2.json []
+trureturing-issue-3.json []
+allreadmes-0.json []
+allreadmes-1.json []
+allreadmes-2.json []
+16 name matches, 71 public repos
+ ID 0 the-omega-institute/trureturing Library/Analysis/savchenko2026finitesections.md
+ ID 1 the-omega-institute/trureturing Problems/savchenko-2026-finite-section-summability.md
+ ID 2 ehijano/rss_fetch rss_data/math.SP/2026-12-14_math.SP.xml
+ ID 3 the-omega-institute/trureturing Blueprint/D5/S3/Analytic/PowerSeries/SavchenkoConjectureOne.md
+ ID 4 pragyaangaur/paperlane data/days/2026-12-14.json
+ ID 5 lean4human/L4H-20261218-000846-BFC5-SavchenkoWeightedSummabilityOfPowerSeriesTruncationRoots lean/preparation/portal-publication/README.md
+ ID 6 lean4human/L4H-20261218-000846-BFC5-SavchenkoWeightedSummabilityOfPowerSeriesTruncationRoots README.md
+ ID 7 the-omega-institute/trureturing D5/S3/Analytic/PowerSeries/SavchenkoConjectureOne.lean
+ ID 8 tinyThyssen/bachelor_project geometry_optimization/PSI_instrument/scan_folder_5meV/scan_h15mm_r15mm_t1.0mm/sample_flux_hitting_sample.dat
+ ID 9 lean4human/L4H-20261218-000846-BFC5-SavchenkoWeightedSummabilityOfPowerSeriesTruncationRoots lean/targets.json
+ ID 10 ejbshp/DarkSide Neutrino spectrum/grid_jobs_input/g_0.00123/mutau_er_spec_g_0.00123_m_0.152.txt
+ ID 11 ejbshp/DarkSide Neutrino spectrum/grid_jobs_input/g_0.00129/mutau_er_spec_g_0.00129_m_0.152.txt
+ ID 12 lean4human/L4H-20261218-000846-BFC5-SavchenkoWeightedSummabilityOfPowerSeriesTruncationRoots lean/preparation/proposition/proposal.json
+ ID 13 CaptiveSchemer/Portfolio-Simulator ConsoleApplication1/HistoricalStockData/nyse etfs/1/fxh.us.txt
+ ID 14 random-streak/Internship_Work_Renga data/sunnic/forecasts_neuhardenberg/forecast_202510140830.csv
+ ID 15 cjoyy/cleaning-robots-gym experiments/logs/kaggle/stage1_4x4_remaining_high/remaining-high-credit/stage1_4x4_remaining_high_long_credit/4x4/map2026_seed0_h500_3m_localglobal_remaining_q100a20_m0005_ns512_lam099_nopen/learning_curve.csv
+Broad search 231 distinct paths, consistent totals, identical path union to earlier run
+
+Public request times 2026-12-30T05:32:39+00:00 2026-12-30T05:45:52+00:00
+260 entries 20 unsuccessful requests including retried
+All retained last successful responses match their logged SHA-256
+PASS

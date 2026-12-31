@@ -1,0 +1,14 @@
+Manifest verified 13 files
+Verifier input and regenerated Lean and test logs match the submission
+No forbidden declarations, custom syntax, options, or hidden format controls
+Public results ['support_bound', 'expansion', 'outside_bound', 'discharge_iff', 'profiles_iff', 'demand_iff', 'lift_test', 'criterion', 'problem_3_1', 'problem_3_1_fin']
+Imports ['Mathlib.Combinatorics.SimpleGraph.Clique', 'Mathlib.Combinatorics.Hall.Finite', 'Mathlib.Algebra.BigOperators.Pi', 'Mathlib.Algebra.Order.BigOperators.Group.Finset', 'Mathlib.Algebra.BigOperators.Group.Finset.Sigma', 'Mathlib.Data.Fintype.EquivFin', 'Mathlib.Order.Lattice.Nat', 'Mathlib.Data.Finset.Sum', 'Mathlib.Data.Fintype.Sum', 'Mathlib.Algebra.BigOperators.Fin', 'Mathlib.Data.Set.Card', 'Mathlib.Tactic.Choose']
+All 10 public and 4 independent results have exactly the three allowed axioms, no warnings
+submission profiles.log diagnostics 0
+submission tectonic.log diagnostics 0
+rebuild profiles.log diagnostics 0
+rebuild tectonic.log diagnostics 0
+PDF, TeX, engine log, all 6 page images identical. Driver log lines identical up to order.
+Independent tests and offline priority replay both ended normally.
+All 5 scoped 1337 code matches verified against their Git object IDs.
+All scoped/global code responses 90 references, 61 distinct verified blobs.

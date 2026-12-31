@@ -1,0 +1,10 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'ShahKiselev.mem_Phi_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShahKiselev.claim_5_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShahKiselev.B_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShahKiselev.B_predict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShahKiselev.B_pin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShahKiselev.predict_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShahKiselev.ConjPredictCp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShahKiselev.EqPredictValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Solution.lean exit code 0

@@ -1,0 +1,2 @@
+PASS: 504 exact moment/derivative and leading-coefficient checks
+Moment recurrence through m=24. Independent forward differences through m=14. Exceptional multiples of six through m=96.

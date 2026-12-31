@@ -1,0 +1,263 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,left=1.06in,right=1.06in,top=0.96in,bottom=0.99in,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{xcolor}
+\usepackage[unicode,colorlinks=true,urlcolor=teal,linkcolor=teal,citecolor=teal]{hyperref}
+\definecolor{ink}{RGB}{18,62,79}
+\definecolor{accent}{RGB}{20,104,97}
+\hypersetup{pdftitle={Convex sets and their closures determine series-parallel posets}}
+\newcommand{\DN}{\mathord{\downarrow}}
+\newcommand{\UP}{\mathord{\uparrow}}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\cc}{\mathcal C}
+\newcommand{\size}[1]{\lvert #1\rvert}
+\newcommand{\sect}[2]{\par\vspace{9pt}\noindent{\large\bfseries\color{ink}#1\quad #2}\par\nobreak\vspace{5pt}}
+\newcommand{\lead}[1]{\par\smallskip\noindent\textbf{#1}\enspace}
+\newcommand{\tagline}[1]{\noindent{\sffamily\small\color{accent}#1}\par}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{2.3pt}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\setlength{\emergencystretch}{1.5em}
+\pagestyle{plain}
+\raggedbottom
+
+\begin{document}
+\tagline{FINITE ORDERS \hfill 30 DECEMBER 2026}
+\vspace{5pt}
+\noindent{\LARGE\bfseries\color{ink}Convex sets and their closures determine\\[3pt]
+series-parallel posets\par}
+\vspace{10pt}
+\noindent\textbf{Abstract.}
+For every convex subset of a finite poset, record its size and the sizes
+of its down-closure and up-closure. We prove that the resulting multiset
+determines any series-parallel poset up to order isomorphism. A change of
+exponents makes total degree count the points covered by either closure.
+A two-point set crossing an ordinal cut then forces an obstruction to
+factorization, including when signed singleton coefficients cancel.
+
+\sect{1}{The specialization}
+A subset $C$ of a finite poset $P$ is \emph{convex} if $p,q\in C$ and
+$p\le w\le q$ imply $w\in C$. Write $\cc(P)$ for all such subsets,
+including $\varnothing$. For $A\subseteq P$ let
+\[
+ \DN A=\{w\in P:\exists a\in A,\ w\le a\},\qquad
+ \UP A=\{w\in P:\exists a\in A,\ a\le w\}.
+\]
+Put $d=\size{\DN C}$, $u=\size{\UP C}$ and $c=\size C$. Each point of $C$ lies below a maximal
+member of $C$ and above a minimal member, by finiteness.
+Hence $\DN C=\DN\max C$ and $\UP C=\UP\min C$, also for the empty set.
+In the notation of George and Yeats [1, Definition 2.1], our polynomial is
+\[
+ F_P(x,y,z)=\Phi(P;1,1,x,y,z)
+   =\sum_{C\in\cc(P)}x^d y^u z^c .
+\]
+For disjoint $L,R$, write $L+R$ for their union without cross-comparisons
+and $L\oplus R$ for their union with every point of $L$ below every point
+of $R$. Series-parallel orders are generated from points by these operations,
+up to isomorphism. We also allow the empty order.
+
+\lead{Theorem.} \emph{For finite series-parallel posets $P,Q$, one has
+$F_P=F_Q$ if and only if $P$ and $Q$ are order-isomorphic.}
+
+\noindent
+This settles the first specific specialization tested through size ten
+after [1, Corollary 3.6]. The broader existence question already has
+positive answers. The four-variable argument [2] retains $t,x,y,z$.
+Zixuan He [3] retains $t,x,y$ or, dually, $s,x,y$. Their irreducibility witnesses
+use an extremum count. Both such counts have been dropped here.
+
+\sect{2}{A degree that counts covered points}
+For convex $C$, the intersection $\DN C\cap\UP C$ is exactly $C$, by
+the interval condition and reflexivity. Define
+\[
+ B_P(X,Y,Z)=\sum_{C\in\cc(P)}X^{d-c}Y^{u-c}Z^c\ \in\Q[X,Y,Z].
+\]
+The exponents are nonnegative. The change of indices has inverse
+$(i,j,k)\mapsto(i+k,j+k,k)$, so $F_P(x,y,z)=B_P(x,y,xyz)$.
+In particular equality in either representation implies equality in the other.
+
+\newpage
+\tagline{CONVEX SETS AND THEIR CLOSURES \hfill FACTORIZATION}
+\medskip
+\noindent
+The total degree of a summand of $B_P$ is
+$d+u-c=\size{\DN C\cup\UP C}\le n=\size P$. Equality holds for $C=P$.
+All coefficients are nonnegative, so $\deg B_P=n$. The only term with
+$Z$-exponent zero is the empty-set contribution $1$. Also
+\[
+ B_{L+R}=B_L B_R.
+\]
+Indeed, intersecting with the two operands bijects convex subsets with
+pairs of convex subsets. Both closures split under this bijection, so
+the three exponents add.
+
+\sect{3}{Irreducibility at an ordinal cut}
+\lead{Lemma.} \emph{For any two nonempty finite orders $L,R$, the polynomial
+$B_{L\oplus R}$ is irreducible over $\Q$.}
+
+\noindent
+Write $P=L\oplus R$, $a=\size L$, $b=\size R$ and $n=a+b$. Call an
+exponent $(i,j,1)$ \emph{forbidden} if $i<a$ and $j<b$. Two elementary
+observations supply the obstruction.
+\begin{enumerate}
+\setlength{\itemsep}{3pt}
+\setlength{\topsep}{1pt}
+\item A singleton in $L$ sees at least $b$ other points above it, and
+one in $R$ sees at least $a$ other points below it. Every forbidden
+exponent therefore has coefficient zero in $B_P$.
+\item Take $p$ maximal in $L$ and $q$ minimal in $R$. No point lies
+strictly between them, so $\{p,q\}$ is convex. Its closures are
+$L\cup\{q\}$ and $R\cup\{p\}$. Thus
+\[
+ w=(a-1,b-1,2)
+\]
+has a positive coefficient and has total degree $n$.
+\end{enumerate}
+For instance, when each operand is a two-point antichain, the coefficient
+at $w$ is four and no singleton has total degree four. This explains the
+use of a pair.
+
+\lead{Suppose a factorization exists.}
+Write $B_P=GH$ with $G,H$ nonconstant, and let $r=\deg G$, $s=\deg H$.
+The product of the leading homogeneous parts is nonzero in the polynomial
+ring, so $r+s=n$. Setting $Z=0$ gives
+\[
+ G(X,Y,0)=A,\qquad H(X,Y,0)=D,\qquad AD=1,
+\]
+where $A,D$ are nonzero rationals, since units of $\Q[X,Y]$ are
+constants. We leave these constants arbitrary. Every nonconstant term of
+either factor has positive $Z$-degree.
+
+Write $G_m,H_m$ for the coefficients at exponent $m$, and
+$\size m$ for the sum of its coordinates. At each forbidden $m$ we have
+\[
+ 0=[X^{m_1}Y^{m_2}Z]B_P=D G_m+A H_m. \tag{1}
+\]
+Only a constant times a singleton term can contribute. Thus $G_m$ is
+nonzero exactly when $H_m$ is nonzero, and in this case
+\[
+ G_m H_m=(D G_m)(A H_m)=-(D G_m)^2<0. \tag{2}
+\]
+
+\newpage
+\tagline{CONVEX SETS AND THEIR CLOSURES \hfill THE EQUAL-DEGREE CASE}
+\medskip
+\noindent
+Since the coefficient at $w$ is positive, some $u+v=w$ has $G_u H_v\ne0$.
+The sum of degrees forces $\size u=r$ and $\size v=s$. Both degrees are
+positive, so both $Z$-exponents are one. Each first coordinate is at most
+$a-1$ and each second coordinate at most $b-1$. Thus both exponents are
+forbidden. By (1), $H_u$ and $G_v$ are nonzero too. This forces
+$r\le s$ and $s\le r$, whence $r=s=n/2$.
+
+\lead{An extreme coefficient.}
+By reversing the order and interchanging $X$ and $Y$ if necessary, we
+may suppose $a\le b$. Reversal preserves convex sets and exchanges their
+closures, so it preserves the existence of a factorization. Now $r\le b$.
+Among all forbidden $m=(i,j,1)$ with $\size m=r$ and $G_m\ne0$,
+choose one with least $i$. Such a choice exists by the preceding paragraph.
+
+Consider the coefficient at $2m=(2i,2j,2)$. In any contributing
+decomposition $u'+v'=2m$, both degrees must be $r$ and both
+$Z$-exponents must be one. Each second coordinate is therefore at most
+$r-1<b$. A first coordinate less than $i$ would give a forbidden exponent
+of smaller first coordinate occurring in $G$ or $H$, hence in both by (1).
+This contradicts the choice of $m$. Both first coordinates must thus be
+$i$, and the degree condition fixes both second coordinates at $j$.
+The only contributing pair is $(m,m)$. By (2) its contribution is negative,
+contradicting the nonnegativity of $B_P$. This proves the lemma.
+\hfill$\square$
+
+The argument includes $a=b=1$, where $B_P=1+(X+Y)Z+Z^2$ and the
+hypothetical common degree is one. At every balanced cut $a=b$, all
+singleton exponents of degree $r=a$ are forbidden. No assumption about
+the signs of arbitrary factors enters the proof.
+
+\sect{4}{Detecting an ordinal cut}
+We give a direct finite-order version of the closure test of He [3, \S3].
+Fix positive $a,b$ with $a+b=n$. A cut $P=L\oplus R$ of sizes $a,b$
+exists exactly when every $x\in P$ satisfies
+\[
+ \size{\DN\{x\}}>a\quad\text{or}\quad\size{\UP\{x\}}>b. \tag{3}
+\]
+This condition is visible from the singleton terms of $F_P$, or equivalently
+from the absence of forbidden coefficients in $B_P$. Necessity was proved
+above. For sufficiency put $L=\{x:\size{\DN\{x\}}\le a\}$ and $R=P\setminus L$.
+
+If $L$ is nonempty and $p$ is maximal in it, the only member of $L$
+in $\UP\{p\}$ is $p$. By (3) we get $\size R\ge b$.
+Dually, if $R$ is nonempty, any minimal $q\in R$ has
+$\DN\{q\}\subseteq L\cup\{q\}$ of size greater than $a$, so $\size L\ge a$.
+At least one part is nonempty, and these implications make both nonempty.
+Their sizes must be $a$ and $b$.
+
+For each maximal $p\in L$, equality in the bound on $\size R$ now forces
+$\UP\{p\}=\{p\}\cup R$. Every member of $L$ lies below such a $p$, proving
+the desired ordinal cut. The definition of $L$ also shows that a cut
+of a given size is unique.
+
+This also explains the unique-ideal criterion quoted in [1, Lemma 3.2].
+The lower part of an ordinal cut is the only downset of size $a$.
+Conversely, suppose $I$ is the only downset of size $a$. If there were
+incomparable points $i\in I$ and $j\notin I$, choose a maximal $i'$ of $I$
+above $i$ and a minimal $j'$ of the complement below $j$. They remain
+incomparable by transitivity and downward closure. Replacing $i'$ with $j'$
+gives another downset of size $a$, a contradiction. Hence every point
+of $I$ is below every point of its complement.
+
+\newpage
+\tagline{CONVEX SETS AND THEIR CLOSURES \hfill RECONSTRUCTION}
+\medskip
+\lead{Recovering the two polynomials.}
+For a nonempty convex $C$ in $L\oplus R$, we have
+\[
+ C\subseteq L\ \Longleftrightarrow\ d\le a,\qquad
+ C\subseteq R\ \Longleftrightarrow\ u\le b.
+\]
+Indeed a single point in $R$ forces $d\ge a+1$, and dually a point in
+$L$ forces $u\ge b+1$. Each part is convex, so its convex subsets are
+precisely the ambient convex subsets it contains. In the first selection
+subtract $b$ from $u$, since every nonempty subset of $L$ generates all
+of $R$ upwards. In the second subtract $a$ from $d$. Adding the empty
+term once in each case recovers $F_L,F_R$ with all multiplicities.
+Using $d>a$ for the second selection would keep crossing sets, as observed
+in [2,3]. On a two-point chain that selection keeps the entire chain
+along with the upper singleton.
+
+\sect{5}{Reconstruction up to order isomorphism}
+An order isomorphism induces a bijection on convex subsets, preserving
+both generated closures and all sizes. For the converse suppose $B_P=B_Q$.
+Induct on their common order $n$, determined by total degree. The cases
+$n=0,1$ are immediate. Every induced subposet of a series-parallel order
+is series-parallel, since restricting a construction restricts both
+operands at each step and empty operands can be discarded.
+
+If $P$ has a nontrivial ordinal construction at its root, apply (3) to
+obtain a cut of the same sizes in $Q$. The two selections just proved
+give equality of the corresponding smaller polynomials. The resulting
+isomorphisms combine in order because all cross-comparisons go from the
+lower part to the upper part.
+
+Otherwise $P$ has a nontrivial parallel construction. In any construction,
+split parallel roots repeatedly, stopping at points and ordinal sums.
+The resulting blocks have no cross-comparisons. Their polynomials multiply
+to the whole polynomial and are irreducible by the lemma and the point
+formula $1+Z$. Unique factorization in $\Q[X,Y,Z]$ matches the blocks
+of $P$ and $Q$ with multiplicities, since constant coefficient one fixes
+the scalar of every factor. There are at least two blocks, all smaller
+than $n$. Apply induction and take the union of the matched isomorphisms.
+This gives an order isomorphism without assuming any construction tree
+is canonical.\hfill$\square$
+
+\bigskip\hrule\medskip
+{\small\noindent
+[1] I.~George and R.~Yeats, \emph{A generating polynomial for convex subsets of posets},
+\href{https://arxiv.org/abs/2610.23399v1}{arXiv:2610.23399v1} (2026), \S\S2--3.\par
+\noindent
+[2] The Omega Institute, \href{https://github.com/the-omega-institute/trureturing/issues/23240}{TrureTuring issue 23240},
+four-variable specialization, 28 October 2026, steps 2--5.\par
+\noindent
+[3] Z.~He, \emph{Three retained statistics distinguish all series--parallel posets},
+\href{https://worldresearchstate.com/research/papers/WRS-P003254/v/1/}{WRS-P003254 v1}, 4 December 2026, \S\S2--5.\par}
+\end{document}

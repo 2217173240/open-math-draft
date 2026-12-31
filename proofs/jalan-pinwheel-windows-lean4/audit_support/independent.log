@@ -1,0 +1,29 @@
+partition maximum 1 0 0 0 0 0
+partition maximum 2 1/2 1/3 1/4 1/6 1/38
+partition maximum 3 2/3 2/5 2/7 2/11 2/75
+partition maximum 4 5/6 8/15 11/28 17/66 113/2850
+partition maximum 5 5/6 8/15 11/28 17/66 113/2850
+partition maximum 6 11/12 5/9 21/52 11/42 225/5662
+partition maximum 7 14/15 5/9 21/52 11/42 225/5662
+partition maximum 8 31/30 29/45 171/364 47/154 19687/424650
+partition maximum 9 31/30 29/45 171/364 47/154 19687/424650
+partition maximum 10 31/30 29/45 171/364 47/154 19687/424650
+partitions 142418 word cross-checks 1813 sorted tuples 125476 failures 2800 compression 59279 doubling 39
+box totals excluding N=1 (volume, low boxes and volume, covered boxes and volume, exact boxes and volume, DP states) 158593116032355522 1919643 1056875535894 463409 158592059156819440 188 188 947977
+extra ties [(5, (3, 4, 4)), (7, (3, 5, 5, 6)), (7, (4, 4, 5, 5))]
+nine strict excesses [(6, (3, 3, 4)), (7, (3, 3, 4)), (7, (3, 5, 5, 5)), (12, (3, 3, 4, 7)), (13, (3, 3, 4, 7)), (14, (3, 3, 4, 7)), (14, (3, 5, 5, 5, 8)), (15, (3, 3, 4, 7)), (15, (3, 5, 5, 5, 8))]
+coefficient check 6 (3, 3, 4) [12, 30, 20, 4]
+coefficient check 7 (3, 3, 4) [12, 30, 20, 4]
+coefficient check 7 (3, 5, 5, 5) [3, 6, 2]
+coefficient check 12 (3, 3, 4, 7) [724, 1754, 1496, 544, 72]
+coefficient check 13 (3, 3, 4, 7) [724, 1754, 1496, 544, 72]
+coefficient check 14 (3, 3, 4, 7) [724, 1754, 1496, 544, 72]
+coefficient check 14 (3, 5, 5, 5, 8) [351, 690, 417, 80]
+coefficient check 15 (3, 3, 4, 7) [724, 1754, 1496, 544, 72]
+coefficient check 15 (3, 5, 5, 5, 8) [351, 690, 417, 80]
+k, gap and slope 5 558133640298767649/13748497786490828335040 37051/390150
+k, gap and slope 6 29/4224 1882171/47208150
+k, gap and slope 7 991/68640 3357379/319127094
+boundaries 104 million-agent-count 20
+calendar counts Counter({2: 17706, 0: 10084, 1: 7639}) low and covered volumes Counter({1: 1159061277, 0: 7741832})
+PASS

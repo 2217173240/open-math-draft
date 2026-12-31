@@ -1,0 +1,31 @@
+"2612.46269" solution "Grau" intersections reversible rings
+"A family of ring classes between symmetric and reversible rings" answer OR problem OR "Grau Ribas"
+"power-symmetric" "reversible rings" "k-symmetric" powers zero products
+"Grau Ribas" "reversible rings" 2026 site:github.com OR site:mathoverflow.net OR site:arxiv.org
+"2612.46269" arxiv
+"A family of ring classes between symmetric and reversible rings"
+"Grau Ribas" "reversible nonsymmetric" 2026 ring preprint solution new
+"a^kbc" "a^kcb" reversible
+"a²bc" "a²cb" "symmetric" rings
+"power-symmetric rings" "reversible" squares cubes
+"zero products" rings symmetry squares cubes powers exponents Lambek intersection
+site:github.com "Grau Ribas" ring "reversible" OR "symmetric"
+site:github.com "2612.46269" OR "ring classes between symmetric"
+site:mathoverflow.net OR site:math.stackexchange.com "reversible" "symmetric rings" powers zero product
+"José María Grau" Oviedo github preprints ring papers proofs research 2026
+"Grau Ribas" "power-symmetric" Section 11 rings proof 2026
+"symmetric and reversible rings" "intersections" powers solved arXiv site:arxiv.org OR site:zenodo.org OR site:alphaxiv.org
+"reversible rings" "k-symmetric" finite intersection 2 3 2026 conjecture solution
+site:isitsolved.org OR site:hexagonmath.org OR site:research.luminaryoddities.org "reversible rings"
+"reversible" "multiplicatively closed" "symmetric elements" rings zero products monoids
+"permutable" "zero products" rings symmetry lambek powers symmetric "abc"
+"symmetric elements" "abc=0" implies "acb=0" reversible ring symmetry semigroup
+Anderson Camillo "Semigroups and rings whose zero products commute" ZC_n conditions theorem
+"2612.46269" site:github.com OR site:arxiv.org OR site:mathoverflow.net OR site:zenodo.org
+"Grau Ribas" site:github.io OR site:github.com "Oviedo" OR "reversible" OR "Giuga"
+"a^kbc=0" "a^kcb=0" rings symmetric monoid associative puissance
+"k-symmetric rings" "reversible" zero element exponents additive semigroup
+"A family of ring classes" "Ribas" solution noncommutative algebra 2026
+"symmetry" "squares and cubes" "reversible rings" Lambek conjecture
+"symmetric and reversible rings" "finite intersection" solution 2026 preprint
+"a^2bc" "a^2cb" symmetric rings semigroups zero products

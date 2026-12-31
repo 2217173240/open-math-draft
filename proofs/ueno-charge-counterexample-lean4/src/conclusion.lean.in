@@ -1,0 +1,206 @@
+
+/- Transfer from the checked tables to the path and class definitions. -/
+
+private theorem checkSingle {s} (h : singleCheck s = true) :
+    ∀ i j, Adj graph.edges i j → s.testBit i = true → s.testBit j = false := by
+  simp only [singleCheck, Bool.and_eq_true, decide_eq_true_eq, beq_iff_eq] at h
+  have t := List.all_eq_true.mp singleCert _ (List.mem_range.mpr h.1)
+  rw [fast_eq,h.2] at t
+  exact independent_ok t
+
+private theorem checkJoint {m} (h : jointCheck m = true) (s : Nat) :
+    s ∈ pieces m ↔ Component graph.edges m s := by
+  simp only [jointCheck, Bool.and_eq_true, decide_eq_true_eq, beq_iff_eq] at h
+  have t : partsOK fast (joint (jointIndex m)) (pieces (joint (jointIndex m))) = true :=
+    joint108 _ h.1
+  rw [fast_eq,h.2] at t
+  exact parts_iff t s
+
+private theorem checkProper {f} (h : properCheck f = true) : Proper graph f := by
+  simp only [properCheck, Bool.and_eq_true, beq_iff_eq, List.all_eq_true] at h
+  obtain ⟨⟨⟨⟨⟨⟨⟨ha,hb⟩,hc⟩,hd⟩,he⟩,hf⟩,hg⟩,hh⟩ := h
+  exact ⟨ha,hb,hc,hd,he,hf,hg,fun _ hs => checkSingle (hh _ hs)⟩
+
+private theorem checkDistinct {l} (h : distinct l = true) : l.Nodup := by
+  induction l with
+  | nil => exact .nil
+  | cons a t ih =>
+    simp only [distinct, Bool.and_eq_true, Bool.not_eq_true'] at h
+    refine .cons (fun hm => ?_) (ih h.2)
+    exact Bool.false_ne_true (h.1.symm.trans (List.contains_iff_mem.mpr hm))
+
+private theorem memPairs (p : Pair) : p ∈ pairs := by cases p <;> simp [pairs]
+
+private structure Checked (i : Nat) : Prop where
+  inverse : idx (row i) = i
+  proper : Proper graph (row i)
+  correct : ∀ p s, s ∈ pieces (both (row i) p) ↔ Component graph.edges (both (row i) p) s
+  closed : ∀ g ∈ neighbors (row i), idx g < 768 ∧ row (idx g) = g
+  unique : (neighbors (row i)).Nodup
+  back : i = 0 ∨ (parent i < i ∧ row i ∈ neighbors (row (parent i)))
+  bucket : label (row i) = tag i
+
+private theorem checked {i : Nat} (hi : i < 768) : Checked i := by
+  have h : rowCheck i = true := entry768 i hi
+  simp only [rowCheck, known, Bool.and_eq_true, Bool.or_eq_true, beq_iff_eq, List.all_eq_true,
+    decide_eq_true_eq, List.contains_iff_mem] at h
+  obtain ⟨⟨⟨⟨⟨⟨ha,hb⟩,hc⟩,hd⟩,he⟩,hf⟩,hg⟩ := h
+  exact ⟨ha,checkProper hb,fun p => checkJoint (hc p (memPairs p)),hd,checkDistinct he,hf,hg⟩
+
+private theorem all_moves {i : Nat} (hi : i < 768) (g : Coloring) :
+    g ∈ neighbors (row i) ↔ Move graph (row i) g := by
+  have h := checked hi
+  constructor
+  · intro hg
+    obtain ⟨hj,hgj⟩ := h.closed g hg
+    have pg := (checked hj).proper
+    rw [hgj] at pg
+    refine ⟨h.proper,pg,?_⟩
+    obtain ⟨p,_,hp⟩ := List.mem_flatMap.mp hg
+    obtain ⟨s,hs,he⟩ := List.mem_map.mp hp
+    exact ⟨p,s,(h.correct p s).mp hs,he.symm⟩
+  · rintro ⟨_,_,p,s,hc,he⟩
+    exact List.mem_flatMap.mpr ⟨p,memPairs p,List.mem_map.mpr ⟨s,(h.correct p s).mpr hc,he.symm⟩⟩
+
+private theorem reaches (i : Nat) (hi : i < 768) :
+    Relation.ReflTransGen (Move graph) seed (row i) := by
+  induction i using Nat.strong_induction_on with
+  | h i ih =>
+    rcases (checked hi).back with hi0 | ⟨hlt,he⟩
+    · rw [hi0,seed_eq]
+    · have hp := Nat.lt_trans hlt hi
+      exact (ih _ hlt hp).tail ((all_moves hp _).mp he)
+
+private theorem in_class (f : Coloring) :
+    f ∈ kempeClass graph seed ↔ ∃ i, i < 768 ∧ row i = f := by
+  constructor
+  · intro hf
+    change Relation.ReflTransGen (Move graph) seed f at hf
+    induction hf with
+    | refl => exact ⟨0,by decide,seed_eq⟩
+    | @tail g f _ step ih =>
+      obtain ⟨i,hi,rfl⟩ := ih
+      exact ⟨idx f,(checked hi).closed f ((all_moves hi _).mpr step)⟩
+  · rintro ⟨i,hi,rfl⟩
+    exact reaches i hi
+
+private theorem row_inj (i : Nat) (hi : i < 768) (j : Nat) (hj : j < 768)
+    (h : row i = row j) : i = j := by
+  exact (checked hi).inverse.symm.trans ((congrArg idx h).trans (checked hj).inverse)
+
+/-- Every listed coloring occurs precisely once. A coloring belongs to the list
+if and only if it is reachable by Kempe exchanges from the stated seed. -/
+theorem class_enumeration : members.Nodup ∧
+    ∀ f, f ∈ kempeClass graph seed ↔ f ∈ members := by
+  constructor
+  · apply List.nodup_range.map_on
+    intro i hi j hj
+    exact row_inj i (List.mem_range.mp hi) j (List.mem_range.mp hj)
+  · intro f
+    simp only [in_class, members, List.mem_map, List.mem_range]
+
+/-- For members of this class, the six pairs and all of their components
+produce the following list of neighbors. -/
+def certifiedNeighbors (f : Coloring) : List Coloring := neighbors f
+
+/-- Every component exchange is counted, each gives a distinct proper neighbor,
+and the entire list stays in the indicated Kempe class. -/
+theorem all_exchanges {f : Coloring} (hf : f ∈ kempeClass graph seed) :
+    (certifiedNeighbors f).Nodup ∧
+    ∀ g, (g ∈ certifiedNeighbors f ↔ Exchange graph.edges f g) ∧
+      (g ∈ certifiedNeighbors f ↔ Move graph f g) ∧
+      (g ∈ certifiedNeighbors f → g ∈ kempeClass graph seed) := by
+  obtain ⟨i,hi,rfl⟩ := (in_class f).mp hf
+  refine ⟨(checked hi).unique, fun g => ⟨⟨?_,?_⟩,all_moves hi g,?_⟩⟩
+  · exact fun hg => ((all_moves hi g).mp hg).2.2
+  · rintro ⟨p,s,hs,he⟩
+    exact List.mem_flatMap.mpr ⟨p,memPairs p,List.mem_map.mpr
+      ⟨s,((checked hi).correct p s).mpr hs,he.symm⟩⟩
+  · exact fun hg => (in_class g).mpr ⟨idx g,(checked hi).closed g hg⟩
+
+private theorem card_list {l : List Coloring} {S : Set Coloring} (h : l.Nodup)
+    (he : ∀ x, x ∈ S ↔ x ∈ l) : S.ncard = l.length := by
+  have ht : S = ↑l.toFinset := by
+    ext x
+    rw [he]
+    exact List.mem_toFinset.symm
+  rw [ht,Set.ncard_coe_finset,List.toFinset_card_of_nodup h]
+
+private theorem full_iff (f : Coloring) : isFull f = true ↔ Full graph f := by
+  simp [isFull, Full]
+
+private theorem exit_count {i : Nat} (hi : i < 768) :
+    (exits graph (row i)).ncard = (exitList (row i)).length := by
+  apply card_list ((checked hi).unique.filter _)
+  intro g
+  simp [exits, all_moves hi, ← full_iff]
+
+private theorem bucket_count (P : Coloring → Prop) (j : Nat)
+    (hp : ∀ i, i < 768 → (P (row i) ↔ label (row i) = j)) :
+    {f ∈ kempeClass graph seed | P f}.ncard = count j := by
+  let l := (List.range 768).filter (fun i => tag i == j)
+  have hn : (l.map row).Nodup := by
+    refine List.Nodup.map_on ?_ (List.nodup_range.filter _)
+    intro a ha b hb
+    exact row_inj a (List.mem_range.mp (List.mem_filter.mp ha).1)
+      b (List.mem_range.mp (List.mem_filter.mp hb).1)
+  have he : ∀ f, f ∈ {f ∈ kempeClass graph seed | P f} ↔ f ∈ l.map row := by
+    intro f
+    simp only [Set.mem_ofPred_eq, in_class, List.mem_map, l, List.mem_filter, List.mem_range,
+      beq_iff_eq]
+    constructor
+    · rintro ⟨⟨i,hi,rfl⟩,ht⟩
+      exact ⟨i,⟨hi,(checked hi).bucket.symm.trans ((hp i hi).mp ht)⟩,rfl⟩
+    · rintro ⟨i,⟨hi,ht⟩,rfl⟩
+      exact ⟨⟨i,hi,rfl⟩,(hp i hi).mpr ((checked hi).bucket.trans ht)⟩
+  rw [card_list hn he, List.length_map]
+  rfl
+
+private theorem F_eq (j : Nat) : F graph (kempeClass graph seed) j = count (j+1) := by
+  apply bucket_count
+  intro i hi
+  rw [← full_iff, exit_count hi]
+  unfold label
+  split <;> simp_all
+
+/-- The exhibited seed is proper and is itself a witness of non-persistence. -/
+theorem seed_properties : Proper graph seed ∧ ¬Full graph seed := by
+  have h := (checked (i := 0) (by decide)).proper
+  rw [seed_eq] at h
+  refine ⟨h,?_⟩
+  rw [← full_iff]
+  decide +kernel
+
+theorem exact_counts :
+    (kempeClass graph seed).ncard = 768 ∧
+    {f ∈ kempeClass graph seed | ¬ Full graph f}.ncard = 192 ∧
+    F graph (kempeClass graph seed) 0 = 384 ∧
+    F graph (kempeClass graph seed) 2 = 192 ∧
+    F graph (kempeClass graph seed) 4 = 0 := by
+  obtain ⟨hn,he⟩ := class_enumeration
+  obtain ⟨h0,h1,h3,h5⟩ := countsCert
+  refine ⟨?_,?_,(F_eq 0).trans h1,(F_eq 2).trans h3,(F_eq 4).trans h5⟩
+  · rw [card_list hn he, members, List.length_map, List.length_range]
+  · refine (bucket_count (fun f => ¬ Full graph f) 0 ?_).trans h0
+    intro i _
+    simp only [← full_iff, label]
+    split <;> simp_all
+
+/-- Ueno's CHARGE inequality fails on the whole non-persistent class. -/
+theorem counterexample : ¬ Charge := by
+  intro hc
+  have bad := hc graph seed graph_triangulated (by decide) seed_properties.1
+    ⟨seed,Relation.ReflTransGen.refl,seed_properties.2⟩
+  obtain ⟨_,_,h0,h2,h4⟩ := exact_counts
+  rw [h0,h2,h4] at bad
+  exact (by decide : ¬ (2 * 384 ≤ 192 + 4 * 0)) bad
+
+#print axioms move_symmetric
+#print axioms graph_triangulated
+#print axioms class_enumeration
+#print axioms all_exchanges
+#print axioms seed_properties
+#print axioms exact_counts
+#print axioms counterexample
+
+end UenoCharge

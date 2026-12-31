@@ -1,0 +1,350 @@
+import Mathlib.Data.Set.Card
+
+/-!
+# A counterexample to CHARGE (Ueno, arXiv:2612.46238v1, Conjecture 7.4)
+
+The witness starts with the disk of Righi's witness67.txt, vertex 0 deleted and
+the remaining labels decreased by one. Two successive vertices are placed over
+the boundary paths 0,1,2 and 0,66,2 respectively. All graph and coloring checks
+below concern the enlarged disk. No fact about the smaller graph is assumed.
+
+A vertex set is encoded by a natural number with bit i for vertex i. A coloring
+is an ordered quadruple of sets. The mathematical move relation uses paths in
+an induced subgraph. Counts are set cardinalities on the entire reachable class.
+The kernel checks the finite certificates, including a construction by gluing
+triangles, exact components, all outgoing moves, and paths from the root.
+-/
+
+namespace UenoCharge
+
+set_option maxRecDepth 16384
+set_option maxHeartbeats 8000000
+
+abbrev Edges := List (Nat × Nat)
+
+def Adj (e : Edges) (i j : Nat) : Prop := (i,j) ∈ e ∨ (j,i) ∈ e
+
+def vertices : List Nat → Nat
+  | [] => 0
+  | x :: xs => 2^x ||| vertices xs
+
+structure Disk where
+  ring : List Nat
+  verts : Nat
+  edges : Edges
+  deriving DecidableEq
+
+/-- Elementary constructions of a triangulated closed disk. The boundary is
+oriented counterclockwise. One may change its starting corner, glue along
+one edge with a fresh apex, or glue along two edges with a new diagonal.
+The last operation requires at least four old boundary vertices. -/
+inductive Triangulated : Disk → Prop
+  | triangle (a b c : Nat) (hab : a ≠ b) (hac : a ≠ c) (hbc : b ≠ c) :
+      Triangulated ⟨[a,b,c], vertices [a,b,c], [(a,b),(b,c),(c,a)]⟩
+  | rotate {b v e} (k : Nat) (h : Triangulated ⟨b,v,e⟩) :
+      Triangulated ⟨b.drop k ++ b.take k,v,e⟩
+  | add {a c b v e} (x : Nat) (h : Triangulated ⟨a::c::b,v,e⟩)
+      (fresh : v.testBit x = false) :
+      Triangulated ⟨a::x::c::b,v ||| 2^x,(a,x)::(x,c)::e⟩
+  | cap {a x c d b v e} (h : Triangulated ⟨a::x::c::d::b,v,e⟩)
+      (fresh : ¬Adj e a c) :
+      Triangulated ⟨a::c::d::b,v,(a,c)::e⟩
+
+/-- A chain in the subgraph induced by m, including a path of length zero. -/
+inductive Chain (e : Edges) (m u : Nat) : Nat → Prop
+  | start (h : m.testBit u = true) : Chain e m u u
+  | step {v w : Nat} (p : Chain e m u v) (a : Adj e v w)
+      (h : m.testBit w = true) : Chain e m u w
+
+/-- The entire set reachable from one of its vertices, in the two-color subgraph. -/
+def Component (e : Edges) (m s : Nat) : Prop :=
+  ∃ u, m.testBit u = true ∧ ∀ v, s.testBit v = true ↔ Chain e m u v
+
+structure Coloring where
+  a : Nat
+  b : Nat
+  c : Nat
+  d : Nat
+  deriving DecidableEq, BEq, ReflBEq, LawfulBEq
+
+inductive Pair where
+  | ab | ac | ad | bc | bd | cd
+
+def both (f : Coloring) : Pair → Nat
+  | .ab => f.a ||| f.b
+  | .ac => f.a ||| f.c
+  | .ad => f.a ||| f.d
+  | .bc => f.b ||| f.c
+  | .bd => f.b ||| f.d
+  | .cd => f.c ||| f.d
+
+/-- Toggle membership of every vertex of s in exactly the chosen two classes. -/
+def swap (f : Coloring) (s : Nat) : Pair → Coloring
+  | .ab => ⟨f.a ^^^ s, f.b ^^^ s, f.c, f.d⟩
+  | .ac => ⟨f.a ^^^ s, f.b, f.c ^^^ s, f.d⟩
+  | .ad => ⟨f.a ^^^ s, f.b, f.c, f.d ^^^ s⟩
+  | .bc => ⟨f.a, f.b ^^^ s, f.c ^^^ s, f.d⟩
+  | .bd => ⟨f.a, f.b ^^^ s, f.c, f.d ^^^ s⟩
+  | .cd => ⟨f.a, f.b, f.c ^^^ s, f.d ^^^ s⟩
+
+def classes (f : Coloring) := [f.a, f.b, f.c, f.d]
+
+/-- The four labelled sets partition V and are each independent. -/
+def Proper (G : Disk) (f : Coloring) : Prop :=
+  (f.a ||| f.b ||| f.c ||| f.d) = G.verts ∧
+  f.a &&& f.b = 0 ∧ f.a &&& f.c = 0 ∧ f.a &&& f.d = 0 ∧
+  f.b &&& f.c = 0 ∧ f.b &&& f.d = 0 ∧ f.c &&& f.d = 0 ∧
+  ∀ s ∈ classes f, ∀ i j, Adj G.edges i j → s.testBit i = true → s.testBit j = false
+
+def Full (G : Disk) (f : Coloring) : Prop :=
+  ∀ s ∈ classes f, s &&& vertices G.ring ≠ 0
+
+def Exchange (e : Edges) (f g : Coloring) : Prop :=
+  ∃ p s, Component e (both f p) s ∧ g = swap f s p
+
+def Move (G : Disk) (f g : Coloring) : Prop :=
+  Proper G f ∧ Proper G g ∧ Exchange G.edges f g
+
+def kempeClass (G : Disk) (f : Coloring) : Set Coloring :=
+  {g | Relation.ReflTransGen (Move G) f g}
+
+def exits (G : Disk) (f : Coloring) : Set Coloring := {g | Move G f g ∧ ¬ Full G g}
+
+noncomputable def F (G : Disk) (C : Set Coloring) (j : Nat) : Nat :=
+  {f ∈ C | Full G f ∧ (exits G f).ncard = j}.ncard
+
+/-- The proposed universal bound, on disks given by elementary triangle gluings. -/
+def Charge : Prop :=
+  ∀ (G : Disk) (f : Coloring), Triangulated G → G.ring.length = 5 → Proper G f →
+    (∃ g ∈ kempeClass G f, ¬Full G g) →
+    2 * F G (kempeClass G f) 0 ≤ F G (kempeClass G f) 2 + 4 * F G (kempeClass G f) 4
+
+/- The construction is checked one triangle at a time. -/
+private inductive Op where
+  | add (k x : Nat)
+  | cap (k : Nat)
+
+private def rotate (g : Disk) (k : Nat) : Disk :=
+  ⟨g.ring.drop k ++ g.ring.take k, g.verts, g.edges⟩
+
+private def oneAdd (x : Nat) : Disk → Option Disk
+  | ⟨a::c::b,v,e⟩ =>
+    if v.testBit x then none else some ⟨a::x::c::b,v ||| 2^x,(a,x)::(x,c)::e⟩
+  | _ => none
+
+private def oneCap : Disk → Option Disk
+  | ⟨a::_::c::d::b,v,e⟩ =>
+    if e.contains (a,c) || e.contains (c,a) then none else some ⟨a::c::d::b,v,(a,c)::e⟩
+  | _ => none
+
+private def build : List Op → Disk → Option Disk
+  | [], G => some G
+  | .add k x :: t, G => (oneAdd x (rotate G k)).bind (build t)
+  | .cap k :: t, G => (oneCap (rotate G k)).bind (build t)
+
+private theorem rotate_ok {g : Disk} (h : Triangulated g) (k : Nat) :
+    Triangulated (rotate g k) := by
+  cases g
+  exact .rotate k h
+
+private theorem add_ok {g g' : Disk} {x : Nat} (h : Triangulated g)
+    (he : oneAdd x g = some g') : Triangulated g' := by
+  unfold oneAdd at he
+  split at he
+  · split at he
+    · contradiction
+    · cases he
+      apply Triangulated.add x h
+      rename_i hf
+      simpa using hf
+  · contradiction
+
+private theorem cap_ok {g g' : Disk} (h : Triangulated g)
+    (he : oneCap g = some g') : Triangulated g' := by
+  unfold oneCap at he
+  split at he
+  · split at he
+    · contradiction
+    · cases he
+      apply Triangulated.cap h
+      rename_i hf
+      simpa only [Adj, Bool.or_eq_true, List.contains_iff_mem] using hf
+  · contradiction
+
+private theorem build_ok {ops : List Op} {g g' : Disk} (h : Triangulated g)
+    (he : build ops g = some g') : Triangulated g' := by
+  induction ops generalizing g with
+  | nil => cases he; exact h
+  | cons op t ih =>
+    cases op with
+    | add k x =>
+      simp only [build, Option.bind_eq_some_iff] at he
+      obtain ⟨mid,hm,ht⟩ := he
+      exact ih (add_ok (rotate_ok h k) hm) ht
+    | cap k =>
+      simp only [build, Option.bind_eq_some_iff] at he
+      obtain ⟨mid,hm,ht⟩ := he
+      exact ih (cap_ok (rotate_ok h k) hm) ht
+
+/- Reachability and an independently checked finite component certificate. -/
+private theorem chainEnd {e m i j} (h : Chain e m i j) : m.testBit j = true := by
+  cases h with
+  | start h => exact h
+  | step _ _ h => exact h
+
+private theorem chainJoin {e m i j k} (a : Chain e m i j) (b : Chain e m j k) :
+    Chain e m i k := by
+  induction b with
+  | start _ => exact a
+  | step _ edge mem ih => exact ih.step edge mem
+
+private theorem chainRev {e m i j} (a : Chain e m i j) : Chain e m j i := by
+  induction a with
+  | start h => exact .start h
+  | step p edge mem ih =>
+    exact chainJoin ((Chain.start mem).step (Or.symm edge) (chainEnd p)) ih
+
+private def touch : Edges → Nat → Nat
+  | [], _ => 0
+  | (a,b) :: es, s =>
+    (if s.testBit a then 2^b else 0) |||
+    (if s.testBit b then 2^a else 0) ||| touch es s
+
+private theorem touch_iff {e : Edges} {s v : Nat} :
+    (touch e s).testBit v = true ↔ ∃ u, s.testBit u = true ∧ Adj e u v := by
+  induction e with
+  | nil => simp [touch, Adj]
+  | cons edge es ih =>
+    obtain ⟨a,b⟩ := edge
+    simp only [touch, Nat.testBit_or, Bool.or_eq_true, ih, Adj, List.mem_cons,
+      Prod.mk.injEq]
+    have aux (x y : Nat) :
+        (if s.testBit x then 2^y else 0 : Nat).testBit v = true ↔
+          s.testBit x = true ∧ v = y := by
+      cases hn : s.testBit x <;> simp [Nat.testBit_two_pow, eq_comm]
+    rw [aux, aux]
+    grind
+
+private def grow (nb : Nat → Nat) (m : Nat) : Nat → Nat → Nat
+  | 0, s => s
+  | n+1, s =>
+    let t := s ||| (nb s &&& m)
+    if t == s then s else grow nb m n t
+
+private theorem grow_sound {e : Edges} {m u n s : Nat}
+    (h : ∀ v, s.testBit v = true → Chain e m u v) :
+    ∀ v, (grow (touch e) m n s).testBit v = true → Chain e m u v := by
+  induction n generalizing s with
+  | zero => exact h
+  | succ n ih =>
+    simp only [grow]
+    split
+    · exact h
+    · apply ih
+      intro v hv
+      simp only [Nat.testBit_or, Bool.or_eq_true, Nat.testBit_and, Bool.and_eq_true] at hv
+      rcases hv with hv | ⟨ht,hm⟩
+      · exact h _ hv
+      obtain ⟨w,hw,ha⟩ := touch_iff.mp ht
+      exact (h w hw).step ha hm
+
+private def pieceOK (nb : Nat → Nat) (m s : Nat) : Bool :=
+  m.testBit s.log2 && s.testBit s.log2 &&
+  (grow nb m 68 (2^s.log2) == s) && ((s ||| (nb s &&& m)) == s)
+
+private theorem piece_ok {e m s} (h : pieceOK (touch e) m s = true) : Component e m s := by
+  simp only [pieceOK, Bool.and_eq_true, beq_iff_eq] at h
+  obtain ⟨⟨⟨hm,hs⟩,hg⟩,hc⟩ := h
+  refine ⟨s.log2,hm,fun v => ⟨?_,?_⟩⟩
+  · intro hv
+    rw [← hg] at hv
+    refine grow_sound (fun w hw => ?_) v hv
+    rw [Nat.testBit_two_pow, decide_eq_true_eq] at hw
+    rw [← hw]
+    exact .start hm
+  · intro hp
+    induction hp with
+    | start _ => exact hs
+    | step p edge mem ih =>
+      rw [← hc, Nat.testBit_or, Bool.or_eq_true]
+      exact .inr (by rw [Nat.testBit_and, Bool.and_eq_true]
+                     exact ⟨touch_iff.mpr ⟨_,ih,edge⟩, mem⟩)
+
+private def cover : List Nat → Nat
+  | [] => 0
+  | s :: t => s ||| cover t
+
+private theorem cover_iff {l : List Nat} {i : Nat} :
+    (cover l).testBit i = true ↔ ∃ s ∈ l, s.testBit i = true := by
+  induction l with
+  | nil => simp [cover]
+  | cons s t ih => simp [cover, ih]
+
+private def partsOK (nb : Nat → Nat) (m : Nat) (l : List Nat) : Bool :=
+  (cover l == m) && l.all (pieceOK nb m)
+
+private theorem parts_iff {e m l} (h : partsOK (touch e) m l = true) (s : Nat) :
+    s ∈ l ↔ Component e m s := by
+  simp only [partsOK, Bool.and_eq_true, beq_iff_eq, List.all_eq_true] at h
+  constructor
+  · exact fun hs => piece_ok (h.2 s hs)
+  · rintro ⟨u,hu,hc⟩
+    have hm : (cover l).testBit u = true := h.1.symm ▸ hu
+    obtain ⟨t,ht,htu⟩ := cover_iff.mp hm
+    obtain ⟨w,_,hw⟩ := piece_ok (h.2 t ht)
+    have wu := (hw u).mp htu
+    have eq : s = t := by
+      apply Nat.eq_of_testBit_eq
+      intro v
+      rw [Bool.eq_iff_iff, hc, hw]
+      exact ⟨chainJoin wu, chainJoin (chainRev wu)⟩
+    exact eq.symm ▸ ht
+
+private def independent (e : Edges) (s : Nat) := (touch e s &&& s) == 0
+
+private theorem independent_ok {e s} (h : independent e s = true) :
+    ∀ i j, Adj e i j → s.testBit i = true → s.testBit j = false := by
+  intro i j ha hi
+  have eq := beq_iff_eq.mp h
+  have hj := (touch_iff (e := e) (s := s) (v := j)).mpr ⟨i, hi, ha⟩
+  have hk := congrArg (fun z : Nat => z.testBit j) eq
+  simpa only [Nat.testBit_and, hj, Bool.true_and, Nat.zero_testBit] using hk
+
+
+/- Choosing an unordered pair gives an involution on any fixed component. -/
+private theorem xor_union {a b s : Nat} (dis : a &&& b = 0)
+    (sub : ∀ i, s.testBit i = true → (a ||| b).testBit i = true) :
+    (a ^^^ s) ||| (b ^^^ s) = a ||| b := by
+  apply Nat.eq_of_testBit_eq
+  intro i
+  have no := congrArg (fun x : Nat => x.testBit i) dis
+  have yes := sub i
+  simp only [Nat.testBit_and,Nat.zero_testBit] at no
+  simp only [Nat.testBit_or] at yes
+  simp only [Nat.testBit_or,Nat.testBit_xor]
+  cases ha : a.testBit i <;> cases hb : b.testBit i <;> cases hs : s.testBit i <;>
+    simp_all
+
+private theorem swap_both {G : Disk} {f : Coloring} {p : Pair} {s : Nat}
+    (h : Proper G f) (hc : Component G.edges (both f p) s) :
+    both (swap f s p) p = both f p := by
+  obtain ⟨_,hab,hac,had,hbc,hbd,hcd,_⟩ := h
+  obtain ⟨_,_,hw⟩ := hc
+  have hsub (i : Nat) (hs : s.testBit i = true) :
+      (both f p).testBit i = true := chainEnd ((hw i).mp hs)
+  cases p with
+  | ab => exact xor_union hab hsub
+  | ac => exact xor_union hac hsub
+  | ad => exact xor_union had hsub
+  | bc => exact xor_union hbc hsub
+  | bd => exact xor_union hbd hsub
+  | cd => exact xor_union hcd hsub
+
+/-- Every edge in the move relation can be traversed in either direction. -/
+theorem move_symmetric {G : Disk} {f g : Coloring} (h : Move G f g) : Move G g f := by
+  obtain ⟨hf,hg,p,s,hc,rfl⟩ := h
+  refine ⟨hg,hf,p,s,?_,?_⟩
+  · rw [swap_both hf hc]
+    exact hc
+  · cases p <;> simp [swap,Nat.xor_assoc]
+

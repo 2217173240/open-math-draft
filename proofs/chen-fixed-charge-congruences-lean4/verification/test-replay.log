@@ -1,0 +1,7 @@
+Integral discriminant decompositions 3384
+All support sets in S3 x C2 4096
+Selector and inverse orientation 1432
+p | c insufficient, upper-right at c=5 -576/5 at c=25 -576
+Naive S-commutation fails for Delta, q^(1/25) numerator counts [2, 1, 0, 0, 1] denominator 1220703125
+At level 5 the integral pair 5^12 Delta(5tau), Delta(tau/5) reduces with leading scalars 0 and 1.
+Wrong orientation u vs u^-1 at p=7, a=1, u=2 selects 2 instead of 4.

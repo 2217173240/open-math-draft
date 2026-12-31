@@ -1,0 +1,238 @@
+UTC 2026-12-30T05:25:43+00:00 2026-12-30T05:36:46+00:00 exit codes {0: 227, 1: 2, 56: 13, 22: 2}
+failure 2026-12-30T05:26:04+00:00 code-isit.json HTTP 403: API rate limit exceeded for user ID 210727319. If you r
+failure 2026-12-30T05:26:05+00:00 code-1337.json HTTP 403: API rate limit exceeded for user ID 210727319. If you r
+failure 2026-12-30T05:27:19+00:00 openalex.json curl: (56) The requested URL returned error: 404
+failure 2026-12-30T05:27:19+00:00 semantic.json curl: (56) The requested URL returned error: 429
+failure 2026-12-30T05:27:20+00:00 arxiv-search.xml curl: (56) The requested URL returned error: 429
+failure 2026-12-30T05:27:36+00:00 zen-search.json curl: (22) The requested URL returned error: 400
+failure 2026-12-30T05:28:42+00:00 lum-text-Kempe.html curl: (56) The requested URL returned error: 400
+failure 2026-12-30T05:28:42+00:00 lum-text-2612.46238.html curl: (56) The requested URL returned error: 400
+failure 2026-12-30T05:29:02+00:00 arxiv-words.xml curl: (56) The requested URL returned error: 429
+failure 2026-12-30T05:29:03+00:00 openalex-title.json curl: (56) The requested URL returned error: 429
+failure 2026-12-30T05:29:21+00:00 arxiv-cite.xml curl: (56) The requested URL returned error: 429
+failure 2026-12-30T05:33:19+00:00 arxiv-terms.xml curl: (56) The requested URL returned error: 429
+failure 2026-12-30T05:33:35+00:00 openalex-alt.json curl: (56) The requested URL returned error: 429
+failure 2026-12-30T05:33:36+00:00 mo407140.html curl: (56) The requested URL returned error: 403
+failure 2026-12-30T05:33:35+00:00 zen-other.json curl: (22) The requested URL returned error: 400
+failure 2026-12-30T05:34:16+00:00 dc-arxiv.2612.46238.json curl: (56) The requested URL returned error: 404
+failure 2026-12-30T05:34:39+00:00 sem-citations.json curl: (56) The requested URL returned error: 404
+Every successful HTTP/gh response matches its recorded digest.
+web.run | 2026-12-30 05:26:09 UTC | "2612.46238" Ueno Kempe CHARGE counterexample "Conjecture 7.4" | "pentagonal Kempe dynamics" "CHARGE" Righi Ueno proof or disproof | "non-persistent" "Kempe class" pentagonal exit "charging inequality" | "Boundary Coverings, Fiber Relations, and a Gap Conjecture" references Ueno
+web.run | 2026-12-30 05:26:11 UTC | "F_2+4F_4" "Kempe" sealed coloring near-triangulation | "capAdj" "Kempe" "CHARGE" Ueno gap bound | "Righi" "persistent" Kempe proof pentagonal counterexample | "Shinnosuke Ueno" Kempe github zenodo graph theory
+web.run | 2026-12-30 05:31:28 UTC | "pentagonal Kempe" class dynamics counterexample sealed degree five Righi graph proof open problems 2026 arxiv
+web.run | 2026-12-30 05:31:30 UTC | "2612.46238" graph Kempe 2026 | "Kempe" "non-persistent classes" CHARGE conjecture pentagonal boundary exit degree | "trapped" "Kempe" "exit degree" near-triangulation pentagonal disk sealed colorings
+web.run | 2026-12-30 05:31:32 UTC | "CHARGE" "pentagonal" "Kempe" counterexample 768 | "Boundary Coverings" "Kempe" Ueno gap formalized counterexample github | "Righi" "pentagonal" "CHARGE" Kempe dynamics site:github.com | "non-persistent" pentagonal disk "Kempe" site:zenodo.org
+arxiv-ui-persistent []
+arxiv-ui-pentagonal_Kempe ['2612.46238']
+arxiv-ui-charge ['2612.46238']
+dc-zenodo.25311367 0 {'data': []}
+dc-zenodo.25365237 2 {'data': [{'id': '10.5281/zenodo.25311367', 'type': 'dois'}, {'id': '10.5281/zenodo.25260103', 'type': 'dois'}]}
+live/zen-arxiv.json 0 []
+live/zen-auth.json 13 [22915577, 23523056, 23093172, 23093202, 25311367, 20693180]
+live/zen-kempe-charge.json 6 [25311367]
+live/zen-kempe.json 3 [22915577, 25311367, 25365237]
+live/zen-nonpers.json 1 [25311367]
+live/zen-righi-auth.json 5 [25365237]
+A400129 Number of unlabeled connected planar simple graphs G on n vertices for which there exist a vertex v of degree 5 and a proper 4-coloring of G-v in which all four colors occur on the neighbors of v. 2 comments 5 links
+A400130 Number of unlabeled connected planar simple graphs G on n vertices for which there exist a vertex v of degree 5 and a proper 4-coloring of G-v using all four colors on the neighbors of v such that no standard immediate Kempe repair succeeds. 3 comments 6 links
+github-class 0
+[]
+github-id 4
+['tarunyadav/QuantumSynthesis_LargeSBoxes', 'nathanawmk/ethereum-setup-on-ubuntu', 'shigurenimo/million', 'vamshikrishna144/todoWithNode']
+github-kempe 0
+[]
+github-ueno 0
+[]
+repo-graph 0
+[]
+repo-righi 1
+['righi/kempe-degree-five']
+code-1337 21
+['results/behzad-vizing-total-coloring', 'results/ruzsa-periodic-attainment', 'results/stanley-pure-o-sequence', 'results/transitive-spheres', 'results/wild-number-complete-graphs']
+code-amount 0
+[]
+code-blake 61
+['Algebra/Elmer-Kohls-Zero-Separating-Invariants-Conjecture4-9-Maximal-Degree-Classification-20261226', 'Combinatorics/Kelvin-Opposite-Palette-Coloring-Compression-20261229', 'Erdos-132-convex-lattice/n17-diameter-cover', 'Erdos-132-convex-lattice/n19-nine-circle10-1022', 'Erdos-132-convex-lattice/n19-nine-five-antipodal-1022', 'Erdos-132-convex-lattice/n19-nine-r20-transversal-1022', 'Erdos-132-convex-lattice/rational-defect-convex-layers-2496', 'Erdos-132-convex-lattice/six-dimensional-length-span-stabilizer-trichotomy-2524', 'Graph-Theory/Bonamy-Bousquet-Perarnau-Frozen-Colourings-Sharp-Exponent-20261227', 'Graph-Theory/Guenin-Cargese-Kempe-Equivalence-All-Regular-Planar-Multigraphs-20261228', 'KELVIN-RESEARCH-INDEX.md', 'Kneser-Pollard/common-subgroup-recursive-tight-trios-3403', 'Kneser-Pollard/normalized-tight-trio-dichotomy-3396', 'Kneser-Pollard/sharp-multi-summand-dichotomy-3389', 'Kneser-Pollard/small-summand-removal-and-sharp-product-bound-3393', 'Papers/Finite-Group-Separating-Extremality-and-Prime-Local-Subquotients-20261226', 'Probability/Conditioned-Galton-Watson-All-Degree-Depth-and-Weighted-Pair-Contrasts-20261225', 'Probability/Kelvin-Central-Quantile-Sharp-Independence-Dichotomy-20261229', 'Probability/Kelvin-Growing-Independence-Quantile-Bias-Regimes-20261229', 'Probability/Kelvin-Pairwise-Independent-Median-Sharp-Bias-20261229', 'Probability/Khribch-CheriefAbdellatif-ConvexOrder-TailEnvelope-20261228', 'Probability/Lundblad-Wagner-Explicit-Joint-Excursion-Mixture-Depth-Terminal-Wiener-20261225', 'RESEARCH-HIGHLIGHTS-2026-12-28.md', 'notes/Fathom-proof-batch-2026-12-11-1022utc.md', 'science/computational-time']
+code-conj 0
+[]
+code-id 1
+['data/h2k_files']
+code-isit 0
+[]
+code-righi 0
+[]
+code-slack 0
+[]
+code-ueno 0
+[]
+code-word 0
+[]
+lefttosolve2-issue-2612.46238 0
+lefttosolve2-issue-Kempe 2
+  356308 Review: arxiv-2606.12271 — Average-degree conjecture for edge-Δ-critical multigraphs was proved in arXiv:2612.36080 before submission
+  185825 Review: mo-211209 — the cited paper's claim contradicts the gadget
+lefttosolve2-pr-2612.46238 0
+lefttosolve2-pr-Kempe 47
+  327291 [batch] Factorial cubes, divisor profiles and Kempe changes
+  408837 Proof: opg-double-critical-graph-conjecture.R1.H3.R2.H1.R1.H1
+  358143 [batch] Edge colouring, factorial prefixes, binary trees, Ramsey ratios and switching decks
+  252800 [batch] Six-element sequenceability and the overfull step
+  374451 [batch] Nine reductions with companion proofs in number theory, geometry and combinatorics
+  188331 [batch] 10 files: arxiv-2412.03863, arxiv-2407.18800, arxiv-2407.01198, arxiv-2502.10147, arxiv-2502.18065 (R1 + R1.H1)
+  374921 [batch] Graph immersions, Voronoi cells, group presentations and arithmetic
+  369549 arxiv-1911.12345.R1.H2.R1.H2.R1.H3.R1.H1
+  369535 arxiv-1911.12345.R1.H2.R1.H2.R1.H2.R1.H1
+  377468 arxiv-1911.12345.R1.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1
+  377455 arxiv-1911.12345.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1
+  284191 opg-3-edge-coloring-conjecture.R4: 4-flow to colouring, Kempe chords, digons and triangles discharged
+  282881 opg-3-edge-coloring-conjecture.R2.H2.R1: Kempe-chain criterion
+  369918 arxiv-1911.12345.R1.H2.R1.H2.R1.H3.R1.H3.R1
+  369882 arxiv-1911.12345.R1.H2.R1.H2.R1.H3.R1.H2.R1
+  369870 arxiv-1911.12345.R1.H2.R1.H2.R1.H2.R1.H3.R1
+  369856 arxiv-1911.12345.R1.H2.R1.H2.R1.H2.R1.H2.R1
+  376541 maximal-ef1-allocation-three-agents-conflict-graphs.R2.H1.R1
+  363376 arxiv-2502.10147.R1.H3.R1
+  334019 proof: mo-324422.R2.H1
+  393475 [batch] 1 file: opg-3-edge-coloring-conjecture.R2.H2.R2
+  297972 mo-334039
+  406533 [batch] opg-double-critical-graph-conjecture.R1.H3.R2.H1.R1 Kempe paths at tight vertices of double-critical graphs
+  383702 arxiv-2208.07335
+  401308 arxiv-2502.10147.R2
+  362982 [batch] Prove odd clique immersions at tight edges of double-critical graphs (opg-double-critical-graph-conjecture.R3.H1.R1)
+  403112 Prove opg-behzads-conjecture.R2.H2.R2.H1.R1.H1
+  50108 arxiv-2502.10147
+  327031 TotalColoringConjecture.total_coloring_conjecture.R3.H2
+  226294 Add proof for Erdos19.erdos_19.R1.H1.R1.H2.R1.H1.R1.H4.R1.H3.R1.H2.R1.H3
+  386890 maximal-ef1-allocation-three-agents-conflict-graphs.R2.H1.R2
+  195413 [batch] Round 28: 2 verified Lean 4 proofs (opg-seymours-r-graph-conjecture.R1.H2.R1.H1, mo-341476.R1.H1)
+  157091 mo-179340
+  368008 Reduction: opg-seymours-r-graph-conjecture.R3.H2.R1
+  224173 [batch] 2 files: vizing-independence-critical-graphs (R1 + R1.H1)
+  236116 arxiv-1911.12345.R1.H2.R1
+  14306 opg-seymours-r-graph-conjecture.R1.H1
+  27469 TotalColoringConjecture.total_coloring_conjecture.variants.molloy_reed.R2.H1
+  165797 opg-goldbergs-conjecture.R2
+  165739 wp-goldberg-seymour-conjecture.R2
+  165001 opg-seymours-r-graph-conjecture.R2
+  176848 [batch] 6 files: Goldberg-Seymour R2 reductions and R2.H2 proofs
+  95018 mo-211209
+  121312 mo-96487
+  39698 step: wp-1-factorization-conjecture.R1.H1 (Chetwynd–Hilton dense range)
+  82354 opg-a-generalization-of-vizings-theorem.R1.H1
+  8576 TotalColoringConjecture.total_coloring_conjecture.variants.maxDegree_le_five.R1.H1
+the-omega-institute-issue-2612.46238 0
+the-omega-institute-issue-Kempe 6
+  45906 Restore dev Library capacity after the Kempe proof merge
+  45880 Preregister Belavadi–Cameron Question 1 — unbounded Kempe slack in C₄-free graphs
+  22991 Preregister: Rossi rank-score veto-core sharp distortion bound
+  28864 Open problem (preregistration): prove Hoang Remark 4.8 for two-token triangular strips C₃ □ Pₙ, n ≥ 6 (arXiv:2606.03765v1)
+  12508 Preregister: refute Gingrich's proposed three-qubit entanglement monotone σ_ABC = 3 − (I₁+I₂+I₃)I₄ (arXiv:quant-ph/0106042, Eq. (31))
+  8450 research: prioritize unclaimed Erdős targets and track full-solution KPI
+the-omega-institute-pr-2612.46238 0
+the-omega-institute-pr-Kempe 3
+  45909 docs: restore Library capacity for the Kempe source
+  45903 math(graph): refute uniform Kempe recoloring slack for C₄-free graphs
+  12513 formalize(kempe-monotone): refute Gingrich's proposed three-qubit entanglement monotone sigma_ABC
+lts-2612.46238 154 exact ID in records 0
+lts-Kempe 11 exact ID in records 0
+lts-Ueno 4 exact ID in records 0
+lts-all-2612.46238 154 exact ID in records 0
+lts-all-Kempe 11 exact ID in records 0
+lts-all-Ueno 4 exact ID in records 0
+lts-all-pentagonal 93 exact ID in records 0
+lts-pentagonal_Kempe 104 exact ID in records 0
+Luminary /papers 855
+lum-Kempe ['0'] []
+lum-Ueno ['0'] []
+lum-2612.46238 ['0'] []
+lum-full-Kempe ['2'] ['LO-2026-0441', 'LO-2026-0848']
+lum-full-2612.46238 ['0'] []
+lum-full-capAdj ['0'] []
+lum-full-non-persistent_Kempe ['0'] []
+lum-sitemap.xml 1732 []
+hex.xml 7 []
+hex-2609-0.xml 38 []
+hex-2610-0.xml 569 []
+hex-2611-0.xml 1432 []
+hex-2612-0.xml 4926 []
+hex-2612-1.xml 4887 []
+hex-2612-2.xml 1932 []
+hex-pages.xml 4 []
+hex-Kempe 11
+  2612.11655 v 1 math.CO — Combinatorics Reconstructing a graph from Kempe swaps with one spare colour
+  2612.11433 v 1 math.CO — Combinatorics Kempe chains in near-diameter graphs in four dimensions
+  2612.10935 v 1 math.CO — Combinatorics Vizing's Edge-Coloring Theorem, Kempe Chain Swaps, and Fans in Lean 4: A Self-Contained Formalization and Class
+  2612.08457 v 1 math.CO — Combinatorics Formalized Matching and Edge-Coloring Theory: Konig's Theorems, Gallai's Identities, and Hall's Marriage Theore
+  2612.08294 v 1 math.CO — Combinatorics Memory and Distinguishability in Boundary-Anchored Kempe Reconfiguration
+  2612.07177 v 1 math.CO — Combinatorics Hamiltonian circuits in the tope graphs of alternating arrangements
+  2612.06800 v 1 quant-ph — Quantum Physics The Local Hamiltonian problem on a line of qubits is QMA-complete
+  2612.02983 v 1 math.CO — Combinatorics A planar triangulation in which Kempe changes cannot always free a vertex of degree five
+  2612.00727 v 3 math.CO — Combinatorics Graph Puzzles IV.3-preview: Unrealisable colour sets of cubic 6-poles and non-removable hexagons in snarks
+  2612.00491 v 1 math.CO — Combinatorics Total eight-coloring of four-colorable graphs of maximum degree at most six
+  2612.00446 v 3 math.CO — Combinatorics Total eight-coloring of planar graphs of maximum degree at most six
+hex-2612.46238 0
+hex-Ueno 0
+hex-Righi 2
+  2612.02983 v 1 math.CO — Combinatorics A planar triangulation in which Kempe changes cannot always free a vertex of degree five
+  2612.00718 v 1 math.RA — Rings and Algebras The Nagata–Higman nilpotency index for n = 5 is 15
+hex-pentagonal 17
+  2612.11602 v 1 math.CO — Combinatorics Pentagonal geometries with block size four: 23 of the 26 undecided cases
+  2612.11521 v 1 math.MG — Metric Geometry An Effective 13/5 Pentagonal Projection-Area Inequality for Five-Dimensional Convex Bodies
+  2612.10169 v 1 math.NT — Number Theory An elementary proof of modularity for an elliptic curve of conductor 11
+  2612.08764 v 1 math.CO — Combinatorics A cubic counterexample to Sidorenko's inequality
+  2612.07480 v 1 math.HO — History and Overview Forgotten open questions: twenty problems left open in classical works of mathematics, from the Nine Cha
+  2612.07389 v 1 math.CO — Combinatorics Typed SPQR Closure, All Wheels, and Interface Boundaries for Zero-Doubling 4/3 Planar Half-Integral Metric TSP
+  2612.03207 v 2 math.NT — Number Theory Optimal Cyclotomic, Pentagonal, and Hexagonal Kummer Covers for the Spectral Height Inequality: Powerful Lucas
+  2612.03208 v 1 math.NT — Number Theory Explicit Complete Classification of Rational Preperiodic Points of z d + c z^d + c z d + c and Tower-Free Spect
+  2612.03035 v 2 math.DS — Dynamical Systems The Smallest War Cycle Keeping k k k Players Active Has k ( 3 k − 1 ) / 2 k(3k-1)/2 k ( 3 k − 1 ) /2 Cards
+  2612.02625 v 1 math.CO — Combinatorics Two Triangulations That Share Only Their Hull
+  2612.02583 v 1 math.CO — Combinatorics Triangular and pentagonal chains
+  2612.02354 v 2 math.MG — Metric Geometry Stabilizer Restrictions, Operational Postselection, and Geometric Obstructions in the Asymptotic Spectrum of
+  2612.00533 v 2 math.CO — Combinatorics Conway's Thrackle Conjecture for n <= 14 and the Sharp 5/4 Upper Bound via Formally Verified SAT Proofs
+  2612.00209 v 1 math.CO — Combinatorics Cycle-rank bounds for Hamilton path repair in pentagonal truncations
+  2610.00567 v 1 math.OA — Operator Algebras The regular pentagonal system and the Smith--Ward problem
+  2610.00219 v 1 math.NT — Number Theory Gonality and quintic points on intermediate modular curves
+  2610.00017 v 1 math.NT — Number Theory On the ternary pentagonal numbers conjecture
+math-refresh-check 6176ceacd14e2f6d5a595583af22dd2861497079 494 untruncated
+  0 candidate paths []
+changed-Graph-Theory 35200fefc3482e2231ef50d440123f794ce9adea 3234 untruncated
+  12 candidate paths ['Guenin-Cargese-Kempe-Equivalence-All-Regular-Planar-Multigraphs-20261228', 'Guenin-Cargese-Kempe-Equivalence-All-Regular-Planar-Multigraphs-20261228/Audit-Geometry.md', 'Guenin-Cargese-Kempe-Equivalence-All-Regular-Planar-Multigraphs-20261228/Audit-Probability.md', 'Guenin-Cargese-Kempe-Equivalence-All-Regular-Planar-Multigraphs-20261228/FrozenKempe-Lean']
+changed-Combinatorics 940e562115d88e21d67a41dffadf6599e4d70346 1808 untruncated
+  0 candidate paths []
+blake-Graph-Coloring b4074b5abfa90cea732a1dc351f28287b4c7f1a7 271 untruncated
+  0 candidate paths []
+blake-Coherent-Colorings 870b81e78809bb949cc2cd2f6450ffa350c2d040 40 untruncated
+  0 candidate paths []
+blake-Equitable-Graph-Coloring 872ce5a631b487a522ce65e03cd87821471b54bc 16 untruncated
+  0 candidate paths []
+blake-Graph-Algorithms 2f01f095f052da7b99bf40710e494bacfc192c39 394 untruncated
+  0 candidate paths []
+blake-Graph-Parity ec0b0158ecb762e79e110f38667e34c82934e752 2 untruncated
+  0 candidate paths []
+blake-DP-Color-Function ad0c2adca7d3ef95984eba399de16b16920de332 121 untruncated
+  0 candidate paths []
+blake-Papers 633efbcc6384f57dbbd6e7c2cb139dbde22bbca8 160 untruncated
+  0 candidate paths []
+journal-full 344ffb66e19a27eca5ea1bb35bc1cc1ab9ee75b1 12784 untruncated
+  0 candidate paths []
+lean-receipts-full 6923c6a007ced06c223a46aab54a821712c59ce8 26979 untruncated
+  0 candidate paths []
+solved-conjectures-refresh-check f696f2571625ecf10d8b6735fdd91850f8edfae7 26082 untruncated
+  0 candidate paths []
+ten-conjectures-combinatorics-tree 4489536cfd2b861c784489a49f5b81e938f0051b 213 untruncated
+  0 candidate paths []
+kempe-degree-five-tree 58995e9574b14fa9313be9c5a55f5a79c0f98f68 656 untruncated
+  51 candidate paths ['notes/kempe_kittell', 'notes/kempe_kittell/NOTES.md', 'notes/kempe_kittell/certificate.txt', 'notes/kempe_kittell/certificate87_mindeg.txt']
+map-035c0c31db.md ['Proved so far: **39**.'] []
+map-09ef548b00.md ['Proved so far: **40**.'] []
+map-155e01048a.md ['Proved so far: **35**.'] []
+map-46165cf3fe.md ['Proved so far: **38**.'] []
+map-a3d9bac3af.md ['Proved so far: **32**.'] []
+map-c3575db7f5.md ['Proved so far: **37**.'] []
+map-cf5e1df953.md ['Proved so far: **28**.'] []
+map-dd937b2283.md ['Proved so far: **34**.'] []
+map-ebc5d0c667.md ['Proved so far: **27**.'] []
+PR 4 Closure map: Forty Conjectures, rows 28 to 32 a3d9bac3af2534f67de19792c213267d749f8d3b 0 comments
+PR 3 Add the closure map for Proof of Fifty Conjectures ebc5d0c667df063cff8aa76ddeaf54e9ddf9696f 0 comments
+PR 2 Add the article DOI to the README 25e47a9c882e18a40601f1412a55f3b8bd5a8a1d 0 comments
+PR 1 Supplementary files for Proof of Ten Conjectures in Algebraic and Extremal Combinatorics 0ee13056299d293b367f3b17265116606f972e66 0 comments

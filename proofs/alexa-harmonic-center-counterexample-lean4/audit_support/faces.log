@@ -1,0 +1,17 @@
+AC positive normalized weights [1, 1] height 28/59 lower bound 83266/3481
+CD positive normalized weights [5, 2] height 5100/7567 lower bound 16148674/1168561
+AD positive normalized weights [1, 1] height 1361/6466 lower bound 256458774/10452289
+AE positive normalized weights [1, 1] height 1361/6466 lower bound 256458774/10452289
+CE positive normalized weights [5, 2] height 5100/7567 lower bound 16148674/1168561
+DE positive normalized weights [1, 1] height 51/53 lower bound 1224/53
+BD positive normalized weights [2, 1] height 112/411 lower bound 328058/18769
+BC positive normalized weights [1, 1] height 691/1208 lower bound 2694045/91204
+BE positive normalized weights [2, 1] height 112/411 lower bound 328058/18769
+ACD positive normalized weights [1, 1, 1] height 331/669 lower bound 2157958/149187
+AEC positive normalized weights [1, 1, 1] height 331/669 lower bound 2157958/149187
+ADE positive normalized weights [1, 1, 1] height 1381/4989 lower bound 234354986/8296707
+BDC positive normalized weights [1, 1, 1] height 6421/13197 lower bound 987132656/58053603
+BCE positive normalized weights [1, 1, 1] height 6421/13197 lower bound 987132656/58053603
+BED positive normalized weights [64, 33, 33] height 32/65 lower bound 2534/195
+unresolved []
+PASS for a distinct boundary insertion, retaining the original vertex constraints

@@ -1,0 +1,14 @@
+Arithmetic (p,k mod p) through 320: {(5, 1): 5120, (5, 2): 5152, (7, 1): 3680, (7, 4): 3749, (7, 5): 3772, (11, 1): 2430, (11, 5): 2327, (11, 7): 2356} 28586
+Boundary samples (p,k,2beta,j,numerator,least): {'nonnegative': (5, 1, 1, 0, 1, 4), 'positive': (5, 1, 1, 0, 1, 4), 'negative': (5, 2, 0, 1, -8, 4), 'Nat subtraction fails': (5, 2, 0, 1, -8, 4), 'zero': (5, 6, 2, 2, -60, 0)}
+All nonzero a,u and all tested classes agree. T^2 phases in turns for h=1,6,96 are 11/12,1/2,0.
+Long delay (p,k,2beta,j,delta), first n, degree, exact coefficient, mod p: (11, 16, 0, 8, 2) 4 46 13651740494126414469287251968 5
+Long delay (p,k,2beta,j,delta), first n, degree, exact coefficient, mod p: (11, 27, 11, 8, 2) 4 46 28231200677430011110392517724943482709 2
+Tested (p,k): [(5, 1), (5, 2), (5, 6), (5, 7), (5, 11), (5, 12), (5, 16), (5, 22), (7, 1), (7, 4), (7, 5), (7, 8), (7, 11), (7, 12), (7, 15), (7, 18), (7, 19), (7, 25), (11, 1), (11, 5), (11, 7), (11, 12), (11, 16), (11, 18), (11, 23), (11, 27), (11, 29), (11, 34)]
+Nonzero signed coefficients matched: 44774 including negative x exponents: 15336
+Admissible triples: 204 canonical terms checked: 1223 canonical zero residues: 13
+Wrong residues witnessed: 1506 delayed: 479 latest (n,p,k,2beta,r,value mod p): (4, 11, 27, 11, 2, 2)
+No witness in finite window (not counted as refutations): []
+k=2 at degrees 3,4 with rows j=0,1: [[20, 42], [24, 50]]
+k=6 beta=0 scores 20,61344 at 0,5. beta=1 has genuine delta=0 and constant 15.
+Dropping the negative intermediate loses 1 of 3 at (k,j,degree)=(1,0,3). Reversing x only loses 2 at (2,1,0).
+Excluded wrong parity beta=1/2 for k=2, beta=0 for k=3, and out-of-table (p,k)=(5,24),(13,56).

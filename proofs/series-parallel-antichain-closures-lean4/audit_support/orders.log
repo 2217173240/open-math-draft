@@ -1,0 +1,22 @@
+n 0 all 1 SP including empty 1
+n 1 all 1 SP including empty 1
+n 2 all 2 SP including empty 2
+n 3 all 5 SP including empty 5
+n 4 all 16 SP including empty 15
+n 5 all 63 SP including empty 48
+n 6 all 318 SP including empty 167
+n 7 all 2045 SP including empty 602
+negative roots: [Fraction(-1, 1), Fraction(-1, 2), Fraction(-1, 3)]
+chain2: target, all convex, strict, down-deck, up-deck ({(0, 0): 1, (2, 1): 1, (1, 2): 1}, {(0, 0): 1, (1, 2): 1, (2, 1): 1, (2, 2): 1}, {(0, 0): 1, (0, 1): 1, (1, 0): 1}, {(0, 0): 1, (1, 1): 1, (2, 1): 1}, {(0, 0): 1, (1, 1): 1, (2, 1): 1})
+evaluating before taking lowest degree fails ((0, 1), Fraction(-1, 1), {0: Fraction(0, 1), 3: Fraction(1, 1)})
+maximal antichains ((0, 0, 0, 1, 6, 6), (0, 0, 0, 4, 12, 28))
+non-SP collision ((0, 0, 1, 2, 2, 27), (0, 0, 2, 1, 2, 27), {(0, 0): 1, (5, 1): 1, (2, 2): 2, (4, 3): 2, (2, 1): 1, (6, 2): 1, (3, 3): 1, (5, 4): 1, (1, 4): 1, (3, 5): 1, (1, 3): 1, (3, 4): 2, (4, 5): 1, (2, 6): 1})
+one edge fails ((0, 0, 0, 4, 15), 3, 5, {(0, 0): 1, (5, 1): 1, (2, 2): 1, (1, 3): 1, (1, 2): 2, (3, 3): 2, (2, 4): 2, (2, 3): 1, (4, 4): 1, (3, 5): 1})
+only size ((0, 0, 3), (0, 1, 1))
+positive evaluation collision (3, 2, (1, 1), (0,), (2, 1), (0, 0, 3, 3))
+singletons ((0, 0, 0, 0, 8, 3, 28), (0, 0, 0, 0, 8, 24, 7))
+unordered pairs ((0, 0, 3), (0, 1, 1))
+x marginal ((0, 0, 1, 2, 10), (0, 0, 2, 2, 14))
+SP classes incl empty 841 connected 522
+totals {'subsets': 315219, 'convex': 213871, 'antichains': 64612, 'strict boundary swap': 309, 'cut queries': 14284, 'actual cuts': 1360, 'candidate factors': 7422, 'exact factors': 459, 'graded connected': 862, 'actual roots': 322, 'different coefficient pairs': 1418, 'rational checks': 8481, 'product witnesses': 321, 'adjacent': 53}
+PASS

@@ -1,0 +1,35 @@
+IDENTICAL primary TeX and v3 c6a6dd0cf49f4eb63ea94397791492c4fb08a418f5b297d94f53f5b9da807221
+OEIS/A-number references []
+IDENTICAL live/latest.pdf live/v3.pdf 187fba645555a36850dc9a432249bf7df89077f85aafb4a53badcd08e1790030
+IDENTICAL live/v3.pdf ../../../ref/audits/wave9c/src/2611.32270/paper.pdf 187fba645555a36850dc9a432249bf7df89077f85aafb4a53badcd08e1790030
+IDENTICAL verify/lean.log ../lean.log fca2e29d3e64ee4915e30faea72e3c1d0048a8d4f520a4dcb7e45d34e719775d
+IDENTICAL verify/exact.log ../exact.log 5867696c411245092dc2a666f89379eb206e52982567b2fbc492cba86777e67d
+Public declarations ['phi', 'Phi', 'Index', 'entry', 'Q', 'coefficient', 'factorization', 'coefficient_ne_zero', 'retained', 'W', 'tangent_wronskian', 'order_one', 'order_two', 'order_three']
+Imports ['Mathlib.Probability.CDF', 'Mathlib.Probability.Distributions.Gaussian.Real', 'Mathlib.LinearAlgebra.Vandermonde', 'Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas', 'Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus', 'Mathlib.Tactic']
+Private lemmas 36
+LOG ../paper/tectonic.log hits []
+LOG ../paper/Tangent_Wronskian.log hits []
+LOG paper/tectonic.log hits []
+LOG paper/Tangent_Wronskian.log hits []
+IDENTICAL paper/Tangent_Wronskian.log ../paper/Tangent_Wronskian.log 1fce81e9c6eca97a85c9fbc197d8b6b0811d9e10eea08af3cf7e2e2298d72330
+Tectonic notes identical up to order
+PDF dates 2026-12-30 05:33:16+00:00 2026-12-30 05:36:00+00:00
+PDF page 1 uncompressed marked content and extracted text identical 37b79a10591e83218592b66999ee003b15fb1e8fe474ccc8ae2036463a2186ef
+IDENTICAL render/submitted-1.png render/rebuild-1.png 3e26dcbf20e08d4b2eb24cd1bfbb458bb1c5ed1e3f03771cc99698c09a3a6367
+PDF page 2 uncompressed marked content and extracted text identical 6aea1cef43565de4d39dcf80f35a3197c17875b5fd1df6d926e0fe4cc934ba4d
+IDENTICAL render/submitted-2.png render/rebuild-2.png 1374736cf5e62ad8ac8da93a5fb15d7278f8373aab4d8b769749c4b9c54e2c9f
+PDF page 3 uncompressed marked content and extracted text identical 1e628b41ef81c757ae8eed0651cbd847b73d805f95c07ef0b4e93317868a8040
+IDENTICAL render/submitted-3.png render/rebuild-3.png f472f612f06e37610c0182cfe3bdfb6b977ac7188a0f8dd593fb72adaa38ef53
+live/blake-paths.gz 78196 paths 3 matched files/roots
+live/late-blake-paths.gz 78254 paths 3 matched files/roots
+unchanged candidate list blake
+live/oma-paths.gz 268495 paths 4 matched files/roots
+live/late-oma-paths.gz 268569 paths 4 matched files/roots
+unchanged candidate list oma
+live/many-paths.gz 26082 paths 6 matched files/roots
+live/late-many-paths.gz 26100 paths 6 matched files/roots
+unchanged candidate list many
+live/tt-paths.gz 136114 paths 20 matched files/roots
+live/journal-paths.gz 12784 paths 0 matched files/roots
+live/rcpts-paths.gz 26979 paths 1 matched files/roots
+PASS

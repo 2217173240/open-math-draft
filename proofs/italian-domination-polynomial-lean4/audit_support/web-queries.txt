@@ -1,0 +1,52 @@
+{"time": "2026-12-30T09:56:10Z", "q": "\"Pingping Shao\" \"China Jiliang\" \"domination\" github pages PDF papers"}
+{"time": "2026-12-30T09:56:10Z", "q": "\"Chengye Zhao\" graph theory \"domination\" site:github.io OR site:github.com OR site:cjlu.edu.cn"}
+{"time": "2026-12-30T09:56:10Z", "q": "\"07A0802084\" graph theory arxiv domination personal publications website github"}
+{"time": "2026-12-30T09:56:10Z", "q": "\"Italian domination polynomials\" Shao Zhejiang graph paper domination coefficient pdf open problem publication GitHub"}
+{"time": "2026-12-30T09:43:15Z", "q": "\"Pingping Shao\" \"Chengye Zhao\" \"Italian\" Github arXiv Counting \"graph\" manuscripts"}
+{"time": "2026-12-30T09:43:15Z", "q": "\"Chengye Zhao\" \"Pingping Shao\" graph domination mathematical articles CJLU site:github.com"}
+{"time": "2026-12-30T09:43:15Z", "q": "\"Shao\" \"Zhao\" \"Italian domination polynomial\" site:github.com OR site:zenodo.org"}
+{"time": "2026-12-30T09:43:15Z", "q": "\"07A0802084\" Zhao Chengye academic graph domination Italian 赵承业 计量大学"}
+{"time": "2026-12-30T09:44:48Z", "q": "site:worldresearchstate.com \"Italian\" \"domination\" external private He"}
+{"time": "2026-12-30T09:44:48Z", "q": "site:arxiv.org Italian domination functions polynomials \"Shao\" \"Zhao\" weighted counting trees cycles dominations preprints characterization"}
+{"time": "2026-12-30T09:44:48Z", "q": "site:github.com \"Italian domination polynomial\" domination equivalence graph Shao counterexample"}
+{"time": "2026-12-30T09:44:48Z", "q": "site:zenodo.org \"Italian domination\" \"polynomial\" ordinary graph characterization reconstruction Shao"}
+{"time": "2026-12-30T09:56:12Z", "q": "\"2610.00108\" \"non-isomorphic\" domination \"equivalence\" graphs characterization Shao solved 2026 ordinary"}
+{"time": "2026-12-30T09:56:12Z", "q": "\"same Italian\" \"domination polynomials\" \"ordinary\" graph counterexample Shao Zhao classification"}
+{"time": "2026-12-30T09:56:12Z", "q": "site:worldresearchstate.com \"domination\" \"polynomial\" \"Italian\" graphs Zixuan He"}
+{"time": "2026-12-30T09:56:12Z", "q": "\"Italian domination\" \"degree\" polynomial reconstruction Schubr ordinary equivalence private domination pattern polynomial"}
+{"time": "2026-12-30T09:59:56Z", "q": "\"domination profiles\" \"domination polynomial\" external neighbors bivariate graph equivalent polynomials"}
+{"time": "2026-12-30T09:59:56Z", "q": "\"domination profile\" \"private\" \"dominating sets\" graph counts bivariate graph invariants domination equivalence sets"}
+{"time": "2026-12-30T09:59:56Z", "q": "\"external private\" polynomial \"dominating sets\" Beaton Brown Cameron size generating function graphs bivariate"}
+{"time": "2026-12-30T09:59:56Z", "q": "\"Italian domination polynomial\" \"strong differential\" graph weakly defended vertices domination equivalence 2026"}
+{"time": "2026-12-30T09:44:45Z", "q": "\"same Italian domination polynomial\" non-isomorphic graphs Shao Zhao general solution"}
+{"time": "2026-12-30T09:44:45Z", "q": "\"Italian-equivalent\" graphs domination polynomial Schubr 2610.00108"}
+{"time": "2026-12-30T09:44:45Z", "q": "\"Roman {2}-domination polynomial\" graph coefficients generating functions domination-equivalent"}
+{"time": "2026-12-30T09:44:45Z", "q": "\"Italian domination\" polynomials \"substitution\" ordinary invariant 9 vertices profiles"}
+{"time": "2026-12-30T09:42:49Z", "q": "\"2610.00108\" \"Italian domination polynomial\" reconstruction non-isomorphic graphs equivalence"}
+{"time": "2026-12-30T09:42:49Z", "q": "\"Italian domination polynomials\" \"same\" graph Schubr private neighbors"}
+{"time": "2026-12-30T09:42:49Z", "q": "\"Italian domination polynomial\" \"private\" \"dominating\" Shao Zhao graph counterexample"}
+{"time": "2026-12-30T09:42:49Z", "q": "\"Italian domination polynomial\" complements cycles characterization ordinary domination"}
+{"time": "2026-12-30T09:56:47Z", "q": "\"Italian domination\" \"external private\" weight graph Cabrera \"dominating set\" cost support polynomial"}
+{"time": "2026-12-30T09:56:47Z", "q": "\"strong differential\" \"Italian domination\" Gallai graphs D_w private neighbour support pdf"}
+{"time": "2026-12-30T09:56:47Z", "q": "\"weak defenders\" \"domination\" \"generating function\" Italian weights counting polynomial"}
+{"time": "2026-12-30T09:56:47Z", "q": "\"domination profile\" graphs graph polynomials ordinary domination private counting equivalence graph"}
+{"time": "2026-12-30T09:59:59Z", "q": "\"domination polynomial\" \"private neighbours\" \"Italian\" graph nonisomorphic coincidence independent domination polynomial"}
+{"time": "2026-12-30T09:59:59Z", "q": "\"Roman {2}-dominating functions\" \"counting\" polynomial weight graph weak two functions"}
+{"time": "2026-12-30T09:59:59Z", "q": "site:worldresearchstate.com/research/papers/ \"Italian domination\" \"polynomial\" graph polynomials \"Zixuan\""}
+{"time": "2026-12-30T09:59:59Z", "q": "\"Italian domination\" \"weak defenders\" generating polynomials \"support\" Gallai private neighbours classification graph Italian"}
+{"time": "2026-12-30T09:44:42Z", "q": "\"domination profiles\" domination polynomial support graph private neighbours \"Italian\""}
+{"time": "2026-12-30T09:44:42Z", "q": "\"external private neighbors\" \"Italian domination\" dominating set private polynomial counted assignments"}
+{"time": "2026-12-30T09:44:42Z", "q": "\"Roman {2}-domination\" external private neighbour minimum support dominating set bivariate polynomial"}
+{"time": "2026-12-30T09:44:42Z", "q": "\"Italian domination polynomial\" \"domination profiles\" graph \"same\" ordinary polynomial"}
+{"time": "2026-12-30T09:56:08Z", "q": "\"Italian domination\" \"private neighbours\" \"dominating set\" cost equals polynomial cover Roman weak {2} graph private sets"}
+{"time": "2026-12-30T09:56:08Z", "q": "\"Italian dominating functions\" \"private neighbors\" domination external vertex weight graph weak 2-domination"}
+{"time": "2026-12-30T09:56:08Z", "q": "\"domination profile\" graph domination polynomial private neighborhood ordinary equivalence \"dominating sets\""}
+{"time": "2026-12-30T09:56:08Z", "q": "\"Italian\" private neighbour \"domination polynomial\" bivariate equivalence non-isomorphic support polynomials \"Roman\""}
+{"time": "2026-12-30T09:56:44Z", "q": "\"strong differential polynomial\" Italian domination graphs generating polynomial weak defenders"}
+{"time": "2026-12-30T09:56:44Z", "q": "\"weak defenders\" \"Italian\" graph domination functions \"strong differential\" supports private neighbors"}
+{"time": "2026-12-30T09:56:44Z", "q": "\"strong differential\" \"domination polynomial\" graphs enumeration \"Italian\" polynomial general equivalence"}
+{"time": "2026-12-30T09:56:44Z", "q": "\"strong differential\" number \"Italian dominating functions\" private neighbourhood counting supports graphs"}
+{"time": "2026-12-30T10:02:14Z", "q": "\"weak 2-domination\" \"polynomial\" Italian domination generating function weight enumerator graph same polynomials"}
+{"time": "2026-12-30T10:02:14Z", "q": "\"weak 2-domination polynomial\" graphs private dominating subsets Roman 2-domination generating function"}
+{"time": "2026-12-30T10:02:14Z", "q": "\"Italian\" \"domination-equivalent\" graph polynomial \"private\" graph reconstruction coincidence"}
+{"time": "2026-12-30T10:02:14Z", "q": "\"weak Roman\" \"Italian domination\" same polynomial distinguishing equivalent graphs polynomials reconstruction domination"}

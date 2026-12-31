@@ -1,0 +1,168 @@
+line	kind	name	axioms
+61	def	pinwheel_cover_schedulable
+69	abbrev	PinwheelIntegerFold.Bag
+70	def	PinwheelIntegerFold.peak	propext,Classical.choice,Quot.sound
+71	def	PinwheelIntegerFold.weight	propext,Classical.choice,Quot.sound
+72	def	PinwheelIntegerFold.pot	propext,Classical.choice,Quot.sound
+73	def	PinwheelIntegerFold.total	propext,Classical.choice,Quot.sound
+74	def	PinwheelIntegerFold.raw	propext,Classical.choice,Quot.sound
+75	def	PinwheelIntegerFold.score	propext,Classical.choice,Quot.sound
+76	theorem	PinwheelIntegerFold.peak_cons	propext,Classical.choice,Quot.sound
+77	theorem	PinwheelIntegerFold.peak_of_max	propext,Classical.choice,Quot.sound
+81	theorem	PinwheelIntegerFold.total_cons	propext,Classical.choice,Quot.sound
+82	theorem	PinwheelIntegerFold.raw_le	propext,Classical.choice,Quot.sound
+93	theorem	PinwheelIntegerFold.pot_le	propext,Classical.choice,Quot.sound
+96	theorem	PinwheelIntegerFold.pot_high	propext,Classical.choice,Quot.sound
+97	theorem	PinwheelIntegerFold.pot_low	propext,Classical.choice,Quot.sound
+98	theorem	PinwheelIntegerFold.delete_gain	propext,Classical.choice,Quot.sound
+103	theorem	PinwheelIntegerFold.merge_gain	propext,Classical.choice,Quot.sound
+115	theorem	PinwheelIntegerFold.reduce	propext,Classical.choice,Quot.sound
+182	def	PinwheelAlternate.Covers
+184	theorem	PinwheelAlternate.transport
+189	def	PinwheelAlternate.opt
+193	def	PinwheelAlternate.visits
+197	theorem	PinwheelAlternate.visits_succ
+200	theorem	PinwheelAlternate.middle	propext,Classical.choice,Quot.sound
+217	theorem	PinwheelAlternate.split	propext,Classical.choice,Quot.sound
+266	abbrev	PinwheelIntegerFold.Slots	propext,Quot.sound
+267	def	PinwheelIntegerFold.covers	propext,Quot.sound
+269	def	PinwheelIntegerFold.addSlot	propext,Quot.sound
+273	theorem	PinwheelIntegerFold.addSlot_inj	propext,Quot.sound
+294	theorem	PinwheelIntegerFold.addSlot_onto	propext,Quot.sound
+306	def	PinwheelIntegerFold.addEquiv	propext,Classical.choice,Quot.sound
+309	theorem	PinwheelIntegerFold.slot_rate	propext,Classical.choice,Quot.sound
+312	theorem	PinwheelIntegerFold.drop_lifts	propext,Quot.sound
+316	theorem	PinwheelIntegerFold.fold_lifts	propext,Classical.choice,Quot.sound
+337	theorem	PinwheelIntegerFold.finite_obstruction	propext,Classical.choice,Quot.sound
+345	def	PinwheelIntegerFold.bagOf	propext,Classical.choice,Quot.sound
+347	theorem	PinwheelIntegerFold.count_bagOf	propext,Classical.choice,Quot.sound
+357	def	PinwheelIntegerFold.labelled	propext,Classical.choice,Quot.sound
+360	theorem	PinwheelIntegerFold.labelled_period	propext,Classical.choice,Quot.sound
+363	theorem	PinwheelIntegerFold.labelled_inj	propext,Classical.choice,Quot.sound
+374	theorem	PinwheelIntegerFold.labelled_cover	propext,Classical.choice,Quot.sound
+382	theorem	PinwheelIntegerFold.raw_bagOf	propext,Classical.choice,Quot.sound
+386	theorem	PinwheelIntegerFold.labelled_obstruction	propext,Classical.choice,Quot.sound
+405	theorem	pinwheel_cover_integer_folding_potential	propext,Classical.choice,Quot.sound
+417	theorem	SevenTemplates2742.periodic	propext,Quot.sound
+444	structure	PinwheelMask2742.Row
+449	def	PinwheelMask2742.Row.mask	propext
+451	def	PinwheelMask2742.combined	propext
+455	theorem	PinwheelMask2742.covered_bit	propext,Quot.sound
+466	def	PinwheelMask2742.legal	propext
+469	def	PinwheelMask2742.Row.check	propext
+474	theorem	PinwheelMask2742.duplicate	propext,Quot.sound
+493	theorem	PinwheelMask2742.separated	propext,Quot.sound
+505	theorem	PinwheelMask2742.Row.calendar	propext,Classical.choice,Quot.sound
+531	inductive	PinwheelMask2742.Book
+534	def	PinwheelMask2742.Book.lookup
+537	def	PinwheelMask2742.Book.check	propext
+540	theorem	PinwheelMask2742.Book.calendar	propext,Classical.choice,Quot.sound
+564	def	PinwheelSixCatalogue2742.group0
+565	theorem	PinwheelSixCatalogue2742.ok0	propext
+566	def	PinwheelSixCatalogue2742.group1
+567	theorem	PinwheelSixCatalogue2742.ok1	propext
+568	def	PinwheelSixCatalogue2742.group2
+569	theorem	PinwheelSixCatalogue2742.ok2	propext
+570	def	PinwheelSixCatalogue2742.group3
+571	theorem	PinwheelSixCatalogue2742.ok3	propext
+572	def	PinwheelSixCatalogue2742.group4
+573	theorem	PinwheelSixCatalogue2742.ok4	propext
+574	def	PinwheelSixCatalogue2742.group5
+575	theorem	PinwheelSixCatalogue2742.ok5	propext
+576	def	PinwheelSixCatalogue2742.group6
+577	theorem	PinwheelSixCatalogue2742.ok6	propext
+578	def	PinwheelSixCatalogue2742.group7
+579	theorem	PinwheelSixCatalogue2742.ok7	propext
+580	def	PinwheelSixCatalogue2742.group8
+581	theorem	PinwheelSixCatalogue2742.ok8	propext
+582	def	PinwheelSixCatalogue2742.group9
+583	theorem	PinwheelSixCatalogue2742.ok9	propext
+584	def	PinwheelSixCatalogue2742.group10
+585	theorem	PinwheelSixCatalogue2742.ok10	propext
+586	def	PinwheelSixCatalogue2742.group11
+587	theorem	PinwheelSixCatalogue2742.ok11	propext
+588	def	PinwheelSixCatalogue2742.group12
+589	theorem	PinwheelSixCatalogue2742.ok12	propext
+590	def	PinwheelSixCatalogue2742.group13
+591	theorem	PinwheelSixCatalogue2742.ok13	propext
+592	def	PinwheelSixCatalogue2742.catalogue
+593	theorem	PinwheelSixCatalogue2742.catalogue_ok	propext
+598	def	pinwheel_scale_nine_calendar_capacities
+606	def	PinwheelBoxes2742.unit
+607	def	PinwheelBoxes2742.bill
+608	def	PinwheelBoxes2742.den
+609	def	PinwheelBoxes2742.highest	propext,Classical.choice,Quot.sound
+610	def	PinwheelBoxes2742.budget	propext,Classical.choice,Quot.sound
+611	def	PinwheelBoxes2742.small	propext,Classical.choice,Quot.sound
+612	def	PinwheelBoxes2742.threshold	propext,Classical.choice,Quot.sound
+614	theorem	PinwheelBoxes2742.billed	propext,Classical.choice,Quot.sound
+622	theorem	PinwheelBoxes2742.budget_upper	propext,Classical.choice,Quot.sound
+647	theorem	PinwheelBoxes2742.below	propext,Classical.choice,Quot.sound
+653	inductive	PinwheelBoxes2742.Cert
+658	def	PinwheelBoxes2742.fits
+661	def	PinwheelBoxes2742.upper
+662	def	PinwheelBoxes2742.lower
+664	def	PinwheelBoxes2742.verify	propext,Classical.choice,Quot.sound
+670	theorem	PinwheelBoxes2742.sound	propext,Classical.choice,Quot.sound
+707	def	pinwheel_scale_nine_cover_box_check	propext,Classical.choice,Quot.sound
+715	def	PinwheelSixBoxes2742.t1
+716	def	PinwheelSixBoxes2742.t2
+717	def	PinwheelSixBoxes2742.t3
+718	def	PinwheelSixBoxes2742.t4
+719	def	PinwheelSixBoxes2742.t5
+720	def	PinwheelSixBoxes2742.t6
+721	def	PinwheelSixBoxes2742.t7
+722	def	PinwheelSixBoxes2742.t8
+723	def	PinwheelSixBoxes2742.t9
+724	def	PinwheelSixBoxes2742.t10
+728	theorem	pinwheel_scale_nine_cover_box_arities_one_through_10	propext,Classical.choice,Quot.sound
+749	def	PinwheelSixBoxes2742.t11
+753	theorem	pinwheel_scale_nine_cover_box_arities_one_through_11	propext,Classical.choice,Quot.sound
+767	def	PinwheelSixBoxes2742.t12
+771	theorem	pinwheel_scale_nine_cover_box_arities_one_through_12	propext,Classical.choice,Quot.sound
+785	def	PinwheelSixBoxes2742.t13
+789	theorem	pinwheel_scale_nine_cover_box_arities_one_through_13	propext,Classical.choice,Quot.sound
+803	def	PinwheelSixBoxes2742.t14
+804	def	PinwheelSixBoxes2742.t15
+805	def	PinwheelSixBoxes2742.t16
+806	def	PinwheelSixBoxes2742.t17
+810	theorem	pinwheel_scale_nine_cover_box_arities_one_through_17	propext,Classical.choice,Quot.sound
+828	def	PinwheelBoxes2742.slotFor	propext,Classical.choice,Quot.sound
+831	theorem	PinwheelBoxes2742.slot_section	propext,Classical.choice,Quot.sound
+836	theorem	PinwheelBoxes2742.from_labelled	propext,Classical.choice,Quot.sound
+840	theorem	PinwheelBoxes2742.bag_get	propext,Classical.choice,Quot.sound
+843	theorem	PinwheelBoxes2742.many	propext,Quot.sound
+854	theorem	PinwheelBoxes2742.generic	propext,Classical.choice,Quot.sound
+893	def	Jalan.Schedulable
+896	def	Jalan.density	propext,Classical.choice,Quot.sound
+899	def	Jalan.ruler	propext
+901	def	Jalan.S	propext,Classical.choice,Quot.sound
+904	def	Jalan.failingDensities	propext,Classical.choice,Quot.sound
+907	def	Jalan.theta	propext,Classical.choice,Quot.sound
+911	theorem	Jalan.integer_schedule_iff	propext,Classical.choice,Quot.sound
+948	theorem	Jalan.ruler_density	propext,Classical.choice,Quot.sound
+954	private theorem	Jalan.hole	propext,Quot.sound
+972	theorem	Jalan.ruler_fails	propext,Classical.choice,Quot.sound
+978	private theorem	Jalan.restrict_bad
+984	private theorem	Jalan.compress_bad	propext,Quot.sound
+1006	private theorem	Jalan.weighted_prefix	propext,Classical.choice,Quot.sound
+1023	def	Jalan.transform	propext,Classical.choice,Quot.sound
+1026	theorem	Jalan.comparison	propext,Classical.choice,Quot.sound
+1059	private theorem	Jalan.transform_rate	propext,Classical.choice,Quot.sound
+1067	private theorem	Jalan.S_shift	propext,Classical.choice,Quot.sound
+1078	private theorem	Jalan.S_last	propext,Classical.choice,Quot.sound
+1081	private theorem	Jalan.S_mono	propext,Classical.choice,Quot.sound
+1087	private theorem	Jalan.ascending_rate	propext,Classical.choice,Quot.sound
+1092	private theorem	Jalan.rate_bounds	propext,Classical.choice,Quot.sound
+1097	private theorem	Jalan.compressed_estimate	propext,Classical.choice,Quot.sound
+1139	private def	Jalan.Barrier	propext,Classical.choice,Quot.sound
+1144	private theorem	Jalan.short_case	propext,Classical.choice,Quot.sound
+1152	private theorem	Jalan.margin	propext,Classical.choice,Quot.sound
+1159	private theorem	Jalan.sorted_bound	propext,Classical.choice,Quot.sound
+1196	private theorem	Jalan.main_bound	propext,Classical.choice,Quot.sound
+1211	private theorem	Jalan.barrier_of_boxes	propext,Classical.choice,Quot.sound
+1231	private theorem	Jalan.checked_barrier	propext,Classical.choice,Quot.sound
+1238	theorem	Jalan.no_two_bound	propext,Classical.choice,Quot.sound
+1243	theorem	Jalan.upper_bound	propext,Classical.choice,Quot.sound
+1248	theorem	Jalan.ruler_maximum	propext,Classical.choice,Quot.sound
+1254	theorem	Jalan.theta_eq_S	propext,Classical.choice,Quot.sound

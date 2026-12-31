@@ -1,0 +1,618 @@
+{
+  "oma-Toeplitz": {
+    "count": 157,
+    "numbers": [
+      3174,
+      238694,
+      335228,
+      307609,
+      217154,
+      175827,
+      273027,
+      223248,
+      320339,
+      360741,
+      226071,
+      172980,
+      200187,
+      237162,
+      315525,
+      143823,
+      268459,
+      190595,
+      322202,
+      339945,
+      267180,
+      248517,
+      263660,
+      159601,
+      197544,
+      321872,
+      195920,
+      355848,
+      362364,
+      335441,
+      119994,
+      346124,
+      122163,
+      121916,
+      322098,
+      197960,
+      256347,
+      345793,
+      365344,
+      102276,
+      315023,
+      197312,
+      343435,
+      243565,
+      293977,
+      195692,
+      273366,
+      378357,
+      315049,
+      404617,
+      196225,
+      317775,
+      223342,
+      404556,
+      199246,
+      369411,
+      278597,
+      111356,
+      255176,
+      199714,
+      320763,
+      265214,
+      315481,
+      250529,
+      202186,
+      184382,
+      157297,
+      223200,
+      161128,
+      129650,
+      185637,
+      370559,
+      331262,
+      333318,
+      248695,
+      201048,
+      327866,
+      124407,
+      171651,
+      297514,
+      149147,
+      187833,
+      193042,
+      144731,
+      175509,
+      348627,
+      107612,
+      58628,
+      153954,
+      74524,
+      8347,
+      128032,
+      81268,
+      236420,
+      58646,
+      139898,
+      134188,
+      219629,
+      86345,
+      58977,
+      118668,
+      185920,
+      379215,
+      74529,
+      196337,
+      86367,
+      231876,
+      207075,
+      27104,
+      136167,
+      15567,
+      154208,
+      126956,
+      93398,
+      307423,
+      21421,
+      117704,
+      64279,
+      160514,
+      127326,
+      117543,
+      201077,
+      59058,
+      200000,
+      127883,
+      160562,
+      30714,
+      37830,
+      66250,
+      125038,
+      125035,
+      36676,
+      75200,
+      75217,
+      233568,
+      176540,
+      202278,
+      126921,
+      174098,
+      186679,
+      130760,
+      96556,
+      179310,
+      36359,
+      125580,
+      20557,
+      48179,
+      48210,
+      193106,
+      187667,
+      186682,
+      8556,
+      230952,
+      140164,
+      124319,
+      8738,
+      183893
+    ],
+    "candidates": [
+      [
+        175827,
+        "mo-69419"
+      ],
+      [
+        320339,
+        "Review: mo-32213 — mo-32213: proves generic L^2 Toeplitz identities instead of discrete-group Fredholm index"
+      ],
+      [
+        315525,
+        "Review: arxiv-2407.02087 — faithful to Bergman-space Douglas question for bounded harmonic symbols; disproof verified new"
+      ],
+      [
+        322202,
+        "Review: mo-139635 — Faithful; no earlier proof found that every n nonnegative reals are singular values of a triangular Toeplitz matrix"
+      ],
+      [
+        267180,
+        "Review: arxiv-1812.06586 — Formalizes Theorem 1.4 already proved in arXiv:1812.06586 itself"
+      ],
+      [
+        355848,
+        "Review: mo-472830 — Bergman projection and Berezin transform norm identity appears in Stroethoff–Zheng (1992) and a 2024 MathOverflow answer"
+      ],
+      [
+        335441,
+        "Review: arxiv-2407.02087 — The target is a faithful positive form of the Bergman-space Douglas question for bounded harmonic"
+      ],
+      [
+        199246,
+        "Review: mo-134127 — mo-134127 hardcodes a single 3x3 Jordan block counterexample instead of matrix question"
+      ],
+      [
+        187833,
+        "Review: mo-69419 — already settled: the question's own 2011 answer states the result (classical)"
+      ],
+      [
+        160514,
+        "Review: arxiv-2401.04869 — statement is the source paper's own proved result, not its open question"
+      ],
+      [
+        201077,
+        "Review: mo-247032 — mo-247032: continuous case refuted in MO comments; BMO multipliers settled by Stegenga/Nakai-Yabuta"
+      ],
+      [
+        126921,
+        "mo-134127"
+      ],
+      [
+        130760,
+        "mo-69419"
+      ],
+      [
+        187667,
+        "[batch] 11 files: mo-376699, arxiv-2203.05234, Arxiv.0805.3777.isGenericRank_of_le_critical.R3.H1, arxiv-2211.14629, mo-364927, arxiv-2407.02087, mo-103716, mo-478074, mo-132869, arxiv-2103.00469..."
+      ]
+    ]
+  },
+  "oma-biharmonic": {
+    "count": 22,
+    "numbers": [
+      263423,
+      359818,
+      319752,
+      266982,
+      397039,
+      262706,
+      236926,
+      400121,
+      398047,
+      368596,
+      344660,
+      327018,
+      186140,
+      146882,
+      100695,
+      29886,
+      6682,
+      126239,
+      6383,
+      265361,
+      8932,
+      336540
+    ],
+    "candidates": [
+      [
+        263423,
+        "Review: mo-447965 — Formalizes literature/plate-theory ask as negated strawman proved in 6 lines"
+      ],
+      [
+        359818,
+        "Review: arxiv-2103.04202 — Statement formalizes an elementary Jacobian cutoff bound (Section 3.2) instead of Open Problem 5.1 on Steklov stability"
+      ],
+      [
+        319752,
+        "Review: mo-125135 — mo-125135: biharmonic Brezis-Kato local L^q regularity settled by Mederski-Siemianowski (2021) and Siemianowski (2022)"
+      ],
+      [
+        397039,
+        "chen-biharmonic-submanifold-conjecture.R1"
+      ],
+      [
+        262706,
+        "Review: mo-138016 — Elliptic BVP smooth kernel question already answered by Renardy (2014) on MO"
+      ],
+      [
+        236926,
+        "Review: arxiv-2007.06527 — arxiv-2007.06527 Clifford torus inequality already settled in Remark 4.3 of source paper"
+      ],
+      [
+        400121,
+        "chen-biharmonic-submanifold-conjecture.R1.H2.R1"
+      ],
+      [
+        398047,
+        "chen-biharmonic-submanifold-conjecture.R1.H1.R1"
+      ],
+      [
+        368596,
+        "Statement: Chen's biharmonic conjecture in codimension at least two"
+      ],
+      [
+        344660,
+        "Review: mo-320667 — a case of Lemma B.1 of Müller–Schweiger–Süli (2019), there attributed to Grisvard (1967)"
+      ],
+      [
+        327018,
+        "Problem proposal: Chen’s conjecture on biharmonic Euclidean submanifolds"
+      ],
+      [
+        186140,
+        "Review: mo-212391 — mo-212391 ignores the biharmonic PDE questions and refutes a background L^1 remark via a measure-zero modification on Q"
+      ],
+      [
+        146882,
+        "arxiv-2312.07985"
+      ],
+      [
+        100695,
+        "mo-407709"
+      ],
+      [
+        29886,
+        "Arxiv.1601.03081.crystals_components_unique.R1.H1.R1.H2.R1.H1.R1.H1.R1.H1"
+      ],
+      [
+        6682,
+        "Arxiv.1601.03081.crystals_components_unique.R1.H2.R1.H2.R1.H1.R1.H2.R1"
+      ],
+      [
+        126239,
+        "mo-407709"
+      ],
+      [
+        6383,
+        "Arxiv.1601.03081.crystals_components_unique.R2"
+      ],
+      [
+        265361,
+        "[batch] 6 files: mo-495139, mo-125135, mo-220144"
+      ],
+      [
+        8932,
+        "Arxiv.1601.03081.crystals_components_unique.R2.H1 (shorter proof)"
+      ]
+    ]
+  },
+  "oma-right-terminating": {
+    "count": 0,
+    "numbers": [],
+    "candidates": []
+  },
+  "solved-2612.43333": {
+    "count": 0,
+    "numbers": [],
+    "candidates": []
+  },
+  "solved-Bouhali": {
+    "count": 0,
+    "numbers": [],
+    "candidates": []
+  },
+  "solved-Toeplitz": {
+    "count": 10,
+    "numbers": [
+      3045,
+      3066,
+      1829,
+      98,
+      121,
+      182,
+      89,
+      1235,
+      1,
+      80
+    ],
+    "candidates": []
+  },
+  "solved-biharmonic": {
+    "count": 0,
+    "numbers": [],
+    "candidates": []
+  },
+  "solved-right-terminating": {
+    "count": 0,
+    "numbers": [],
+    "candidates": []
+  },
+  "true-Toeplitz": {
+    "count": 199,
+    "numbers": [
+      40562,
+      44450,
+      27608,
+      36972,
+      40543,
+      36992,
+      37953,
+      22780,
+      40435,
+      39819,
+      39997,
+      39969,
+      39945,
+      29038,
+      44827,
+      4042,
+      22735,
+      21176,
+      24726,
+      45229,
+      45247,
+      40857,
+      40921,
+      24005,
+      31174,
+      28920,
+      40165,
+      39799,
+      30787,
+      34567,
+      29030,
+      38259,
+      34760,
+      38239,
+      38288,
+      37101,
+      32089,
+      18834,
+      24532,
+      22679,
+      43312,
+      38306,
+      31354,
+      39736,
+      39707,
+      40015,
+      24910,
+      43278,
+      43422,
+      44541,
+      41817,
+      36257,
+      21818,
+      26370,
+      45835,
+      23216,
+      41811,
+      39664,
+      24946,
+      23130,
+      38427,
+      38344,
+      20720,
+      40917,
+      25049,
+      24979,
+      36229,
+      40146,
+      38395,
+      20779,
+      40057,
+      40564,
+      40850,
+      40083,
+      34753,
+      40033,
+      25015,
+      40132,
+      31099,
+      20728,
+      3991,
+      27584,
+      5172,
+      36213,
+      40046,
+      36197,
+      20877,
+      40572,
+      37505,
+      39618,
+      23359,
+      39138,
+      33750,
+      20871,
+      22349,
+      6927,
+      3987,
+      17880,
+      39556,
+      31999,
+      17660,
+      46843,
+      10503,
+      20702,
+      28927,
+      20784,
+      4018,
+      19290,
+      24886,
+      4963,
+      21443,
+      21602,
+      23717,
+      22043,
+      22175,
+      4839,
+      27858,
+      21768,
+      20744,
+      4066,
+      24775,
+      19671,
+      19344,
+      13715,
+      3995,
+      28679,
+      26131,
+      20766,
+      23364,
+      1909,
+      6912,
+      4631,
+      4596,
+      23018,
+      19341,
+      1891,
+      4964,
+      23146,
+      21389,
+      29102,
+      4030,
+      29029,
+      12445,
+      6503,
+      4608,
+      21424,
+      6160,
+      4981,
+      4872,
+      20679,
+      20677,
+      4150,
+      17032,
+      23376,
+      6114,
+      3928,
+      5068,
+      7063,
+      23650,
+      21770,
+      5038,
+      20293,
+      6412,
+      21807,
+      6494,
+      26747,
+      33519,
+      23075,
+      17024,
+      19493,
+      9960,
+      9979,
+      6219,
+      27022,
+      26999,
+      21408,
+      23515,
+      19237,
+      2606,
+      14172,
+      19236,
+      19228,
+      468,
+      26688,
+      38407,
+      38350,
+      466,
+      46688,
+      22003,
+      21886,
+      3731,
+      35300,
+      6298,
+      5703,
+      6373,
+      22031,
+      7780,
+      24638,
+      22953
+    ],
+    "candidates": [
+      [
+        28920,
+        "Track unfinished registrations for 19 original jet commutant theorems"
+      ],
+      [
+        29030,
+        "Complete source binding for the 23 full original odd-prime jet group audit targets"
+      ],
+      [
+        32089,
+        "Open problem (preregistration): answer Salazar Problem 8.2 (arXiv:2607.09868) negatively for all GRWS parameters in the Bernstein interpolation sector"
+      ],
+      [
+        28927,
+        "Classify and split the full original odd-prime jet commutant"
+      ]
+    ]
+  },
+  "true-biharmonic": {
+    "count": 2,
+    "numbers": [
+      29180,
+      21801
+    ],
+    "candidates": [
+      [
+        29180,
+        "Preregister: Mathex MO511715 uniform Fourier-lattice cutoff bound"
+      ],
+      [
+        21801,
+        "Open problem (preregistration): refute Lin–Miao–Yu–Sheng Conjecture 5.11 second-norm uniqueness (arXiv:2012.11162)"
+      ]
+    ]
+  },
+  "true-right-terminating": {
+    "count": 1,
+    "numbers": [
+      36237
+    ],
+    "candidates": []
+  }
+}

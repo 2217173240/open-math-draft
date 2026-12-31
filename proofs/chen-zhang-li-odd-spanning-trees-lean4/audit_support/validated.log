@@ -1,0 +1,21 @@
+2026-12-30 08:19:17.279001+00:00
+Package hashes checked 14
+Verifier inputs and its two generated logs byte-identical
+Public theorem and declaration scan ['budget_iff', 'through_iff_viable', 'through_iff_profile', 'problem_6_3']
+Live TeX, archive, PDF match original inputs
+Typesetting, warnings, text, all 6 rasters checked
+Archived read requests 410 valid response bodies 407 failure records [('all-anaxia.json', 1), ('oa.json', 56), ('ss.json', 56)]
+Code code-id 11 Counter({'rainwangphy/aftd-platform': 3, 'Matthew-Eucaristo/math-problems': 2, 'gustavojorge/MO_WFLOP-experiment-runner': 2, 'rainwangphy/aftd': 1, 'pragyaangaur/paperlane': 1, 'LarsSivertsen/xeos_python': 1, 'MartaPip/Stochastic-Online-Scheduling': 1})
+Code code-statement 22 Counter({'Matthew-Eucaristo/math-problems': 7, 'ehijano/rss_fetch': 4, 'epoch-research/LeanOpenProblems-results': 4, 'the-omega-institute/trureturing': 2, 'AlexenderSokolov/cross-theory-formal-database': 2, 'cavit99/hadwiger-k7': 1, 'fangzhigang32/PaperReader': 1, 'chy4pro/automath': 1})
+Code direct-code1 36 Counter({'DavetheSlayer/3d-ising-formalization-evidence': 30, 'Matthew-Eucaristo/math-problems': 3, 'epoch-research/LeanOpenProblems-results': 3})
+Code identifier-direct 9 Counter({'lean4human/L4H-20261212-020925-6A25-OddSpanningTreesInComplementsAtDiameterAtLeastThree': 5, 'google-deepmind/formal-papers-2026': 2, 'iliyian/CompetitiveProgramming': 1, 'chitva-ai/chitva-ai': 1})
+Branches 0 6371 6376 delta 6
+Name hits ['10143c4fe67a9ead34f1b80dfefc19088b94dc4d\trefs/heads/review/jacob-thiery-factory-hyperuniformity-spanning-trees-20261225', '84e12cf3f1358952a02bf6d83efa923afda35e35\trefs/heads/review/temporal-spanning-tree-torus-palm-gaussian-time-20261229']
+Branches 6 21568 21568 delta 1
+Name hits ['4f146050c3915c9b1b4e9494c5f7ee026cb6ccaf\trefs/heads/lane/math/ha-adjacent-degree-spanning-tree-41369']
+Branches 7 1606 1606 delta 3
+Name hits []
+WRS confirmations, 134 edition texts, six candidate PDF digests
+Public Is It Solved entry posed.json [(7330, 'Problem 6.3', 'open', 0, 0), (7329, 'Problem 6.2', 'open', 0, 0), (7328, 'Problem 6.1', 'open', 0, 0)]
+Public Is It Solved entry is-latest.json [(7330, 'Problem 6.3', 'open', 0, 0), (7329, 'Problem 6.2', 'open', 0, 0), (7328, 'Problem 6.1', 'open', 0, 0)]
+All offline evidence assertions passed

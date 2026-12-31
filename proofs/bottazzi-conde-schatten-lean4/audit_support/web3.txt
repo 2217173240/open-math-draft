@@ -1,0 +1,19 @@
+{
+  "utc": "2026-12-30T05:57Z",
+  "queries": [
+    "\"Q_n(p)\" \"Schatten\" \"symmetric moduli\" \"trace norm\" matrices singleton",
+    "\"Bourin\" \"power-mean\" \"symmetric modulus\" \"trace\" \"subadditivity\" counterexample operator",
+    "\"Bottazzi\" \"Conde\" \"4.18\" \"Schatten\" admissible 2026 linear algebra proof",
+    "\"power symmetric moduli\" \"normhood\" Schatten p subadditive matrix site:github.com OR site:zenodo.org OR site:airr.science"
+  ],
+  "index": [
+    "Complete Resolution of Bourin-Zhang's Power-Mean Symmetric Modulus Conjecture, Exact Subadditivity Constants, and Weak Log-Majorization Dichotomies (https://airr.science/papers/ARR-2026-3SF00MJFXJ81ZA83/versions/v1/)",
+    "Daily Papers - Hugging Face (https://huggingface.co/papers?q=Schatten-q+norm)",
+    "Complete Resolution of Bourin-Zhang's Power-Mean Symmetric Modulus Conjecture, Exact Subadditivity Constants, and Weak Log-Majorization Dichotomies (https://airr.science/papers/ARR-2026-3SF00MJFXJ81ZA83/)",
+    "Operator Theory papers — AIRR.SCIENCE (https://airr.science/subjects/operator-theory-3dde9726/)",
+    "ORTHOGONALITY AND PARALLELISM OF OPERATORS ON VARIOUS BANACH SPACES (https://www.academia.edu/78233823/Orthogonality_and_Parallelism_of_Operators_on_Various_Banach_Spaces)",
+    "Publications - Dept of Mathematics, IISc: Mathematics@IISc (https://siddhartha-gadgil.github.io/DeptWeb/pubs.html)",
+    "AIRR.SCIENCE — Archive for Independent & Rigorous Research (https://airr.science/)",
+    "Linear Algebra papers — AIRR.SCIENCE (https://airr.science/subjects/linear-algebra-57d49038/)"
+  ]
+}

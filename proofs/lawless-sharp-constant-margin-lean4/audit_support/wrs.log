@@ -1,0 +1,52 @@
+pinned input coordinator/run_3450b45ea24e/priority_delta/wrs-index.json 366b91102c674d2fc389b46dd4ab2b7a99c38727b9c8dc2b71c6cbff89206f64
+pinned input coordinator/run_3450b45ea24e/priority_delta/Infinilux-README.md 2847ba7b2a9b9d5f1517ee6dd7b4591edf504fac4e4bed4517e81cf3eae4f478
+pinned input coordinator/run_3450b45ea24e/priority_delta/sparklesviii23-README.md 2fc3d8f3db984a590e89f64530f3afcafa7a7d6c33cab0ba853bae101ead1891
+pinned input coordinator/run_3450b45ea24e/priority_delta/Infinilux-tree.json 32dcfc0ce051fe755ceb33daa3e4989c855de97b0b33aabf0a123bf566d13358
+pinned input coordinator/run_3450b45ea24e/priority_delta/sparklesviii23-tree.json 58ed372617b60e9312e047f01ee9eeb534c42434b1556eb20b0ee9d825656bb2
+2026-12-30T06:48:42+00:00 wrs-shard-403.json 0 79102
+token 43618 0 []
+2026-12-30T06:48:43+00:00 wrs-shard-458.json 0 40222
+token 43618v1 0 []
+2026-12-30T06:48:44+00:00 wrs-shard-55.json 0 73094
+token 43618v2 0 []
+2026-12-30T06:48:45+00:00 wrs-shard-206.json 0 59802
+token lawless 1 ['Moment errors and data-driven balancing in conformal prediction']
+2026-12-30T06:48:46+00:00 wrs-shard-183.json 0 106465
+token smale 7 ['Two global Dual Smale obstructions from polynomials with two distinct critical points', 'A uniform linear length bound for connecting geodesics from curvature, volume and diameter', 'A surjunctive Smale system with an uncountable wandering fibre', 'Cell-compatible dynamics for uniform graph p-quotients']
+2026-12-30T06:48:47+00:00 wrs-shard-212.json 0 56336
+token dubinin 0 []
+2026-12-30T06:48:47+00:00 wrs-shard-69.json 0 102286
+token sugawa 3 ['All prescribed Hardy and normalized Bergman number pairs', 'Universal convexity for radial transforms of disk distance', 'A coherent measurement protocol for lifted mixed-state holonomy']
+2026-12-30T06:48:49+00:00 wrs-shard-146.json 0 68769
+token inflection 13 ['Prescribed simple inflections under decreasing fractional forcing', 'A paired-density proof of the Pareto Potts critical-point bound', 'A closed formula for maximally inflected permutations', 'Deciding admissibility of inflection sets at all permutation sizes']
+2026-12-30T06:48:50+00:00 wrs-shard-209.json 0 112649
+token strip 1073 ['Symmetry sets the dimensional limits of Gaussian rigidity', 'The active entropy photon-number inequality: exact minima, energy budgets and input rigidity', 'The active entropy photon-number inequality: exact minima, energy budgets and input rigidity', 'What limits local entropy change? A static spectral criterion for quantum chains']
+2026-12-30T06:48:50+00:00 wrs-shard-223.json 0 108430
+token barycentric 198 ['Coherence beyond Gaussian mixtures at low energy: sharp Wigner-positive bounds and phase-noise thresholds', 'Erasure extremality and rigidity for binary information combining with quantum side information', 'Erasure extremality and rigidity for binary information combining with quantum side information', 'Finite preparation constraints as operational measurement witnesses']
+2026-12-30T06:48:51+00:00 wrs-shard-112.json 0 126752
+token quotient 3168 ['Distinct stability laws for Wigner entropy and non-Gaussian structure', 'Distinct stability laws for Wigner entropy and non-Gaussian structure', 'Distinct stability laws for Wigner entropy and non-Gaussian structure', 'Distinct stability laws for Wigner entropy and non-Gaussian structure']
+2026-12-30T06:48:52+00:00 wrs-shard-185.json 0 77534
+token quotients 781 ['Finite models of quantum light that preserve Wigner positivity and the energy budget', 'Finite models of quantum light that preserve Wigner positivity and the energy budget', 'Choosing optical inputs under Gaussian noise: non-Gaussian advantage and competing optima', 'Strong endpoint continuity of planar centered maximal gradients']
+2026-12-30T06:48:52+00:00 wrs-shard-166.json 0 72939
+token marginal 2336 ['Limits to Gaussian concentration of non-Gaussian light', 'Symmetry sets the dimensional limits of Gaussian rigidity', 'Distinct stability laws for Wigner entropy and non-Gaussian structure', 'Distinct stability laws for Wigner entropy and non-Gaussian structure']
+2026-12-30T06:48:53+00:00 wrs-shard-123.json 0 103043
+token margin 948 ['Limits to Gaussian concentration of non-Gaussian light', 'Distinct stability laws for Wigner entropy and non-Gaussian structure', 'Distinct stability laws for Wigner entropy and non-Gaussian structure', 'Distinct stability laws for Wigner entropy and non-Gaussian structure']
+2026-12-30T06:48:54+00:00 wrs-shard-152.json 0 62707
+token margins 524 ['Distinct stability laws for Wigner entropy and non-Gaussian structure', 'Distinct stability laws for Wigner entropy and non-Gaussian structure', 'Distinct stability laws for Wigner entropy and non-Gaussian structure', 'Distinct stability laws for Wigner entropy and non-Gaussian structure']
+2026-12-30T06:48:55+00:00 wrs-shard-163.json 0 32495
+token secant 292 ['Distinct stability laws for Wigner entropy and non-Gaussian structure', 'Distinct stability laws for Wigner entropy and non-Gaussian structure', 'Distinct stability laws for Wigner entropy and non-Gaussian structure', 'Distinct stability laws for Wigner entropy and non-Gaussian structure']
+2026-12-30T06:48:56+00:00 wrs-shard-368.json 0 52642
+token secants 70 ['Positive prediction and Cholesky monotonicity for fractional Gaussian noise', 'Minimum multiplicities for branching walks throughout the stable offspring domain', 'Two weak-asymmetry scales in constrained exclusion', 'Endpoint-conditioned renewal structure and global optimization of resetting Brownian bridges']
+2026-12-30T06:48:56+00:00 wrs-shard-392.json 0 55792
+token critical 1489 ['Distinct stability laws for Wigner entropy and non-Gaussian structure', 'Distinct stability laws for Wigner entropy and non-Gaussian structure', 'Distinct stability laws for Wigner entropy and non-Gaussian structure', 'Distinct stability laws for Wigner entropy and non-Gaussian structure']
+2026-12-30T06:48:57+00:00 wrs-shard-370.json 0 79113
+token multiplicity 2621 ['Finite models of quantum light that preserve Wigner positivity and the energy budget', 'Finite models of quantum light that preserve Wigner positivity and the energy budget', 'How concentrated can a photon-number distribution be without Wigner negativity?', 'How concentrated can a photon-number distribution be without Wigner negativity?']
+2026-12-30T06:48:58+00:00 wrs-shard-2.json 0 70029
+token multiplicities 1876 ['Distinct stability laws for Wigner entropy and non-Gaussian structure', 'Distinct stability laws for Wigner entropy and non-Gaussian structure', 'Finite models of quantum light that preserve Wigner positivity and the energy budget', 'Finite models of quantum light that preserve Wigner positivity and the energy budget']
+43618 43618v1 43618v2 []
+lawless [['/research/papers/WRS-P010283/v/1/', 'Moment errors and data-driven balancing in conformal prediction']]
+smale & dubinin sugawa quotients secants margins [['/research/papers/WRS-P002730/v/1/', 'Two global Dual Smale obstructions from polynomials with two distinct critical points'], ['/research/papers/WRS-P005152/v/1/', 'Cell-compatible dynamics for uniform graph p-quotients']]
+dubinin & sugawa []
+inflection & strip & critical [['/research/papers/WRS-P010951/v/1/', 'The geometry of the least-cost convex dominant of a square and five points']]
+barycentric & quotients & multiplicities [['/research/papers/WRS-P000056/v/1/', 'Erasure extremality and rigidity for binary information combining with quantum side information'], ['/research/papers/WRS-P000056/v/2/', 'Erasure extremality and rigidity for binary information combining with quantum side information'], ['/research/papers/WRS-P001565/v/1/', 'Finite simplicial Hodge twins with different integral homology'], ['/research/papers/WRS-P006714/v/1/', 'Finite one-variable rules for cross-polytope slab extrema'], ['/research/papers/WRS-P007518/v/1/', 'Neighbourhood-majority laws, boundary freedom and twisted seams'], ['/research/papers/WRS-P007883/v/1/', 'Full Hodge spectral distribution under inclusion-uniform subdivision']]
+multiplicities & quotients & margins [['/research/papers/WRS-P000054/v/2/', 'Photon costs and input rigidity at Gaussian entropy limits'], ['/research/papers/WRS-P000056/v/2/', 'Erasure extremality and rigidity for binary information combining with quantum side information'], ['/research/papers/WRS-P002504/v/1/', 'Sharp parity-block partition inequalities under the original block conventions'], ['/research/papers/WRS-P003454/v/1/', 'Full-range Alder inequalities with complete and deleted residue classes']]

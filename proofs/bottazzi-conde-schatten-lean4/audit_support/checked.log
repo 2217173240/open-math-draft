@@ -1,0 +1,176 @@
+SHA256 OK ../Solution_Full.lean 9c5827afc73dd6f4475b0a3859376554dbaa4ac9a2378f2b18d9b080f2f87ebc
+SHA256 OK ../paper/main.tex d944c5a8f72fc487b9475397dc395d0d3124c2df22b57017f292232069475453
+SHA256 OK ../paper/main.pdf 38c7f4c778c66444d494ff09706f7f7e78e5101414bb677f7eabf5e4c83a8fc0
+SHA256 OK verify/Solution_Full.lean 9c5827afc73dd6f4475b0a3859376554dbaa4ac9a2378f2b18d9b080f2f87ebc
+SHA256 OK verify/paper/main.tex d944c5a8f72fc487b9475397dc395d0d3124c2df22b57017f292232069475453
+SHA256 OK verify/paper/main.pdf c2d28962308160c0c77cbee0cab206c787122f9578205aa45fb9c9ad7c9a0856
+All five replay inputs equal originals.
+Direct imports Mathlib.Analysis.Matrix.Order Mathlib.Analysis.Convex.SpecificFunctions.Pow Mathlib.Analysis.Convex.Jensen Mathlib.Analysis.CStarAlgebra.ContinuousFunctionalCalculus.Order Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Order Mathlib.Data.Matrix.ColumnRowPartitioned Mathlib.Tactic
+Forbidden-token and hidden format scans clear. Private lemmas 92
+../evidence/lean.log 15 exact axiom lines, no other output
+verify/evidence/lean.log 15 exact axiom lines, no other output
+bindings.log 15 exact axiom lines, no other output
+../paper tectonic.log clean
+../paper main.log clean
+verify/paper tectonic.log clean
+verify/paper main.log clean
+Five identical 1210-pixel Poppler renders.
+Independent signatures, direct dependency file and source concatenation verified.
+Source snapshots
+source/bc.tex ec2bc5e174690faf93477b57aa2e1d437d4ff56627e8a31a2b379487495d0b88
+live/bc.pdf 8ffe20502c55309672c160e2f7b61eee640c66d64fa9e76980c3eeed5e276414
+live/e1.pdf cfcce04bc2a713a31753baad7eb2b332fb9311a94e8bdf999968603c4eb38ad2
+live/er-paper__main.tex e82e78d52bf6e1371450f49196d16bbd7579b1fb2ce40809652c639918b0fcf1
+live/er-paper__main.pdf c42d07815e83c7c769c33f14ae10e5570c553ae23cef1fb1ab28fb00d4fe9cf4
+er e07f27d025ce591c7b392e0f6a5be74283707b44 2026-12-15T09:00:37Z
+mx a22dfd536df372e260623467b7fb97e9d3f3c182 2026-12-30T05:48:53Z
+so 48ce0670ad5dcd2b556fb46231b17b1cdd61aaa8 2026-12-30T05:48:58Z
+an 4489536cfd2b861c784489a49f5b81e938f0051b 2026-12-30T01:48:01Z
+bl df8d0e7c2b6e9cee0bb4c262c84c28c6127cd36f 2026-12-30T05:52:18Z
+tt 544095fddc41fdf123457695b140aa75c2e96e97 2026-12-30T05:51:40Z
+jj 344ffb66e19a27eca5ea1bb35bc1cc1ab9ee75b1 2026-12-29T23:37:20Z
+lr 6923c6a007ced06c223a46aab54a821712c59ce8 2026-12-29T18:48:41Z
+az cc54d582541e1e5920c3cc413426548152fff556 2026-11-26T13:26:22Z
+oma 98cbbc522a56d771ac6a362436e9bc335f9493dc 2026-12-30T05:52:09Z
+nla 42134995e24e736d5a6bfd916736e9b0e09b1779 2026-12-29T20:44:53Z
+ze 6c4bb0a15098237cb03c33c539af1177f1c672de 2026-12-29T16:10:44Z
+ca 4577913fb0baf91f3cd66f09c83719017f7863cc 2026-12-30T03:45:40Z
+an-035c0c31-map.md rows 39
+an-09ef548b-Forty_Conjectures__README.md rows 40
+an-155e0104-map.md rows 35
+an-4489536c-Forty_Conjectures__README.md rows 32
+an-46165cf3-map.md rows 38
+an-a3d9bac3-Forty_Conjectures__README.md rows 32
+an-c3575db7-map.md rows 37
+an-cf5e1df9-map.md rows 28
+an-dd937b22-map.md rows 34
+an-ebc5d0c6-Fifty_Conjectures__README.md rows 27
+Main target screens of full path lists
+tree-L4H-20261210-061442-1B41-BourinLeeSymmetricNormSqrtTwo 680 truncated=False 0 []
+tree-airr-formal-verification-catalog 2 truncated=False 0 []
+tree-an-09ef548b 213 truncated=False 0 []
+tree-an-0ee13056 211 truncated=False 0 []
+tree-an-25e47a9c 211 truncated=False 0 []
+tree-an-a3d9bac3 213 truncated=False 0 []
+tree-an-ebc5d0c6 213 truncated=False 0 []
+tree-an 213 truncated=False 0 []
+tree-az 20 truncated=False 10 ['BourinZhangConj87', 'BourinZhangConj87.lean']
+tree-bl-Algebra-last 1136 truncated=False 0 []
+tree-bl-Algebra 1117 truncated=False 0 []
+tree-bl-Analysis 3340 truncated=False 23 ['Aleksandrov-Peller-Sharp-Operator-Moduli-20261227', 'Bourin-Lee-Lahwate-Schatten-Block-Threshold-Four-20261229', 'Kelvin-Symmetric-Modulus-All-Index-Sharp-20261229']
+tree-bl-Convex-Optimization 9 truncated=False 0 []
+tree-bl-Functional-Analysis 5 truncated=False 0 []
+tree-bl-Harmonic-Analysis 15 truncated=False 0 []
+tree-bl-Linear-Algebra 224 truncated=False 0 []
+tree-bl-Numerical-Analysis 57 truncated=False 0 []
+tree-bl-Quantum-Information 340 truncated=False 8 ['Coles-Cerezo-Cincio-All-Renyi-Schatten-Sharp-Trace-Modulus-20261225']
+tree-bl-Random-Matrix-Theory 8 truncated=False 0 []
+tree-bl-last 496 truncated=False 0 []
+tree-bl 496 truncated=False 0 []
+tree-bourin-hiai-log-supermajorization 21 truncated=False 2 ['lean', 'tests']
+tree-bourin-multifactor-powers 23 truncated=False 1 ['lean']
+tree-bourin-power-product-resolution 19 truncated=False 1 ['lean']
+tree-bourin-subadditivity-product-inequalities 19 truncated=False 1 ['lean']
+tree-ca 1602 truncated=False 32 ['research/arithmetic-symmetric-modulus-low-rank-phase-diagram']
+tree-er 27 truncated=False 7 ['lean', 'tests']
+tree-higher-order-total-positivity-criteria 17 truncated=False 0 []
+tree-jj 12784 truncated=False 0 []
+tree-jsp-000465-compactness-disproof 13 truncated=False 0 []
+tree-lee-tang-zhang-schatten-sharp 18 truncated=False 0 []
+tree-lr 26979 truncated=False 7 ['receipts/fc920e9b9efc-abelcz-arveson-douglas-homogeneous-quotient-schatten']
+tree-mx-branch 25546 truncated=False 32 ['research/cfil-positive-schatten-envelope', 'research/power-symmetric-modulus-norm', 'research/schatten-hlawka-large-exponent', 'research/spacetime-schatten-all-orders-20261118']
+tree-mx-last 45173 truncated=False 32 ['research/cfil-positive-schatten-envelope', 'research/power-symmetric-modulus-norm', 'research/schatten-hlawka-large-exponent', 'research/spacetime-schatten-all-orders-20261118']
+tree-mx 45147 truncated=False 32 ['research/cfil-positive-schatten-envelope', 'research/power-symmetric-modulus-norm', 'research/schatten-hlawka-large-exponent', 'research/spacetime-schatten-all-orders-20261118']
+tree-nla-matrix-inequalities-and-norms 6455 truncated=False 2 ['MI-24']
+tree-nla-references 5813 truncated=False 6 ['colbrook-transfer-2026-09-11', 'mi20-effective-series-2026-12-12']
+tree-nla 26 truncated=False 0 []
+tree-oma-content 1700 truncated=False 0 []
+tree-oma-data 36 truncated=False 0 []
+tree-oma-docs 65 truncated=False 0 []
+tree-oma-evidence 86 truncated=False 0 []
+tree-oma-last 39 truncated=False 0 []
+tree-oma-reductions 60377 truncated=True 0 []
+tree-oma-research 9 truncated=False 0 []
+tree-oma-statements 60199 truncated=False 0 []
+tree-oma 39 truncated=False 0 []
+tree-power-mean-monotonicity-phase-diagram 22 truncated=False 0 []
+tree-pudim-ai-demo-zetalaw 26714 truncated=False 40 ['wiki']
+tree-so-branch 26097 truncated=False 32 ['research/bourin-crossed-heinz']
+tree-so-last 26124 truncated=False 33 ['integrations', 'lean', 'results/bourin-crossed-heinz', 'results/eriksson-high-dimensional-rulers']
+tree-so 26100 truncated=False 33 ['integrations', 'lean', 'results/bourin-crossed-heinz', 'results/eriksson-high-dimensional-rulers']
+tree-symmetric-modulus-ru 1 truncated=False 0 []
+tree-symmetric-modulus 6 truncated=False 0 []
+tree-tt-Blueprint-last 54545 truncated=False 159 ['D5']
+tree-tt-Blueprint 54541 truncated=False 159 ['D5']
+tree-tt-D5-last 35622 truncated=False 86 ['S3']
+tree-tt-D5 35620 truncated=False 86 ['S3']
+tree-tt-Library 4811 truncated=False 5 ['Divergence', 'HilbertOperators', 'QuadraticForms', 'QuantumContext', 'QuantumStates']
+tree-tt-Problems 3242 truncated=False 8 ['alhejji-knill-2024-fractional-schatten-alignment.md', 'bourin-2008-matrix-subadditivity-question-1.md', 'bourin-lee-2021-essentially-hermitian-block-norm.md', 'bourin-lee-2026-normal-modulus-constant-n2.md', 'hayajneh-2018-unitarily-invariant-norm.md', 'milekhin-adamska-preskill-2025-spacetime-schatten-subadditivity.md', 'prochno-strzelecki-2021-schatten-conjecture-1-5.md', 'sababheh-bourin-2026-crossed-heinz-question-2-5.md']
+tree-tt-last 33 truncated=False 0 []
+tree-tt 33 truncated=False 0 []
+tree-ze-results 2903 truncated=False 110 ['audenaert-schatten-compression-trace-norm-and-diagonal-convexity', 'complete-deterministic-randomized-spectral-entry-query-frontiers', 'complete-uniform-schatten-subset-cur-and-psd-nystrom-frontiers', 'fractional-schatten-column-and-inverse-selection-frontiers', 'mi09-exact-frobenius-constant-and-all-schatten-bounds', 'ra15-schatten-to-spectral-two-scale-and-adaptive-obstructions', 'schatten-hlawka-exact-unit-constant-interval', 'schatten-hlawka-large-p-asymptotics-and-noncommutative-separation']
+tree-ze 23 truncated=False 0 []
+Verified full Git tree statements  60199 16d1d9069c24c3ba69bf1bc55b4caa4fb5f84a1d no subject hits
+Verified full Git tree statements last- 60199 16d1d9069c24c3ba69bf1bc55b4caa4fb5f84a1d no subject hits
+Verified full Git tree reductions  77219 0fe6cd9b716789eefd40469e928a2baeadb85b36 no subject hits
+Verified full Git tree reductions last- 77268 d566a25316c62c647858df38843eb7ce486721c4 no subject hits
+Verified full Git tree proofs  127105 cd87e9f1685048009eb7a61e15b1e4987726ecc3 no subject hits
+Verified full Git tree proofs last- 127149 73236a480c66dded976a562f99793915f9ce75cd no subject hits
+AIRR 4807 [('ARR-2026-3SF00MJFXJ81ZA83', 'v1', "Complete Resolution of Bourin-Zhang's Power-Mean Symmetric Modulus Conjecture, Exact Subadditivity Constants, and Weak Log-Majorization Dichotomies")]
+Author list 500 2026-12-10T10:05:18Z
+LTS 0 152 []
+LTS 1 0 []
+LTS 2 345 []
+LTS 3 22 []
+LTS 4 1 []
+LTS 5 0 []
+LTS 6 2 []
+LTS 7 19 []
+LTS 8 9 []
+LTS 9 37 []
+lo-index 1732 []
+hex-index 7 []
+hex-map-0 4 []
+hex-map-1 38 []
+hex-map-2 569 []
+hex-map-3 1432 []
+hex-map-4 4926 []
+hex-map-5 4887 []
+hex-map-6 1933 []
+LO public titles 855
+lo 0 [] ['act Catalogue All Research Results for “2612.45539”. Search terms Search entries 0 Subjects All subj']
+lo 1 [] ['act Catalogue All Research Results for “Bottazzi”. Search terms Search entries 0 Subjects All subj']
+lo 2 [] []
+lo 3 ['Sum-of-squares exponents of Hermitian forms near the boundary of positivity'] ['act Catalogue All Research Results for “symmetric moduli”. Search terms Search entry 1 Subjects All subjec']
+lo 4 ['Sharp Stability and Geometric Classification of a Vámos Quartic Deformation', 'Residual Certificates and Empirical Sharpness for Entropic Self-Transport Scores'] ['act Catalogue All Research Results for “symmetric modulus”. Search terms Search entries 2 Subjects All subj']
+lo 5 [] []
+lo 6 [] []
+hex 0 ['Matching works 0 works'] []
+hex 1 ['Matching works 0 works'] []
+hex 2 ['Matching works 0 works'] []
+hex 3 ['Matching works 0 works'] []
+hex 4 ['Matching works 1 work'] ['p Triangle Constants for the Arithmetic Symmetric Modulus: Universal Upper Bounds, Fixed-Dimension All-p Lo']
+hex 5 ['Matching works 0 works'] []
+hex 6 ['Matching works 36 works'] ['p Triangle Constants for the Arithmetic Symmetric Modulus: Universal Upper Bounds, Fixed-Dimension All-p Lo']
+repos [(0, 0), (1, 1), (2, 0), (3, 0), (4, 7), (5, 0)]
+oma-pr [(0, 0), (1, 0), (2, 0), (3, 0)]
+tt-issue [(0, 0), (1, 0), (2, 3), (3, 1)]
+tt-pr [(0, 0), (1, 0), (2, 0), (3, 0)]
+code [(0, 0), (1, 0), (2, 0), (3, 0), (4, 0), (5, 0), (6, 0), (7, 0), (8, 0)]
+rawrepos [(0, 4), (1, 1), (2, 0), (3, 1), (4, 2)]
+REST 0 total 60 here 60 incomplete False
+REST 1 total 0 here 0 incomplete False
+REST 2 total 7 here 7 incomplete False
+REST 3 total 0 here 0 incomplete False
+REST 4 total 166 here 100 incomplete False
+REST 4a total 158 here 100 incomplete False
+REST 4b total 158 here 58 incomplete False
+REST 5 total 0 here 0 incomplete False
+REST 6 total 8 here 8 incomplete False
+Scoped Counter({'blakestone-x/math': 127, '1337isnot1337/solved-conjectures': 22, 'isitsolved/lean-receipts': 8, 'isitsolved/journal': 1})
+Raw contexts checked 213 213
+Groups 0 [(('AlexenderSokolov/cross-theory-formal-database', 'editable-corpus/items'), 1), (('AlexenderSokolov/cross-theory-formal-database', 'editable-corpus/sources'), 1), (('Carptopus/MathExplore-Notes', 'README.md'), 1), (('Carptopus/MathExplore-Notes', 'research/arithmetic-symmetric-modulus-low-rank-phase-diagram'), 6), (('Zer0codestuff/fast-matrix-multiplication', 'results/mi09-exact-frobenius-constant-and-all-schatten-bounds'), 1), (('ajt60gaibb/OpenProblemsInNLA', 'CATALOG.md'), 1), (('ajt60gaibb/OpenProblemsInNLA', 'RESOLVED.md'), 1), (('ajt60gaibb/OpenProblemsInNLA', 'docs/lean'), 1), (('ajt60gaibb/OpenProblemsInNLA', 'eigenvalues-and-inverse-problems/IS-03'), 2), (('ajt60gaibb/OpenProblemsInNLA', 'intervals-and-absolute-value-equations/IV-03'), 2), (('ajt60gaibb/OpenProblemsInNLA', 'linear-systems-and-elimination/IE-04'), 1), (('ajt60gaibb/OpenProblemsInNLA', 'linear-systems-and-elimination/IE-13'), 1), (('ajt60gaibb/OpenProblemsInNLA', 'linear-systems-and-elimination/IE-14'), 1), (('ajt60gaibb/OpenProblemsInNLA', 'linear-systems-and-elimination/IE-19'), 1), (('ajt60gaibb/OpenProblemsInNLA', 'linear-systems-and-elimination/IE-23'), 1), (('ajt60gaibb/OpenProblemsInNLA', 'matrix-functions-and-stability/MF-12'), 1), (('ajt60gaibb/OpenProblemsInNLA', 'matrix-functions-and-stability/MF-22'), 1), (('ajt60gaibb/OpenProblemsInNLA', 'matrix-inequalities-and-norms/MI-03'), 3), (('ajt60gaibb/OpenProblemsInNLA', 'matrix-inequalities-and-norms/MI-06'), 2), (('ajt60gaibb/OpenProblemsInNLA', 'matrix-inequalities-and-norms/MI-07'), 1), (('ajt60gaibb/OpenProblemsInNLA', 'matrix-inequalities-and-norms/MI-09'), 4), (('ajt60gaibb/OpenProblemsInNLA', 'matrix-inequalities-and-norms/MI-19'), 1), (('ajt60gaibb/OpenProblemsInNLA', 'matrix-inequalities-and-norms/MI-29'), 3), (('ajt60gaibb/OpenProblemsInNLA', 'matrix-inequalities-and-norms/README.md'), 1), (('ajt60gaibb/OpenProblemsInNLA', 'randomized-and-low-rank-approximation/KE-05'), 2), (('ajt60gaibb/OpenProblemsInNLA', 'randomized-and-low-rank-approximation/RA-20'), 3), (('ajt60gaibb/OpenProblemsInNLA', 'references/WIDE-SEARCH-2026-09.md'), 1), (('ajt60gaibb/OpenProblemsInNLA', 'references/colbrook-matrix-2026-09-11'), 2), (('ajt60gaibb/OpenProblemsInNLA', 'references/hernandez-mi09-2026-12-01'), 2), (('ajt60gaibb/OpenProblemsInNLA', 'reviews/2026-10-23-solved-lean'), 1), (('ehijano/rss_fetch', 'rss_data/math.FA'), 6), (('lxl-sword/arxiv_paper_Decision_list', 'docs/arxiv_planning_2026-02-03.html'), 1), (('milosz-amg/SARA', 'old_data/ArXiv'), 1), (('mxym/math', 'research/power-symmetric-modulus-norm'), 1), (('paatai/bourgain-problems', 'source/hunt-2026-12-20'), 1)]
+Groups 4a [(('1337isnot1337/solved-conjectures', 'docs/gyires-ratio-research.md'), 1), (('1337isnot1337/solved-conjectures', 'docs/history-2026-12-12.md'), 1), (('1337isnot1337/solved-conjectures', 'lean/Conjectures'), 1), (('1337isnot1337/solved-conjectures', 'results/audenaert-norm-compression'), 10), (('1337isnot1337/solved-conjectures', 'results/bourin-crossed-heinz'), 2), (('1337isnot1337/solved-conjectures', 'results/green-12-abelian-mobius-ladder'), 4), (('1337isnot1337/solved-conjectures', 'results/real-van-der-waerden-radius'), 2), (('1337isnot1337/solved-conjectures', 'site/search-aliases.json'), 1), (('blakestone-x/math', 'Analysis/Aleksandrov-Peller-Sharp-Operator-Moduli-20261227'), 40), (('blakestone-x/math', 'Analysis/Bourin-Lee-Lahwate-Schatten-Block-Threshold-Four-20261229'), 2), (('blakestone-x/math', 'Analysis/Kelvin-Lieb-Thirring-Cumulative-Commutator-Remainder-20261229'), 2), (('blakestone-x/math', 'Analysis/Kelvin-Symmetric-Modulus-All-Index-Sharp-20261229'), 1), (('blakestone-x/math', 'Analysis/Lazar-Zuazua-Heat-Gramian-Measurable-Weyl-20261227'), 5), (('blakestone-x/math', 'Analysis/Morgenshtern-Candes-Sharp-Positive-Superresolution-20261226'), 3), (('blakestone-x/math', 'Archive/Research-Indexes-20261226-0905'), 2), (('blakestone-x/math', 'Graph-Theory/Tang-Liu-Wang-Afrasyab-Bipartite-Positive-pEnergy-Monotonicity-20261227'), 2), (('blakestone-x/math', 'Graph-Theory/Yuster-Hamiltonian-Cycles-Quasirandom-AboveHalf-Correction-20261227'), 1), (('blakestone-x/math', 'KELVIN-RESEARCH-INDEX.md'), 1), (('blakestone-x/math', 'Linear-Algebra/Hayajneh-Hayajneh-Kittaneh-MixedPower-All-Unitary-Invariant-Norms-Frobenius-Only-20261228'), 3), (('blakestone-x/math', 'Probability/Derrida-Retaux-Critical-Profile-and-Free-Energy-20261226'), 2), (('blakestone-x/math', 'Probability/Jiang-AdhesiveMidpointShuffle-OddDecks-Unglued-PolynomialMixing-CyclicFourier-NonreversibleTrace-20261230'), 1), (('blakestone-x/math', 'Probability/Kelvin-CUE-Determinant-Trace-TV-20261229'), 1), (('blakestone-x/math', 'Quantum-Information/Coles-Cerezo-Cincio-All-Renyi-Schatten-Sharp-Trace-Modulus-20261225'), 3), (('blakestone-x/math', 'Quantum-Information/Nechita-Pellegrini-Stationary-State-All-Spectra-20261226'), 1), (('blakestone-x/math', 'RESEARCH-CATALOG.md'), 1), (('blakestone-x/math', 'REVIEW-FIRST-20261229.md'), 1), (('blakestone-x/math', 'SCOREBOARD.md'), 1), (('isitsolved/lean-receipts', 'receipts/fc920e9b9efc-abelcz-arveson-douglas-homogeneous-quotient-schatten'), 5)]
+Groups 4b [(('blakestone-x/math', 'Analysis/Aleksandrov-Peller-Sharp-Operator-Moduli-20261227'), 20), (('blakestone-x/math', 'Analysis/Morgenshtern-Candes-Sharp-Positive-Superresolution-20261226'), 1), (('blakestone-x/math', 'Computer-Science/Malavolta-et-al-Capped-Schrodinger-Optimal-Linear-Robustness-20261225'), 1), (('blakestone-x/math', 'Graph-Coloring/Bipartite-DP-Superpolynomial-Stabilization-Threshold-2311'), 2), (('blakestone-x/math', 'Graph-Theory/Kumar-Pragada-Mojallal-GraphEnergy-LocalRigidity-SignedWeighted-20261228'), 1), (('blakestone-x/math', 'Information-Theory/Kelvin-Spectral-Ingleton-Double-Log-Error-20261229'), 1), (('blakestone-x/math', 'Linear-Algebra/Hayajneh-Hayajneh-Kittaneh-MixedPower-All-Unitary-Invariant-Norms-Frobenius-Only-20261228'), 4), (('blakestone-x/math', 'Linear-Algebra/Iosevich-Hankel-Fourier-Effective-Rank-All-Amplitude-Geometric-Criteria-20261229'), 1), (('blakestone-x/math', 'Mathematical-Physics/Aaronson-Sinkhorn-Multiplicative-Robustness-Sharp-Finite-Sensitivity-and-Capped-Lipschitz-20261226'), 1), (('blakestone-x/math', 'Mathematical-Physics/Jaramillo-MOTS-Spectral-Continuation-Winding-Obstruction-20261227'), 1), (('blakestone-x/math', 'Optimization/Belabbas-Wolfe-Nystrom-All-Norms-Near-Identity-NPHard-20261228'), 1), (('blakestone-x/math', 'Probability/Berestycki-Almost-Sure-Liouville-Weyl-Law-20261227'), 2), (('blakestone-x/math', 'Probability/Derrida-Retaux-Critical-Profile-and-Free-Energy-20261226'), 2), (('blakestone-x/math', 'Probability/Jiang-AdhesiveMidpointShuffle-OddDecks-Unglued-PolynomialMixing-CyclicFourier-NonreversibleTrace-20261230'), 2), (('blakestone-x/math', 'Probability/Kelvin-CUE-Determinant-Trace-TV-20261229'), 1), (('blakestone-x/math', 'Probability/Kelvin-Gaussian-Separated-Matching-All-Intensity-20261229'), 1), (('blakestone-x/math', 'Probability/Longest-Increasing-Subsequence-Unconditional-MO197894-Mean-Second-Correction-20261224'), 2), (('blakestone-x/math', 'Quantum-Information/Cusumano-Cavina-Keck-DePasquale-Giovannetti-Complete-Weak-Partial-Swap-Factorization-20261226'), 1), (('blakestone-x/math', 'Quantum-Information/Cusumano-Partial-Swap-Sharp-Weak-Collision-Quadratic-Quartic-Temperature-Crossover-20261226'), 3), (('blakestone-x/math', 'Quantum-Information/Hu-Et-Al-GCO-Passive-Approximation-Closure-Energy-Trichotomy-20261226'), 1), (('blakestone-x/math', 'Quantum-Information/Nechita-Pellegrini-Stationary-State-All-Spectra-20261226'), 2), (('blakestone-x/math', 'Tree-Homomorphisms/uniform-decorated-cycle-PSD-profile-1330'), 3), (('isitsolved/journal', 'papers/iis-2612-00681-targets-rigidity-tensors-disjointness-vol-r1-targets'), 1), (('isitsolved/lean-receipts', 'receipts/d7dcf868b598-kolinhuang0427-open-math-results-theorem2-tendsto-halfvolume'), 3)]
+Groups 6 [(('chenle02/stratonovich-ham-second-moment', 'notes/derived-constant-integration-plan.md'), 1), (('chenle02/stratonovich-ham-second-moment', 'reviews/2026-11-01-actual-driver-tex-integration'), 3), (('chenle02/stratonovich-ham-second-moment', 'reviews/2026-11-07-residual061093-recovery01-terminal'), 1), (('ehijano/rss_fetch', 'rss_data/math.PR'), 2), (('rodj6/everythingequation-site', 'content/research-archive'), 1)]
+Offline consistency checks passed.

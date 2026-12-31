@@ -1,0 +1,340 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[left=27mm,right=27mm,top=25mm,bottom=25mm,headheight=13pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\definecolor{ink}{RGB}{27,56,76}
+\definecolor{teal}{RGB}{15,94,94}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\F}{\mathcal F}
+\newcommand{\C}{\mathcal C}
+\newcommand{\dd}{\mathop{\downarrow}\!}
+\newcommand{\uu}{\mathop{\uparrow}\!}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\heading}[2]{\par\noindent{\color{teal}\sffamily\bfseries #1}\quad
+  {\color{ink}\large\bfseries #2}\par\medskip}
+\newcommand{\step}[1]{\par\smallskip\noindent{\color{ink}\bfseries #1.}\enspace}
+\setlist[enumerate]{leftmargin=1.8em,itemsep=3pt,topsep=4pt}
+\setlength{\parindent}{1em}
+\setlength{\parskip}{1.6pt}
+\setlength{\abovedisplayskip}{6pt plus 2pt minus 1pt}
+\setlength{\belowdisplayskip}{6pt plus 2pt minus 1pt}
+\setlength{\abovedisplayshortskip}{3pt plus 2pt}
+\setlength{\belowdisplayshortskip}{4pt plus 2pt}
+\linespread{1.055}
+\pagestyle{myheadings}
+\markright{\small\sffamily\color{ink}BOOLEAN WITNESS FAMILIES\qquad
+  \normalfont\small Tight sections and comparable closures}
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\noindent{\color{teal}\sffamily\bfseries EXTREMAL SET THEORY}\par\medskip
+\noindent{\color{ink}\LARGE\bfseries All Boolean families minimizing the\\[2pt]
+number of comparable sets}\par\smallskip
+\noindent{\large A recursive answer to Questions 6.2 and 6.1 of Couch et al.}\par
+\medskip
+\noindent\rule{\linewidth}{0.4pt}
+\smallskip
+
+\noindent
+For $n\ge 0$ write $[n]=\{1,\ldots,n\}$, $B_n=2^{[n]}$, $N=2^n$ and take $0\le m\le N$.
+For $\F\subseteq B_n$ let $\dd\F$ consist of all subsets of members of $\F$,
+and $\uu\F$ of all supersets. Put
+\[
+  \C(\F)=\dd\F\cup\uu\F,\qquad
+  \Phi(n,m)=\min_{\F\subseteq B_n,\ \abs{\F}=m}\abs{\C(\F)}.
+\]
+An \emph{$(n,m)$-witness} is an $m$-element family attaining the minimum.
+Gowty, Horsley and Mammoliti [2] determined the minimum and proved existence
+of a nested chain of witnesses. Couch et al. [1] gave an explicit order and
+classified witnesses when $Nm$ is a square. To obtain all witnesses at every
+size, we record where an inequality for pairs of sections is tight. Each
+retained numerical split has a compatible realization.
+
+\medskip
+\heading{1}{The generation rule}
+\noindent
+An ideal is a family closed under taking subsets. We use two ideals $D,V$,
+with $V$ playing the role of the complement of an upward closed family.
+Precompute the following integers on $0\le a,b\le 2^r$ at each level $r$.
+With $H(t)=\lceil t/2\rceil$, $T(t)=\lfloor t/2\rfloor$ and $M=2^r$, put
+\begin{align*}
+ f_0(a,b)&=\min(a,b),\\
+ f_{r+1}(a,b)&=f_r(\min(a,M),H(b))+f_r((a-M)_+,T(b)), \qquad x_+=\max(x,0).
+ \tag{1}
+\end{align*}
+At level $n$ retain all \emph{roots} $(a,b)$ achieving the numerical minimum
+\[
+ P=\min\{N-b+f_n(a,b):0\le a,b\le N,\ a-f_n(a,b)\ge m\}. \tag{2}
+\]
+This is the scalar minimization of [1, Lemma 4.2] in complement notation.
+For a retained root, $a-f_n(a,b)$ will count the available points and
+$N-b+f_n(a,b)$ will count all points comparable to the selection.
+
+For each root grow pairs of families by the following recursion. A node of
+dimension $s$ and label $(x,y)$ produces two families of sizes $x,y$.
+\begin{enumerate}
+\item At $s=0$ take the unique subsets of $B_0=\{\varnothing\}$ of the indicated sizes.
+\item At $s=r+1$ choose any split $x=a_0+a_1$, $y=b_0+b_1$ with
+$0\le a_1\le a_0\le 2^r$ and $0\le b_1\le b_0\le 2^r$ satisfying
+\[
+ f_{r+1}(x,y)=f_r(a_0,b_0)+f_r(a_1,b_1). \tag{3}
+\]
+\item Recursively choose pairs $(D_i,V_i)$ labelled $(a_i,b_i)$ for $i=0,1$,
+requiring $D_1\subseteq D_0$ and $V_1\subseteq V_0$. Stack them as the two
+sections of $(D,V)$ at a fixed coordinate, adjoining that coordinate in
+section $1$. Use the same remaining coordinate order in the two children.
+\end{enumerate}
+
+\begin{theorem}[All witnesses]\label{thm:main}
+For every retained root and every pair $(D,V)$ it produces, output every
+$m$-element subfamily of $D\setminus V$. These outputs are exactly the
+$(n,m)$-witnesses, and $P=\Phi(n,m)$. Each output has comparable closure
+$D\cup V^c$. For a given witness the rule always permits the choice
+$D=\dd\F$ and $V=(\uu\F)^c$.
+\end{theorem}
+\noindent
+The table needs only $O(N^2)$ entries, and (2) tests $(N+1)^2$ integer pairs.
+The recursion uses just (3) and inclusion. Enumeration can produce duplicates.
+
+\newpage
+\heading{2}{A numerical inequality for two sections}
+\noindent
+The following proof of the Boolean overlap bound uses two regroupings and
+a single exceptional pair of integers. It avoids assuming a compression or
+matching theorem.
+
+\begin{lemma}[Split inequality]\label{lem:split}
+The function $f_r$ is symmetric on its domain. If $0\le b\le a\le 2^r$
+and $0\le d\le c\le 2^r$, then
+\[
+ f_{r+1}(a+b,c+d)\le f_r(a,c)+f_r(b,d). \tag{4}
+\]
+\end{lemma}
+\begin{proof}
+For $M=2^r$ we have $f_r(0,t)=f_r(t,0)=0$, $f_r(M,t)=t$,
+and $f_r(1,t)=1$ for $t>0$ in range. Also
+\[
+ 0\le f_r(x,v)-f_r(x,u)\le v-u\qquad (u\le v). \tag{5}
+\]
+These follow by induction from (1). In particular, for (5) the two changes
+in the second argument are nonnegative and sum to $v-u$ because $H+T$
+is the identity.
+
+\step{Concentrated first sections}
+If $b=0$, (4) follows from $H(c+d)\le c$ and (5).
+If $a=M$, the left side is $H(c+d)+f_r(b,T(c+d))$.
+The increase from $d$ to $T(c+d)$ in the second term costs at most
+$T(c+d)-d=c-H(c+d)$ by (5). This proves (4) in both cases.
+It also settles $r=0$, when symmetry is immediate.
+
+\step{Symmetry passes up one level}
+Given symmetry at $r$ and (4) there, split $x$ into $H(x),T(x)$ and
+$y$ into $\min(y,M),(y-M)_+$. Applying (4) and interchanging arguments
+in the two terms gives
+\[
+ f_{r+1}(x,y)\le f_r(\min(y,M),H(x))+f_r((y-M)_+,T(x))=f_{r+1}(y,x).
+\]
+Exchange $x,y$ to get equality. Thus for the induction step we may take
+$r\ge1$, assume (4) at $r-1$, and use symmetry at $r$.
+
+\step{Regrouping}
+Put $L=2^{r-1}$, so $M=2L$. Define transformations of ordered pairs by
+\[
+ Q(a,b)=\big(\min(a,L)+\min(b,L),\ (a-L)_++(b-L)_+\big),\qquad
+ R(c,d)=\big(H(c)+H(d),\ T(c)+T(d)\big).
+\]
+Both preserve the sum and give nonincreasing pairs in $[0,M]$.
+Write $S((a,b),(c,d))=f_r(a,c)+f_r(b,d)$. Then
+\[
+ S(Q(a,b),R(c,d))\le S((a,b),(c,d)). \tag{6}
+\]
+Indeed, expand both terms on the right by (1). Apply (4) at $r-1$ to
+the two terms involving minima, and separately to the two terms involving
+positive parts. Their arguments are ordered because $\min(\cdot,L)$,
+$(\cdot-L)_+$, $H$ and $T$ are nondecreasing. These two lower bounds
+sum to the left side of (6). For instance, the first two terms combine as
+\begin{multline*}
+ f_{r-1}(\min(a,L),H(c))+f_{r-1}(\min(b,L),H(d))\\
+ \ge f_r\big(\min(a,L)+\min(b,L),H(c)+H(d)\big).
+\end{multline*}
+
+By symmetry at $r$, (6) also holds with $R$ applied to the first pair
+and $Q$ to the second. Apply this version first. Since the entries of
+$R(a,b)$ differ by at most two, it suffices to prove (4) when $a-b\le2$.
+If $a\le L$ or $b\ge L$, apply (6) as displayed. Now $Q(a,b)$ has second
+entry zero or first entry $M$, so the concentrated case finishes the proof.
+
+\step{The exceptional pair}
+The remaining possibility is $a=L+1,\ b=L-1$. The left side of (4) is
+$H(c+d)$. By (1), symmetry and (5),
+\[
+ f_r(L+1,c)=H(c)+f_{r-1}(1,T(c)),\qquad
+ f_r(L-1,d)\ge f_r(L,d)-1=H(d)-1 .
+\]
+For $c\ge2$ the extra term is one, and $H(c)+H(d)\ge H(c+d)$.
+For $c\le1$ we have $d\le c$ and $H(c)\ge H(c+d)$, so the first
+summand alone suffices. This completes the induction.
+\end{proof}
+
+\newpage
+\heading{3}{Sharpness and all equality cases}
+\noindent
+We prove the two facts needed to justify the rule. The value of the
+intersection minimum is the Boolean case of a theorem of Daykin, Kleitman
+and West [3, Theorem 4]. The proof below is self-contained.
+
+\begin{lemma}[Nested attainment and equality]\label{lem:attain}
+For ideals $D,V$ of sizes $a,b$ in $B_n$,
+\[
+                     \abs{D\cap V}\ge f_n(a,b). \tag{7}
+\]
+Two fixed nested systems of ideals attain equality simultaneously at every
+pair of sizes. The pairs of ideals giving equality are exactly those grown
+from label $(a,b)$ by the recursion of Section 1. Every split satisfying
+the bounds and (3) occurs in at least one such pair.
+\end{lemma}
+\begin{proof}
+At dimension zero the assertions hold on a singleton. At the next level,
+the two sections of an ideal are ideals and the second is contained in
+the first. Conversely, these conditions ensure that the stacked family is
+an ideal, since removing the splitting coordinate sends a point of the
+second section to the first.
+
+Let $(D_i,V_i)$ denote the sections, of sizes $a_i,b_i$. Induction and
+Lemma~\ref{lem:split} give
+\[
+ \abs{D\cap V}
+   =\abs{D_0\cap V_0}+\abs{D_1\cap V_1}
+   \ \ge\ f_r(a_0,b_0)+f_r(a_1,b_1)
+   \ \ge\ f_{r+1}(a_0+a_1,b_0+b_1). \tag{8}
+\]
+Equality holds throughout if and only if each child gives equality in its
+own bound and the numerical split is tight. Indeed, the two child deficits
+are nonnegative and can sum to zero only if both vanish. This proves both
+directions of the recursive description.
+
+For attainment, define $I_{r+1}(a)$ by stacking the ideals $I_r$ of sizes
+$\min(a,2^r)$ and $(a-2^r)_+$. Define $J_{r+1}(b)$ by stacking the ideals
+$J_r$ of sizes $H(b)$ and $T(b)$. Start both systems with the empty and
+full families at dimension zero. In each system the sizes add correctly,
+the second section lies in the first, and both sizes are nondecreasing in
+the input. Thus the ideals exist and are nested by induction. Their
+intersection has the size in (1). Finally, at any tight split the choices
+$(I_r(a_i),J_r(b_i))$ are compatible by nesting, and equality in (8)
+holds for their stack.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+The set in (2) is nonempty since $(m,0)$ is feasible. For any feasible
+pair $(a,b)$ choose ideals attaining (7). Their difference has
+$a-f_n(a,b)\ge m$ elements. For any $m$-element family $\F\subseteq D\setminus V$,
+the ideal $D$ contains $\dd\F$ and the upward closed family $V^c$ contains
+$\uu\F$. Hence
+\[
+ \abs{\C(\F)}\le \abs{D\cup V^c}=N-b+\abs{D\cap V}=N-b+f_n(a,b).
+\]
+In particular $\Phi(n,m)\le P$.
+
+Conversely, take any $m$-element family $\F$ and put $D=\dd\F$,
+$V=(\uu\F)^c$, $a=\abs D$, $b=\abs V$. Now $\F\subseteq D\setminus V$,
+so $m\le a-\abs{D\cap V}\le a-f_n(a,b)$ by (7). This gives
+\[
+ \abs{\C(\F)}=N-b+\abs{D\cap V}\ \ge\ N-b+f_n(a,b)\ \ge\ P .
+\]
+For a witness both inequalities are equalities. The root is retained and
+Lemma~\ref{lem:attain} generates its pair. Conversely, for every generated
+pair at a retained root the upper bound is $P$. Thus each selection is a
+witness, and containment in $D\cup V^c$ with equal size gives set equality.
+\end{proof}
+
+\step{Recognition}
+For a given family one can compute its two closures once, test the root,
+and check (3) on the resulting sections recursively. There is no need to
+construct alternative families. For any fixed order of the coordinates,
+the section tree has $2N-1$ nodes. The test also works with any coordinate
+order, by relabelling. In particular, restricting the two ideals of a
+witness to any face produces a pair attaining (7) for its own sizes.
+To see this, split off the fixed coordinates of the face first and use
+equality in (8) at every step.
+
+\newpage
+\heading{4}{Which sizes admit products?}
+\noindent
+Partition the coordinates into blocks $X,Y$ of sizes $i,j$ with $i+j=n$,
+allowing a block to be empty. Let $\mathcal A\subseteq 2^X$ be a nonempty
+ideal and $\mathcal B\subseteq 2^Y$ a nonempty upward closed family.
+Their product consists of the sets $A\cup B$ with
+$A\in\mathcal A$ and $B\in\mathcal B$. The factor construction in
+[1, Section 6] yields the following test once the value in (2) is known.
+
+\begin{theorem}[Product criterion]\label{thm:product}
+With $P$ given by (2), a product witness exists precisely when $m>0$ and
+\[
+                  (P+m)^2-4Nm\quad\text{is a nonnegative square}. \tag{9}
+\]
+All product witnesses are obtained using arbitrary partitions and factors
+as above of sizes $\alpha,\beta$ satisfying
+\[
+             \alpha\beta=m,\qquad \alpha 2^j+2^i\beta=P+m. \tag{10}
+\]
+Theorem~\ref{thm:main} gives all witnesses, including any nonproducts,
+for these same parameters.
+\end{theorem}
+\begin{proof}
+The down-closure of the product is $\mathcal A\times 2^Y$ since
+$Y\in\mathcal B$. Its up-closure is $2^X\times\mathcal B$ since
+$\varnothing\in\mathcal A$. They meet in the product. This proves (10)
+by counting, in both directions. Set $u=\alpha 2^j$ and $v=2^i\beta$.
+Then $uv=Nm$, so the expression in (9) equals $(u-v)^2$ for a product
+witness. Such a product is necessarily nonempty.
+
+Conversely, let $k\ge0$ be the integer square root in (9) and suppose
+$m>0$. Write $s=P+m$. Then $k<s$ and $s,k$ have the same parity, by
+reducing $s^2-k^2=4Nm$ modulo two. Thus $u=(s+k)/2$ and $v=(s-k)/2$
+are positive integers with sum $s$ and product $Nm$. Both are at most $N$.
+Indeed, if $u>N$, then $v<N$ by $uv=Nm\le N^2$, contradicting
+\[
+              (N-u)(N-v)=N(N-P)\ge0 .
+\]
+The argument for $v$ is identical.
+
+Distribute the $n$ factors of two in $2^n m=uv$ between $u$ and $v$,
+each time dividing an even factor by two. If $j$ divisions were made on
+$u$ and $i$ on $v$, write $u=\alpha 2^j$, $v=2^i\beta$. Now
+$\alpha\beta=m$, $\alpha\le2^i$ and $\beta\le2^j$. Ideals of size
+$\alpha$ exist by Lemma~\ref{lem:attain}, and complementing an ideal
+of size $2^j-\beta$ gives the required upward closed family. This realizes
+(10) on any such partition.
+\end{proof}
+
+\step{A plateau with nonconvex witnesses}
+For $n=4$, any two distinct points have at least ten points comparable
+to one or both. Indeed, a singleton or triple alone covers nine, and any
+other point adds at least one. For a singleton $\{i\}$ and another point
+$S$, use $S$ itself if incomparable, a singleton in $S\setminus\{i\}$
+if $S$ strictly contains $\{i\}$, or the full closure if $S=\varnothing$.
+Complementation handles a triple. Two distinct pairs each cover seven
+points and their closures meet in at most four, counting common subsets
+and common supersets. The empty and full points cover everything.
+
+Thus a seven-element family misses at most one point in its comparable
+closure. For any pair $X$, there are nine points incomparable to $X$.
+Any seven of them give a witness with closure size $15$. A singleton or
+triple instead leaves seven points, all of which must be taken.
+The missed point is unique, so there are $6\binom97+8=224$ witnesses.
+For $X=\{1,2\}$, omit $\{1,3\}$ and $\{2,4\}$ from the nine. The result
+contains $\{3\}$ and $\{1,3,4\}$ but omits a set between them. This is
+why arbitrary selections in Theorem~\ref{thm:main} matter.
+
+\medskip
+\noindent{\color{ink}\bfseries References}\par
+{\small\setlength{\parindent}{0pt}
+[1] P.~J. Couch, T. Kalinowski, U. Leck, A. Mammoliti, J. Montgomery and I.~T. Roberts.
+\emph{An explicit order minimising the number of comparable sets}. arXiv:2612.41817v1 (2026), especially Sections 4 and 6.\par
+[2] A. Gowty, D. Horsley and A. Mammoliti. \emph{Minimising the total number of subsets and supersets}.
+European J. Combin. \textbf{118} (2024), 103882.\par
+[3] D.~E. Daykin, D.~J. Kleitman and D.~B. West. \emph{The number of meets between two subsets of a lattice}.
+J. Combin. Theory Ser. A \textbf{26} (1979), 135--156.\par}
+\end{document}

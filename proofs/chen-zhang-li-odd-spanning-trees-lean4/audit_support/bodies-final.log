@@ -1,0 +1,88 @@
+Extra blobs incl. actual Infinilux delta: 458
+4 355
+2026-12-30T08:04:00+00:00 body-b346194a3351404d21bee9f5beb05b1759047e1f.txt 0 673246
+5 103
+bodies read 458 of 458
+SUMMARY branch and delta bodies 458 0
+infini.jsonl adjacent-math/ore-subcubic-spanning/paper/SmallOddSetsAndCliqueObstruction.md -> ed odd sets and a remaining clique obstruction  Source: Wang–Wu, [Subcubic spanning trees with a prescribed set of odd-degree vertices](https://arxiv.org/pdf/2612.41223#page=12), Question 4.2. We prove the ordinary Ore condit
+SUMMARY infini.jsonl 2924 1
+SUMMARY refresh.jsonl 3 0
+spark-more.jsonl results/game-theory/luderssen-niessen-rathke-2026-problem-5-4-budget-hamilton-game/paper.tex -> y$ to its successor toward $z$, making that successor the new endpoint. No prescribed edge is lost, because $y$ is a singleton. No endpoint can have a target outside the path, by maximality.  Let $E
+spark-more.jsonl results/graph-theory/kashima-2025-conjecture-6-6-odd-coloring-k-trees/paper.tex -> s on the boundary. In particular, once an earlier vertex is absent from an attachment clique, it is absent down that branch. Deleting any collection of whole branch interiors leaves an allowed
+SUMMARY spark-more.jsonl 2171 2
+SUMMARY spark.jsonl 4650 0
+SUMMARY sparklesviii23/solved-conjectures supplied 29413 0
+SUMMARY sparklesviii23/solved-conjectures@10f3b87a 10509 0
+SUMMARY sparklesviii23/solved-conjectures@17b56236 14843 0
+SUMMARY sparklesviii23/solved-conjectures@25390ce6 10467 0
+SUMMARY sparklesviii23/solved-conjectures@35f56111 26229 0
+SUMMARY sparklesviii23/solved-conjectures@58c6bc57 10221 0
+SUMMARY sparklesviii23/solved-conjectures@e77a9d9b 17860 0
+SUMMARY sparklesviii23/solved-conjectures@b6e1c9ee 18160 0
+SUMMARY sparklesviii23/solved-conjectures@ae2657f4 15051 0
+SUMMARY sparklesviii23/solved-conjectures@01245d68 15215 0
+SUMMARY sparklesviii23/solved-conjectures@381d3b02 10148 0
+SUMMARY sparklesviii23/solved-conjectures@1c884118 10516 0
+SUMMARY Infinilux/xiaoti-kuangzuo supplied 4038 0
+SUMMARY Infinilux/xiaoti-kuangzuo@3a9865b5 3157 0
+SUMMARY Infinilux/xiaoti-kuangzuo@10f5bbb8 3177 0
+SUMMARY Infinilux/xiaoti-kuangzuo@3877baad 123 0
+SUMMARY Infinilux/xiaoti-kuangzuo@4d9a135d 52 0
+SUMMARY Infinilux/xiaoti-kuangzuo@a5b3f978 103 0
+SUMMARY Infinilux/xiaoti-kuangzuo@4980e23a 67 0
+SUMMARY Infinilux/xiaoti-kuangzuo@cfe45380 196 0
+SUMMARY Infinilux/xiaoti-kuangzuo@ae178e05 69 0
+SUMMARY Infinilux/xiaoti-kuangzuo@faeac30b 902 0
+SUMMARY Infinilux/xiaoti-kuangzuo@17f9cac1 86 0
+SUMMARY Infinilux/xiaoti-kuangzuo@2b64deee 143 0
+SUMMARY Left0 151 0
+SUMMARY Left1 7 0
+SUMMARY Left2 1 0
+SUMMARY Left3 163 0
+sitemap lum-map 1732 https://research.luminaryoddities.org/LO-2026-0855/v/1/read
+SUMMARY lum-map 1732 0
+sitemap hex0 4 https://hexagonmath.org/list
+SUMMARY hex0 4 0
+sitemap hex1 38 https://hexagonmath.org/2609.00152v1
+SUMMARY hex1 38 0
+sitemap hex2 569 https://hexagonmath.org/2610.00735v1
+SUMMARY hex2 569 0
+sitemap hex3 1432 https://hexagonmath.org/2611.01518v1
+SUMMARY hex3 1432 0
+sitemap hex4 4926 https://hexagonmath.org/2612.04999v2
+SUMMARY hex4 4926 0
+sitemap hex5 4887 https://hexagonmath.org/2612.09999v2
+SUMMARY hex5 4887 0
+sitemap hex6 1994 https://hexagonmath.org/2612.12089v1
+SUMMARY hex6 1994 0
+data.html rendered text -> talPages":0,"page":1},"links":{"self":"https://api.datacite.org/dois?query=2612.42630\u0026page%5Bsize%5D=20"}}
+SUMMARY data.html 1 1
+davis.html rendered text -> xcess crossing degrees using monochromatic clique matchings. The root-edge clique attachment theorem reduces a fixed palette extension to colouring a weighted multigraph; the coset-port theore
+SUMMARY davis.html 1 1
+SUMMARY hex-search0.html 1 0
+Hexagon catalog. Search Hexagon ⌕ Search Advanced search Matching works 0 works Show 10 50 100 No works match those fields. © 2026 Hexagon Mathematics Foundation API RSS feeds Report a problem Contact
+SUMMARY hex-search1.html 1 0
+Hexagon catalog. Search Hexagon ⌕ Search Advanced search Matching works 0 works Show 10 50 100 No works match those fields. © 2026 Hexagon Mathematics Foundation API RSS feeds Report a problem Contact
+hex-search2.html rendered text -> orks 1 work Show 10 50 100 hexagon: 2612.06605 v 1 math.CO — Combinatorics Dominating clique models: sharp degree thresholds and random graphs Contributed by Obinna Okechukwu In a dominating c
+SUMMARY hex-search2.html 1 1
+Hexagon catalog. Search Hexagon ⌕ Search Advanced search Matching works 1 work Show 10 50 100 hexagon: 2612.06605 v 1 math.CO — Combinatorics Dominating clique models: sharp degree thresholds and random graphs Contributed by Obinna Okechukwu In a dominating clique model the branch sets are disjoint, conn
+SUMMARY hex-search3.html 1 0
+Hexagon catalog. Search Hexagon ⌕ Search Advanced search Matching works 0 works Show 10 50 100 No works match those fields. © 2026 Hexagon Mathematics Foundation API RSS feeds Report a problem Contact
+SUMMARY lum-papers.html 1 0
+lum-real0.html rendered text -> ants About Editorial Standards Contact Catalogue All Research Results for “2612.42630”. Search terms Search entries 0 Subjects All subjects Mathematics Computer Science Statistics Physi
+SUMMARY lum-real0.html 1 1
+Complex analysis ↳ Matrix analysis and linear algebra ↳ Extremal and additive combinatorics ↳ Discrete and convex geometry ↳ Algebra and algebraic geometry ↳ Combinatorics on words ↳ Matroids ↳ Optimal transport ↳ Dynamical systems and ergodic theory ↳ Functional analysis and operator theory ↳ Numerical analysis and validated computation ↳ Optimization and control ↳ Mathematical physics ↳ Topology Computer Science ↳ Algorithms and complexity ↳ Game theory
+lum-real1.html rendered text -> nts About Editorial Standards Contact Catalogue All Research Results for “"odd spanning tree"”. Search terms Search entries 0 Subjects All subjects Mathematics Computer Science Statistics Phys
+SUMMARY lum-real1.html 1 1
+Complex analysis ↳ Matrix analysis and linear algebra ↳ Extremal and additive combinatorics ↳ Discrete and convex geometry ↳ Algebra and algebraic geometry ↳ Combinatorics on words ↳ Matroids ↳ Optimal transport ↳ Dynamical systems and ergodic theory ↳ Functional analysis and operator theory ↳ Numerical analysis and validated computation ↳ Optimization and control ↳ Mathematical physics ↳ Topology Computer Science ↳ Algorithms and complexity ↳ Game theory
+lum-real2.html rendered text -> nts About Editorial Standards Contact Catalogue All Research Results for “"dominating clique"”. Search terms Search entries 0 Subjects All subjects Mathematics Computer Science Statistics Phys
+SUMMARY lum-real2.html 1 1
+Complex analysis ↳ Matrix analysis and linear algebra ↳ Extremal and additive combinatorics ↳ Discrete and convex geometry ↳ Algebra and algebraic geometry ↳ Combinatorics on words ↳ Matroids ↳ Optimal transport ↳ Dynamical systems and ergodic theory ↳ Functional analysis and operator theory ↳ Numerical analysis and validated computation ↳ Optimization and control ↳ Mathematical physics ↳ Topology Computer Science ↳ Algorithms and complexity ↳ Game theory
+lum-real3.html rendered text -> nts About Editorial Standards Contact Catalogue All Research Results for “"Hongzhang Chen"”. Search terms Search entries 0 Subjects All subjects Mathematics Computer Science Statistics Phys
+SUMMARY lum-real3.html 1 1
+Complex analysis ↳ Matrix analysis and linear algebra ↳ Extremal and additive combinatorics ↳ Discrete and convex geometry ↳ Algebra and algebraic geometry ↳ Combinatorics on words ↳ Matroids ↳ Optimal transport ↳ Dynamical systems and ergodic theory ↳ Functional analysis and operator theory ↳ Numerical analysis and validated computation ↳ Optimization and control ↳ Mathematical physics ↳ Topology Computer Science ↳ Algorithms and complexity ↳ Game theory
+lum-real4.html rendered text -> nts About Editorial Standards Contact Catalogue All Research Results for “"odd spanning trees"”. Search terms Search entries 0 Subjects All subjects Mathematics Computer Science Statistics Phy
+SUMMARY lum-real4.html 1 1
+Complex analysis ↳ Matrix analysis and linear algebra ↳ Extremal and additive combinatorics ↳ Discrete and convex geometry ↳ Algebra and algebraic geometry ↳ Combinatorics on words ↳ Matroids ↳ Optimal transport ↳ Dynamical systems and ergodic theory ↳ Functional analysis and operator theory ↳ Numerical analysis and validated computation ↳ Optimization and control ↳ Mathematical physics ↳ Topology Computer Science ↳ Algorithms and complexity ↳ Game theory
+SUMMARY posed.html 1 0
+SUMMARY proof-watch.html 1 0

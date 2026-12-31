@@ -1,0 +1,98 @@
+[
+  {
+    "day": "2026-12-30",
+    "utc_window": "09:21–09:22",
+    "queries": [
+      "\"2612.44033\" \"Frobenius\" conjecture 4.3 Chen noncanonical proof",
+      "\"Noncanonical congruences\" \"Frobenius partitions\" Ramanujan fixed beta generalized Chen December 2026",
+      "\"Rong Chen\" partitions site:github.com \"Frobenius\" Shanghai author papers Zhu",
+      "\"Canonical Ramanujan-type congruences for generalized Frobenius partitions\" \"conjecture\" solution site:github.com"
+    ],
+    "screened_links": [
+      "https://github.com/bguanmath/ArXiv_MathNT",
+      "https://scirate.com/?date=2027-03-11&page=113&range=182",
+      "https://scirate.com/?date=2027-01-18&page=47&range=56",
+      "https://arxiv-troller.com/?q=paper%3A+2602.09135",
+      "https://arxiv-troller.com/?q=paper%3A+2611.14600",
+      "https://borowiecki.dev/list/math.NT/recent?show=50&skip=50",
+      "https://arxiv-troller.com/?q=paper%3A+2603.24646",
+      "https://arxiv-troller.com/?q=paper%3A+2605.19773",
+      "https://arxiv-troller.com/?q=paper%3A+2611.07871",
+      "https://arxiv-troller.com/?q=paper%3A+2611.16834",
+      "https://github.com/yachi/lean-playground",
+      "https://scirate.com/?date=2027-01-14&page=48&range=56"
+    ]
+  },
+  {
+    "day": "2026-12-30",
+    "utc_window": "09:23",
+    "queries": [
+      "\"Rong Chen\" \"Frobenius partitions\" \"github\" Shanghai Normal University math papers Chen Zhu",
+      "\"2612.44033\" -site:arxiv.org solution proof -site:github.com/bguanmath",
+      "\"generalized Frobenius partitions\" \"noncanonical\" congruences solution Chen",
+      "\"Rong Chen\" partitions \"canonical\" \"Zixuan He\" OR \"Blake Stone\" OR \"anaxia\""
+    ],
+    "screened_links": [
+      "https://github.com/bguanmath/ArXiv_MathNT",
+      "https://scirate.com/?date=2025-09-30&page=43&range=7",
+      "https://scirate.com/?date=2027-01-22&page=146&range=182",
+      "https://borowiecki.dev/list/math.CO/new",
+      "https://borowiecki.dev/list/math.NT/recent?show=50&skip=50"
+    ]
+  },
+  {
+    "day": "2026-12-30",
+    "utc_window": "09:23",
+    "queries": [
+      "\"uniqueness\" \"Ramanujan-type congruences\" \"Frobenius partitions\" charge k beta Rong Chen",
+      "\"noncanonical\" \"Ramanujan-type\" generalized partitions proof \"Garthwaite\" \"Chen\"",
+      "\"Chen\" \"Conjecture 4.3\" \"Frobenius\" congruences 2026 site:github.com OR site:arxiv.org",
+      "\"Rong Chen\" \"Shanghai Normal University\" github.com partitions number theory homepage"
+    ],
+    "screened_links": [
+      "https://github.com/bguanmath/ArXiv_MathNT",
+      "https://www.researchgate.net/publication/392918265_Correspondence_among_congruence_families_for_generalized_Frobenius_partitions_via_modular_permutations",
+      "https://github.com/Kuberwastaken/goldbach/blob/main/ANALYSIS.md"
+    ]
+  },
+  {
+    "day": "2026-12-30",
+    "utc_window": "09:32–09:33",
+    "queries": [
+      "\"2612.44033v1\" \"Chen\" \"conjecture 4.3\" arXiv Mathematics proof noncanonical site:github.com OR site:worldresearchstate.com OR site:hexagonmath.org",
+      "\"non-canonical\" \"generalised Frobenius partitions\" Ramanujan fixed charge canonical residues Chen Zhu q-series",
+      "\"generalized Frobenius partitions\" \"other than\" canonical congruences 2026 Garthwaite Jameson Chen proof Ramanujan arxiv",
+      "\"rchen@shnu.edu.cn\" \"github\" partitions Rong Chen manuscript"
+    ],
+    "screened_links": [
+      "https://arxiv.org/abs/2509.12078",
+      "https://www.sciencedirect.com/science/article/pii/S000187081600092X",
+      "https://www.alphaxiv.org/zh/abs/2509.12078",
+      "https://arxiv-troller.com/?q=paper%3A+2611.04923",
+      "https://www.researchgate.net/publication/11743318_Congruence_properties_for_the_partition_function",
+      "https://scirate.com/?date=2026-09-16&page=117&range=7",
+      "https://pith.science/paper/2510.19242"
+    ]
+  },
+  {
+    "day": "2026-12-30",
+    "utc_window": "09:33",
+    "queries": [
+      "\"Incongruences for modular forms and applications to partition functions\" Garthwaite Jameson arXiv Corollary 8",
+      "\"Generalized Frobenius partitions, Motzkin paths, and Jacobi forms\" Jiang Woodbury Rolen arXiv",
+      "\"Ramanujan\" \"cψ\" \"congruences\" Frobenius Zhang Chen beta 2026 generalized Frobenius partitions other residues"
+    ],
+    "screened_links": [
+      "https://arxiv.org/abs/2105.12069",
+      "https://arxiv.org/abs/1910.07051",
+      "https://pure.mpg.de/rest/items/item_3490937_5/component/file_3490938/content#page=1",
+      "https://www.sciencedirect.com/science/article/abs/pii/S0097316522000413",
+      "https://pure.mpg.de/pubman/item/item_3490937_5/component/file_3490938/2105.12069.pdf#page=9",
+      "https://pure.mpg.de/pubman/item/item_3490937_5/component/file_3490938/2105.12069.pdf#page=13",
+      "https://pure.mpg.de/pubman/item/item_3490937_5/component/file_3490938/2105.12069.pdf#page=5",
+      "https://pure.mpg.de/pubman/item/item_3490937_5/component/file_3490938/2105.12069.pdf#page=3",
+      "https://www.alphaxiv.org/abs/1910.07051",
+      "https://www.researchgate.net/publication/392918265_Correspondence_among_congruence_families_for_generalized_Frobenius_partitions_via_modular_permutations"
+    ]
+  }
+]

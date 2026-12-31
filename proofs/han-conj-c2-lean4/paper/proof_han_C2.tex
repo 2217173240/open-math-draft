@@ -1,0 +1,327 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.94in,headheight=15pt,headsep=17pt,footskip=28pt]{geometry}
+\usepackage{amsmath,amssymb,color}
+\definecolor{ink}{rgb}{0.065,0.155,0.25}
+\definecolor{teal}{rgb}{0,0.345,0.355}
+\definecolor{mute}{rgb}{0.30,0.36,0.413}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\setlength{\abovedisplayshortskip}{4pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\F}{\mathbb F_2}
+\newcommand{\tr}{^{\mathsf T}}
+\newcommand{\given}[1]{\textcolor{teal}{\textbf{#1}}\enspace}
+\newcommand{\sectionhead}[1]{\par\vspace{5pt}{\large\bfseries\color{ink}#1}\par\nobreak}
+\newcommand{\pagehead}[1]{{\Large\bfseries\color{ink}#1}\par\nobreak\vspace{2pt}}
+\newcommand{\unit}{\mathbf{1}}
+\makeatletter
+\def\ps@note{%
+  \def\@oddhead{\small\sffamily\color{mute}BINARY MAHLER PRODUCTS\hfil
+                 HAN'S CONJECTURE 2.6\quad\textcolor{teal}{\bfseries C2}}%
+  \let\@evenhead\@oddhead
+  \def\@oddfoot{\small\sffamily\color{mute}30 DECEMBER 2026\hfil
+                 \textcolor{ink}{\bfseries\thepage}}%
+  \let\@evenfoot\@oddfoot}
+\makeatother
+\pagestyle{note}
+\raggedbottom
+\begin{document}
+{\LARGE\bfseries\color{ink}A period-six valuation law for Hankel\\[2pt]
+determinants of a shifted Mahler product\par}
+\vspace{4pt}{\color{teal}\hrule height 1pt}\vspace{6pt}
+\given{Theorem.}
+Let $\rho\in\Z[x]$ have constant term $1$ and satisfy
+$\rho\equiv 1-2x-x^2\pmod {16}$ coefficientwise. Write
+\[
+ G(x)=\prod_{j\ge0}\rho(x^{2^j})=\sum_{k\ge0}g_kx^k,\quad
+ f(x)=\frac{G(x)-1}{x},\quad H_n=\det(g_{i+j+1})_{0\le i,j<n}.
+\]
+Then $H_n\ne0$ for every $n\ge1$, and
+\[
+ \nu_2(H_n)=n-2+E(n),\qquad
+ \begin{array}{c|rrrrrr}
+ n\bmod 6 &0&1&2&3&4&5\\ \hline
+ E(n)&2&2&0&1&0&2
+ \end{array}
+\]
+This proves Han's Conjecture 2.6~[1]. The period comes from two successive
+blocks of sizes two and four in a monic polynomial basis. A calculation
+with nine states gives the extra precision needed inside each block.
+
+\sectionhead{1.\quad Coefficients and the first two rows}
+Each factor is $1$ modulo $x^{2^j}$, so the product converges coefficientwise
+and $G(x)=\rho(x)G(x^2)$. Thus $g_0=1$ and, for every $k\ge0$,
+\begin{equation}
+ g_{2k+1}\equiv-2g_k,\qquad g_{2k+2}\equiv g_{k+1}-g_k\pmod {16}.
+ \tag{1}
+\end{equation}
+In particular $g_1\equiv-2$, proving the assertion at $n=1$. Induction
+in (1) gives $g_j\equiv [j\text{ even}]\pmod 2$. This also gives
+$\bar G=1/(1+x^2)$ over $\F$. Brackets denote indicators.
+
+Use a moment variable $z$. Define the linear functional $L$ on $\Z[z]$
+by $L(1)=0$ and $L(z^{k+1})=g_k$. Set
+\[
+ I(p)=L(z^2p),\qquad U(p)=L(z(z-1)p),\qquad
+ V(p)=\tfrac12 L(z(z-1)^2p).
+\]
+Here $I(z^k)=g_{k+1}$. The parity just proved gives $U(p)\equiv p(1)\pmod2$
+and makes $V$ integral. Put $Fp=p(z^2)$. By (1), on every monomial,
+\[
+ L(Fp)\equiv-2L(p),\qquad L(zFp)\equiv L((z-1)p)\pmod {16}.
+ \tag{2}
+\]
+Hence $I(Fp)\equiv-2L(zp)$ and $I(zFp)\equiv U(p)$ at the same precision.
+
+The Hankel matrix is the Gram matrix of $I(pq)$ in the monomial basis.
+Keep $1,z$ and use pairs $Y(p)=(z^2-1)Fp$, $zY(p)$ thereafter, where
+$p$ ranges over monic polynomials of consecutive degrees starting at zero.
+The change of basis is lower triangular with unit diagonal at every order,
+so every leading determinant is preserved.
+
+For example, the two entries of the first new column against $1,z$ are
+$I(Y(p))\equiv-2U(p)$ and $I(zY(p))\equiv2V(p)$ modulo $16$.
+Multiplication by $z^2$ replaces $p$ by $zp$, so all entries involving
+the new pairs are even. Thus we may extract $2^{n-2}$ from the last
+$n-2$ rows for $n\ge2$. The task is to compute the remaining determinant
+modulo eight.
+
+\newpage
+\pagehead{2.\quad A finite calculation for all powers of a cubic}
+Put $T=z^2(z+1)$, $\delta_k=[k=0]$ and $a_k=[k+1\text{ is a power of }2]$.
+The moments we need are
+\begin{align}
+ V(T^k)&\equiv\delta_k,\quad V(zT^k)\equiv V(z^2T^k)\equiv a_k+\delta_k
+                         &&\pmod 2, \tag{3}\\
+ V(z^3T^k)&\equiv V(z^2T^k),\quad V(z^2T^{2k})\equiv2\delta_k
+                         &&\pmod 4. \tag{4}
+\end{align}
+We give a finite certificate for these identities. All its entries are
+computed from (2). Use rows $r(n)_i=L(z^i T^{4n})\bmod 8$, $0\le i<16$.
+For a row $r$ define $d_{2i}=-2r_i$, $d_{2i+1}=r_{i+1}-r_i$. Since
+$T^2=F(T)+2z^5$, taking fourth powers gives $T^8\equiv F(T^4)\pmod8$.
+Equation (2) and the expansion of $T^4$ therefore give the two transitions
+\[
+ r(2n)_i=d_i,\qquad r(2n+1)_i=\sum_{t=0}^4\binom4t d_{i+8+t},
+ \qquad d=d(r(n)).
+ \tag{5}
+\]
+No index of $r$ past $15$ is needed. The first row below is $r(0)$,
+found from (1). Columns $l,r$ give the next state for digits zero and one.
+In each column $V_i$ the four digits give $V(z^iT^{4n+j})\bmod4$
+for $j=0,1,2,3$, respectively. The last column is a binary marker.
+\[
+\renewcommand{\arraystretch}{1.12}
+\begin{array}{c|c|cc|cccc|c}
+ s & r(n)_0\cdots r(n)_{15}&l&r& V_0& V_1& V_2& V_3& b\\ \hline
+ 0&\mathtt{0165476703274121}&0&1&1020&0303&2101&2101&1\\
+ 1&\mathtt{0646024202420004}&2&3&2000&0203&0201&0201&1\\
+ 2&\mathtt{0646024202420646}&2&4&2000&0202&0202&0202&0\\
+ 3&\mathtt{0404040404040246}&5&6&0000&0003&0001&0001&1\\
+ 4&\mathtt{0404040404040000}&5&7&0000&0002&0002&0002&0\\
+ 5&\mathtt{0404040404040404}&5&8&0000&0000&0000&0000&0\\
+ 6&\mathtt{0000000000000642}&8&6&0000&0003&0001&0001&1\\
+ 7&\mathtt{0000000000000404}&8&7&0000&0002&0002&0002&0\\
+ 8&\mathtt{0000000000000000}&8&8&0000&0000&0000&0000&0
+\end{array}
+\]
+To check any output digit, set $u_i=\sum_{t=0}^j\binom jt r(n)_{i+2j+t}$.
+The digit is the even residue $u_{i+3}-2u_{i+2}+u_{i+1}$ modulo eight
+divided by two. This is exactly the definition of $V$.
+
+The table is closed under (5), so induction on the binary digits of $n$
+covers all $n$. Only $n=0$ has state zero. The marker of the left child is
+$[n=0]$, and the right child inherits its parent's marker. Hence the
+marker is $a_n$, since $a_{2n}=\delta_n$ and $a_{2n+1}=a_n$. In particular
+$(a_{4n+j})_{j=0}^3=(\delta_n,\delta_n,0,a_n)$. Reading the four output
+columns now proves (3) and (4).
+
+\given{Why this cubic?}
+After division by two, the cross terms in the new pairs will be
+$V((z-1)pq)$. By (3) and (4), the corresponding binary functional
+vanishes on $z\Z[T]$ and $z^2\Z[T]$, while on $\Z[T]$ its values are
+the simple dyadic sequence $a_k$. This separates the three classes of
+polynomial degrees that will give the two blocks.
+
+\newpage
+\pagehead{3.\quad Continuants and their pairings}
+Write $M(p)=V(p)\bmod 2$ and $A(p)=M((z-1)p)$. Equations (3) and (4)
+give $A(T^k)=a_k$ and $A(zT^k)=A(z^2T^k)=0$. Define
+\[
+ S_0=0,\quad S_1=1,\quad S_{i+2}=T S_{i+1}+S_i,\qquad
+ \chi_i=[i\text{ odd}].
+\]
+For each $i\ge0$ use three polynomials in the indicated order.
+\[
+ B_i=S_{i+1}+S_i,\qquad C_i=zS_{i+1},\qquad D_i=z^2S_{i+1}.
+ \tag{6}
+\]
+As $T$ is monic of degree three, their degrees are $3i,3i+1,3i+2$ and
+all three are monic. Each contributes two consecutive basis elements.
+
+\given{The binary pairing.}
+For any $P\in\Z[T]$, (3) gives $M(P)=P(0)\bmod2$, with $P(0)$
+evaluated at $T=0$. Since $T(1)=2$, this is also $U(P)\bmod2$.
+In particular $M(S_i)=\chi_i$. Squaring modulo two and using the
+recursions for $a_k$ gives
+\[
+ A(P^2)=M(P),\qquad A(TP^2)=A(P).
+ \tag{7}
+\]
+The continuant recurrence gives, by induction,
+\[
+ S_{2i+1}=S_{i+1}^2+S_i^2,\qquad
+ S_{2i+2}=T S_{i+1}^2+2 S_{i+1}S_i.
+\]
+Thus $A(S_{2i+1})=\chi_{i+1}+\chi_i=1$ in $\F$, and
+$A(S_{2i+2})=A(S_{i+1})$. It follows that $A(S_j)=1$ for every $j>0$.
+
+The addition identity $S_{i+1}S_{j+1}+S_iS_j=S_{i+j+1}$ follows
+by reducing $i$ and increasing $j$ by one, using the recurrence.
+Applying $A$ and inducting on the smaller index gives
+\[
+ A(S_iS_j)=\chi_{\min(i,j)},\qquad
+ A(T S_{i+1}S_{j+1})=[i=j].
+\]
+For the second formula substitute $TS_{i+1}=S_{i+2}-S_i$ in the first.
+Using $z^3=T-z^2$ and $z^4=zT-z^3$ now yields
+\[
+ \left(A(P_iQ_j)\right)_{P,Q\in(B,C,D)}
+   =[i=j]\begin{pmatrix}1&0&0\\0&0&1\\0&1&1\end{pmatrix}.
+ \tag{8}
+\]
+Indeed, the $B,B$ entry is the sum of four adjacent values of the
+first formula. The $B,C$, $B,D$ and $C,C$ entries vanish by the
+identities for $A(zP)$ and $A(z^2P)$.
+
+\given{The lift to four.}
+Every exponent of $T$ appearing in $S_j$ is congruent to $j-1$ modulo
+two, and its constant term is $\chi_j$. Hence $S_j^2$ has only even
+exponents in $T$. By (4),
+\[
+ V(z^2 S_j^2)\equiv 2\chi_j,\qquad
+ V(z^3 S_j^2)\equiv V(z^2 S_j^2)\pmod4.
+ \tag{9}
+\]
+The two values agree at precision four. Their difference will therefore
+drop out of the off-diagonal term for $C_i$, leaving only the correction
+from the first two rows.
+
+\newpage
+\pagehead{4.\quad Removing the first two coordinates}
+Let $m=n-2\ge0$. In the basis from (6), write the first $m$ elements
+after $1,z$ as $y_0,\ldots,y_{m-1}$. They occur in pairs
+$Y(p),zY(p)$, possibly ending with a single $Y(p)$. Over the integers,
+scaling the last $m$ rows gives
+\[
+ H_n=2^m\det\begin{pmatrix}J&2P\tr\\P&W\end{pmatrix},\qquad
+ P_{i,\bullet}=\tfrac12\bigl(I(y_i),I(zy_i)\bigr),\quad
+ W_{ij}=\tfrac12 I(y_i y_j).
+ \tag{10}
+\]
+Here $J=(g_{i+j+1})_{i,j<2}$. Work now over $R=\Z/8\Z$. By (1),
+\[
+ J=\begin{pmatrix}-2&-3\\-3&4\end{pmatrix},\qquad
+ \det J=7,\qquad J^{-1}=\begin{pmatrix}4&5\\5&2\end{pmatrix}.
+\]
+Writing $Q=W-2PJ^{-1}P\tr$ for the symmetric Schur complement,
+we obtain $H_n/2^m\equiv7\det Q\pmod8$. All $Q$ are leading sections
+of one matrix. In what follows write $Q(u,v)$ for its entries.
+
+\given{Entry formulas.}
+For $u=U(p)$ and $v=V(p)$ the rows of $P$ associated to $Y(p)$
+and $zY(p)$ are
+\[
+ e_p=(-u,v),\qquad o_p=(v,-u-2v).
+\]
+Indeed $U((z-1)p)=2V(p)$ and $U(zp)=U(p)+2V(p)$. Using (2) at
+precision $16$ before division by two gives the following block of $W$,
+with row pair indexed by $p$ and column pair by $q$.
+\[
+ \begin{pmatrix}
+ -2V(pq)& V((z-1)pq)\\
+ V((z-1)pq)&-2V(zpq)
+ \end{pmatrix}.
+ \tag{11}
+\]
+For example, $Y(p)Y(q)=Y((z-1)pq)$, and $z^2Y(p)=Y(zp)$.
+Reduction modulo two removes the Schur correction. Equation (8) then
+makes $Q$ block diagonal modulo two, with repeating blocks
+\[
+ J_2=\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad
+ J_4=\begin{pmatrix}0&0&0&1\\0&0&1&0\\0&1&0&1\\1&0&1&0\end{pmatrix}.
+ \tag{12}
+\]
+The first block uses the pair for $B_i$. The second uses the pairs
+for $C_i,D_i$ in that order. Both blocks are alternating and have
+determinant one in $\F$.
+
+\given{The needed lifts.}
+For $p=B_i$, $V(p^2)$ is odd since the constant term in $T$ of $B_i$
+is one. As $e_pJ^{-1}e_p\tr$ is even, $Q(Y(p),Y(p))\equiv2\pmod4$.
+For $p=C_i$ we have $u\equiv\chi_{i+1}$ and
+$v-u\equiv A(S_{i+1})=1\pmod2$. By (9),
+$V(p^2)\equiv V(zp^2)\equiv2u\pmod4$. Thus
+\begin{align*}
+ Q(Y(p),Y(p))&\equiv-4u+4uv-4v^2\equiv4\pmod8,\\
+ Q(Y(p),zY(p))&\equiv-2(u^2+v^2)\equiv2\pmod4 .
+\end{align*}
+
+\newpage
+\pagehead{5.\quad The incomplete blocks and the valuation}
+Write $Q_m$ for the section of order $m$ in (10), taking
+$\det Q_0=1$. By (12), the complete sections at $m=6k$ and $m=6k+2$
+have odd determinant. At every other size we must account for the
+interaction of the last incomplete block with the complete ones.
+
+\given{Schur correction.}
+Let $H$ be a complete section and let $D$ be the next incomplete
+diagonal block. The intervening rectangle is even by (12). Over $R$,
+\[
+ \det\begin{pmatrix}H&2Y\\2Y\tr&D\end{pmatrix}
+ =\det H\,\det X,\qquad X=D-4Y\tr H^{-1}Y.
+ \tag{13}
+\]
+The inverse exists because the determinant is odd. For any column $w$
+of $Y$, put $t=H^{-1}w$. Then $w\tr H^{-1}w=t\tr Ht$ is even since
+$H$ is alternating modulo two. Consequently $X$ and $D$ have identical
+diagonals modulo eight and identical entries modulo four.
+
+\given{One coordinate after a complete block of six.}
+Here $D$ starts with $Y(B_k)$. Its first diagonal entry is $2$ modulo
+four by Section 4. Thus $\det Q_{6k+1}\equiv2\pmod4$.
+
+\given{One, two or three coordinates after the next pair.}
+The first coordinate is $Y(C_k)$. By (12), (13) and the lifts in
+Section 4, the largest of the three possible Schur complements has form
+\[
+ X=\begin{pmatrix}4&b&c\\ b&d&e\\c&e&f\end{pmatrix},
+ \qquad b\equiv2\pmod4,\quad c,d,f\equiv0\pmod2,\quad e\equiv1\pmod2.
+\]
+The smaller complements are its leading sections. The first determinant
+is $4$, the second is $4d-b^2\equiv4\pmod8$, and the third is
+\[
+ 4df-4e^2-b^2 f+2bce-c^2 d\equiv4\pmod8 .
+\]
+Multiplication by the odd factor $\det H$ preserves this residue.
+Thus the extra valuations for $m\equiv0,1,2,3,4,5\pmod6$ are respectively
+$0,1,0,2,2,2$. Since $m=n-2$ and $7$ is odd, (10) gives precisely the
+claimed formula. The computed residues also prove nonvanishing. \hfill$\square$
+
+\sectionhead{Sharpness and verification}
+The modulus cannot be reduced to eight. For $\rho=1-2x-x^2+8x^9$,
+only $g_9$ among $g_1,\ldots,g_9$ changes from the unperturbed values,
+increasing by $8$. Hence $H_5=89760+8\cdot4100=122560=2^6\cdot1915$,
+where the proposed formula would give valuation five.
+
+The accompanying file \texttt{Solution\_Full.lean} proves the theorem
+as \texttt{HanC2.han\_C2} in Lean 4.33.1, including the formal product
+and the finite identities in Section 2.
+
+{\small\color{mute}[1] Guo-Niu Han, \emph{Nonvanishing of the Hankel
+determinants of Mahler products}, arXiv:2612.42464v1 (2026), Part C
+and Conjectures, Conjecture 2.6.}
+\end{document}

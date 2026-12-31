@@ -1,0 +1,375 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm,top=24mm,bottom=24mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,xcolor}
+\usepackage[unicode,hidelinks]{hyperref}
+\hypersetup{pdftitle={A discrete harmonic center need not exist in the interior}}
+\definecolor{ink}{RGB}{16,53,80}
+\definecolor{teal}{RGB}{0,99,99}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\setlength{\emergencystretch}{1.5em}
+\setlength{\abovedisplayskip}{7pt plus 2pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt}
+\newcommand{\sect}[2]{\par{\color{teal}\small\sffamily\bfseries #1}\quad{\color{ink}\large\bfseries #2}\par\smallskip}
+\newcommand{\subt}[1]{\par\smallskip\textbf{\color{ink}#1}\enspace}
+\newcommand{\R}{\mathbb R}
+\newcommand{\V}{\operatorname{vol}}
+\newcommand{\cE}{\mathcal E}
+\newcommand{\Int}{\operatorname{int}}
+\newcommand{\pr}{p_\star}
+\newcommand{\ur}{u_\star}
+\newcommand{\lam}{\lambda}
+\newcommand{\dd}{\mathbin{\cdot}}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\pa}{\partial}
+\newcommand{\hlinec}{\par\noindent{\color{teal}\rule{\linewidth}{.65pt}}\par}
+\pagestyle{plain}
+\raggedbottom
+\begin{document}
+{\color{teal}\sffamily\small\bfseries DISCRETE GEOMETRY \quad / \quad 30 DECEMBER 2026}
+\hlinec
+{\color{ink}\fontsize{23}{27}\selectfont\bfseries
+A discrete harmonic center need not\\exist in the interior\par}
+\medskip
+{\large A triangular bipyramid and a geometric test for attainment\par}
+
+\bigskip
+Marc Alexa asks in \S9 of \emph{The Discrete Harmonic Center of a Quadrilateral}
+how to locate the optimal insertion point of a $d$-polytope with $d+2$ vertices.
+The introduction asserts that this point exists \cite[p.~2]{alexa}. We give a
+counterexample to existence under the positive-volume fan convention. We also
+derive a test that recovers every attained center from the geometry.
+
+\subt{The domain.}
+Let $P\subset\R^d$ be a full-dimensional convex polytope. Fix a conforming
+triangulation of its boundary using only the given vertices. For $p\in\Int P$,
+cone its boundary simplices $F$ to $p$. For real vertex data $h$ and an
+inserted value $u\in\R$, write $g_F$ for the constant gradient of the affine
+interpolant on $\operatorname{conv}(p,F)$. In physical units and per unit volume,
+respectively, the energies are
+\[
+ D(p,u)=\sum_F \V_d(\operatorname{conv}(p,F))\,\norm{g_F}^2,
+ \qquad \cE(p,u)=\frac{D(p,u)}{\V_d(P)}.
+\]
+A center minimizes $\cE_*(p)=\min_{u\in\R}\cE(p,u)$ over $\Int P$.
+This is the direct extension of the strict kernel, squared-gradient sum and
+elimination of $u$ in \cite[eqs.~(3), (7), (10)--(12)]{alexa}. The
+higher-dimensional discussion does not separately specify a boundary rule.
+The public formalization \cite{dm} likewise requires positive cone determinants.
+
+\subt{Theorem 1.}
+Take the convex hull of the following five points and the indicated data.
+\[
+\begin{array}{c@{\qquad}rrr@{\qquad}r}
+\toprule
+ & x & y & z & h\\ \midrule
+ A&-1/16&-1/4&0&1\\
+ B& 1/8 & 1/2&0&1\\
+ C&-1/16& 1/4&0&0\\
+ D& 1/8&-1/2&-3/2&0\\
+ E& 1/8&-1/2& 3/2&0\\ \bottomrule
+\end{array}
+\qquad
+\begin{gathered}
+ \V_3(P)=9/64,\qquad \lam=2534/195,\\[2pt]
+ \inf_{p\in\Int P}\cE_*(p)=\lam,\\[2pt]
+ \cE(p,u)>\lam\quad(p\in\Int P,\ u\in\R).
+\end{gathered}
+\]
+Every sequence with energy tending to this infimum converges in location and
+value to
+\[
+        \pr=(1/8,-1/130,0),\qquad \ur=32/65.
+\]
+This point lies in the relative interior of the triangular facet $BED$.
+The infimum in physical units is $3801/2080$. The six facets are triangles,
+so there is no choice of boundary triangulation. If zero-volume cones are
+deleted and the existing boundary trace is imposed, the same pair becomes the
+unique minimum of that enlarged problem.
+
+\newpage
+\sect{1}{From the five vertices to the fan energy}
+The points obey $4A+2B=4C+D+E=0$. Dividing each combination by six
+shows that the segment $AB$ meets the relative interior of the triangle $CDE$
+at the origin. The determinant of $B-A,C-A,D-A$ is $-9/64$.
+Each point is exposed, as witnessed in order by the directions
+$(-8,-1,0),(0,1,0),(-8,1,0),(0,0,-1),(0,0,1)$.
+The data are nonaffine since the two convex combinations have heights 1 and 0.
+
+Every nonzero supporting slack is positive at some vertex on each side of
+the dependence. Thus a facet must omit one of $A,B$ and one of $C,D,E$.
+The next table verifies all six possibilities. The label $e$ lists the
+omitted pair and $ijk$ is the oriented base. Set
+\[
+ a_A=(4,1,0),\quad a_B=(-8,-2,0),\qquad
+ s_e=1-n_e\dd p,\qquad m_e=u-a_e\dd p ,
+\]
+where $a_e$ denotes $a_A$ or $a_B$ according to the first letter of $e$.
+\[
+\begin{array}{cc@{\qquad}crrr@{\qquad}cc}
+\toprule
+ e&\text{base}&w_e&\multicolumn{3}{c}{n_e}&\norm{n_e}^2&r_e\\ \midrule
+ AC&BED&4/9&8&0&0&64&1/2\\
+ AD&BCE&1/9&-4&3&2&29&0\\
+ AE&BDC&1/9&-4&3&-2&29&0\\
+ BC&ADE&2/9&-4&-3&0&25&1\\
+ BD&AEC&1/18&-16&0&2&260&32/65\\
+ BE&ACD&1/18&-16&0&-2&260&32/65\\ \bottomrule
+\end{array}
+\]
+For each row, $n_e\dd v=1$ on its three base vertices and is strictly less
+than 1 on each omitted vertex. Direct expansion gives
+\[
+ \det(i-p,j-p,k-p)=\frac{27}{32}w_es_e,\qquad
+ \sum_e w_es_e=1.                                                   \tag{1}
+\]
+For example, for $BED$ the determinant is $3(1-8x)/8$. All six determinants
+are affine in $p$, so the table can also be checked at four affinely independent
+points. The inequalities $s_e>0$ describe exactly the interior. Dividing
+the sum in (1) by $3!$ gives $9/64$.
+
+\subt{Interpolation.}
+The table gives $a_e\dd v=h_v$ throughout the base vertex set. Hence
+$g_e=a_e-(m_e/s_e)n_e$ satisfies all three equations
+$g_e\dd(v-p)=h_v-u$. Positive determinant makes this solution unique. It gives
+\[
+ \cE(p,u)=\sum_e w_e\left(\norm{a_e}^2s_e-2(a_e\dd n_e)m_e+
+                         \norm{n_e}^2 m_e^2/s_e\right).              \tag{2}
+\]
+For fixed $p$ put $k_e=w_e\norm{n_e}^2/s_e$. The minimizing value is
+\[
+ u(p)=\frac{\sum_e(w_e a_e\dd n_e+k_e a_e\dd p)}{\sum_e k_e}.
+\]
+Indeed $\cE(p,u)-\cE_*(p)=(\sum_e k_e)(u-u(p))^2$, with positive coefficient.
+No sign constraint on the lifted barycentric coordinates is used.
+
+\newpage
+\sect{2}{A sharp lower bound and the only limiting pair}
+Replace $m_e^2/s_e$ in (2) by $2r_em_e-r_e^2s_e$ using the last column
+of the table. The resulting affine expression has coefficients
+\[
+\begin{array}{c@{\qquad}rrrr}
+\text{constant}&x&y&z&u\\ \midrule
+\lam+782/585&-6256/585&0&0&0 .
+\end{array}
+\]
+For a direct check, the summand is
+$w_e[(\norm{a_e}^2-r_e^2\norm{n_e}^2)s_e+
+2(r_e\norm{n_e}^2-a_e\dd n_e)m_e]$.
+Restoring the discarded squares gives the exact identity
+\[
+ \boxed{\displaystyle
+ \cE(p,u)-\lam=\frac{782}{585}(1-8x)
+       +\sum_e k_e(m_e-r_es_e)^2.}                                \tag{3}
+\]
+Since the first slack is strictly positive in the interior, (3) proves the
+strict lower bound even before minimization over $u$.
+
+\subt{Sharpness.}
+At $(\pr,\ur)$ the six slacks in table order are
+$(0,99/65,99/65,96/65,3,3)$ and all six residuals $m_e-r_es_e$ vanish.
+This explains the five ratios at noncollapsed cones. At the remaining cone
+$r_{AC}=1/2$ makes the coefficient of $u$ vanish in the affine bound.
+The barycentric coordinates on $BED$ are $(64,33,33)/130$, hence strictly
+positive and consistent with the trace $\ur$.
+
+For $0<t\leq 1$, take $p_t=(1-t)\pr$ and $u_t=(1-t)\ur+t/2$.
+Then $s_e(p_t)\geq t$, $s_{AC}(p_t)=t$ and the residual is $t(1/2-r_e)$.
+Consequently
+\[
+ 0<\cE_*(p_t)-\lam\leq\cE(p_t,u_t)-\lam
+ \leq t\left(\frac{782}{585}+\sum_e w_e\norm{n_e}^2(1/2-r_e)^2\right)
+ =\frac{282}{65}t .
+\]
+The trial value is only an upper bound. At $t=1$, for example, the actual
+minimizing value is $51/104$.
+
+\subt{Isolation.}
+From (1), $w_es_e\leq1$, hence $k_e\geq w_e^2\norm{n_e}^2\geq1/4$.
+In any minimizing sequence, $1-8x$ and all six residuals tend to zero.
+The $AC,BD,BE$ residuals are respectively
+\[
+ u-y-\tfrac12,\qquad u+\tfrac8{65}x+2y-\tfrac{32}{65}
+                  \mathbin{\pm}\tfrac{64}{65}z.
+\]
+Together these affine conditions force $x\to1/8$, $z\to0$, $y\to-1/130$
+and $u\to32/65$. In particular the reduced problem has no other limiting
+location.
+
+\subt{Closed boundary.}
+With $s_e\geq0$, require $m_e=0$ whenever $s_e=0$. Deleting collapsed cells
+then preserves (3) with their squared terms omitted, since their affine
+terms also vanish. Equality again forces all residuals to vanish, including
+those fixed by compatibility. The preceding linear equations yield precisely
+$(\pr,\ur)$. This proves Theorem 1.
+
+\newpage
+\sect{3}{A geometric criterion in any dimension}
+Let $v_1,\ldots,v_{d+2}$ be the vertices and let $c$ span the nullspace of
+the matrix with columns $(v_i,1)$. It has dimension one by full affine span.
+Choose the auxiliary heights $h_i=c_i$. This is a geometric prescription,
+independent of the function being interpolated.
+
+\subt{Why one choice suffices.}
+Any nonaffine data $f$ can be written $f_i=\alpha h_i+L(v_i)$, where
+$\alpha=(c\dd f)/(c\dd c)\ne0$ and $L$ is affine. Indeed the affine evaluations
+form the entire orthogonal complement of $c$. Under $u\mapsto\alpha u+L(p)$,
+all cone gradients become $\alpha g_F+\nabla L$. If $H$ is the piecewise
+affine interpolant for $h,u$, the vector integral
+\[
+ \int_P\nabla H=\int_{\pa P}H\,\nu_{\rm out}\,dS
+\]
+is independent of $p,u$. This follows by integrating on each cone, where the
+interior faces cancel in pairs. The boundary trace is fixed. Thus the
+energy changes by a factor $\alpha^2$ and an additive constant. The sets of
+minimizing locations coincide, even if empty. For affine data every interior
+point works by taking its affine value.
+
+\subt{Theorem 2.}
+For each boundary simplex $F$, let $s_F(p)=c_F+n_F\dd p$ be the signed
+distance with inward unit normal $n_F$. Put $w_F=\V_{d-1}(F)/d$.
+Let $\ell_F(p)=b_F+a_F\dd p$ be the affine extension of its prescribed
+vertex heights with $a_F\perp n_F$. Find real numbers $q_F$ satisfying
+\[
+ \sum_F w_F q_F=0,\qquad
+ \sum_F w_F\big[(\norm{a_F}^2-q_F^2)n_F-2q_F a_F\big]=0.           \tag{4}
+\]
+For each such choice solve the linear incidence conditions in $(p,u)$
+\[
+ u=\ell_F(p)+q_Fs_F(p),\qquad s_F(p)>0\quad\text{for every }F.    \tag{5}
+\]
+The set of locations obtained is exactly the set of harmonic centers.
+All inputs to (4)--(5) are determined by the vertices and the fixed boundary
+triangulation. In the simplicial case only the polytope is needed.
+
+\subt{Proof.}
+The vector $a_F+q_Fn_F$ is the interpolating gradient when (5) holds.
+Writing $m_F=u-\ell_F(p)$, the physical energy becomes
+\[
+ D(p,u)=\sum_F w_F(\norm{a_F}^2s_F+m_F^2/s_F).
+\]
+This has positive quadratic coefficient $\sum_F w_F/s_F$ in $u$.
+At an interior optimum the derivatives in $u,p$ vanish. Substitution of
+$q_F=m_F/s_F$ gives (4). Conversely, for fixed $q$ replace $m_F^2/s_F$ by
+$2q_Fm_F-q_F^2s_F$. The resulting affine function is constant by (4).
+The difference from the original energy is the sum of nonnegative terms
+$w_F(m_F-q_Fs_F)^2/s_F$, zero at (5). This proves sufficiency and completes
+the characterization.
+
+\newpage
+\sect{4}{Deciding attainment by a concave maximization}
+The balance equations also admit a procedure that distinguishes an interior
+solution from a boundary infimum. Work on the hyperplane $\sum_F w_Fq_F=0$.
+Define an affine function of $p$ and a concave function of $q$ by
+\[
+ B_q(p)=\sum_F w_F\big[(\norm{a_F}^2-q_F^2)s_F(p)-2q_F\ell_F(p)\big],
+ \qquad b(q)=\min_i B_q(v_i).
+\]
+Each $B_q(v_i)$ is concave in $q$ since $s_F(v_i)\geq0$. The minimum over
+vertices is the minimum over $P$. The square identity in Theorem 2 gives
+$D(p,u)\geq B_q(p)\geq b(q)$ on the open domain.
+
+\subt{Theorem 3.}
+A maximizer $q$ of $b$ on this hyperplane exists. For any maximizer,
+$b(q)$ equals the infimum of the physical energy. Attainment is equivalent
+to all vertices being active, $B_q(v_i)=b(q)$, together with feasibility of
+(5). Subject to these tests, (5) recovers every minimizer.
+
+\subt{Proof.}
+The average of the vertices is an interior point $p_0$. Thus $b(q)\leq
+B_q(p_0)$, a strictly concave quadratic tending to $-\infty$ as $\norm q$
+grows. Continuity and compactness on a sufficiently large ball give a
+maximizer.
+
+Call a vertex active when $B_q(v_i)=b(q)$. At the maximizer the convex hull
+of the active gradients in $q$, projected onto the constraint hyperplane,
+contains zero. Otherwise the closest point of that hull to zero is a
+direction with strictly positive inner product against every projected
+gradient. A small step increases every active function while the finitely
+many others retain slack, contradicting maximality.
+
+Take convex weights witnessing zero and let $p$ be the corresponding
+combination of active vertices. Affinity in $p$ gives $B_q(p)=b(q)$. The
+gradient of $B_q(p)$ in $q$ is parallel to the weight vector. Its entries are
+$-2w_F(\ell_F(p)+q_Fs_F(p))$, so all the expressions in parentheses equal
+a common value $u$. This is (5) with nonnegative slacks. Along the segment
+from $(p,u)$ toward $(p_0,0)$ every positive-slack term is continuous. On a
+collapsed cone both $s_F$ and $m_F$ vanish at the endpoint, so its energy
+tends to zero linearly. The limit is $b(q)$. Any interior minimizer must
+saturate all squares and hence satisfy (5).
+
+Equality also forces $B_q(p)=b(q)$. An affine function attaining its
+minimum at an interior point is constant, so all vertices are active.
+Conversely, when all vertices are active, $B_q$ is constant on $P$, and
+every solution of (5) attains the bound by the square identity. This proves
+Theorem 3.
+
+\subt{Geometric meaning.}
+The normal slopes provide one scalar per boundary simplex. Their balanced
+values determine hyperplanes in the lifted space. Solving (5) asks whether
+these hyperplanes meet above an interior point. The test uses one concave
+maximization and a linear feasibility check. It applies to any fixed
+boundary triangulation, including one of a nonsimplicial polytope. Changing
+the triangulation can change the boundary trace, so data-independence for
+a fixed triangulation alone gives no comparison between different models.
+
+\newpage
+\sect{5}{Why a center, when attained, is unique}
+For $d+2$ vertices and nonaffine data, there is at most one interior
+minimizer. Here is a direct proof. Lift the vertices to $(v_i,h_i)$.
+These $d+2$ points are affinely independent in $\R^{d+1}$ because the
+heights do not come from an affine function. Write $\theta_i$ for the
+lifted affine coordinates of an optimal pair $(p,u)$.
+
+\subt{Positivity.}
+We claim that all $\theta_i$ are strictly positive. If $c_i=0$, the
+function $\theta_i$ is independent of the last coordinate. Indeed the
+vertical derivatives of the coordinates sum to zero and annihilate the
+vertex positions, so they form a multiple of $c$. Thus $\theta_i$ is a
+nonnegative affine function on $P$, equal to 1 at $v_i$,
+so it is positive in the interior.
+
+If $c_i\ne0$, take the new data to be 1 at $i$ and 0 elsewhere.
+They are nonaffine. The affine change and rescaling in Section 3 send
+the minimizing lift to exactly $\theta_i$ by interpolation. Suppose
+$\theta_i\leq 0$. At this interior optimum the supporting affine function
+in Theorem 2 is constant, equal to the strictly positive energy.
+Indeed zero energy would force every cone gradient to vanish, making all
+data equal. Evaluate that affine function at $(v_i,1)$. Every base
+containing $i$ contributes zero. A base
+omitting $i$ has identically zero trace and slope $q_F=\theta_i/s_F(p)\leq0$.
+It contributes $w_F(2q_F-q_F^2s_F(v_i))\leq0$, even if $v_i$ is coplanar
+with that base. This contradicts positivity.
+
+\subt{Connected omitted pairs.}
+Join $i,j$ whenever some boundary simplex omits exactly $i,j$. Each pair
+with $c_ic_j<0$ is joined. Indeed a slack vector positive on just those
+indices can be chosen orthogonal to $c$, so is the evaluation of an affine
+function. The remaining $d$ vertices are affinely independent by uniqueness
+of the dependence and give a simplicial facet. Each $i$ with $c_i=0$
+likewise defines a supporting slack positive only at $i$. The other $d+1$
+vertices span a facet. Any of its boundary simplices omits $i$ together
+with a nonzero index, since retaining all nonzero indices would preserve
+the dependence. Thus the graph is connected.
+
+If two pairs minimize, equality in the square identity of Theorem 2 forces
+identical normal slopes, hence identical affine interpolants on each base
+cone. Both lifted pairs lie in the same hyperplane through the $d$ lifted
+base vertices. In lifted affine coordinates its equation uses only
+$\theta_i,\theta_j$ for the omitted pair. By positivity the ratio
+$\theta_i/\theta_j$ is therefore the same at both pairs. Connectivity and
+unit sum force identical coordinates. This proves conditional uniqueness.
+
+\begingroup\small
+\begin{thebibliography}{2}
+\bibitem{alexa}
+M. Alexa. \emph{The Discrete Harmonic Center of a Quadrilateral}.
+\href{https://arxiv.org/abs/2609.00917v1}{arXiv:2609.00917v1},
+1 September 2026, pp.~2--4 and 15.
+\bibitem{dm}
+Google DeepMind. \href{https://github.com/google-deepmind/formal-papers-2026/tree/f9d1bd914e884d4f49573abc7aa3f2ba82fec413/arxiv/2609.00917}{\emph{Formal Papers 2026}, project 2609.00917},
+path revision 74af66e0, 7 December 2026. The Lean sources establish
+data-independence, conditional uniqueness and a symmetric example.
+\end{thebibliography}
+\endgroup
+\end{document}

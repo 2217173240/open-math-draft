@@ -1,0 +1,110 @@
+line	name	dependencies
+54	DistinctSums.charge	Classical.choice, Quot.sound, propext
+61	DistinctSums.choose_output_set	Classical.choice, Quot.sound, propext
+100	DistinctSums.switch_count	Classical.choice, Quot.sound, propext
+133	DistinctSums.switch_cells	Quot.sound, propext
+143	DistinctSums.initial_differences	Quot.sound, propext
+147	DistinctSums.partner	Quot.sound, propext
+159	DistinctSums.half_density_obstruction	Classical.choice, Quot.sound, propext
+253	DistinctSums.uniform_slack	Classical.choice, Quot.sound, propext
+268	DistinctSums.many_safe	Classical.choice, Quot.sound, propext
+322	DistinctSums.triangle_cancellation	Classical.choice, Quot.sound, propext
+328	DistinctSums.switch_budget	Quot.sound, propext
+337	DistinctSums.triangle_steps	Quot.sound, propext
+348	DistinctSums.transfer_boundary	Classical.choice, Quot.sound, propext
+500	DistinctSums.bounded_translation_pieces	Classical.choice, Quot.sound, propext
+570	DistinctSums.bipartite_marginals	Classical.choice, Quot.sound, propext
+612	DistinctSums.template_after_deletions	Classical.choice, Quot.sound, propext
+677	DistinctSums.multiplicity_gap	Classical.choice, Quot.sound, propext
+1390	SmallCodegree.rounds	Classical.choice, Quot.sound, propext
+1448	SmallCodegree.small_codegree_matching	Classical.choice, Quot.sound, propext
+1896	SmallCodegree.independent_piece_rounding	Classical.choice, Quot.sound, propext
+1984	CyclicPieces.count_all	Classical.choice, Quot.sound, propext
+2044	CyclicPieces.split_exists	Classical.choice, Quot.sound, propext
+2194	CyclicPieces.keep_bounds	Classical.choice, Quot.sound, propext
+2200	CyclicPieces.heavy_nn	Classical.choice, Quot.sound, propext
+2206	CyclicPieces.heavy_support	Classical.choice, Quot.sound, propext
+2237	CyclicPieces.col_budget	Classical.choice, Quot.sound, propext
+2248	CyclicPieces.out_budget	Classical.choice, Quot.sound, propext
+2260	CyclicPieces.heavy_cap	Classical.choice, Quot.sound, propext
+2347	CyclicPieces.total_mass	Classical.choice, Quot.sound, propext
+2393	CyclicPieces.light_mem	Classical.choice, Quot.sound, propext
+2397	CyclicPieces.piece_card	Classical.choice, Quot.sound, propext
+2409	CyclicPieces.light_mass	Classical.choice, Quot.sound, propext
+2420	CyclicPieces.tri_card	Classical.choice, Quot.sound, propext
+2422	CyclicPieces.block_bound	Classical.choice, Quot.sound, propext
+2447	CyclicPieces.block_inj	Classical.choice, Quot.sound, propext
+2467	CyclicPieces.row_load	Classical.choice, Quot.sound, propext
+2472	CyclicPieces.col_load	Classical.choice, Quot.sound, propext
+2477	CyclicPieces.out_load	Classical.choice, Quot.sound, propext
+2498	CyclicPieces.light_feasible	Classical.choice, Quot.sound, propext
+2633	CyclicPieces.heavy_law	Classical.choice, Quot.sound, propext
+2643	CyclicPieces.tilt_ok	Classical.choice, Quot.sound, propext
+2660	CyclicPieces.tilt_col_free	Classical.choice, Quot.sound, propext
+2668	CyclicPieces.tilt_out_free	Classical.choice, Quot.sound, propext
+2686	CyclicPieces.score_bound	Classical.choice, Quot.sound, propext
+2700	CyclicPieces.score_count	Classical.choice, Quot.sound, propext
+2706	CyclicPieces.score_mean	Classical.choice, Quot.sound, propext
+2853	CyclicPieces.caps_realized	Classical.choice, Quot.sound, propext
+2974	CyclicPieces.rounding	Classical.choice, Quot.sound, propext
+3030	CyclicPieces.lemma3	Classical.choice, Quot.sound, propext
+3262	Reserve.simultaneous_marking	Classical.choice, Quot.sound, propext
+3354	Reserve.cut_bound	Classical.choice, Quot.sound, propext
+3390	Reserve.Separate.rows	Classical.choice, Quot.sound, propext
+3395	Reserve.Separate.mono	Classical.choice, Quot.sound, propext
+3461	Reserve.Separate.left_inj	Classical.choice, Quot.sound, propext
+3466	Reserve.Separate.right_inj	Classical.choice, Quot.sound, propext
+3552	Reserve.make_pool	Classical.choice, Quot.sound, propext
+3700	Reserve.split_pool	Classical.choice, Quot.sound, propext
+3900	Reserve.rectangle_sets	Classical.choice, Quot.sound, propext
+4270	Reserve.slack_fractional	Classical.choice, Quot.sound, propext
+4389	Reserve.support_left	Classical.choice, Quot.sound, propext
+4409	Reserve.complete_pool	Classical.choice, Quot.sound, propext
+4463	Reserve.matching_ordering	Classical.choice, Quot.sound, propext
+4494	Reserve.many_holes	Classical.choice, Quot.sound, propext
+4689	BalancedFlow.balanced_flow	Classical.choice, Quot.sound, propext
+4737	BalancedFlow.links_count	Classical.choice, Quot.sound, propext
+4929	BalancedFlow.signed_transfer	Classical.choice, Quot.sound, propext
+5448	BalancedFlow.dense_fractional	Classical.choice, Quot.sound, propext
+5524	Absorbers.Hall.template_after_deletions	Classical.choice, Quot.sound, propext
+5888	Absorbers.template	Classical.choice, Quot.sound, propext
+5947	Absorbers.stack_card	Classical.choice, Quot.sound, propext
+5981	Absorbers.two_templates	Classical.choice, Quot.sound, propext
+6024	Absorbers.template_budget	propext
+6056	Absorbers.Private.switch_count	Classical.choice, Quot.sound, propext
+6089	Absorbers.Private.switch_cells	Quot.sound, propext
+6099	Absorbers.Private.initial_differences	Quot.sound, propext
+6103	Absorbers.Private.partner	Quot.sound, propext
+6114	Absorbers.Private.double_bound	Classical.choice, Quot.sound, propext
+6150	Absorbers.Private.translate	Classical.choice, Quot.sound, propext
+6192	Absorbers.Private.starts_count	Classical.choice, Quot.sound, propext
+6331	Absorbers.Private.initial	Classical.choice, Quot.sound, propext
+6357	Absorbers.Private.counts	Quot.sound, propext
+6391	Absorbers.Private.swap	Classical.choice, Quot.sound, propext
+6418	Absorbers.Private.walk	Classical.choice, Quot.sound, propext
+6552	Absorbers.Private.cancel_pairs	Classical.choice, Quot.sound, propext
+6688	Absorbers.Private.private_absorber	Classical.choice, Quot.sound, propext
+6704	Absorbers.Private.reflected_charge	Quot.sound, propext
+6727	Absorbers.Private.private_bank	Classical.choice, Quot.sound, propext
+6868	Absorbers.Centers.centers	Classical.choice, Quot.sound, propext
+6900	Absorbers.Centers.core_loss	Classical.choice, Quot.sound, propext
+6922	Absorbers.Centers.partner_choice	Classical.choice, Quot.sound, propext
+7308	Absorbers.Slots.simultaneous	Classical.choice, Quot.sound, propext
+7355	Absorbers.Slots.support_size	Classical.choice, Quot.sound, propext
+7422	Absorbers.Slots.buffered_reservation	Classical.choice, Quot.sound, propext
+7497	Absorbers.Slots.extend	Classical.choice, Quot.sound, propext
+7769	Absorbers.Private.marked_absorber	Classical.choice, Quot.sound, propext
+7850	Absorbers.realized_templates	Classical.choice, Quot.sound, propext
+8110	Absorbers.Pool.requests_ready	Classical.choice, Quot.sound, propext
+8349	Absorbers.Pool.offer	Classical.choice, Quot.sound, propext
+8401	Absorbers.Pool.reserve	Classical.choice, Quot.sound, propext
+8755	Absorbers.Pool.complete	Classical.choice, Quot.sound, propext
+8886	Absorbers.Pool.universal_absorber	Classical.choice, Quot.sound, propext
+9004	Absorbers.covers_perfect	Classical.choice, Quot.sound, propext
+9098	Absorbers.universal_occurrences	Classical.choice, Quot.sound, propext
+9119	Absorbers.absorption	Classical.choice, Quot.sound, propext
+9151	Integration.realize	Classical.choice, Quot.sound, propext
+9196	Integration.finish	Classical.choice, Quot.sound, propext
+9249	Integration.almost_full	Classical.choice, Quot.sound, propext
+9313	Integration.near_full	Classical.choice, Quot.sound, propext
+9387	DistinctSums.lu_wang_zhang	Classical.choice, Quot.sound, propext
