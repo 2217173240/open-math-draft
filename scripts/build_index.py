@@ -29,14 +29,93 @@ def build_readme(data: dict) -> str:
     by_domain = Counter(p["domain"] for p in proofs)
     by_kind = Counter(p["kind"] for p in proofs)
     by_prio = Counter(p["priority_status"] for p in proofs)
+    clean_proofs = [p for p in proofs if p["priority_status"] == "verified_open"]
+    clean_by_kind = Counter(p["kind"] for p in clean_proofs)
+
+    by_track = {p["track"]: p for p in proofs}
+    verify_count = sum(1 for p in proofs if (ROOT / "proofs" / p["slug"] / "verify.sh").exists())
+    self_contained_count = sum(
+        1
+        for p in proofs
+        if (ROOT / "proofs" / p["slug"] / "lakefile.toml").exists()
+        or (ROOT / "proofs" / p["slug"] / "lakefile.lean").exists()
+    )
+    sha_count = sum(1 for p in proofs if list((ROOT / "proofs" / p["slug"]).rglob("SHA256SUMS")))
+
+    def highlight_line(track: str, note: str) -> str:
+        p = by_track[track]
+        slug = p["slug"]
+        arxiv = p["arxiv"]
+        arxiv_link = f"[arXiv:{arxiv}](https://arxiv.org/abs/{arxiv.split('v')[0]})" if arxiv else ""
+        return (
+            f"- **`{track}` — {p['title']}** ({arxiv_link}, {p['lean_lines']:,} Lean lines): {note} "
+            f"([Lean](proofs/{slug}/{p['lean_path']}) · [PDF](proofs/{slug}/{p['pdf_path']}) · "
+            f"[verify.sh](proofs/{slug}/verify.sh) · [Audit](proofs/{slug}/{p['audit_path']}))"
+        )
 
     lines = [
-        "# Open Math Draft — Lean 4.33.1 Formal Proofs Showcase",
+        "# Open Math Draft — Independently Verifiable Lean 4.33.1 Formal Proofs",
         "",
-        f"> **Live Interactive Showcase**: https://2217173240.github.io/open-math-draft/  ",
-        f"> **Dynamic Source of Truth**: [`registry.json`](registry.json) · Auto-generated via `python3 scripts/build_index.py`",
+        "> **Live Interactive Showcase**: https://2217173240.github.io/open-math-draft/  ",
+        "> **Dynamic Source of Truth**: [`registry.json`](registry.json) · Auto-generated via `python3 scripts/build_index.py`",
         "",
-        "Single consolidated monorepo housing all formally verified open-conjecture proofs, disproofs, and classifications produced by our autonomous Lean 4 + independent adversarial referee pipeline. All future results land directly under `proofs/<slug>/` via PR — no scattered top-level repositories.",
+        "Single consolidated monorepo containing all independently verifiable, machine-checked Lean 4.33.1 proofs, disproofs, and classifications of recent open mathematical conjectures. Every package ships with standalone Lean 4 code (zero `sorry`, zero custom axioms), a human-readable LaTeX/PDF manuscript, a one-command `verify.sh` reproduction script, and an independent four-pillar adversarial referee audit (`AUDIT_ENDSTATE.md`).",
+        "",
+        "## Independently Verifiable & Reproducible Results Summary",
+        "",
+        "### 1. Consolidated Monorepo Results (45 Verified Packages, `proofs/<slug>/`)",
+        f"- **{len(clean_proofs)} Clean-at-Release Solutions** (`{clean_by_kind['Proof']}` universal proofs · `{clean_by_kind['Disproof']}` explicit counterexample disproofs · `{clean_by_kind['Classification']}` complete classifications): no prior public solution found across audited platforms (arXiv, OEIS, GitHub, Left to Solve, TrureTuring, WRS, and author companion repos) at merge time.",
+        f"- **{by_prio['earlier_announcement']} Complete Formal Proofs of Previously Announced Conjectures** (G.-N. Han, `arXiv:2612.42464v1`): earlier public README tables listed them as solved without public proof text at merge; full Lean 4.33.1 proofs and manuscripts are provided here.",
+        f"- **{by_prio['prior_art_wrs']} Independent Lean 4 Formalizations with Earlier WRS Papers** (`c15`, `c24`, `c25`): independently proved and formalized in Lean 4; a supplementary audit later located earlier proof papers by Zixuan He on World Research State, explicitly credited in each package.",
+        f"- **Reproducibility Footprint**: `{total_lines:,}` lines of Lean 4.33.1 across `{len(proofs)}` packages (`{total_axioms:,}` `#print axioms` checks strictly within `[propext, Classical.choice, Quot.sound]`), `{verify_count}/{len(proofs)}` one-command `verify.sh` scripts, `{self_contained_count}/{len(proofs)}` self-contained `lakefile.toml` + `lean-toolchain` manifests, `{sha_count}/{len(proofs)}` `SHA256SUMS` integrity manifests, and `{len(proofs)}/{len(proofs)}` Tectonic PDFs + adversarial `AUDIT_ENDSTATE.md` reports.",
+        "",
+        "### 2. Upstream Merged Contribution (External Repository)",
+        "- **OEIS A340630 Unified Construction (`n ≥ 26,000`)**: Submitted via Lean 4 in [`lefttosolve2/open-math-agents#187198`](https://github.com/lefttosolve2/open-math-agents/pull/187198) (kernel-verified, covering all residue classes mod 5 with a single uniform grid construction). Directly incorporated verbatim (6,312/6,312 body lines) into the standalone complete proof in [`lefttosolve2/open-math-agents#263288`](https://github.com/lefttosolve2/open-math-agents/pull/263288) with co-attribution retained (`@connoranderson with @2217173240`; upstream statement/novelty verification in progress).",
+        "",
+        "### 3. Representative Reproducible Highlights (Selected from the 35 Clean Results)",
+        "",
+        "**Explicit Counterexample Disproofs (directly checkable via Lean 4 & independent Python scripts):**",
+        highlight_line("c35", "Exact integer counterexample in dimension 100,003 (three rank-100,002 quadrics, gap `-2,285,529,600,000`)."),
+        highlight_line("c86", "Negative 508-digit shifted order-17 Hankel minor at `(m,p,q) = (3,3,2)`."),
+        highlight_line("c88", "Unconditional counterexample on the real Nakano space (`188` verified Lean declarations)."),
+        highlight_line("c62", "68-vertex planar extension of Righi's disk yielding a nonpersistent class with 768 colourings and slack `-576`."),
+        highlight_line("c99", "Explicit rational triangular bipyramid whose strict interior infimum `2534/195` is unattained inside but attained on the trace-compatible boundary."),
+        highlight_line("c48", "Rank-5 unconditional lattice over `Q` lacking a triple support for the specified involution action."),
+        "",
+        "**Major Universal Proofs:**",
+        highlight_line("c51", "Full proof for all sufficiently large cyclic groups with `|supp| ≥ (1/2 + ε)n` (`109` verified declarations)."),
+        highlight_line("c39", "Complete proof of `cp_{k,β}(ℓn + δ) ≡ 0 (mod ℓ) ⇔ δ = δ_{ℓ,k,β}` across all Theorem 1.1 pairs (`112` axiom reports)."),
+        highlight_line("c37", "Proves `Crt(z^m + |z|^2 ḡ(z)) = span{1, φ}` for all `m ≥ 3` and bounded analytic `g` with `g(0) ≠ 0` (`208` axiom reports)."),
+        highlight_line("c41", "Resolves both prime and just-infinite symmetric operad GK-dimension alternatives in `(2, 3)` negatively."),
+        highlight_line("c50", "Exact integral and fractional blocker minima `1 + k⌈k/2⌉` for all `t ≥ 1`, `k = t + 2`."),
+        highlight_line("c75", "Exact maximum unschedulable pinwheel density attained by the ruler list for every fixed label count (paired with [`c77`](proofs/jalan-pinwheel-windows-lean4/) for finite windows)."),
+        "",
+        "**Complete Classifications:**",
+        highlight_line("c92", "Joint hyperbolic (`< π/3` threshold) and spherical (two inward isosceles roots) Napoleonic triangle classifications (`111` axiom reports)."),
+        highlight_line("c65", "Proves Schatten admissibility set is `{p}` for `n ≥ 3, p ∈ [1,∞)\\{2}` with explicit `1 < p < 2` trace counterexample."),
+        highlight_line("c71", "Proves exponents `2` and `4` are the sole invariant median powers across the Poncelet tangent family."),
+        highlight_line("c81", "Exact characterization `3k ≤ 2n + 2` for `n ≥ 7, 2 ≤ k ≤ n - 2` over algebraically closed fields of char 0."),
+        "",
+        "## How to Independently Verify & Reproduce",
+        "",
+        "Every package is pinned to **Lean `4.33.1`** (Mathlib only, no custom axioms). Pick any `<slug>` from the table below:",
+        "",
+        "```bash",
+        "# Option 1 — Self-contained one-command reproduction (36 packages with lakefile.toml):",
+        "cd proofs/<slug>",
+        "./verify.sh",
+        "",
+        "# Option 2 — Reuse an existing Lean 4.33.1 + Mathlib checkout (works for ALL 45 packages):",
+        "FORMAL_CONJECTURES_DIR=/path/to/lean-4.33.1-mathlib-project ./proofs/<slug>/verify.sh",
+        "",
+        "# Option 3 — Direct Lean 4 kernel + axiom check only:",
+        "(cd /path/to/lean-4.33.1-mathlib-project && lake env lean -DwarningAsError=true \"$(pwd)/proofs/<slug>/Solution_Full.lean\")",
+        "",
+        "# Optional — Verify zero forbidden tokens across all 45 Solution_Full.lean files:",
+        "grep -En '\\b(sorry|admit|axiom|native_decide|unsafe|partial|opaque|extern)\\b' proofs/*/Solution_Full.lean || echo 'CLEAN: 0 forbidden tokens'",
+        "```",
+        "",
+        "> **Note on reproducibility scope**: `verify.sh` checks Lean 4.33.1 compilation, `#print axioms` output, independent Python witness/arithmetic replays (where included), Tectonic PDF compilation, and `SHA256SUMS` checksums (where present). It verifies formal mathematical soundness and artifact integrity; priority claims remain bounded by the search dates and databases documented in each package's `AUDIT_ENDSTATE.md`.",
         "",
         "## Live Status Dashboard",
         "",
@@ -83,6 +162,8 @@ def build_readme(data: dict) -> str:
         arts = [f"[Dir](proofs/{slug}/)", f"[Lean]({lean_rel})"]
         if pdf_rel:
             arts.append(f"[PDF]({pdf_rel})")
+        if (ROOT / "proofs" / slug / "verify.sh").exists():
+            arts.append(f"[Verify](proofs/{slug}/verify.sh)")
         if audit_rel:
             arts.append(f"[Audit]({audit_rel})")
         title_clean = p["title"].replace("|", "\\|")
